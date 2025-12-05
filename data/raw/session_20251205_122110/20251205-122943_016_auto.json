@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_122110",
+  "capture_id": "20251205-122943_016_auto",
+  "timestamp": "2025-12-05T12:29:48.036576",
+  "label": "auto",
+  "manual": false,
+  "reason": "Visual changed (sim=0.134)",
+  "sequence": 16,
+  "page": {
+    "url": "https://www.codecademy.com/code-challenges",
+    "title": "Code challenges | Codecademy",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-12-05T06:59:45.183Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(251,238,228)",
+      "rgb(201,196,198)",
+      "rgb(254,254,254)",
+      "rgb(103,98,129)"
+    ],
+    "whitespace_ratio": 0.9597058216072054
+  },
+  "ui_events": []
+}

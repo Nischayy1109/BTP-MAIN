@@ -1,0 +1,99 @@
+{
+  "session_id": "session_20250911_145604",
+  "capture_id": "20250911-145609_000_initial",
+  "timestamp": "2025-09-11T14:56:10.281686",
+  "label": "initial",
+  "manual": true,
+  "reason": "DOM changed, Visual changed (sim=1.000)",
+  "sequence": 0,
+  "page": {
+    "url": "https://example.com/",
+    "title": "Example Domain",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SDE=",
+  "dom": {
+    "timestamp": "2025-09-11T09:26:09.557Z",
+    "url": "https://example.com/",
+    "title": "Example Domain",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Example Domain",
+        "fontSize": "32px"
+      }
+    ],
+    "interactive_count": 1,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.iana.org/domains/example",
+        "text": "More information...",
+        "placeholder": null,
+        "visible": true,
+        "x": 383,
+        "y": 256,
+        "width": 135,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(56, 72, 143)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 0,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 13,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 0
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 189,
+      "wordCount": 28
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "More information..."
+      }
+    ],
+    "domStructureHash": "SDE="
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(239,239,241)",
+      "rgb(180,180,183)",
+      "rgb(87,85,85)",
+      "rgb(252,252,254)"
+    ],
+    "whitespace_ratio": 0.9951553603383765
+  },
+  "ui_events": []
+}

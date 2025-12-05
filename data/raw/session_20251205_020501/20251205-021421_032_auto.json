@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_020501",
+  "capture_id": "20251205-021421_032_auto",
+  "timestamp": "2025-12-05T02:14:24.981367",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.587)",
+  "sequence": 32,
+  "page": {
+    "url": "https://elearn.nptel.ac.in/product-category/iit-workshops/?v=13b5bfe96f3e",
+    "title": "Short-Term Programs – NPTEL+",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-12-04T20:44:23.593Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(25,49,70)",
+      "rgb(254,254,254)",
+      "rgb(193,195,200)",
+      "rgb(90,122,140)"
+    ],
+    "whitespace_ratio": 0.983744102814381
+  },
+  "ui_events": []
+}

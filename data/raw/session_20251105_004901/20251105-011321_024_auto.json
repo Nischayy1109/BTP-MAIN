@@ -1,0 +1,907 @@
+{
+  "session_id": "session_20251105_004901",
+  "capture_id": "20251105-011321_024_auto",
+  "timestamp": "2025-11-05T01:13:24.644977",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.782)",
+  "sequence": 24,
+  "page": {
+    "url": "https://onlinecourses.swayam2.ac.in/",
+    "title": "Swayam",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSaGVhZGVyU0VDVElPTm1haW5T",
+  "dom": {
+    "timestamp": "2025-11-04T19:43:23.819Z",
+    "url": "https://onlinecourses.swayam2.ac.in/",
+    "title": "Swayam",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H4",
+        "text": "DOWNLOAD APP",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H4",
+        "text": "FOLLOW US",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H4",
+        "text": "SWAYAM SUPPORT",
+        "fontSize": "20px"
+      }
+    ],
+    "interactive_count": 22,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "navbar-brand"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 98,
+        "y": 5,
+        "width": 115,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/about",
+        "text": "About Swayam",
+        "placeholder": null,
+        "visible": true,
+        "x": 839,
+        "y": 10,
+        "width": 93,
+        "height": 47,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": "All Courses",
+        "placeholder": null,
+        "visible": true,
+        "x": 951,
+        "y": 10,
+        "width": 71,
+        "height": 47,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-toggle"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/profile",
+        "text": "sharmanischay189@gmail.com",
+        "placeholder": null,
+        "visible": true,
+        "x": 1040,
+        "y": 10,
+        "width": 209,
+        "height": 47,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam-sso.swayam2.ac.in/firebase_signout?client_id=swayam-node2-production",
+        "text": "SIGN-OUT",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/AICTE",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 113,
+        "y": 251,
+        "width": 100,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/CEC",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 243,
+        "y": 251,
+        "width": 100,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/IGNOU",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 373,
+        "y": 251,
+        "width": 100,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/IIMB",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 503,
+        "y": 251,
+        "width": 100,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/INI",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 633,
+        "y": 251,
+        "width": 100,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/NCERT",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 763,
+        "y": 251,
+        "width": 100,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/NIOS",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 893,
+        "y": 251,
+        "width": 100,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/NITTTR",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 1023,
+        "y": 251,
+        "width": 100,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/UGC",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 1153,
+        "y": 251,
+        "width": 100,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/AICTE",
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/CEC",
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/IGNOU",
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/IIMB",
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/INI",
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/NCERT",
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "close"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "×",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "21px",
+          "fontFamily": "Roboto-Light",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "nc_drop_down",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "select CEC IIMB IGNOU NCERT NITTTR NIOS AICTE NPTEL UGC INI",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto-Light",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 28,
+    "imagesWithoutAlt": 2,
+    "layout": {
+      "totalElements": 249,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 4
+    },
+    "accessibility": {
+      "linksWithoutText": 23
+    },
+    "textDensity": {
+      "totalTextLength": 374,
+      "wordCount": 58
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "navbar-brand"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "About Swayam"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "All Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-toggle"
+        ],
+        "text": "sharmanischay189@gmail.com"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "SIGN-OUT"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms of Use"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Honor Code"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "FAQs"
+      },
+      {
+        "tag": "A",
+        "id": "support_popup",
+        "classes": [],
+        "text": "SWAYAM Helpline / Support"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "close"
+        ],
+        "text": "×"
+      },
+      {
+        "tag": "SELECT",
+        "id": "nc_drop_down",
+        "classes": [],
+        "text": "select CEC IIMB IGNOU NCERT NITTTR NIOS "
+      }
+    ],
+    "domStructureHash": "SEVBREVSaGVhZGVyU0VDVElPTm1haW5T"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,254)",
+      "rgb(108,102,103)",
+      "rgb(47,48,52)",
+      "rgb(182,182,189)"
+    ],
+    "whitespace_ratio": 0.9785700341630064
+  },
+  "ui_events": []
+}

@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_122110",
+  "capture_id": "20251205-123408_025_auto",
+  "timestamp": "2025-12-05T12:34:22.145057",
+  "label": "auto",
+  "manual": false,
+  "reason": "Visual changed (sim=0.591)",
+  "sequence": 25,
+  "page": {
+    "url": "https://www.codecademy.com/resources/docs/java/javabeans",
+    "title": "Java | JavaBeans | Codecademy",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+    "timestamp": "2025-12-05T12:34:16.009779",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(244,250,253)",
+      "rgb(36,32,49)",
+      "rgb(213,219,224)",
+      "rgb(125,128,141)"
+    ],
+    "whitespace_ratio": 0.9700049941828586
+  },
+  "ui_events": []
+}

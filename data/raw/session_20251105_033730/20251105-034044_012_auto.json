@@ -1,0 +1,1203 @@
+{
+  "session_id": "session_20251105_033730",
+  "capture_id": "20251105-034044_012_auto",
+  "timestamp": "2025-11-05T03:40:48.971322",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.604)",
+  "sequence": 12,
+  "page": {
+    "url": "https://onlinecourses.swayam2.ac.in/nce25_sc31/preview",
+    "title": "Biology XI Part-II - Course",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSaGVhZGVySDFjb3Vyc2VUaXRs",
+  "dom": {
+    "timestamp": "2025-11-04T22:10:46.207Z",
+    "url": "https://onlinecourses.swayam2.ac.in/nce25_sc31/preview",
+    "title": "Biology XI Part-II - Course",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Biology XI Part-II",
+        "fontSize": "22px"
+      },
+      {
+        "tag": "H4",
+        "text": "Page Visits",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H3",
+        "text": "Course layout",
+        "fontSize": "22px"
+      },
+      {
+        "tag": "H3",
+        "text": "Books and references",
+        "fontSize": "22px"
+      },
+      {
+        "tag": "H3",
+        "text": "Instructor bio",
+        "fontSize": "22px"
+      },
+      {
+        "tag": "H3",
+        "text": "Dr. Puneet Sharma",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H3",
+        "text": "Dr. Arun Pratap Sikarwar",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H3",
+        "text": "Course certificate",
+        "fontSize": "22px"
+      },
+      {
+        "tag": "H4",
+        "text": "DOWNLOAD APP",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H4",
+        "text": "FOLLOW US",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H4",
+        "text": "SWAYAM SUPPORT",
+        "fontSize": "20px"
+      }
+    ],
+    "interactive_count": 28,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": "gcb-butterbar-close",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "X",
+        "placeholder": null,
+        "visible": true,
+        "x": -12921,
+        "y": 58,
+        "width": 8,
+        "height": 14,
+        "zIndex": "1002",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(136, 136, 136)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "navbar-brand"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 95,
+        "y": 5,
+        "width": 115,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/nc_details/NCERT",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 218,
+        "y": 24,
+        "width": 48,
+        "height": 14,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/about",
+        "text": "About Swayam",
+        "placeholder": null,
+        "visible": true,
+        "x": 877,
+        "y": 6,
+        "width": 93,
+        "height": 47,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": "All Courses",
+        "placeholder": null,
+        "visible": true,
+        "x": 989,
+        "y": 6,
+        "width": 71,
+        "height": 47,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Sign-In / Register",
+        "placeholder": null,
+        "visible": true,
+        "x": 1078,
+        "y": 21,
+        "width": 183,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in",
+        "text": "Home",
+        "placeholder": null,
+        "visible": true,
+        "x": 95,
+        "y": 132,
+        "width": 43,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(156, 156, 156)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/explorer",
+        "text": "Courses",
+        "placeholder": null,
+        "visible": true,
+        "x": 159,
+        "y": 132,
+        "width": 59,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(156, 156, 156)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "register-button",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/update_profile_and_register?user_email=&raw_slug=/nce25_sc31",
+        "text": "Join",
+        "placeholder": null,
+        "visible": true,
+        "x": 95,
+        "y": 270,
+        "width": 90,
+        "height": 14,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "a2a_button_facebook"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/#facebook",
+        "text": "Facebook",
+        "placeholder": null,
+        "visible": true,
+        "x": 895,
+        "y": 840,
+        "width": 44,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "a2a_button_x"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/#x",
+        "text": "X",
+        "placeholder": null,
+        "visible": true,
+        "x": 939,
+        "y": 840,
+        "width": 44,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "a2a_button_microsoft_teams"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/#microsoft_teams",
+        "text": "Teams",
+        "placeholder": null,
+        "visible": true,
+        "x": 983,
+        "y": 840,
+        "width": 44,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "a2a_button_linkedin"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/#linkedin",
+        "text": "LinkedIn",
+        "placeholder": null,
+        "visible": true,
+        "x": 1027,
+        "y": 840,
+        "width": 44,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "a2a_button_whatsapp"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/#whatsapp",
+        "text": "WhatsApp",
+        "placeholder": null,
+        "visible": true,
+        "x": 1071,
+        "y": 840,
+        "width": 44,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "a2a_dd"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.addtoany.com/share#url=https%3A%2F%2Fonlinecourses.swayam2.ac.in%2Fnce25_sc31%2Fpreview&title=Biology%20XI%20Part-II%20-%20Course",
+        "text": "Share",
+        "placeholder": null,
+        "visible": true,
+        "x": 1115,
+        "y": 840,
+        "width": 44,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://ncert.nic.in/textbook.php?kebo1=0-22",
+        "text": "https://ncert.nic.in/textbook.php?kebo1=0-22",
+        "placeholder": null,
+        "visible": true,
+        "x": 118,
+        "y": 2960,
+        "width": 281,
+        "height": 17,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://play.google.com/store/apps/details?id=in.gov.swayam.app",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 595,
+        "y": 4681,
+        "width": 118,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.facebook.com/swayammoocs/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 895,
+        "y": 4675,
+        "width": 25,
+        "height": 14,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.instagram.com/swayammhrd/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 948,
+        "y": 4675,
+        "width": 25,
+        "height": 14,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://twitter.com/SWAYAMMHRD",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1001,
+        "y": 4675,
+        "width": 25,
+        "height": 14,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-primary",
+          "btn-lg"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "submit",
+        "type": "submit",
+        "href": null,
+        "text": "Sign-In / Register",
+        "placeholder": null,
+        "visible": true,
+        "x": 1078,
+        "y": 15,
+        "width": 183,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(215, 62, 15)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-primary",
+          "btn-lg",
+          "joinCourse"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Join",
+        "placeholder": null,
+        "visible": true,
+        "x": 95,
+        "y": 260,
+        "width": 90,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(215, 62, 15)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "close"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "×",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "21px",
+          "fontFamily": "Roboto-Light",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "a2a_copy_link_text",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "sans-serif-light",
+          "color": "rgb(42, 42, 42)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "a2apage_find",
+        "classes": [
+          "a2a_menu_find",
+          "a2a_localize"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "sans-serif-light",
+          "color": "rgb(42, 42, 42)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "nc_drop_down",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "select CEC IIMB IGNOU NCERT NITTTR NIOS AICTE NPTEL UGC INI",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto-Light",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "a2a_copy_link_icon",
+        "classes": [
+          "a2a_svg",
+          "a2a_s_link",
+          "a2a_logo_color"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Copy link",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "sans-serif-light",
+          "color": "rgb(117, 117, 117)",
+          "backgroundColor": "rgb(1, 102, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "a2apage_find_icon",
+        "classes": [
+          "a2a_svg",
+          "a2a_s_find"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Find any service",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "sans-serif-light",
+          "color": "rgb(117, 117, 117)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 11,
+    "imagesWithoutAlt": 1,
+    "layout": {
+      "totalElements": 756,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 6
+    },
+    "accessibility": {
+      "linksWithoutText": 6
+    },
+    "textDensity": {
+      "totalTextLength": 8592,
+      "wordCount": 1293
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "navbar-brand"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "About Swayam"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "All Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Sign-In / Register"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-primary",
+          "btn-lg"
+        ],
+        "text": "Sign-In / Register"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Home"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Courses"
+      },
+      {
+        "tag": "A",
+        "id": "register-button",
+        "classes": [],
+        "text": "Join"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-primary",
+          "btn-lg"
+        ],
+        "text": "Join"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "a2a_button_facebook"
+        ],
+        "text": "Facebook"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "a2a_button_x"
+        ],
+        "text": "X"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "a2a_button_microsoft_teams"
+        ],
+        "text": "Teams"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "a2a_button_linkedin"
+        ],
+        "text": "LinkedIn"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "a2a_button_whatsapp"
+        ],
+        "text": "WhatsApp"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "a2a_dd"
+        ],
+        "text": "Share"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://ncert.nic.in/textbook.php?kebo1="
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms of Use"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Honor Code"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "FAQs"
+      },
+      {
+        "tag": "A",
+        "id": "support_popup",
+        "classes": [],
+        "text": "SWAYAM Helpline / Support"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "close"
+        ],
+        "text": "×"
+      },
+      {
+        "tag": "SELECT",
+        "id": "nc_drop_down",
+        "classes": [],
+        "text": "select CEC IIMB IGNOU NCERT NITTTR NIOS "
+      },
+      {
+        "tag": "DIV",
+        "id": "a2a_overlay",
+        "classes": [
+          "a2a_overlay"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": "a2a_modal",
+        "classes": [
+          "a2a_modal",
+          "a2a_hide"
+        ],
+        "text": "Copy link✓Thanks for sharing!"
+      },
+      {
+        "tag": "INPUT",
+        "id": "a2a_copy_link_text",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": "a2a_thanks",
+        "classes": [
+          "a2a_modal_body",
+          "a2a_menu",
+          "a2a_thanks"
+        ],
+        "text": "Thanks for sharing!"
+      },
+      {
+        "tag": "DIV",
+        "id": "a2apage_full",
+        "classes": [
+          "a2a_menu",
+          "a2a_full",
+          "a2a_localize"
+        ],
+        "text": "Find any serviceAddToAny"
+      },
+      {
+        "tag": "INPUT",
+        "id": "a2apage_find",
+        "classes": [
+          "a2a_menu_find",
+          "a2a_localize"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "AddToAny"
+      },
+      {
+        "tag": "DIV",
+        "id": "a2apage_dropdown",
+        "classes": [
+          "a2a_menu",
+          "a2a_mini",
+          "a2a_localize"
+        ],
+        "text": "More…"
+      },
+      {
+        "tag": "A",
+        "id": "a2apage_show_more_less",
+        "classes": [
+          "a2a_more",
+          "a2a_localize"
+        ],
+        "text": "More…"
+      }
+    ],
+    "domStructureHash": "SEVBREVSaGVhZGVySDFjb3Vyc2VUaXRs"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(253,253,253)",
+      "rgb(15,44,75)",
+      "rgb(133,110,99)",
+      "rgb(228,228,231)"
+    ],
+    "whitespace_ratio": 0.9539250444703429
+  },
+  "ui_events": []
+}

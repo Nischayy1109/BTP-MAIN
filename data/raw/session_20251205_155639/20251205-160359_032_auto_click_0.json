@@ -1,0 +1,1743 @@
+{
+  "session_id": "session_20251205_155639",
+  "capture_id": "20251205-160359_032_auto_click_0",
+  "timestamp": "2025-12-05T16:04:00.530295",
+  "label": "auto_click_0",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.492)",
+  "sequence": 32,
+  "page": {
+    "url": "https://msds.open.ac.uk/signon/SAMS001_CDC.aspx?nsh=2&URL=https://www.open.ac.uk/postgraduate/qualifications/f80",
+    "title": "Sign IN - Open University",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "TUFJTmludC1jb250ZW50SDFIMkgzb3Ut",
+  "dom": {
+    "timestamp": "2025-12-05T10:33:59.227Z",
+    "url": "https://msds.open.ac.uk/signon/SAMS001_CDC.aspx?nsh=2&URL=https://www.open.ac.uk/postgraduate/qualifications/f80",
+    "title": "Sign IN - Open University",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Sign in to the OU website",
+        "fontSize": "39px"
+      },
+      {
+        "tag": "H2",
+        "text": "The Open University",
+        "fontSize": "23.275px"
+      },
+      {
+        "tag": "H3",
+        "text": "Explore",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H3",
+        "text": "Undergraduate",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H3",
+        "text": "Postgraduate",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H3",
+        "text": "Policy",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H4",
+        "text": "Follow us on Social media",
+        "fontSize": "14px"
+      }
+    ],
+    "interactive_count": 25,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": "ou-skip-anchor-tutor-home",
+        "classes": [
+          "ou-skip"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#int-content",
+        "text": "Skip to content",
+        "placeholder": null,
+        "visible": true,
+        "x": 101,
+        "y": 15,
+        "width": 1,
+        "height": 1,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(14, 86, 167)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ou-logo",
+          "england"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.open.ac.uk/",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 101,
+        "y": 20,
+        "width": 179,
+        "height": 58,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(14, 86, 167)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ou-logo",
+          "roi"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.open.ac.uk/republic-of-ireland/",
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(14, 86, 167)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ou-logo",
+          "nir"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.open.ac.uk/northern-ireland/",
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(14, 86, 167)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ou-logo",
+          "scotland"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.open.ac.uk/scotland/",
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(14, 86, 167)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ou-logo",
+          "wales"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.open.ac.uk/wales/en/",
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(14, 86, 167)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ou-logo",
+          "cymraeg"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.open.ac.uk/wales/cy/",
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(14, 86, 167)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ou-logo",
+          "nonav"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "javascript:void(0);",
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(14, 86, 167)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "ou-mobile-menu-toggle",
+        "classes": [
+          "ou-mobile-menu-toggle",
+          "icon-up"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(14, 86, 167)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "ou-signin2",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://msds.open.ac.uk/signon/sams001.aspx",
+        "text": "Sign in",
+        "placeholder": null,
+        "visible": true,
+        "x": 774,
+        "y": 16,
+        "width": 53,
+        "height": 21,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "ou-signout2",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://msds.open.ac.uk/signon/samsoff.aspx",
+        "text": "Sign out",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://msds.open.ac.uk/students/",
+        "text": "My Account",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://msds.open.ac.uk/students/",
+        "text": "StudentHome",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://msds.open.ac.uk/tutorhome/",
+        "text": "TutorHome",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://intranet.open.ac.uk/oulife-home/",
+        "text": "IntranetHome",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "ou-public-contact",
+        "classes": [
+          "ou-ia-public"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.open.ac.uk/contact",
+        "text": "Contact the OU",
+        "placeholder": null,
+        "visible": true,
+        "x": 839,
+        "y": 18,
+        "width": 107,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "ou-student-contact",
+        "classes": [
+          "ou-ia-student"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www2.open.ac.uk/students/help/your-contacts/",
+        "text": "Contact the OU",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "ou-tutor-contact",
+        "classes": [
+          "ou-ia-tutor"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www2.open.ac.uk/tutors/help/who-to-contact/",
+        "text": "Contact the OU",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ou-display-public-tutor"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.open.ac.uk/about/main/strategy-and-policies/policies-and-statements/website-accessibility-open-university",
+        "text": "Accessibility hub",
+        "placeholder": null,
+        "visible": true,
+        "x": 958,
+        "y": 16,
+        "width": 114,
+        "height": 21,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ou-ia-student"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.open.ac.uk/about/main/strategy-and-policies/policies-and-statements/website-accessibility-open-university/",
+        "text": "Accessibility hub",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "mod-basket-link",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Shopping cart - Your module choices",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "0cr",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(226, 20, 129)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "search-button-header",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1224,
+        "y": 17,
+        "width": 18,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(14, 86, 167)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "ou-header-search-public",
+        "classes": [
+          "ou-header-search"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "q",
+        "type": "search",
+        "href": null,
+        "text": null,
+        "placeholder": "Search the OU",
+        "visible": true,
+        "x": 1084,
+        "y": 10,
+        "width": 134,
+        "height": 33,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "loaded-components",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "ou-hide"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Search the OU",
+        "placeholder": null,
+        "visible": true,
+        "x": 1079,
+        "y": 10,
+        "width": 1,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18.9px",
+          "fontFamily": "Arial",
+          "color": "rgb(65, 64, 66)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 21,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 430,
+      "flexContainers": 1,
+      "gridContainers": 5,
+      "fixedElements": 0
+    },
+    "accessibility": {
+      "linksWithoutText": 12
+    },
+    "textDensity": {
+      "totalTextLength": 1700,
+      "wordCount": 234
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": "ou-skip-anchor-tutor-home",
+        "classes": [
+          "ou-skip"
+        ],
+        "text": "Skip to content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ou-logo",
+          "england"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ou-logo",
+          "roi"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ou-logo",
+          "nir"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ou-logo",
+          "scotland"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ou-logo",
+          "wales"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ou-logo",
+          "cymraeg"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ou-logo",
+          "nonav"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "id": "mod-basket-link",
+        "classes": [],
+        "text": "0cr"
+      },
+      {
+        "tag": "A",
+        "id": "ou-mobile-menu-toggle",
+        "classes": [
+          "ou-mobile-menu-toggle",
+          "icon-up"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": "ou-signin2",
+        "classes": [],
+        "text": "Sign in"
+      },
+      {
+        "tag": "A",
+        "id": "ou-signout2",
+        "classes": [],
+        "text": "Sign out"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "My Account"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "StudentHome"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "TutorHome"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "IntranetHome"
+      },
+      {
+        "tag": "A",
+        "id": "ou-public-contact",
+        "classes": [
+          "ou-ia-public"
+        ],
+        "text": "Contact the OU"
+      },
+      {
+        "tag": "A",
+        "id": "ou-student-contact",
+        "classes": [
+          "ou-ia-student"
+        ],
+        "text": "Contact the OU"
+      },
+      {
+        "tag": "A",
+        "id": "ou-tutor-contact",
+        "classes": [
+          "ou-ia-tutor"
+        ],
+        "text": "Contact the OU"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ou-display-public-tutor"
+        ],
+        "text": "Accessibility hub"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ou-ia-student"
+        ],
+        "text": "Accessibility hub"
+      },
+      {
+        "tag": "INPUT",
+        "id": "ou-header-search-public",
+        "classes": [
+          "ou-header-search"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "search-button-header",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Postgraduate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "International"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Research"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "About"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "News & media"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Business & apprenticeships"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "help page"
+      },
+      {
+        "tag": "H3",
+        "id": "ou-publicFooter-explore-toggle",
+        "classes": [
+          "ou-collapsible-footer"
+        ],
+        "text": "Explore"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Study with us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Work with us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Supported distance learning"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Funding your studies"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "International students"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Global reputation"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Sustainability"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Business"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Apprenticeships"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Develop your workforce"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Research"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "News & media"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Contact the OU"
+      },
+      {
+        "tag": "H3",
+        "id": "ou-publicFooter-undergraduate-toggle",
+        "classes": [
+          "ou-collapsible-footer"
+        ],
+        "text": "Undergraduate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Accounting"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Arts and Humanities"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Art History"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Biology"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Business and Management"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Chemistry"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Classical Studies"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Combined Studies"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Computing and IT"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Counselling"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Creative Arts"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Creative Writing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Criminology"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Design"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Early Years"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Economics"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Education"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Electronic Engineering"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Engineering"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "English"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Environment"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Film and Media"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Geography"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Health and Social Care"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Health and Wellbeing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Health Sciences"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "History"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "International Studies"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Languages"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Law"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Marketing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Mathematics"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Mental Health"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Music"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Nursing and Healthcare"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Philosophy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Physics"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Politics"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Psychology"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Religious Studies"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Science"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Social Sciences"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Social Work"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Sociology"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Software Engineering"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Sport and Fitness"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Statistics"
+      },
+      {
+        "tag": "H3",
+        "id": "ou-publicFooter-postgraduate-toggle",
+        "classes": [
+          "ou-collapsible-footer"
+        ],
+        "text": "Postgraduate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Postgraduate study"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Research degrees"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Masters in Social Work (MA)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Masters in Creative Writing (MA)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Masters in Education (MA/MEd)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Masters in Engineering (MSc)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Masters in English Literature (MA)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Masters in History (MA)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Masters in International Relations (MA)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Masters in Finance (MSc)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Masters in Cyber Security (MSc)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Masters in Psychology (MSc)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "MBA"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "A to Z of Masters degrees"
+      },
+      {
+        "tag": "H3",
+        "id": "ou-publicFooter-policy-toggle",
+        "classes": [
+          "ou-collapsible-footer"
+        ],
+        "text": "Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "OU Accessibility statement"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Cymraeg"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Conditions of use"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Cookie policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Manage cookie preferences"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Modern slavery act"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Copyright"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "OU Accessibility statement"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Conditions of use"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Copyright"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Cymraeg"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Cookie policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Manage cookie preferences"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Student Policies and Regulations"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Student Charter"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "System Status"
+      },
+      {
+        "tag": "A",
+        "id": "ou-footer-public-contact",
+        "classes": [
+          "ou-ia-public"
+        ],
+        "text": "Contact the OU"
+      },
+      {
+        "tag": "A",
+        "id": "ou-footer-tutor-contact",
+        "classes": [
+          "ou-ia-tutor"
+        ],
+        "text": "Contact the OU"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Work with us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "OU Accessibility statement"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Cymraeg"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Conditions of use"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Cookie policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Manage cookie preferences"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Modern Slavery Act"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Copyright"
+      },
+      {
+        "tag": "INPUT",
+        "id": "loaded-components",
+        "classes": [],
+        "text": null
+      }
+    ],
+    "domStructureHash": "TUFJTmludC1jb250ZW50SDFIMkgzb3Ut"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(36,40,92)",
+      "rgb(245,246,246)",
+      "rgb(142,145,169)",
+      "rgb(86,89,128)"
+    ],
+    "whitespace_ratio": 0.9613470210305116
+  },
+  "ui_events": []
+}

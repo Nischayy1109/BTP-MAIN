@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251105_004901",
+  "capture_id": "20251105-022151_169_auto",
+  "timestamp": "2025-11-05T02:21:53.795502",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.478)",
+  "sequence": 169,
+  "page": {
+    "url": "https://swayam.gov.in/terms_of_use",
+    "title": "Swayam Central",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-11-04T20:51:51.689Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(253,253,253)",
+      "rgb(10,60,113)",
+      "rgb(233,233,234)",
+      "rgb(81,130,175)"
+    ],
+    "whitespace_ratio": 0.9142568974492452
+  },
+  "ui_events": []
+}

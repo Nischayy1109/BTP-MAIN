@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251105_004901",
+  "capture_id": "20251105-021738_154_auto",
+  "timestamp": "2025-11-05T02:17:40.721071",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.848)",
+  "sequence": 154,
+  "page": {
+    "url": "https://onlinecourses.nptel.ac.in/course_recommendations",
+    "title": "",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-11-04T20:47:40.189Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,254)",
+      "rgb(0,50,101)",
+      "rgb(183,192,200)",
+      "rgb(67,101,134)"
+    ],
+    "whitespace_ratio": 0.9927209944751382
+  },
+  "ui_events": []
+}

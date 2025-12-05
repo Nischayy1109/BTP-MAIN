@@ -1,0 +1,97 @@
+{
+  "nodes": {
+    "https://www.coursera.org/": {
+      "first_seen": "2025-12-05T14:48:35.811653",
+      "title": "Coursera | Degrees, Certificates, & Free Online Courses"
+    },
+    "https://www.coursera.org/specializations/building-ai-agents-and-agentic-workflows": {
+      "first_seen": "2025-12-05T14:48:57.566635",
+      "title": "Building AI Agents and Agentic Workflows | Coursera"
+    },
+    "https://www.coursera.org/articles/high-income-skills": {
+      "first_seen": "2025-12-05T14:51:34.913854",
+      "title": "18 High-Income Skills to Learn in 2026 | Coursera"
+    },
+    "https://www.coursera.org/browse/information-technology": {
+      "first_seen": "2025-12-05T14:57:57.153113",
+      "title": "Information Technology Online Courses | Coursera"
+    },
+    "https://www.coursera.org/courses?query=data%20science&topic=Data%20Science": {
+      "first_seen": "2025-12-05T14:58:28.577905",
+      "title": "Best Data Science Courses & Certificates [2026] | Coursera"
+    },
+    "https://www.coursera.org/articles/how-does-cryptocurrency-work": {
+      "first_seen": "2025-12-05T15:00:50.134091",
+      "title": "How Does Cryptocurrency Work? A Beginner's Guide | Coursera"
+    },
+    "https://www.coursera.org/learn/python": {
+      "first_seen": "2025-12-05T15:04:58.743054",
+      "title": "Programming for Everybody (Getting Started with Python) | Coursera"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://www.coursera.org/",
+      "to": "https://www.coursera.org/",
+      "action": "auto",
+      "capture_id": "20251205-144843_001_auto",
+      "ts": "2025-12-05T14:48:49.478469"
+    },
+    {
+      "from": "https://www.coursera.org/",
+      "to": "https://www.coursera.org/specializations/building-ai-agents-and-agentic-workflows",
+      "action": "auto",
+      "capture_id": "20251205-144851_002_auto",
+      "ts": "2025-12-05T14:48:57.566635"
+    },
+    {
+      "from": "https://www.coursera.org/specializations/building-ai-agents-and-agentic-workflows",
+      "to": "https://www.coursera.org/articles/high-income-skills",
+      "action": "auto_click_0",
+      "capture_id": "20251205-145118_003_auto_click_0",
+      "ts": "2025-12-05T14:51:34.913854"
+    },
+    {
+      "from": "https://www.coursera.org/articles/high-income-skills",
+      "to": "https://www.coursera.org/browse/information-technology",
+      "action": "auto",
+      "capture_id": "20251205-145732_004_auto",
+      "ts": "2025-12-05T14:57:57.153113"
+    },
+    {
+      "from": "https://www.coursera.org/browse/information-technology",
+      "to": "https://www.coursera.org/courses?query=data%20science&topic=Data%20Science",
+      "action": "auto",
+      "capture_id": "20251205-145818_005_auto",
+      "ts": "2025-12-05T14:58:28.577905"
+    },
+    {
+      "from": "https://www.coursera.org/courses?query=data%20science&topic=Data%20Science",
+      "to": "https://www.coursera.org/courses?query=data%20science&topic=Data%20Science",
+      "action": "auto_click_1",
+      "capture_id": "20251205-145820_005_auto_click_1",
+      "ts": "2025-12-05T14:58:28.598637"
+    },
+    {
+      "from": "https://www.coursera.org/courses?query=data%20science&topic=Data%20Science",
+      "to": "https://www.coursera.org/articles/how-does-cryptocurrency-work",
+      "action": "auto_click_0",
+      "capture_id": "20251205-150034_007_auto_click_0",
+      "ts": "2025-12-05T15:00:50.134091"
+    },
+    {
+      "from": "https://www.coursera.org/articles/how-does-cryptocurrency-work",
+      "to": "https://www.coursera.org/",
+      "action": "auto",
+      "capture_id": "20251205-150436_008_auto",
+      "ts": "2025-12-05T15:04:49.262926"
+    },
+    {
+      "from": "https://www.coursera.org/",
+      "to": "https://www.coursera.org/learn/python",
+      "action": "auto",
+      "capture_id": "20251205-150451_009_auto",
+      "ts": "2025-12-05T15:04:58.743054"
+    }
+  ]
+}

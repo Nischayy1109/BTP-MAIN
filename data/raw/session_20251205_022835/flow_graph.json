@@ -1,0 +1,451 @@
+{
+  "nodes": {
+    "https://nptel.ac.in/nptelstars": {
+      "first_seen": "2025-12-05T02:28:43.460225",
+      "title": ""
+    },
+    "https://nptel.ac.in/initiative": {
+      "first_seen": "2025-12-05T02:29:47.734987",
+      "title": ""
+    },
+    "https://nptel.ac.in/localchapter": {
+      "first_seen": "2025-12-05T02:30:41.601455",
+      "title": ""
+    },
+    "https://nptel.ac.in/nia": {
+      "first_seen": "2025-12-05T02:30:46.869456",
+      "title": ""
+    },
+    "https://docs.google.com/spreadsheets/d/e/2PACX-1vRdbGOLmIhJl6_761LRi3OJgFmlSRK7C5qyY0JckLTc2Jx2d5kbMVrlgJmZ7yb4o0u-mrLDi8baEfK5/pubhtml": {
+      "first_seen": "2025-12-05T02:31:07.605759",
+      "title": "NPTEL - Live Sessions - Google Drive"
+    },
+    "https://nptel.ac.in/conference": {
+      "first_seen": "2025-12-05T02:31:29.068297",
+      "title": ""
+    },
+    "https://nptel.ac.in/translation": {
+      "first_seen": "2025-12-05T02:31:39.409926",
+      "title": ""
+    },
+    "https://nptel.ac.in/semester": {
+      "first_seen": "2025-12-05T02:33:40.625921",
+      "title": ""
+    },
+    "https://nptel.ac.in/csr": {
+      "first_seen": "2025-12-05T02:33:55.846990",
+      "title": ""
+    },
+    "https://nptel.ac.in/internship": {
+      "first_seen": "2025-12-05T02:34:51.507909",
+      "title": ""
+    },
+    "https://nptel.ac.in/careers": {
+      "first_seen": "2025-12-05T02:35:11.746541",
+      "title": ""
+    },
+    "https://nptel.ac.in/": {
+      "first_seen": "2025-12-05T02:37:16.324753",
+      "title": ""
+    },
+    "https://nptel.ac.in/predocfellowship": {
+      "first_seen": "2025-12-05T02:37:25.453459",
+      "title": ""
+    },
+    "https://nptel.ac.in/fdp": {
+      "first_seen": "2025-12-05T02:37:57.432454",
+      "title": ""
+    },
+    "https://drive.google.com/file/d/1-rayyPpKUzm36Yc-zjHZS485ng8VHjbQ/view": {
+      "first_seen": "2025-12-05T02:38:14.515034",
+      "title": "CodeOfConduct.pdf - Google Drive"
+    },
+    "https://nptel.ac.in/workshops": {
+      "first_seen": "2025-12-05T02:39:00.005933",
+      "title": ""
+    },
+    "https://nptel.ac.in/domains": {
+      "first_seen": "2025-12-05T02:39:47.969598",
+      "title": ""
+    },
+    "https://nptel.ac.in/domains/discipline": {
+      "first_seen": "2025-12-05T02:40:09.540029",
+      "title": ""
+    },
+    "https://nptel.ac.in/domains/discipline/111?course=111_0": {
+      "first_seen": "2025-12-05T02:40:34.264209",
+      "title": ""
+    },
+    "https://nptel.ac.in/nptelstars/domainscholars": {
+      "first_seen": "2025-12-05T02:41:38.604901",
+      "title": ""
+    },
+    "https://nptel.ac.in/documents": {
+      "first_seen": "2025-12-05T02:43:59.307511",
+      "title": ""
+    },
+    "https://nptel.ac.in/international": {
+      "first_seen": "2025-12-05T02:44:34.681975",
+      "title": ""
+    }
+  },
+  "edges": [
+    {
+      "from": "https://nptel.ac.in/nptelstars",
+      "to": "https://nptel.ac.in/initiative",
+      "action": "auto_click_0",
+      "capture_id": "20251205-022943_001_auto_click_0",
+      "ts": "2025-12-05T02:29:47.734987"
+    },
+    {
+      "from": "https://nptel.ac.in/initiative",
+      "to": "https://nptel.ac.in/localchapter",
+      "action": "auto",
+      "capture_id": "20251205-023036_002_auto",
+      "ts": "2025-12-05T02:30:41.601455"
+    },
+    {
+      "from": "https://nptel.ac.in/localchapter",
+      "to": "https://nptel.ac.in/nia",
+      "action": "auto",
+      "capture_id": "20251205-023044_003_auto",
+      "ts": "2025-12-05T02:30:46.869456"
+    },
+    {
+      "from": "https://nptel.ac.in/nia",
+      "to": "https://nptel.ac.in/nia",
+      "action": "auto",
+      "capture_id": "20251205-023059_004_auto",
+      "ts": "2025-12-05T02:31:02.450938"
+    },
+    {
+      "from": "https://nptel.ac.in/nia",
+      "to": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRdbGOLmIhJl6_761LRi3OJgFmlSRK7C5qyY0JckLTc2Jx2d5kbMVrlgJmZ7yb4o0u-mrLDi8baEfK5/pubhtml",
+      "action": "auto",
+      "capture_id": "20251205-023104_005_auto",
+      "ts": "2025-12-05T02:31:07.605759"
+    },
+    {
+      "from": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRdbGOLmIhJl6_761LRi3OJgFmlSRK7C5qyY0JckLTc2Jx2d5kbMVrlgJmZ7yb4o0u-mrLDi8baEfK5/pubhtml",
+      "to": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRdbGOLmIhJl6_761LRi3OJgFmlSRK7C5qyY0JckLTc2Jx2d5kbMVrlgJmZ7yb4o0u-mrLDi8baEfK5/pubhtml",
+      "action": "auto_click_2",
+      "capture_id": "20251205-023109_006_auto_click_2",
+      "ts": "2025-12-05T02:31:13.412774"
+    },
+    {
+      "from": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRdbGOLmIhJl6_761LRi3OJgFmlSRK7C5qyY0JckLTc2Jx2d5kbMVrlgJmZ7yb4o0u-mrLDi8baEfK5/pubhtml",
+      "to": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRdbGOLmIhJl6_761LRi3OJgFmlSRK7C5qyY0JckLTc2Jx2d5kbMVrlgJmZ7yb4o0u-mrLDi8baEfK5/pubhtml",
+      "action": "auto",
+      "capture_id": "20251205-023110_006_auto",
+      "ts": "2025-12-05T02:31:13.422263"
+    },
+    {
+      "from": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRdbGOLmIhJl6_761LRi3OJgFmlSRK7C5qyY0JckLTc2Jx2d5kbMVrlgJmZ7yb4o0u-mrLDi8baEfK5/pubhtml",
+      "to": "https://nptel.ac.in/conference",
+      "action": "auto",
+      "capture_id": "20251205-023126_008_auto",
+      "ts": "2025-12-05T02:31:29.068297"
+    },
+    {
+      "from": "https://nptel.ac.in/conference",
+      "to": "https://nptel.ac.in/nia",
+      "action": "auto_click_0",
+      "capture_id": "20251205-023132_009_auto_click_0",
+      "ts": "2025-12-05T02:31:33.170361"
+    },
+    {
+      "from": "https://nptel.ac.in/nia",
+      "to": "https://nptel.ac.in/translation",
+      "action": "auto_click_3",
+      "capture_id": "20251205-023138_010_auto_click_3",
+      "ts": "2025-12-05T02:31:39.409926"
+    },
+    {
+      "from": "https://nptel.ac.in/translation",
+      "to": "https://nptel.ac.in/translation",
+      "action": "auto",
+      "capture_id": "20251205-023136_010_auto",
+      "ts": "2025-12-05T02:31:39.432891"
+    },
+    {
+      "from": "https://nptel.ac.in/translation",
+      "to": "https://nptel.ac.in/translation",
+      "action": "auto",
+      "capture_id": "20251205-023141_012_auto",
+      "ts": "2025-12-05T02:31:44.566064"
+    },
+    {
+      "from": "https://nptel.ac.in/translation",
+      "to": "https://nptel.ac.in/translation",
+      "action": "auto_click_2",
+      "capture_id": "20251205-023210_013_auto_click_2",
+      "ts": "2025-12-05T02:32:11.445945"
+    },
+    {
+      "from": "https://nptel.ac.in/translation",
+      "to": "https://nptel.ac.in/translation",
+      "action": "auto",
+      "capture_id": "20251205-023217_014_auto",
+      "ts": "2025-12-05T02:32:19.680090"
+    },
+    {
+      "from": "https://nptel.ac.in/translation",
+      "to": "https://nptel.ac.in/translation",
+      "action": "auto",
+      "capture_id": "20251205-023222_015_auto",
+      "ts": "2025-12-05T02:32:24.805234"
+    },
+    {
+      "from": "https://nptel.ac.in/translation",
+      "to": "https://nptel.ac.in/translation",
+      "action": "auto",
+      "capture_id": "20251205-023242_016_auto",
+      "ts": "2025-12-05T02:32:45.000731"
+    },
+    {
+      "from": "https://nptel.ac.in/translation",
+      "to": "https://nptel.ac.in/translation",
+      "action": "auto_click_2",
+      "capture_id": "20251205-023321_017_auto_click_2",
+      "ts": "2025-12-05T02:33:22.101036"
+    },
+    {
+      "from": "https://nptel.ac.in/translation",
+      "to": "https://nptel.ac.in/translation",
+      "action": "auto",
+      "capture_id": "20251205-023332_018_auto",
+      "ts": "2025-12-05T02:33:35.484353"
+    },
+    {
+      "from": "https://nptel.ac.in/translation",
+      "to": "https://nptel.ac.in/semester",
+      "action": "auto",
+      "capture_id": "20251205-023337_019_auto",
+      "ts": "2025-12-05T02:33:40.625921"
+    },
+    {
+      "from": "https://nptel.ac.in/semester",
+      "to": "https://nptel.ac.in/csr",
+      "action": "auto",
+      "capture_id": "20251205-023353_020_auto",
+      "ts": "2025-12-05T02:33:55.846990"
+    },
+    {
+      "from": "https://nptel.ac.in/csr",
+      "to": "https://nptel.ac.in/csr",
+      "action": "auto",
+      "capture_id": "20251205-023358_021_auto",
+      "ts": "2025-12-05T02:34:01.100953"
+    },
+    {
+      "from": "https://nptel.ac.in/csr",
+      "to": "https://nptel.ac.in/csr",
+      "action": "auto",
+      "capture_id": "20251205-023433_022_auto",
+      "ts": "2025-12-05T02:34:36.595731"
+    },
+    {
+      "from": "https://nptel.ac.in/csr",
+      "to": "https://nptel.ac.in/csr",
+      "action": "auto_click_1",
+      "capture_id": "20251205-023444_023_auto_click_1",
+      "ts": "2025-12-05T02:34:45.733443"
+    },
+    {
+      "from": "https://nptel.ac.in/csr",
+      "to": "https://nptel.ac.in/internship",
+      "action": "auto_click_2",
+      "capture_id": "20251205-023450_024_auto_click_2",
+      "ts": "2025-12-05T02:34:51.507909"
+    },
+    {
+      "from": "https://nptel.ac.in/internship",
+      "to": "https://nptel.ac.in/careers",
+      "action": "auto",
+      "capture_id": "20251205-023507_025_auto",
+      "ts": "2025-12-05T02:35:11.746541"
+    },
+    {
+      "from": "https://nptel.ac.in/careers",
+      "to": "https://nptel.ac.in/internship",
+      "action": "auto",
+      "capture_id": "20251205-023514_026_auto",
+      "ts": "2025-12-05T02:35:17.092597"
+    },
+    {
+      "from": "https://nptel.ac.in/internship",
+      "to": "https://nptel.ac.in/internship",
+      "action": "auto",
+      "capture_id": "20251205-023535_027_auto",
+      "ts": "2025-12-05T02:35:40.861210"
+    },
+    {
+      "from": "https://nptel.ac.in/internship",
+      "to": "https://nptel.ac.in/internship",
+      "action": "auto",
+      "capture_id": "20251205-023556_028_auto",
+      "ts": "2025-12-05T02:36:01.310178"
+    },
+    {
+      "from": "https://nptel.ac.in/internship",
+      "to": "https://nptel.ac.in/",
+      "action": "auto",
+      "capture_id": "20251205-023711_029_auto",
+      "ts": "2025-12-05T02:37:16.324753"
+    },
+    {
+      "from": "https://nptel.ac.in/",
+      "to": "https://nptel.ac.in/predocfellowship",
+      "action": "auto_click_2",
+      "capture_id": "20251205-023722_030_auto_click_2",
+      "ts": "2025-12-05T02:37:25.453459"
+    },
+    {
+      "from": "https://nptel.ac.in/predocfellowship",
+      "to": "https://nptel.ac.in/fdp",
+      "action": "auto",
+      "capture_id": "20251205-023752_031_auto",
+      "ts": "2025-12-05T02:37:57.432454"
+    },
+    {
+      "from": "https://nptel.ac.in/fdp",
+      "to": "https://nptel.ac.in/fdp",
+      "action": "auto_click_0",
+      "capture_id": "20251205-023754_031_auto_click_0",
+      "ts": "2025-12-05T02:37:57.442714"
+    },
+    {
+      "from": "https://nptel.ac.in/fdp",
+      "to": "https://drive.google.com/file/d/1-rayyPpKUzm36Yc-zjHZS485ng8VHjbQ/view",
+      "action": "auto",
+      "capture_id": "20251205-023810_033_auto",
+      "ts": "2025-12-05T02:38:14.515034"
+    },
+    {
+      "from": "https://drive.google.com/file/d/1-rayyPpKUzm36Yc-zjHZS485ng8VHjbQ/view",
+      "to": "https://drive.google.com/file/d/1-rayyPpKUzm36Yc-zjHZS485ng8VHjbQ/view",
+      "action": "auto",
+      "capture_id": "20251205-023817_034_auto",
+      "ts": "2025-12-05T02:38:19.550968"
+    },
+    {
+      "from": "https://drive.google.com/file/d/1-rayyPpKUzm36Yc-zjHZS485ng8VHjbQ/view",
+      "to": "https://nptel.ac.in/fdp",
+      "action": "auto",
+      "capture_id": "20251205-023831_035_auto",
+      "ts": "2025-12-05T02:38:34.418261"
+    },
+    {
+      "from": "https://nptel.ac.in/fdp",
+      "to": "https://nptel.ac.in/initiative",
+      "action": "auto",
+      "capture_id": "20251205-023847_036_auto",
+      "ts": "2025-12-05T02:38:51.523300"
+    },
+    {
+      "from": "https://nptel.ac.in/initiative",
+      "to": "https://nptel.ac.in/workshops",
+      "action": "auto",
+      "capture_id": "20251205-023854_037_auto",
+      "ts": "2025-12-05T02:39:00.005933"
+    },
+    {
+      "from": "https://nptel.ac.in/workshops",
+      "to": "https://nptel.ac.in/workshops",
+      "action": "auto",
+      "capture_id": "20251205-023902_038_auto",
+      "ts": "2025-12-05T02:39:06.224442"
+    },
+    {
+      "from": "https://nptel.ac.in/workshops",
+      "to": "https://nptel.ac.in/conference",
+      "action": "auto",
+      "capture_id": "20251205-023913_039_auto",
+      "ts": "2025-12-05T02:39:16.372817"
+    },
+    {
+      "from": "https://nptel.ac.in/conference",
+      "to": "https://nptel.ac.in/domains",
+      "action": "auto",
+      "capture_id": "20251205-023945_040_auto",
+      "ts": "2025-12-05T02:39:47.969598"
+    },
+    {
+      "from": "https://nptel.ac.in/domains",
+      "to": "https://nptel.ac.in/domains/discipline",
+      "action": "auto",
+      "capture_id": "20251205-024001_041_auto",
+      "ts": "2025-12-05T02:40:09.540029"
+    },
+    {
+      "from": "https://nptel.ac.in/domains/discipline",
+      "to": "https://nptel.ac.in/domains/discipline/111?course=111_0",
+      "action": "auto",
+      "capture_id": "20251205-024025_042_auto",
+      "ts": "2025-12-05T02:40:34.264209"
+    },
+    {
+      "from": "https://nptel.ac.in/domains/discipline/111?course=111_0",
+      "to": "https://nptel.ac.in/",
+      "action": "auto",
+      "capture_id": "20251205-024036_043_auto",
+      "ts": "2025-12-05T02:40:42.168568"
+    },
+    {
+      "from": "https://nptel.ac.in/",
+      "to": "https://nptel.ac.in/domains",
+      "action": "auto",
+      "capture_id": "20251205-024051_044_auto",
+      "ts": "2025-12-05T02:40:55.597274"
+    },
+    {
+      "from": "https://nptel.ac.in/domains",
+      "to": "https://nptel.ac.in/nptelstars/domainscholars",
+      "action": "auto",
+      "capture_id": "20251205-024058_045_auto",
+      "ts": "2025-12-05T02:41:38.604901"
+    },
+    {
+      "from": "https://nptel.ac.in/nptelstars/domainscholars",
+      "to": "https://nptel.ac.in/semester",
+      "action": "auto",
+      "capture_id": "20251205-024329_046_auto",
+      "ts": "2025-12-05T02:43:54.051430"
+    },
+    {
+      "from": "https://nptel.ac.in/semester",
+      "to": "https://nptel.ac.in/documents",
+      "action": "auto",
+      "capture_id": "20251205-024356_047_auto",
+      "ts": "2025-12-05T02:43:59.307511"
+    },
+    {
+      "from": "https://nptel.ac.in/documents",
+      "to": "https://nptel.ac.in/semester",
+      "action": "auto_click_3",
+      "capture_id": "20251205-024418_048_auto_click_3",
+      "ts": "2025-12-05T02:44:19.184538"
+    },
+    {
+      "from": "https://nptel.ac.in/semester",
+      "to": "https://nptel.ac.in/international",
+      "action": "auto",
+      "capture_id": "20251205-024432_049_auto",
+      "ts": "2025-12-05T02:44:34.681975"
+    },
+    {
+      "from": "https://nptel.ac.in/international",
+      "to": "https://nptel.ac.in/international",
+      "action": "auto_click_0",
+      "capture_id": "20251205-024437_050_auto_click_0",
+      "ts": "2025-12-05T02:44:38.766877"
+    },
+    {
+      "from": "https://nptel.ac.in/international",
+      "to": "https://nptel.ac.in/semester",
+      "action": "auto_click_1",
+      "capture_id": "20251205-024443_051_auto_click_1",
+      "ts": "2025-12-05T02:44:44.100020"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_155639",
+  "capture_id": "20251205-160828_046_auto",
+  "timestamp": "2025-12-05T16:08:33.998132",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.637)",
+  "sequence": 46,
+  "page": {
+    "url": "https://ou-identity.open.ac.uk/OU-Identity/authentication/proxy?mode=login&samlContext=eu1_638227529589_4dc307ea-fcaf-4608-b54f-fb9009310731&spName=saml-msds-shibboleth",
+    "title": "Saml Proxy page",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-12-05T10:38:32.186Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(255,255,255)",
+      "rgb(255,255,255)",
+      "rgb(255,255,255)",
+      "rgb(255,255,255)"
+    ],
+    "whitespace_ratio": 1.0
+  },
+  "ui_events": []
+}

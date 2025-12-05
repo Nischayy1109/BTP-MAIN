@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_034444",
+  "capture_id": "20251205-035912_045_auto",
+  "timestamp": "2025-12-05T03:59:19.562646",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.672)",
+  "sequence": 45,
+  "page": {
+    "url": "https://epathshala.nic.in/process.php?id=educators&type=Periodicals-Journals&ln=en",
+    "title": "Epathshala | Learning On The Go",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-12-04T22:29:12.736Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,243)",
+      "rgb(109,51,9)",
+      "rgb(166,119,86)",
+      "rgb(213,203,189)"
+    ],
+    "whitespace_ratio": 0.974127927744366
+  },
+  "ui_events": []
+}

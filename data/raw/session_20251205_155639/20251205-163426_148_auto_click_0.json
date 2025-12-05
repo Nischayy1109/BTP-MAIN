@@ -1,0 +1,1095 @@
+{
+  "session_id": "session_20251205_155639",
+  "capture_id": "20251205-163426_148_auto_click_0",
+  "timestamp": "2025-12-05T16:34:27.637182",
+  "label": "auto_click_0",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.507)",
+  "sequence": 148,
+  "page": {
+    "url": "https://www.open.ac.uk/courses/sociology/",
+    "title": "Sociology Courses | Sociology | The Open University",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SDJIM2dwY19iYW5uZXJfdGl0bGVjYXNz",
+  "dom": {
+    "timestamp": "2025-12-05T11:04:26.452Z",
+    "url": "https://www.open.ac.uk/courses/sociology/",
+    "title": "Sociology Courses | Sociology | The Open University",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H2",
+        "text": "Cookies on our website",
+        "fontSize": "39px"
+      },
+      {
+        "tag": "H3",
+        "text": null,
+        "fontSize": "18.72px"
+      },
+      {
+        "tag": "H2",
+        "text": null,
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "Manage your options",
+        "fontSize": "39px"
+      },
+      {
+        "tag": "H3",
+        "text": "Strictly Necessary Cookies",
+        "fontSize": "15px"
+      },
+      {
+        "tag": "H4",
+        "text": "Cassie Cookie",
+        "fontSize": "12px"
+      },
+      {
+        "tag": "H3",
+        "text": "Analytics",
+        "fontSize": "15px"
+      },
+      {
+        "tag": "H4",
+        "text": "Analytics cookies",
+        "fontSize": "12px"
+      },
+      {
+        "tag": "H3",
+        "text": "Tracking and personalisation",
+        "fontSize": "15px"
+      },
+      {
+        "tag": "H4",
+        "text": "Tracking/personalisation cookies",
+        "fontSize": "12px"
+      },
+      {
+        "tag": "H4",
+        "text": "Optimizely Cookie (deleted)",
+        "fontSize": "12px"
+      },
+      {
+        "tag": "H3",
+        "text": "Advertising",
+        "fontSize": "15px"
+      },
+      {
+        "tag": "H4",
+        "text": "Advertising cookies",
+        "fontSize": "12px"
+      },
+      {
+        "tag": "H1",
+        "text": "I'm looking for...",
+        "fontSize": "32px"
+      }
+    ],
+    "interactive_count": 23,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://about.open.ac.uk/strategy-and-policies/policies-and-statements/cookie-use-ou-website",
+        "text": "Cookie Policy",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "17px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://cassie.syrenis.com/",
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Averta",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "cassie_accept_all_pre_banner",
+        "classes": [
+          "cassie-pre-banner--button",
+          "cassie-accept-all"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Accept all cookies",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Arial",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(58, 51, 129)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "cassie_reject_all_pre_banner",
+        "classes": [
+          "cassie-pre-banner--button",
+          "cassie-reject-all"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Reject all cookies",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Arial",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(58, 51, 129)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "cassie-pre-banner--button",
+          "cassie-view-all"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Manage your cookies",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Arial",
+          "color": "rgb(36, 40, 92)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "cassie_gpc_accept_all_pre_banner",
+        "classes": [
+          "cassie-pre-banner--button",
+          "cassie-gpc-accept-all"
+        ],
+        "role": null,
+        "aria": {
+          "label": "null",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Arial",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "cassie_gpc_accept_all_excluding_pre_banner",
+        "classes": [
+          "cassie-pre-banner--button",
+          "cassie-gpc-accept-all-excluding"
+        ],
+        "role": null,
+        "aria": {
+          "label": "null",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Arial",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(220, 37, 135)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "cassie_gpc_back_pre_banner",
+        "classes": [
+          "cassie-pre-banner--button",
+          "cassie-gpc-back"
+        ],
+        "role": null,
+        "aria": {
+          "label": "null",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Arial",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "cassie_close_modal_button",
+        "classes": [
+          "cassie-close-modal-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "×",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "35px",
+          "fontFamily": "Averta",
+          "color": "rgb(79, 79, 80)",
+          "backgroundColor": "rgb(46, 46, 55)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "cassie_consent_button",
+        "classes": [
+          "cassie-tab--button",
+          "cassie-active--button"
+        ],
+        "role": null,
+        "aria": {
+          "label": "User Consent",
+          "hidden": null
+        },
+        "name": "user consent tab button",
+        "type": null,
+        "href": null,
+        "text": "User Consent",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Averta",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(79, 79, 80)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "cassie_legitimate_interests_button",
+        "classes": [
+          "cassie-tab--button"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Legitimate Interest",
+          "hidden": null
+        },
+        "name": "legitimate interest tab button",
+        "type": null,
+        "href": null,
+        "text": "Legitimate Interest",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Averta",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(79, 79, 80)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "cassie_save_preferences",
+        "classes": [
+          "cassie-cookie-modal--save-preferences"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Save Preferences",
+          "hidden": null
+        },
+        "name": "save preferences button",
+        "type": null,
+        "href": null,
+        "text": "Save Preferences",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Arial",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(58, 51, 129)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "cassie_manage_cookies_button",
+        "classes": [
+          "cassie-manage-cookies--button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Open Cookie Settings",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(46, 46, 55)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Close",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Poppins",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "a2375307-courses-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Courses",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Poppins",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "grid"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "a2375307-other-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Site search",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Poppins",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "grid"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "submit",
+        "href": null,
+        "text": "Search",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Poppins",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "a2375307-search-ug",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "a2375307-search",
+        "type": "radio",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "a2375307-search-pg",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "a2375307-search",
+        "type": "radio",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "q",
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": "Find a course",
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Poppins",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "g-recaptcha-response-100000",
+        "classes": [
+          "g-recaptcha-response"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "g-recaptcha-response",
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "monospace",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Undergraduate",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Poppins",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Postgraduate",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Poppins",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 3,
+    "imagesWithoutAlt": 1,
+    "layout": {
+      "totalElements": 422,
+      "flexContainers": 3,
+      "gridContainers": 0,
+      "fixedElements": 3
+    },
+    "accessibility": {
+      "linksWithoutText": 1
+    },
+    "textDensity": {
+      "totalTextLength": 1976,
+      "wordCount": 305
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Cookie Policy"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "cassie_accept_all_pre_banner",
+        "classes": [
+          "cassie-pre-banner--button",
+          "cassie-accept-all"
+        ],
+        "text": "Accept all cookies"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "cassie_reject_all_pre_banner",
+        "classes": [
+          "cassie-pre-banner--button",
+          "cassie-reject-all"
+        ],
+        "text": "Reject all cookies"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "cassie-pre-banner--button",
+          "cassie-view-all"
+        ],
+        "text": "Manage your cookies"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "cassie_gpc_accept_all_pre_banner",
+        "classes": [
+          "cassie-pre-banner--button",
+          "cassie-gpc-accept-all"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "cassie_gpc_accept_all_excluding_pre_banner",
+        "classes": [
+          "cassie-pre-banner--button",
+          "cassie-gpc-accept-all-excluding"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "cassie_gpc_back_pre_banner",
+        "classes": [
+          "cassie-pre-banner--button",
+          "cassie-gpc-back"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "cassie_close_modal_button",
+        "classes": [
+          "cassie-close-modal-button"
+        ],
+        "text": "×"
+      },
+      {
+        "tag": "DIV",
+        "id": "cassie_accept_all_toggle_switch",
+        "classes": [
+          "cassie-accept-all--toggle-switch",
+          "cassie-toggle-switch"
+        ],
+        "text": "Opted-In"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "cassie_consent_button",
+        "classes": [
+          "cassie-tab--button",
+          "cassie-active--button"
+        ],
+        "text": "User Consent"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "cassie_legitimate_interests_button",
+        "classes": [
+          "cassie-tab--button"
+        ],
+        "text": "Legitimate Interest"
+      },
+      {
+        "tag": "DIV",
+        "id": "cassie_expand_strictly_necessary",
+        "classes": [
+          "cassie-strictly-necessary--expand",
+          "cassie-expand-cookies--container"
+        ],
+        "text": "Strictly Necessary Cookies"
+      },
+      {
+        "tag": "DIV",
+        "id": "cassie_expand_cookies_container_14",
+        "classes": [
+          "cassie-expand-cookies--container"
+        ],
+        "text": "Analytics"
+      },
+      {
+        "tag": "DIV",
+        "id": "cassie_cookie_group_toggle_switch_14",
+        "classes": [
+          "cassie-toggle-switch",
+          "cassie-cookie-group--toggle-switch"
+        ],
+        "text": "Opted-In"
+      },
+      {
+        "tag": "DIV",
+        "id": "cassie_child_cookie_toggle_switch_21",
+        "classes": [
+          "cassie-toggle-switch",
+          "cassie-child-cookie--toggle-switch"
+        ],
+        "text": "Opted-In"
+      },
+      {
+        "tag": "DIV",
+        "id": "cassie_expand_cookies_container_12",
+        "classes": [
+          "cassie-expand-cookies--container"
+        ],
+        "text": "Tracking and personalisation"
+      },
+      {
+        "tag": "DIV",
+        "id": "cassie_cookie_group_toggle_switch_12",
+        "classes": [
+          "cassie-toggle-switch",
+          "cassie-cookie-group--toggle-switch"
+        ],
+        "text": "Opted-In"
+      },
+      {
+        "tag": "DIV",
+        "id": "cassie_child_cookie_toggle_switch_22",
+        "classes": [
+          "cassie-toggle-switch",
+          "cassie-child-cookie--toggle-switch"
+        ],
+        "text": "Opted-In"
+      },
+      {
+        "tag": "DIV",
+        "id": "cassie_child_cookie_toggle_switch_24",
+        "classes": [
+          "cassie-toggle-switch",
+          "cassie-child-cookie--toggle-switch"
+        ],
+        "text": "Opted-In"
+      },
+      {
+        "tag": "DIV",
+        "id": "cassie_expand_cookies_container_13",
+        "classes": [
+          "cassie-expand-cookies--container"
+        ],
+        "text": "Advertising"
+      },
+      {
+        "tag": "DIV",
+        "id": "cassie_cookie_group_toggle_switch_13",
+        "classes": [
+          "cassie-toggle-switch",
+          "cassie-cookie-group--toggle-switch"
+        ],
+        "text": "Opted-In"
+      },
+      {
+        "tag": "DIV",
+        "id": "cassie_child_cookie_toggle_switch_23",
+        "classes": [
+          "cassie-toggle-switch",
+          "cassie-child-cookie--toggle-switch"
+        ],
+        "text": "Opted-In"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "cassie_save_preferences",
+        "classes": [
+          "cassie-cookie-modal--save-preferences"
+        ],
+        "text": "Save Preferences"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "id": "cassie_manage_cookies_button",
+        "classes": [
+          "cassie-manage-cookies--button"
+        ],
+        "text": "Open Cookie Settings"
+      },
+      {
+        "tag": "DIV",
+        "id": "gatsby-focus-wrapper",
+        "classes": [],
+        "text": "EnglandPlease tell us where you live so "
+      },
+      {
+        "tag": "DIV",
+        "id": "int-site",
+        "classes": [],
+        "text": "EnglandPlease tell us where you live so "
+      },
+      {
+        "tag": "MAIN",
+        "id": "int-content",
+        "classes": [
+          "layout-module--main--12200"
+        ],
+        "text": "EnglandPlease tell us where you live so "
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "text": "Close"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "a2375307-courses-button"
+        ],
+        "text": "Courses"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "a2375307-other-button"
+        ],
+        "text": "Site search"
+      },
+      {
+        "tag": "INPUT",
+        "id": "a2375307-search-ug",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "a2375307-search-pg",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "text": "Search"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "g-recaptcha-response-100000",
+        "classes": [
+          "g-recaptcha-response"
+        ],
+        "text": null
+      }
+    ],
+    "domStructureHash": "SDJIM2dwY19iYW5uZXJfdGl0bGVjYXNz"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(36,40,88)",
+      "rgb(250,251,252)",
+      "rgb(79,100,138)",
+      "rgb(189,196,208)"
+    ],
+    "whitespace_ratio": 0.9516065658317189
+  },
+  "ui_events": []
+}

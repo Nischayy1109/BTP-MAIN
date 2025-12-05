@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_155639",
+  "capture_id": "20251205-161603_075_auto",
+  "timestamp": "2025-12-05T16:16:09.267543",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.457)",
+  "sequence": 75,
+  "page": {
+    "url": "https://www.open.edu/openlearn/",
+    "title": "The home of free learning from the Open University | OpenLearn - Open University",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-12-05T10:46:05.247Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(253,253,253)",
+      "rgb(22,62,88)",
+      "rgb(143,142,129)",
+      "rgb(224,223,224)"
+    ],
+    "whitespace_ratio": 0.9457251175205322
+  },
+  "ui_events": []
+}

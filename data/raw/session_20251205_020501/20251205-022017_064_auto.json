@@ -1,0 +1,63 @@
+{
+  "session_id": "session_20251205_020501",
+  "capture_id": "20251205-022017_064_auto",
+  "timestamp": "2025-12-05T02:20:20.220602",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.644)",
+  "sequence": 64,
+  "page": {
+    "url": "chrome-error://chromewebdata/",
+    "title": "elearn.nptel.ac.in",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SDE=",
+  "dom": {
+    "timestamp": "2025-12-04T20:50:18.994Z",
+    "url": "chrome-error://chromewebdata/",
+    "title": "elearn.nptel.ac.in",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "This site can’t be reached",
+        "fontSize": "24px"
+      }
+    ],
+    "interactive_count": 0,
+    "interactive": [],
+    "forms": [],
+    "images_count": 2,
+    "imagesWithoutAlt": 2,
+    "layout": {
+      "totalElements": 34,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 0
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 246,
+      "wordCount": 25
+    },
+    "focusable": [],
+    "domStructureHash": "SDE="
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,254)",
+      "rgb(150,150,153)",
+      "rgb(186,186,188)",
+      "rgb(216,216,217)"
+    ],
+    "whitespace_ratio": 0.9936188384577843
+  },
+  "ui_events": []
+}

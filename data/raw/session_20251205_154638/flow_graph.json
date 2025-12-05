@@ -1,0 +1,28 @@
+{
+  "nodes": {
+    "https://www.udemy.com/": {
+      "first_seen": "2025-12-05T15:47:38.038383",
+      "title": "Online Courses - Learn Anything, On Your Schedule | Udemy"
+    },
+    "https://www.udemy.com/topic/capm/": {
+      "first_seen": "2025-12-05T15:48:13.458683",
+      "title": "Just a moment..."
+    }
+  },
+  "edges": [
+    {
+      "from": "https://www.udemy.com/",
+      "to": "https://www.udemy.com/",
+      "action": "auto",
+      "capture_id": "20251205-154738_001_auto",
+      "ts": "2025-12-05T15:47:45.458703"
+    },
+    {
+      "from": "https://www.udemy.com/",
+      "to": "https://www.udemy.com/topic/capm/",
+      "action": "auto",
+      "capture_id": "20251205-154807_002_auto",
+      "ts": "2025-12-05T15:48:13.458683"
+    }
+  ]
+}

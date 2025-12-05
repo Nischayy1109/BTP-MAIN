@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_155639",
+  "capture_id": "20251205-161114_057_auto_click_0",
+  "timestamp": "2025-12-05T16:11:18.877077",
+  "label": "auto_click_0",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.559)",
+  "sequence": 57,
+  "page": {
+    "url": "https://www.open.edu/openlearn/free-courses/full-catalogue",
+    "title": "Free short courses from the Open University | OpenLearn - Open University",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+    "timestamp": "2025-12-05T16:11:15.304536",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(197,194,194)",
+      "rgb(253,253,253)",
+      "rgb(90,96,117)",
+      "rgb(230,229,228)"
+    ],
+    "whitespace_ratio": 0.9337791040438637
+  },
+  "ui_events": []
+}

@@ -1,0 +1,1955 @@
+{
+  "session_id": "session_20251205_122110",
+  "capture_id": "20251205-125512_064_auto",
+  "timestamp": "2025-12-05T12:55:15.023023",
+  "label": "auto",
+  "manual": false,
+  "reason": "Visual changed (sim=0.408)",
+  "sequence": 64,
+  "page": {
+    "url": "https://www.codecademy.com/projects/practice/binary-calculator",
+    "title": "Ultra Super Calculation Computer | Codecademy",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSZ2FtdXQtbGppM3lxLUJveGVi",
+  "dom": {
+    "timestamp": "2025-12-05T07:25:14.175Z",
+    "url": "https://www.codecademy.com/projects/practice/binary-calculator",
+    "title": "Ultra Super Calculation Computer | Codecademy",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Ultra Super Calculation Computer",
+        "fontSize": "0px"
+      },
+      {
+        "tag": "H2",
+        "text": "Project Brief",
+        "fontSize": "44px"
+      },
+      {
+        "tag": "H3",
+        "text": "Objective",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H3",
+        "text": "Ultra Super Calculation Computer",
+        "fontSize": "26px"
+      },
+      {
+        "tag": "H3",
+        "text": "Tasks",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H2",
+        "text": "Calculator Setup",
+        "fontSize": "22.4px"
+      },
+      {
+        "tag": "H2",
+        "text": "Display Data to the User",
+        "fontSize": "22.4px"
+      },
+      {
+        "tag": "H2",
+        "text": "Storing and Loading to Registers",
+        "fontSize": "22.4px"
+      },
+      {
+        "tag": "H2",
+        "text": "Creating the Main Function Methods",
+        "fontSize": "22.4px"
+      },
+      {
+        "tag": "H2",
+        "text": "Reading the Binary Data",
+        "fontSize": "22.4px"
+      },
+      {
+        "tag": "H2",
+        "text": "Using Your Calculator",
+        "fontSize": "22.4px"
+      },
+      {
+        "tag": "H3",
+        "text": "Code Review",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H2",
+        "text": "Code Editor",
+        "fontSize": "44px"
+      },
+      {
+        "tag": "H2",
+        "text": "Output-only Terminal",
+        "fontSize": "44px"
+      }
+    ],
+    "interactive_count": 29,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": "skip-to-content",
+        "classes": [
+          "gamut-q4okk-SkipToContentLink",
+          "e1ojr4z31"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#page-skip-to-content-target",
+        "text": "Skip to Content",
+        "placeholder": null,
+        "visible": true,
+        "x": 587,
+        "y": -72,
+        "width": 192,
+        "height": 72,
+        "zIndex": "16",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(16, 22, 47)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "gamut-f1o16y-AnchorBase",
+          "e14vpv2g0"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Codecademy Home",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "gamut-1vevnut-AnchorBase",
+          "e14vpv2g0"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Codecademy Home",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 44,
+        "y": 12,
+        "width": 40,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e116l7sm0",
+          "gamut-16whn9h-ResetElementAnchor-createButtonComponent",
+          "e1bhhzie0"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/pro/membership",
+        "text": "Upgrade plan",
+        "placeholder": null,
+        "visible": true,
+        "x": 1191,
+        "y": 12,
+        "width": 131,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(255, 211, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e116l7sm0",
+          "gamut-1cf0ap2-ResetElementAnchor-createButtonComponent",
+          "e1bhhzie0"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Unlock unlimited projects",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/subscriptions/proPaytmGoldAnnualV4/checkout?redirect_url=%2Fprojects%2Fpractice%2Fbinary-calculator",
+        "text": "Unlock unlimited",
+        "placeholder": null,
+        "visible": true,
+        "x": 750,
+        "y": 68,
+        "width": 147,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Apercu",
+          "color": "rgb(58, 16, 229)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g-md-a",
+          "gamut-1r92bn9-AnchorBase",
+          "e14vpv2g0"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://docs.python.org/3/library/functions.html#int",
+        "text": "int()",
+        "placeholder": null,
+        "visible": true,
+        "x": 275,
+        "y": 1983,
+        "width": 49,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "17.6px",
+          "fontFamily": "Apercu",
+          "color": "rgb(58, 16, 229)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g-md-a",
+          "gamut-1r92bn9-AnchorBase",
+          "e14vpv2g0"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://docs.python.org/3/library/functions.html#bin",
+        "text": "bin()",
+        "placeholder": null,
+        "visible": true,
+        "x": 94,
+        "y": 2012,
+        "width": 49,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "17.6px",
+          "fontFamily": "Apercu",
+          "color": "rgb(58, 16, 229)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e116l7sm0",
+          "gamut-1ovku3w-ResetElement-createButtonComponent",
+          "e1bhhzie1"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Open navigation menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e116l7sm0",
+          "gamut-10eayqy-ResetElement-createButtonComponent",
+          "e1bhhzie1"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Open AI Learning Assistant",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Ask the AI Learning Assistant",
+        "placeholder": null,
+        "visible": true,
+        "x": 393,
+        "y": 12,
+        "width": 360,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e14vpv2g0",
+          "gamut-198mm2q-ResetElement-AnchorBase",
+          "e1bhhzie1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Get Unstuck",
+        "placeholder": null,
+        "visible": true,
+        "x": 944,
+        "y": 20,
+        "width": 96,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ewmjcix0",
+          "e14vpv2g0",
+          "gamut-7ldi5o-ResetElement-AnchorBase",
+          "e1bhhzie1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Tools",
+        "placeholder": null,
+        "visible": true,
+        "x": 1064,
+        "y": 20,
+        "width": 36,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "dropdown-toggle",
+        "classes": [
+          "gamut-1mmbfaq",
+          "ehh2mkf0"
+        ],
+        "role": null,
+        "aria": {
+          "label": "my account dropdown toggle",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1124,
+        "y": 10,
+        "width": 43,
+        "height": 43,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB",
+          "styles_flat__AZO_p",
+          "styles_accordionButton__MJTiI"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Stuck? Get a hint",
+        "placeholder": null,
+        "visible": true,
+        "x": 1,
+        "y": 2696,
+        "width": 434,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(20, 28, 58)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB",
+          "styles_flat__AZO_p",
+          "styles_accordionButton__MJTiI"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Stuck? Get a hint",
+        "placeholder": null,
+        "visible": true,
+        "x": 1,
+        "y": 3283,
+        "width": 434,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(20, 28, 58)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB",
+          "styles_flat__AZO_p",
+          "styles_accordionButton__MJTiI"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Stuck? Get a hint",
+        "placeholder": null,
+        "visible": true,
+        "x": 1,
+        "y": 3942,
+        "width": 434,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(20, 28, 58)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB",
+          "styles_flat__AZO_p",
+          "styles_accordionButton__MJTiI"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Stuck? Get a hint",
+        "placeholder": null,
+        "visible": true,
+        "x": 1,
+        "y": 4186,
+        "width": 434,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(20, 28, 58)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB",
+          "styles_flat__AZO_p",
+          "styles_accordionButton__MJTiI"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Stuck? Get a hint",
+        "placeholder": null,
+        "visible": true,
+        "x": 1,
+        "y": 4667,
+        "width": 434,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(20, 28, 58)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB",
+          "styles_flat__AZO_p",
+          "styles_accordionButton__MJTiI"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Stuck? Get a hint",
+        "placeholder": null,
+        "visible": true,
+        "x": 1,
+        "y": 5112,
+        "width": 434,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(20, 28, 58)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB",
+          "styles_flat__AZO_p",
+          "styles_accordionButton__MJTiI"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Stuck? Get a hint",
+        "placeholder": null,
+        "visible": true,
+        "x": 1,
+        "y": 5457,
+        "width": 434,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(20, 28, 58)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB",
+          "styles_flat__AZO_p",
+          "styles_accordionButton__MJTiI"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Stuck? Get a hint",
+        "placeholder": null,
+        "visible": true,
+        "x": 1,
+        "y": 6504,
+        "width": 434,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(20, 28, 58)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB",
+          "styles_flat__AZO_p",
+          "styles_accordionButton__MJTiI"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Stuck? Get a hint",
+        "placeholder": null,
+        "visible": true,
+        "x": 1,
+        "y": 6893,
+        "width": 434,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(20, 28, 58)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB",
+          "styles_flat__AZO_p",
+          "styles_accordionButton__MJTiI"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Stuck? Get a hint",
+        "placeholder": null,
+        "visible": true,
+        "x": 1,
+        "y": 7351,
+        "width": 434,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(20, 28, 58)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB",
+          "styles_flat__AZO_p",
+          "styles_accordionButton__MJTiI"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Stuck? Get a hint",
+        "placeholder": null,
+        "visible": true,
+        "x": 1,
+        "y": 7797,
+        "width": 434,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(20, 28, 58)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB",
+          "styles_flat__AZO_p",
+          "styles_accordionButton__MJTiI"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Stuck? Get a hint",
+        "placeholder": null,
+        "visible": true,
+        "x": 1,
+        "y": 8142,
+        "width": 434,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(20, 28, 58)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB",
+          "styles_flat__AZO_p",
+          "styles_accordionButton__MJTiI"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Stuck? Get a hint",
+        "placeholder": null,
+        "visible": true,
+        "x": 1,
+        "y": 8559,
+        "width": 434,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(20, 28, 58)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB",
+          "styles_flat__AZO_p",
+          "styles_accordionButton__MJTiI"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Stuck? Get a hint",
+        "placeholder": null,
+        "visible": true,
+        "x": 1,
+        "y": 8776,
+        "width": 434,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(20, 28, 58)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB",
+          "styles_flat__AZO_p",
+          "styles_accordionButton__MJTiI"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Stuck? Get a hint",
+        "placeholder": null,
+        "visible": true,
+        "x": 1,
+        "y": 9021,
+        "width": 434,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(20, 28, 58)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [
+          "inputarea",
+          "monaco-mouse-cursor-text",
+          "focus-visible"
+        ],
+        "role": "textbox",
+        "aria": {
+          "label": "You are currently inside calculator.py. To toggle Tab focus mode press Ctrl + M. For a list of all functions and keyboard shortcuts press f1",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 515,
+        "y": 164,
+        "width": 385,
+        "height": 1,
+        "zIndex": "-10",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Monaco",
+          "color": "rgba(0, 0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 920,
+        "y": 114,
+        "width": 6,
+        "height": 57,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Monaco",
+          "color": "rgb(84, 84, 84)",
+          "backgroundColor": "rgba(239, 239, 239, 0.3)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 1,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 1445,
+      "flexContainers": 2,
+      "gridContainers": 0,
+      "fixedElements": 2
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 15194,
+      "wordCount": 2553
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": "skip-to-content",
+        "classes": [
+          "gamut-q4okk-SkipToContentLink",
+          "e1ojr4z31"
+        ],
+        "text": "Skip to Content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "gamut-f1o16y-AnchorBase",
+          "e14vpv2g0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e116l7sm0",
+          "gamut-1ovku3w-ResetElement-createButtonComponent",
+          "e1bhhzie1"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "gamut-1vevnut-AnchorBase",
+          "e14vpv2g0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e116l7sm0",
+          "gamut-10eayqy-ResetElement-createButtonComponent",
+          "e1bhhzie1"
+        ],
+        "text": "Ask the AI Learning Assistant"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "styles_status__NgBDj",
+          "styles_statusSuccess__eMg9Z",
+          "styles_statusStable__6FLXv"
+        ],
+        "text": "Connected to Codecademy"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e14vpv2g0",
+          "gamut-198mm2q-ResetElement-AnchorBase",
+          "e1bhhzie1"
+        ],
+        "text": "Get Unstuck"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ewmjcix0",
+          "e14vpv2g0",
+          "gamut-7ldi5o-ResetElement-AnchorBase"
+        ],
+        "text": "Tools"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "dropdown-toggle",
+        "classes": [
+          "gamut-1mmbfaq",
+          "ehh2mkf0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e116l7sm0",
+          "gamut-16whn9h-ResetElementAnchor-createButtonComponent",
+          "e1bhhzie0"
+        ],
+        "text": "Upgrade plan"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e116l7sm0",
+          "gamut-1cf0ap2-ResetElementAnchor-createButtonComponent",
+          "e1bhhzie0"
+        ],
+        "text": "Unlock unlimited"
+      },
+      {
+        "tag": "DIV",
+        "id": "page-skip-to-content-target",
+        "classes": [
+          "gamut-1c0ytds-StyledSkipToContentTarget-StyledSkipToContentTarget",
+          "e1ojr4z30"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g-md-a",
+          "gamut-1r92bn9-AnchorBase",
+          "e14vpv2g0"
+        ],
+        "text": "int()"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g-md-a",
+          "gamut-1r92bn9-AnchorBase",
+          "e14vpv2g0"
+        ],
+        "text": "bin()"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "gamut-tdzi1z-FlexBox",
+          "ev1ypew0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e116l7sm0",
+          "gamut-jsj7sr-ResetElement-createButtonComponent",
+          "e1bhhzie1"
+        ],
+        "text": "Request code review"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_tab__90fcr",
+          "e1ujaf3k0",
+          "e116l7sm0"
+        ],
+        "text": "calculator.py"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_tab__90fcr",
+          "e1ujaf3k0",
+          "e116l7sm0"
+        ],
+        "text": "Enter Fullscreen Code Editor"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [
+          "inputarea",
+          "monaco-mouse-cursor-text",
+          "focus-visible"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e116l7sm0",
+          "gamut-1bmqowc-ResetElement-createButtonComponent",
+          "e1bhhzie1"
+        ],
+        "text": "Save"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e116l7sm0",
+          "gamut-7evc1t-ResetElement-createButtonComponent",
+          "e1bhhzie1"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_button__AOEeQ",
+          "e116l7sm0",
+          "gamut-7evc1t-ResetElement-createButtonComponent"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e116l7sm0",
+          "gamut-1arqmnv-ResetElement-createButtonComponent",
+          "e1bhhzie1"
+        ],
+        "text": null
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "discovery-back",
+        "classes": [
+          "e116l7sm0",
+          "gamut-1k5anpy-ResetElement-createButtonComponent",
+          "e1bhhzie1"
+        ],
+        "text": "Back"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "discovery-next",
+        "classes": [
+          "e116l7sm0",
+          "gamut-7af8ju-ResetElement-createButtonComponent",
+          "e1bhhzie1"
+        ],
+        "text": "Finish"
+      }
+    ],
+    "domStructureHash": "SEVBREVSZ2FtdXQtbGppM3lxLUJveGVi"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(33,33,49)",
+      "rgb(239,240,241)",
+      "rgb(246,204,5)",
+      "rgb(0,0,0)"
+    ],
+    "whitespace_ratio": 0.9516861883845779
+  },
+  "ui_events": []
+}

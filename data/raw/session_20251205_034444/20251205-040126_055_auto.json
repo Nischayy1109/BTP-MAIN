@@ -1,0 +1,1233 @@
+{
+  "session_id": "session_20251205_034444",
+  "capture_id": "20251205-040126_055_auto",
+  "timestamp": "2025-12-05T04:01:30.412314",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.521)",
+  "sequence": 55,
+  "page": {
+    "url": "https://epathshala.nic.in/sitemap.php",
+    "title": "sitemap",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSSDJGT09URVI=",
+  "dom": {
+    "timestamp": "2025-12-04T22:31:29.567Z",
+    "url": "https://epathshala.nic.in/sitemap.php",
+    "title": "sitemap",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H2",
+        "text": "Site Map",
+        "fontSize": "24px"
+      }
+    ],
+    "interactive_count": 23,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "topheader_color"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#content",
+        "text": "Skip to Main Content",
+        "placeholder": null,
+        "visible": true,
+        "x": 341,
+        "y": 32,
+        "width": 155,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.8px",
+          "fontFamily": "\"Font Awesome 5 Brands\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "topheader_color"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#nav",
+        "text": "Skip to Navigation",
+        "placeholder": null,
+        "visible": true,
+        "x": 510,
+        "y": 32,
+        "width": 134,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.8px",
+          "fontFamily": "\"Font Awesome 5 Brands\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "topheader_color"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Text Size:",
+        "placeholder": null,
+        "visible": true,
+        "x": 657,
+        "y": 32,
+        "width": 70,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.8px",
+          "fontFamily": "\"Font Awesome 5 Brands\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "font-button",
+          "minus",
+          "headersmalltext"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "A−",
+        "placeholder": null,
+        "visible": true,
+        "x": 731,
+        "y": 33,
+        "width": 21,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.1px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "font-button",
+          "normal",
+          "headertext_color"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "A",
+        "placeholder": null,
+        "visible": true,
+        "x": 764,
+        "y": 30,
+        "width": 14,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "19.6px",
+          "fontFamily": "\"Times New Roman\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "font-button",
+          "plus",
+          "headerbigtext"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "A+",
+        "placeholder": null,
+        "visible": true,
+        "x": 786,
+        "y": 28,
+        "width": 27,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "21px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "topheader_color"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "sitemap.php",
+        "text": "Sitemap",
+        "placeholder": null,
+        "visible": true,
+        "x": 827,
+        "y": 32,
+        "width": 59,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.8px",
+          "fontFamily": "\"Font Awesome 5 Brands\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": " /sitemap.php?id=&type=&ln=en",
+        "text": "English",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": " /sitemap.php?id=&type=&ln=hi",
+        "text": "Hindi (हिंदी)",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": " /sitemap.php?id=&type=&ln=ur",
+        "text": "Urdu",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "javascript:chooseStyle('none', 60);",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 1201,
+        "y": 38,
+        "width": 20,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "javascript:chooseStyle('whiteBlack', 60);",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 1225,
+        "y": 38,
+        "width": 24,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "javascript:chooseStyle('redBlack', 60);",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 1249,
+        "y": 38,
+        "width": 18,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "javascript:chooseStyle('blueBlack', 60);",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 1271,
+        "y": 38,
+        "width": 24,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "javascript:chooseStyle('yelBlack', 60);",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 1294,
+        "y": 38,
+        "width": 18,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "javascript:chooseStyle('greenBlack', 60);",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 1316,
+        "y": 38,
+        "width": 20,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "index.php?ln=en",
+        "text": "Home",
+        "placeholder": null,
+        "visible": true,
+        "x": 20,
+        "y": 212,
+        "width": 145,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18.48px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(59, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "pages.php?id=about-us&ln=en",
+        "text": "About",
+        "placeholder": null,
+        "visible": true,
+        "x": 165,
+        "y": 212,
+        "width": 129,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18.48px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(59, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "epathshala.php?ln=en",
+        "text": "Epathshala",
+        "placeholder": null,
+        "visible": true,
+        "x": 295,
+        "y": 212,
+        "width": 184,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18.48px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(59, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "epathshala.php?id=Students&type=&ln=en",
+        "text": "Students",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "dropdown_btn",
+          "dropdown-toggle"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Language",
+        "placeholder": null,
+        "visible": true,
+        "x": 1250,
+        "y": 9,
+        "width": 87,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Font Awesome 5 Brands\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-navbar"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(14, 14, 14)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "inputsm",
+        "classes": [
+          "form-control",
+          "input-sm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "search",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search",
+        "visible": true,
+        "x": 1036,
+        "y": 8,
+        "width": 200,
+        "height": 26,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": "searchResult.php",
+        "method": "get",
+        "input_count": 1
+      }
+    ],
+    "images_count": 23,
+    "imagesWithoutAlt": 3,
+    "layout": {
+      "totalElements": 339,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 1
+    },
+    "accessibility": {
+      "linksWithoutText": 17
+    },
+    "textDensity": {
+      "totalTextLength": 822,
+      "wordCount": 118
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "topheader_color"
+        ],
+        "text": "Skip to Main Content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "topheader_color"
+        ],
+        "text": "Skip to Navigation"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "topheader_color"
+        ],
+        "text": "Sitemap"
+      },
+      {
+        "tag": "INPUT",
+        "id": "inputsm",
+        "classes": [
+          "form-control",
+          "input-sm"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "dropdown_btn",
+          "dropdown-toggle"
+        ],
+        "text": "Language"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "English"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Hindi (हिंदी)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Urdu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-navbar"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Home"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "About"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Epathshala"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Students"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Teachers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Educators"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Parents"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Access eResources (QR code)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Contact"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Collapse All"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Expand All"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Go to Hindi sitemap"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Go to urdu sitemap"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Home"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Screen Reader Access"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Epathshala Promo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "About us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Epathshala"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Students"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "eTextbooks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Supplementry Books"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Events"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "eResources"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Teachers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "eTextbooks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Teaching Instructions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Learning Outcomes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "eResources"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Periodicals and Journals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Curricular Resources"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Educators"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "eTextbooks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Curricular Resources"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Periodicals and Journals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "eResources"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Parents"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "eTextbooks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Curricular Resources"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Learning Outcomes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "eResources"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Access eResource"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Contact us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Links"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "DIKSHA"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "NISHTHA"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "N­C­E­R­T"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "CIET"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "ICT Curriculum"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "SWAYAM"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "License"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Feedback"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "R­T­I"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      }
+    ],
+    "domStructureHash": "SEVBREVSSDJGT09URVI="
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,253)",
+      "rgb(108,50,7)",
+      "rgb(207,201,197)",
+      "rgb(173,125,87)"
+    ],
+    "whitespace_ratio": 0.9540344883683097
+  },
+  "ui_events": []
+}

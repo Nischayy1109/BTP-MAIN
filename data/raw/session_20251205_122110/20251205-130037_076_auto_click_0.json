@@ -1,0 +1,842 @@
+{
+  "session_id": "session_20251205_122110",
+  "capture_id": "20251205-130037_076_auto_click_0",
+  "timestamp": "2025-12-05T13:00:38.929634",
+  "label": "auto_click_0",
+  "manual": false,
+  "reason": "Visual changed (sim=0.682)",
+  "sequence": 76,
+  "page": {
+    "url": "https://www.codecademy.com/courses/learn-javascript-arrays-and-loops/lessons/arrays",
+    "title": "Arrays | Codecademy",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSZ2FtdXQtbGppM3lxLUJveGVi",
+  "dom": {
+    "timestamp": "2025-12-05T07:30:37.636Z",
+    "url": "https://www.codecademy.com/courses/learn-javascript-arrays-and-loops/lessons/arrays",
+    "title": "Create an Array | Arrays | Codecademy",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Arrays: Create an Array",
+        "fontSize": "0px"
+      },
+      {
+        "tag": "H2",
+        "text": "Narrative and Instructions",
+        "fontSize": "44px"
+      },
+      {
+        "tag": "H3",
+        "text": "Create an Array",
+        "fontSize": "26px"
+      },
+      {
+        "tag": "H2",
+        "text": "Code Editor",
+        "fontSize": "44px"
+      },
+      {
+        "tag": "H2",
+        "text": "Output-only Terminal",
+        "fontSize": "44px"
+      }
+    ],
+    "interactive_count": 18,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": "skip-to-content",
+        "classes": [
+          "gamut-q4okk-SkipToContentLink",
+          "e1ojr4z31"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#page-skip-to-content-target",
+        "text": "Skip to Content",
+        "placeholder": null,
+        "visible": true,
+        "x": 587,
+        "y": -72,
+        "width": 192,
+        "height": 72,
+        "zIndex": "16",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(16, 22, 47)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "gamut-f1o16y-AnchorBase",
+          "e14vpv2g0"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Codecademy Home",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "gamut-1vevnut-AnchorBase",
+          "e14vpv2g0"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Codecademy Home",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 44,
+        "y": 12,
+        "width": 40,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e116l7sm0",
+          "gamut-16whn9h-ResetElementAnchor-createButtonComponent",
+          "e1bhhzie0"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/pro/membership",
+        "text": "Upgrade plan",
+        "placeholder": null,
+        "visible": true,
+        "x": 1191,
+        "y": 12,
+        "width": 131,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(255, 211, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "efx2jos1",
+          "gamut-1p9mt11-AnchorBase-PreviewTipAnchor",
+          "e14vpv2g0"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.codecademy.com/resources/docs/javascript/arrays",
+        "text": "arrays",
+        "placeholder": null,
+        "visible": true,
+        "x": 267,
+        "y": 351,
+        "width": 46,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "17.6px",
+          "fontFamily": "Apercu",
+          "color": "rgb(58, 16, 229)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "efx2jos1",
+          "gamut-1p9mt11-AnchorBase-PreviewTipAnchor",
+          "e14vpv2g0"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.codecademy.com/resources/docs/javascript/data-types",
+        "text": "data types",
+        "placeholder": null,
+        "visible": true,
+        "x": 121,
+        "y": 408,
+        "width": 80,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "17.6px",
+          "fontFamily": "Apercu",
+          "color": "rgb(58, 16, 229)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "gamut-1r92bn9-AnchorBase",
+          "e14vpv2g0"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/learn/learn-javascript-arrays-and-loops/modules/learn-javascript-arrays/cheatsheet",
+        "text": "cheatsheet",
+        "placeholder": null,
+        "visible": true,
+        "x": 24,
+        "y": 1757,
+        "width": 79,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(58, 16, 229)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "gamut-wjtzwv-AnchorBase",
+          "e14vpv2g0"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://community.codecademy.com/c/start-here/",
+        "text": "Codecademy community",
+        "placeholder": null,
+        "visible": true,
+        "x": 24,
+        "y": 1900,
+        "width": 182,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(58, 16, 229)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e116l7sm0",
+          "gamut-1ovku3w-ResetElement-createButtonComponent",
+          "e1bhhzie1"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Open navigation menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e1nvcmu30",
+          "e14vpv2g0",
+          "gamut-153n9b9-ResetElement-AnchorBase",
+          "e1bhhzie1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Arrays Diagonal A DenseDiagonal A Dense",
+        "placeholder": null,
+        "visible": true,
+        "x": 108,
+        "y": 5,
+        "width": 183,
+        "height": 53,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e116l7sm0",
+          "gamut-10eayqy-ResetElement-createButtonComponent",
+          "e1bhhzie1"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Open AI Learning Assistant",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Ask the AI Learning Assistant",
+        "placeholder": null,
+        "visible": true,
+        "x": 393,
+        "y": 12,
+        "width": 360,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e14vpv2g0",
+          "gamut-198mm2q-ResetElement-AnchorBase",
+          "e1bhhzie1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Get Unstuck",
+        "placeholder": null,
+        "visible": true,
+        "x": 944,
+        "y": 20,
+        "width": 96,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ewmjcix0",
+          "e14vpv2g0",
+          "gamut-7ldi5o-ResetElement-AnchorBase",
+          "e1bhhzie1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Tools",
+        "placeholder": null,
+        "visible": true,
+        "x": 1064,
+        "y": 20,
+        "width": 36,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "dropdown-toggle",
+        "classes": [
+          "gamut-1mmbfaq",
+          "ehh2mkf0"
+        ],
+        "role": null,
+        "aria": {
+          "label": "my account dropdown toggle",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1124,
+        "y": 10,
+        "width": 43,
+        "height": 43,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e116l7sm0",
+          "gamut-nl9bag-ResetElement-createButtonComponent",
+          "e1bhhzie1"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Copy code",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 368,
+        "y": 1085,
+        "width": 32,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "17.6px",
+          "fontFamily": "monospace",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB",
+          "styles_flat__AZO_p",
+          "styles_accordionButton__MJTiI"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Stuck? Get a hint",
+        "placeholder": null,
+        "visible": true,
+        "x": 1,
+        "y": 1454,
+        "width": 434,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(20, 28, 58)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "discovery-back",
+        "classes": [
+          "e116l7sm0",
+          "gamut-1k5anpy-ResetElement-createButtonComponent",
+          "e1bhhzie1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Back",
+        "placeholder": null,
+        "visible": true,
+        "x": 1179,
+        "y": 848,
+        "width": 71,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(255, 211, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "discovery-next",
+        "classes": [
+          "e116l7sm0",
+          "gamut-7af8ju-ResetElement-createButtonComponent",
+          "e1bhhzie1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Next",
+        "placeholder": null,
+        "visible": true,
+        "x": 1266,
+        "y": 848,
+        "width": 68,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgba(255, 255, 255, 0.5)",
+          "backgroundColor": "rgba(255, 255, 255, 0.09)",
+          "display": "inline-flex"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 2,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 462,
+      "flexContainers": 2,
+      "gridContainers": 0,
+      "fixedElements": 1
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 1737,
+      "wordCount": 292
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": "skip-to-content",
+        "classes": [
+          "gamut-q4okk-SkipToContentLink",
+          "e1ojr4z31"
+        ],
+        "text": "Skip to Content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "gamut-f1o16y-AnchorBase",
+          "e14vpv2g0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e116l7sm0",
+          "gamut-1ovku3w-ResetElement-createButtonComponent",
+          "e1bhhzie1"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "gamut-1vevnut-AnchorBase",
+          "e14vpv2g0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e1nvcmu30",
+          "e14vpv2g0",
+          "gamut-153n9b9-ResetElement-AnchorBase"
+        ],
+        "text": "Arrays Diagonal A DenseDiagonal A Dense"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e116l7sm0",
+          "gamut-10eayqy-ResetElement-createButtonComponent",
+          "e1bhhzie1"
+        ],
+        "text": "Ask the AI Learning Assistant"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e14vpv2g0",
+          "gamut-198mm2q-ResetElement-AnchorBase",
+          "e1bhhzie1"
+        ],
+        "text": "Get Unstuck"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ewmjcix0",
+          "e14vpv2g0",
+          "gamut-7ldi5o-ResetElement-AnchorBase"
+        ],
+        "text": "Tools"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "dropdown-toggle",
+        "classes": [
+          "gamut-1mmbfaq",
+          "ehh2mkf0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e116l7sm0",
+          "gamut-16whn9h-ResetElementAnchor-createButtonComponent",
+          "e1bhhzie0"
+        ],
+        "text": "Upgrade plan"
+      },
+      {
+        "tag": "DIV",
+        "id": "page-skip-to-content-target",
+        "classes": [
+          "gamut-1c0ytds-StyledSkipToContentTarget-StyledSkipToContentTarget",
+          "e1ojr4z30"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "efx2jos1",
+          "gamut-1p9mt11-AnchorBase-PreviewTipAnchor",
+          "e14vpv2g0"
+        ],
+        "text": "arrays"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "efx2jos1",
+          "gamut-1p9mt11-AnchorBase-PreviewTipAnchor",
+          "e14vpv2g0"
+        ],
+        "text": "data types"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e116l7sm0",
+          "gamut-nl9bag-ResetElement-createButtonComponent",
+          "e1bhhzie1"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "styles_basicBtn__NHQAr",
+          "styles_btn__ODZk8",
+          "styles_btn-brand-dark-blue__yvqIB"
+        ],
+        "text": "Stuck? Get a hint"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "gamut-1r92bn9-AnchorBase",
+          "e14vpv2g0"
+        ],
+        "text": "cheatsheet"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "gamut-wjtzwv-AnchorBase",
+          "e14vpv2g0"
+        ],
+        "text": "Codecademy community"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "discovery-back",
+        "classes": [
+          "e116l7sm0",
+          "gamut-1k5anpy-ResetElement-createButtonComponent",
+          "e1bhhzie1"
+        ],
+        "text": "Back"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "discovery-next",
+        "classes": [
+          "e116l7sm0",
+          "gamut-7af8ju-ResetElement-createButtonComponent",
+          "e1bhhzie1"
+        ],
+        "text": "Next"
+      }
+    ],
+    "domStructureHash": "SEVBREVSZ2FtdXQtbGppM3lxLUJveGVi"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(20,19,29)",
+      "rgb(253,253,253)",
+      "rgb(184,183,191)",
+      "rgb(88,84,78)"
+    ],
+    "whitespace_ratio": 0.9726517000162681
+  },
+  "ui_events": []
+}

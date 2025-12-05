@@ -1,0 +1,1890 @@
+{
+  "session_id": "session_20251205_034444",
+  "capture_id": "20251205-035815_044_auto_click_0",
+  "timestamp": "2025-12-05T03:58:25.132386",
+  "label": "auto_click_0",
+  "manual": false,
+  "reason": "Visual changed (sim=0.427)",
+  "sequence": 44,
+  "page": {
+    "url": "https://diksha.gov.in/help/diksha-oss/index.html",
+    "title": "DIKSHA Open-Source Software",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSb2xkLWhlYWRlck5BVm5hdmJh",
+  "dom": {
+    "timestamp": "2025-12-04T22:28:15.660Z",
+    "url": "https://diksha.gov.in/help/diksha-oss/index.html",
+    "title": "DIKSHA Open-Source Software",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 900
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "DIKSHA Open-Source Software",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Setup DIKSHA instance",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H3",
+        "text": "Open-source softwares or specifications",
+        "fontSize": "18px"
+      }
+    ],
+    "interactive_count": 25,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "navbar-brand",
+          "p-0"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/#",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 81,
+        "y": 1,
+        "width": 140,
+        "height": 72,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "20px",
+          "fontFamily": "Lato",
+          "color": "rgb(74, 74, 74)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "brd-none",
+          "btn",
+          "btn-header"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/resources",
+        "text": "Sign In",
+        "placeholder": null,
+        "visible": true,
+        "x": 843,
+        "y": 21,
+        "width": 158,
+        "height": 37,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(2, 79, 157)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/getting-started/explore-diksha/index.html",
+        "text": "Getting Started",
+        "placeholder": null,
+        "visible": true,
+        "x": 91,
+        "y": -825,
+        "width": 117,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/administrator/manage-users/index.html",
+        "text": "Administrator",
+        "placeholder": null,
+        "visible": true,
+        "x": 208,
+        "y": -825,
+        "width": 104,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/creator/content-lifecycle/index.html",
+        "text": "Creator",
+        "placeholder": null,
+        "visible": true,
+        "x": 312,
+        "y": -825,
+        "width": 66,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/reviewer/review-content/index.html",
+        "text": "Reviewer",
+        "placeholder": null,
+        "visible": true,
+        "x": 378,
+        "y": -825,
+        "width": 79,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/energised-textbooks/book-material-creation/index.html",
+        "text": "Energised Textbooks",
+        "placeholder": null,
+        "visible": true,
+        "x": 456,
+        "y": -825,
+        "width": 155,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/courses/overview/index.html",
+        "text": "Courses",
+        "placeholder": null,
+        "visible": true,
+        "x": 611,
+        "y": -825,
+        "width": 72,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/surveys/overview/index.html",
+        "text": "Surveys",
+        "placeholder": null,
+        "visible": true,
+        "x": 683,
+        "y": -825,
+        "width": 70,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/observations/overview/index.html",
+        "text": "Observations",
+        "placeholder": null,
+        "visible": true,
+        "x": 753,
+        "y": -825,
+        "width": 104,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/projects/overview/index.html",
+        "text": "Projects",
+        "placeholder": null,
+        "visible": true,
+        "x": 858,
+        "y": -825,
+        "width": 70,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/programs/overview/index.html",
+        "text": "Programs",
+        "placeholder": null,
+        "visible": true,
+        "x": 928,
+        "y": -825,
+        "width": 81,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/release-notes/index.html",
+        "text": "Release Notes",
+        "placeholder": null,
+        "visible": true,
+        "x": 1009,
+        "y": -825,
+        "width": 114,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/faqs/user/index.html",
+        "text": "FAQs",
+        "placeholder": null,
+        "visible": true,
+        "x": 1123,
+        "y": -825,
+        "width": 54,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/diksha-oss/index.html",
+        "text": "DIKSHA - OSS",
+        "placeholder": null,
+        "visible": true,
+        "x": 1177,
+        "y": -825,
+        "width": 116,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://docs.sunbird.org/latest/developer-docs/server-installation/",
+        "text": "Installation document",
+        "placeholder": null,
+        "visible": true,
+        "x": 131,
+        "y": -549,
+        "width": 151,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(0, 93, 176)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://github.com/project-sunbird/sunbird-community/discussions",
+        "text": "Sunbird community for queries",
+        "placeholder": null,
+        "visible": true,
+        "x": 131,
+        "y": -526,
+        "width": 217,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(0, 93, 176)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://ed.sunbird.org/",
+        "text": "https://ed.sunbird.org/",
+        "placeholder": null,
+        "visible": true,
+        "x": 653,
+        "y": -382,
+        "width": 155,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(0, 93, 176)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://github.com/Sunbird-Ed",
+        "text": "https://github.com/Sunbird-Ed",
+        "placeholder": null,
+        "visible": true,
+        "x": 843,
+        "y": -382,
+        "width": 211,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(0, 93, 176)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://github.com/ansible/ansible/blob/devel/COPYING",
+        "text": "https://github.com/ansible/ansible/blob/devel/COPYING",
+        "placeholder": null,
+        "visible": true,
+        "x": 958,
+        "y": -286,
+        "width": 250,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(0, 93, 176)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "navbar-toggle",
+          "collapsed"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(74, 74, 74)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "searchBox__button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "submit",
+        "href": null,
+        "text": "search",
+        "placeholder": null,
+        "visible": true,
+        "x": 1194,
+        "y": 21,
+        "width": 36,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "30px",
+          "fontFamily": "Lato",
+          "color": "rgb(170, 170, 170)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "pull-right",
+          "btn-pdf"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Print page",
+        "placeholder": null,
+        "visible": true,
+        "x": 1123,
+        "y": -740,
+        "width": 127,
+        "height": 56,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(0, 93, 176)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "searchBoxInput",
+        "classes": [
+          "searchBox__input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "q",
+        "type": "search",
+        "href": null,
+        "text": null,
+        "placeholder": "Search",
+        "visible": true,
+        "x": 1021,
+        "y": 21,
+        "width": 214,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(74, 74, 74)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "d-block",
+          "hide"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Contact for queries: support[at]teamdiksha[dot]org",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": "/search.html",
+        "method": "get",
+        "input_count": 1
+      }
+    ],
+    "images_count": 14,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 1655,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 2
+    },
+    "accessibility": {
+      "linksWithoutText": 2
+    },
+    "textDensity": {
+      "totalTextLength": 24092,
+      "wordCount": 1614
+    },
+    "focusable": [
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "navbar-toggle",
+          "collapsed"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "navbar-brand",
+          "p-0"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "brd-none",
+          "btn",
+          "btn-header"
+        ],
+        "text": "Sign In"
+      },
+      {
+        "tag": "INPUT",
+        "id": "searchBoxInput",
+        "classes": [
+          "searchBox__input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "searchBox__button"
+        ],
+        "text": "search"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Getting Started"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Administrator"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Creator"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Reviewer"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Energised Textbooks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Surveys"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Observations"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Projects"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Programs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Release Notes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "FAQs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "DIKSHA - OSS"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "pull-right",
+          "btn-pdf"
+        ],
+        "text": "Print page"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Installation document"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Sunbird community for queries"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://ed.sunbird.org/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/Sunbird-Ed"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/ansible/ansible/blob/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/hashicorp/terraform/b"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/opencredo/terrahelp/b"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://golang.org/LICENSE"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/elastic/kibana/blob/m"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/elastic/elasticsearch"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/elastic/logstash/blob"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/kafka-dev/kafka/blob/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/apache/samza/blob/mas"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/jenkinsci/jenkins/blo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://www.ruby-lang.org/en/about/licen"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/ansible/ansible/blob/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/docker/docker/blob/ma"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://openjdk.java.net/legal/gplv2+ce.h"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.apache.org/licenses/LICENSE-2"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/codegram/spinach/blob"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://nginx.org/LICENSE"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://raw.githubusercontent.com/sensu/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/rabbitmq/rabbitmq-ser"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/influxdata/influxdb/b"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/antirez/redis/blob/un"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/sensu/uchiwa/blob/mas"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/grafana/grafana/blob/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/linkedin/Burrow#licen"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/rhuss/jolokia/blob/ma"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/Mashape/kong/blob/mas"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://www.postgresql.org/about/licence"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://neo4j.com/open-source/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://www.mongodb.com/community/licens"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://redis.io/topics/license"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://raw.githubusercontent.com/nodejs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/tbarbugli/cassandra_s"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://cloud.google.com/terms/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://www.ffmpeg.org/legal.html"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://www.imagemagick.org/script/licen"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://cran.r-project.org/web/licenses/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://www.python.org/download/releases"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://plot.ly/javascript/open-source-a"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://cloud.google.com/terms/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://www.sqlite.org/copyright.html"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.apache.org/licenses/LICENSE-2"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.gnu.org/copyleft/gpl.html"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.getpaint.net/license.html"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://creativecommons.org/licenses/by/3"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://en.wikipedia.org/wiki/GNU_Genera"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://docs.joomla.org/Joomla_Licenses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://secure.php.net/license/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.apache.org/licenses/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/janl/mustache.js/blob"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://phpunit.de/manual/current/en/app"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/ariya/phantomjs/blob/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/jasmine/jasmine/blob/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/t4t5/sweetalert/blob/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.gnu.org/licenses/gpl-2.0.html"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.gnu.org/licenses/gpl-3.0.en.h"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.gnu.org/licenses/gpl-3.0.en.h"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.gnu.org/licenses/gpl-2.0.html"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.gnu.org/licenses/gpl-2.0.html"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.gnu.org/licenses/gpl-2.0.html"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.gnu.org/licenses/gpl-2.0.html"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.gnu.org/licenses/gpl-2.0.html"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.gnu.org/licenses/gpl-2.0.html"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.gnu.org/licenses/old-licenses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.gnu.org/licenses/gpl.html"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.gnu.org/licenses/gpl.html"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://www.joomlart.com/joomlart/licens"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.gnu.org/copyleft/gpl.html"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.gnu.org/copyleft/gpl.html"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.gnu.org/licenses/gpl.html"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.gnu.org/licenses/gpl.html"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.gnu.org/licenses/gpl.html"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/dolce/iziModal/blob/m"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://techjoomla.com/about-techjoomla/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/Codeception/Codecepti"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/composer/composer/blo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/prrashi/rateYo/blob/m"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/chartjs/Chart.js/blob"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.opensource.org/licenses/mit-l"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.apache.org/licenses/LICENSE-2"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/twitter/typeahead.js/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://raw.githubusercontent.com/lodash"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/Foliotek/AjaxQ/blob/m"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/vitalets/x-editable/b"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/zellerda/Tokenize/blo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/CodeSeven/toastrblob/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/Audior/Recordmp3js/bl"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/moment/moment/blob/de"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/firebase/php-jwt/blob"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/vakata/jstree/blob/ma"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/gasparesganga/jquery-"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/fengyuanchen/cropperj"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/sliptree/bootstrap-to"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/davidstutz/bootstrap-"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/seiyria/bootstrap-sli"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/gruntjs/grunt/blob/ma"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/gulpjs/gulp/blob/mast"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/karma-runner/karma/bl"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/ariya/phantomjs/blob/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/Semantic-Org/Semantic"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://raw.githubusercontent.com/lodash"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://spdx.org/licenses/MIT"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/kangax/fabric.js/blob"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://spdx.org/licenses/MIT"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/caolan/async/blob/mas"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/likeastore/ngDialog#l"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/ocombe/ocLazyLoad/blo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.opensource.org/licenses/mit-l"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.opensource.org/licenses/mit-l"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.apache.org/licenses/LICENSE-2"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.apache.org/licenses/LICENSE-2"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.opensource.org/licenses/mit-l"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.opensource.org/licenses/mit-l"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.opensource.org/licenses/mit-l"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.opensource.org/licenses/mit-l"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.opensource.org/licenses/mit-l"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.opensource.org/licenses/mit-l"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.opensource.org/licenses/mit-l"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.opensource.org/licenses/mit-l"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/jsdoc3/jsdoc/blob/mas"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://code.google.com/archive/p/crypto"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/tonistiigi/audiosprit"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.jqueryscript.net/other/Highly"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/angular-ui/ui-sortabl"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/videojs/video.js/blob"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://raw.githubusercontent.com/tildei"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/Stuk/jszip/blob/maste"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/mozilla/pdf.js/blob/m"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/FineUploader/fine-upl"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/PrismJS/prism/blob/gh"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://ckeditor.com/terms-of-use#licens"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/flesler/jquery.scroll"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/yaru22/angular-timeag"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/SimonWaldherr/microma"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/lucaslouca/ng-token-f"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://jqueryui.com/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/bgrins/spectrum/blob/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/mar10/fancytree/wiki/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/jplayer/jPlayer/blob/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/katspaugh/wavesurfer."
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/zhuker/lamejs/blob/ma"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/Pathgather/please-wai"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/dolce/iziToast/blob/m"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://fontawesome.io/license/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/epoberezkin/ajv/blob/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/terinjokes/gulp-uglif"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/typekit/webfontloader"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/ccampbell/mousetrap/b"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://github.com/bevacqua/dragula/blob"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://mozilla.org/MPL/2.0/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://opensource.org/licenses/MIT"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-link",
+          "footer-link"
+        ],
+        "text": "View DIKSHA Strategy and Approach paper"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-link",
+          "d-inline-block"
+        ],
+        "text": "Terms and Policies"
+      },
+      {
+        "tag": "A",
+        "id": "toTop",
+        "classes": [
+          "scrollup"
+        ],
+        "text": "To Top"
+      }
+    ],
+    "domStructureHash": "SEVBREVSb2xkLWhlYWRlck5BVm5hdmJh"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(252,253,253)",
+      "rgb(4,81,157)",
+      "rgb(238,241,242)",
+      "rgb(169,193,217)"
+    ],
+    "whitespace_ratio": 0.9239578757930698
+  },
+  "ui_events": []
+}

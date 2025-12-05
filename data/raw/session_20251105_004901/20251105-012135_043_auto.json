@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251105_004901",
+  "capture_id": "20251105-012135_043_auto",
+  "timestamp": "2025-11-05T01:21:40.584085",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.742)",
+  "sequence": 43,
+  "page": {
+    "url": "https://swayam.gov.in/mycourses",
+    "title": "SWAYAM",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+    "timestamp": "2025-11-05T01:21:39.369635",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(253,253,253)",
+      "rgb(0,52,108)",
+      "rgb(25,126,201)",
+      "rgb(165,171,178)"
+    ],
+    "whitespace_ratio": 0.9711989588417114
+  },
+  "ui_events": []
+}

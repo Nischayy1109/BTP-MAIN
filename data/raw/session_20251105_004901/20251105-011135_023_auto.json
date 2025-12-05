@@ -1,0 +1,3293 @@
+{
+  "session_id": "session_20251105_004901",
+  "capture_id": "20251105-011135_023_auto",
+  "timestamp": "2025-11-05T01:11:38.470414",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.807)",
+  "sequence": 23,
+  "page": {
+    "url": "https://onlinecourses.swayam2.ac.in/signup?user_email=sharmanischay189@gmail.com&raw_slug=/cec26_ge03&origin=%2Fcec26_ge03%2Fregister%3Fautojoin%3Dyes%26user_email%3Dsharmanischay189%40gmail.com&join=true",
+    "title": "National Programme on Technology Enhanced Learning",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSaGVhZGVySDNIMm1vZGFsLXRp",
+  "dom": {
+    "timestamp": "2025-11-04T19:41:37.429Z",
+    "url": "https://onlinecourses.swayam2.ac.in/signup?user_email=sharmanischay189@gmail.com&raw_slug=/cec26_ge03&origin=%2Fcec26_ge03%2Fregister%3Fautojoin%3Dyes%26user_email%3Dsharmanischay189%40gmail.com&join=true",
+    "title": "National Programme on Technology Enhanced Learning",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H3",
+        "text": "My Profile",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H4",
+        "text": "Personal Details",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H4",
+        "text": "Employment Details",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H4",
+        "text": "Education Details",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H2",
+        "text": "SWAYAM Terms of Use",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "Honor Code",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "Academic Bank of Credits",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H4",
+        "text": "DOWNLOAD APP",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H4",
+        "text": "FOLLOW US",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H4",
+        "text": "SWAYAM SUPPORT",
+        "fontSize": "20px"
+      }
+    ],
+    "interactive_count": 85,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": "gcb-butterbar-close",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "X",
+        "placeholder": null,
+        "visible": true,
+        "x": -12921,
+        "y": 63,
+        "width": 8,
+        "height": 14,
+        "zIndex": "1002",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(136, 136, 136)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "navbar-brand"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 95,
+        "y": 5,
+        "width": 115,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/about",
+        "text": "About Swayam",
+        "placeholder": null,
+        "visible": true,
+        "x": 836,
+        "y": 10,
+        "width": 93,
+        "height": 47,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": "All Courses",
+        "placeholder": null,
+        "visible": true,
+        "x": 948,
+        "y": 10,
+        "width": 71,
+        "height": 47,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-toggle"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/profile",
+        "text": "sharmanischay189@gmail.com",
+        "placeholder": null,
+        "visible": true,
+        "x": 1037,
+        "y": 10,
+        "width": 209,
+        "height": 47,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam-sso.swayam2.ac.in/firebase_signout?client_id=swayam-node2-production",
+        "text": "SIGN-OUT",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": "Home",
+        "placeholder": null,
+        "visible": true,
+        "x": 100,
+        "y": 124,
+        "width": 30,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(156, 156, 156)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/profile",
+        "text": "Profile",
+        "placeholder": null,
+        "visible": true,
+        "x": 152,
+        "y": 124,
+        "width": 31,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(156, 156, 156)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/profile?action=edit",
+        "text": "Update Profile",
+        "placeholder": null,
+        "visible": true,
+        "x": 205,
+        "y": 124,
+        "width": 69,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(156, 156, 156)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/profile",
+        "text": "Account Info",
+        "placeholder": null,
+        "visible": true,
+        "x": 95,
+        "y": 252,
+        "width": 93,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Click here",
+        "placeholder": null,
+        "visible": true,
+        "x": 480,
+        "y": 879,
+        "width": 48,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.abc.gov.in/",
+        "text": "https://www.abc.gov.in/",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://nptel.ac.in/IndustryAssociate/",
+        "text": "http://nptel.ac.in/IndustryAssociate/",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://nptel.ac.in/LocalChapter/",
+        "text": "here",
+        "placeholder": null,
+        "visible": true,
+        "x": 466,
+        "y": 1003,
+        "width": 21,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Terms of Service",
+        "placeholder": null,
+        "visible": true,
+        "x": 579,
+        "y": 1288,
+        "width": 82,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Honor Code",
+        "placeholder": null,
+        "visible": true,
+        "x": 582,
+        "y": 1312,
+        "width": 58,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-outline",
+          "btn-lg"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/profile",
+        "text": "Cancel",
+        "placeholder": null,
+        "visible": true,
+        "x": 500,
+        "y": 1370,
+        "width": 99,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 126, 168)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://storage.googleapis.com/swayam2-node/assets/pdf/academic_bank_of_credits.pdf",
+        "text": "click here",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto-Light",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.abc.gov.in/",
+        "text": "https://www.abc.gov.in/",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto-Light",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://play.google.com/store/apps/details?id=in.gov.swayam.app",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 595,
+        "y": 1479,
+        "width": 118,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "closebtn",
+        "classes": [
+          "close"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "×",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "30px",
+          "fontFamily": "Roboto-Light",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "honerclosebtn",
+        "classes": [
+          "close"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "×",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "30px",
+          "fontFamily": "Roboto-Light",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-primary",
+          "btn-lg"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "submit",
+        "href": null,
+        "text": "Save",
+        "placeholder": null,
+        "visible": true,
+        "x": 395,
+        "y": 1370,
+        "width": 90,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(215, 62, 15)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "abcclosebtn",
+        "classes": [
+          "close"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "×",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "30px",
+          "fontFamily": "Roboto-Light",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "close"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "×",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "21px",
+          "fontFamily": "Roboto-Light",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "xsrf_token",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "action",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "origin",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_country_of_residence",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "old_country_of_residence",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_state_of_residence",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "old_state_of_residence",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_city_of_residence",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "old_city_of_residence",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_age_group",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "old_age_group",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_gender",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "old_gender",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_graduation_year",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "old_graduation_year",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_lc_state",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "old_lc_state",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_profession",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "old_profession",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_college_id",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "old_college_id",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_university_code",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "old_university_code",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_local_chapter",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "old_local_chapter",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_industry_local_chapter",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "old_industry_local_chapter",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "make_reg_form_read_only",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "make_reg_form_read_only",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "review_and_join",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "review_and_join",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_study_year",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "old_study_year",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_qualification",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "old_qualification",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_student_degree",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "old_student_degree",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "age_group",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "age_group",
+        "type": null,
+        "href": null,
+        "text": "Less than 1313-2020-3030-4040-5050-6060-7070-8080-9090-100",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "gender",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "gender",
+        "type": null,
+        "href": null,
+        "text": "-- Select Gender -- Male Female Other",
+        "placeholder": null,
+        "visible": true,
+        "x": 595,
+        "y": 464,
+        "width": 370,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "country_of_residence",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "country_of_residence",
+        "type": null,
+        "href": null,
+        "text": "India ---- AfghanistanAland IslandsAlbaniaAlgeriaAmerican SamoaAndorraAngolaAngu",
+        "placeholder": null,
+        "visible": true,
+        "x": 595,
+        "y": 507,
+        "width": 370,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "state_of_residence",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "state_of_residence",
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 595,
+        "y": 593,
+        "width": 370,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgb(238, 238, 238)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "city_of_residence",
+        "classes": [
+          "chosen-select",
+          "form-control",
+          "select-control-sm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "city_of_residence",
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 595,
+        "y": 636,
+        "width": 370,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgb(238, 238, 238)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "profession",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "profession",
+        "type": null,
+        "href": null,
+        "text": "Student Faculty Employed Other",
+        "placeholder": null,
+        "visible": true,
+        "x": 595,
+        "y": 679,
+        "width": 370,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "qualification",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "qualification",
+        "type": null,
+        "href": null,
+        "text": "High SchoolPre University (XII)Diploma3 Year - Bachelor's degree4 Year - Bachelo",
+        "placeholder": null,
+        "visible": true,
+        "x": 595,
+        "y": 722,
+        "width": 370,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "graduationyear",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "graduationyear",
+        "type": null,
+        "href": null,
+        "text": "19501951195219531954195519561957195819591960196119621963196419651966196719681969",
+        "placeholder": null,
+        "visible": true,
+        "x": 595,
+        "y": 788,
+        "width": 370,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "abc_student_option",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "abc_student_option",
+        "type": null,
+        "href": null,
+        "text": "I have APAAR/ABC IDI don't have APAAR/ABC IDDo not need APAAR/ABC ID",
+        "placeholder": null,
+        "visible": true,
+        "x": 595,
+        "y": 831,
+        "width": 370,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "industry_local_chapter",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "industry_local_chapter",
+        "type": null,
+        "href": null,
+        "text": "Yes No",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "industry_local_chapter_employer",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "industry_local_chapter_employer",
+        "type": null,
+        "href": null,
+        "text": "Adani Ports and SEZ Limited (9062)Adani Power Limited (9052)Adani Transmission L",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "local_chapter",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "local_chapter",
+        "type": null,
+        "href": null,
+        "text": "Yes No",
+        "placeholder": null,
+        "visible": true,
+        "x": 595,
+        "y": 933,
+        "width": 370,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "lc_state",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "lc_state",
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 595,
+        "y": 1087,
+        "width": 370,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "local_chapter_college",
+        "classes": [
+          "chosen-select",
+          "form-control",
+          "select-control-sm",
+          "select2-hidden-accessible"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": "local_chapter_college",
+        "type": null,
+        "href": null,
+        "text": "\"INDIAN INSTITUTE OF SCIENCE EDUCATION AND RESEARCH (IISER), TIRUPATI \", TIRUPAT",
+        "placeholder": null,
+        "visible": true,
+        "x": 595,
+        "y": 1130,
+        "width": 1,
+        "height": 1,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "university_name",
+        "classes": [
+          "chosen-select",
+          "form-control",
+          "select-control-sm",
+          "select2-hidden-accessible"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": "university_name",
+        "type": null,
+        "href": null,
+        "text": "\"ABHINAV EDUCATION SOCIETY'S D.T.ED COLLEGE AKOLE, Ahmednagar, MAHARASHTRA (S-14",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgb(238, 238, 238)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "student_degree",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "student_degree",
+        "type": null,
+        "href": null,
+        "text": "- Select - Diploma or Non Degree Engineering ProgramsBEBTechMEMTechMSPhDMedicalD",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "student_department",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "student_department",
+        "type": null,
+        "href": null,
+        "text": "-Select-",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "study_year",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "study_year",
+        "type": null,
+        "href": null,
+        "text": "-Select-1st Year2nd Year3rd Year4th Year5th Year6th Year or LaterNot Applicable",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "faculty_area",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "faculty_area",
+        "type": null,
+        "href": null,
+        "text": "- Select - EngineeringMedicalDentalArts and HumanitiesCommerce and ManagementSci",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "faculty_department",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "faculty_department",
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "profileForm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Name",
+        "placeholder": null,
+        "visible": true,
+        "x": 395,
+        "y": 298,
+        "width": 32,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "profileForm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Mobile Number",
+        "placeholder": null,
+        "visible": true,
+        "x": 395,
+        "y": 341,
+        "width": 82,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "profileForm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Which age group do you belong to? *",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "profileForm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Date of Birth *",
+        "placeholder": null,
+        "visible": true,
+        "x": 395,
+        "y": 421,
+        "width": 75,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "profileForm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Gender",
+        "placeholder": null,
+        "visible": true,
+        "x": 395,
+        "y": 464,
+        "width": 38,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "profileForm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Country residing in currently *",
+        "placeholder": null,
+        "visible": true,
+        "x": 395,
+        "y": 507,
+        "width": 157,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "profileForm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Pincode",
+        "placeholder": null,
+        "visible": true,
+        "x": 395,
+        "y": 550,
+        "width": 43,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "pincodeerror",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "pincodeerror",
+        "type": null,
+        "href": null,
+        "text": "Please enter the correct pincode",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(255, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "profileForm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "State",
+        "placeholder": null,
+        "visible": true,
+        "x": 395,
+        "y": 593,
+        "width": 28,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "profileForm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "State",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "profileForm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "City/District",
+        "placeholder": null,
+        "visible": true,
+        "x": 395,
+        "y": 636,
+        "width": 63,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "profileForm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "City",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "profileForm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Profession",
+        "placeholder": null,
+        "visible": true,
+        "x": 395,
+        "y": 679,
+        "width": 58,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "profileForm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Highest Qualification Pursuing/Pursued * If you have just completed Class XII an",
+        "placeholder": null,
+        "visible": true,
+        "x": 395,
+        "y": 722,
+        "width": 170,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "profileForm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Year of Graduation",
+        "placeholder": null,
+        "visible": true,
+        "x": 395,
+        "y": 788,
+        "width": 99,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "profileForm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Academic Bank of Credits (APAAR/ABC ID) * For more details Click here",
+        "placeholder": null,
+        "visible": true,
+        "x": 395,
+        "y": 831,
+        "width": 170,
+        "height": 66,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "gcb-reg-form-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "For more details Click here",
+        "placeholder": null,
+        "visible": true,
+        "x": 395,
+        "y": 875,
+        "width": 133,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(117, 117, 117)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "allow_swayam",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Please make sure your mobile number (as mentioned on Swayam profile) is active a",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(117, 117, 117)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "abc_message",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Kindly visit https://www.abc.gov.in/ to create an APAAR/ABC ID for yourself. Thi",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(117, 117, 117)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "abc_selected_option_text",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "abc_selected_option_text",
+        "type": null,
+        "href": null,
+        "text": "Please enter valid name, date of birth and gender as per APAAR.",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(117, 117, 117)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": "profile",
+        "method": "post",
+        "input_count": 60
+      }
+    ],
+    "images_count": 11,
+    "imagesWithoutAlt": 2,
+    "layout": {
+      "totalElements": 26493,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 6
+    },
+    "accessibility": {
+      "linksWithoutText": 5
+    },
+    "textDensity": {
+      "totalTextLength": 548998,
+      "wordCount": 69826
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "navbar-brand"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "About Swayam"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "All Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-toggle"
+        ],
+        "text": "sharmanischay189@gmail.com"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "SIGN-OUT"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Home"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Profile"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Update Profile"
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Account Info"
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_country_of_residence",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_state_of_residence",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_city_of_residence",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_age_group",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_gender",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_graduation_year",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_lc_state",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_profession",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_college_id",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_university_code",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_local_chapter",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_industry_local_chapter",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "make_reg_form_read_only",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "review_and_join",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_study_year",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_qualification",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_student_degree",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_faculty_area",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_abc_student_option",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "old_abc_id",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "course_namespace",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "form01",
+        "classes": [
+          "form-control"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "mobile_number",
+        "classes": [
+          "form-control"
+        ],
+        "text": null
+      },
+      {
+        "tag": "SELECT",
+        "id": "age_group",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "text": "Less than 1313-2020-3030-4040-5050-6060-"
+      },
+      {
+        "tag": "INPUT",
+        "id": "date_of_birth",
+        "classes": [
+          "form-control"
+        ],
+        "text": null
+      },
+      {
+        "tag": "SELECT",
+        "id": "gender",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "text": "-- Select Gender -- Male Female Other"
+      },
+      {
+        "tag": "SELECT",
+        "id": "country_of_residence",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "text": "India ---- AfghanistanAland IslandsAlban"
+      },
+      {
+        "tag": "INPUT",
+        "id": "pincode",
+        "classes": [
+          "form-control"
+        ],
+        "text": null
+      },
+      {
+        "tag": "SELECT",
+        "id": "state_of_residence",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "INPUT",
+        "id": "non_indian_state",
+        "classes": [
+          "form-control"
+        ],
+        "text": null
+      },
+      {
+        "tag": "SELECT",
+        "id": "city_of_residence",
+        "classes": [
+          "chosen-select",
+          "form-control",
+          "select-control-sm"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "INPUT",
+        "id": "non_indian_city",
+        "classes": [
+          "form-control"
+        ],
+        "text": null
+      },
+      {
+        "tag": "SELECT",
+        "id": "profession",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "text": "Student Faculty Employed Other"
+      },
+      {
+        "tag": "SELECT",
+        "id": "qualification",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "text": "High SchoolPre University (XII)Diploma3 "
+      },
+      {
+        "tag": "SELECT",
+        "id": "graduationyear",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "text": "1950195119521953195419551956195719581959"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Click here"
+      },
+      {
+        "tag": "SELECT",
+        "id": "abc_student_option",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "text": "I have APAAR/ABC IDI don't have APAAR/AB"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://www.abc.gov.in/"
+      },
+      {
+        "tag": "INPUT",
+        "id": "abc_id",
+        "classes": [
+          "form-group",
+          "form-control"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "is_abc_id_verified",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "abc_id_failed_fields",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://nptel.ac.in/IndustryAssociate/"
+      },
+      {
+        "tag": "SELECT",
+        "id": "industry_local_chapter",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "text": "Yes No"
+      },
+      {
+        "tag": "INPUT",
+        "id": "employer_name",
+        "classes": [
+          "form-control"
+        ],
+        "text": null
+      },
+      {
+        "tag": "SELECT",
+        "id": "industry_local_chapter_employer",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "text": "Adani Ports and SEZ Limited (9062)Adani "
+      },
+      {
+        "tag": "INPUT",
+        "id": "employer_id",
+        "classes": [
+          "form-control"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "here"
+      },
+      {
+        "tag": "SELECT",
+        "id": "local_chapter",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "text": "Yes No"
+      },
+      {
+        "tag": "SELECT",
+        "id": "lc_state",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "SELECT",
+        "id": "local_chapter_college",
+        "classes": [
+          "chosen-select",
+          "form-control",
+          "select-control-sm"
+        ],
+        "text": "\"INDIAN INSTITUTE OF SCIENCE EDUCATION A"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [
+          "select2-selection",
+          "select2-selection--single"
+        ],
+        "text": "Other"
+      },
+      {
+        "tag": "INPUT",
+        "id": "college_id",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "SELECT",
+        "id": "university_name",
+        "classes": [
+          "chosen-select",
+          "form-control",
+          "select-control-sm"
+        ],
+        "text": "\"ABHINAV EDUCATION SOCIETY'S D.T.ED COLL"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [
+          "select2-selection",
+          "select2-selection--single"
+        ],
+        "text": "Choose a University..."
+      },
+      {
+        "tag": "INPUT",
+        "id": "university_code",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "college_roll_no",
+        "classes": [
+          "form-control"
+        ],
+        "text": null
+      },
+      {
+        "tag": "SELECT",
+        "id": "student_degree",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "text": "- Select - Diploma or Non Degree Enginee"
+      },
+      {
+        "tag": "SELECT",
+        "id": "student_department",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "text": "-Select-"
+      },
+      {
+        "tag": "SELECT",
+        "id": "study_year",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "text": "-Select-1st Year2nd Year3rd Year4th Year"
+      },
+      {
+        "tag": "SELECT",
+        "id": "faculty_area",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "text": "- Select - EngineeringMedicalDentalArts "
+      },
+      {
+        "tag": "SELECT",
+        "id": "faculty_department",
+        "classes": [
+          "form-control",
+          "select-control-sm"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "INPUT",
+        "id": "terms",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms of Service"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "closebtn",
+        "classes": [
+          "close"
+        ],
+        "text": "×"
+      },
+      {
+        "tag": "INPUT",
+        "id": "honor_code",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Honor Code"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "honerclosebtn",
+        "classes": [
+          "close"
+        ],
+        "text": "×"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-primary",
+          "btn-lg"
+        ],
+        "text": "Save"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-outline",
+          "btn-lg"
+        ],
+        "text": "Cancel"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "abcclosebtn",
+        "classes": [
+          "close"
+        ],
+        "text": "×"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "click here"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://www.abc.gov.in/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms of Use"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Honor Code"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "FAQs"
+      },
+      {
+        "tag": "A",
+        "id": "support_popup",
+        "classes": [],
+        "text": "SWAYAM Helpline / Support"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "close"
+        ],
+        "text": "×"
+      },
+      {
+        "tag": "SELECT",
+        "id": "nc_drop_down",
+        "classes": [],
+        "text": "select CEC IIMB IGNOU NCERT NITTTR NIOS "
+      }
+    ],
+    "domStructureHash": "SEVBREVSaGVhZGVySDNIMm1vZGFsLXRp"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,254)",
+      "rgb(0,53,103)",
+      "rgb(86,83,82)",
+      "rgb(169,180,193)"
+    ],
+    "whitespace_ratio": 0.984624870676914
+  },
+  "ui_events": []
+}

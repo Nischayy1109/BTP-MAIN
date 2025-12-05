@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251105_033730",
+  "capture_id": "20251105-034307_021_auto",
+  "timestamp": "2025-11-05T03:43:11.068071",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.385)",
+  "sequence": 21,
+  "page": {
+    "url": "https://swayam.gov.in/terms_of_use",
+    "title": "Swayam Central",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+    "timestamp": "2025-11-05T03:43:09.178762",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(253,253,253)",
+      "rgb(10,63,118)",
+      "rgb(234,234,234)",
+      "rgb(117,155,190)"
+    ],
+    "whitespace_ratio": 0.9142222856003632
+  },
+  "ui_events": []
+}

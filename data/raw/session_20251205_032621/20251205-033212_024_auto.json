@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_032621",
+  "capture_id": "20251205-033212_024_auto",
+  "timestamp": "2025-12-05T03:32:17.634395",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.611)",
+  "sequence": 24,
+  "page": {
+    "url": "https://cec.nic.in/cec/#whatnewstitle",
+    "title": "Home | Consortium For Educational Communication",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-12-04T22:02:13.273Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(243,238,232)",
+      "rgb(73,48,53)",
+      "rgb(100,174,202)",
+      "rgb(189,148,140)"
+    ],
+    "whitespace_ratio": 0.9613844758987908
+  },
+  "ui_events": []
+}

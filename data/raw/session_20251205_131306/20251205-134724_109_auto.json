@@ -1,0 +1,139 @@
+{
+  "session_id": "session_20251205_131306",
+  "capture_id": "20251205-134724_109_auto",
+  "timestamp": "2025-12-05T13:47:38.971470",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.568)",
+  "sequence": 110,
+  "page": {
+    "url": "chrome-error://chromewebdata/",
+    "title": "www.edx.org",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SDE=",
+  "dom": {
+    "timestamp": "2025-12-05T08:17:26.788Z",
+    "url": "chrome-error://chromewebdata/",
+    "title": "www.edx.org",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "This site can’t be reached",
+        "fontSize": "24px"
+      }
+    ],
+    "interactive_count": 2,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": "diagnose-link",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "javascript:diagnoseErrors()",
+        "text": "Try running Windows Network Diagnostics",
+        "placeholder": null,
+        "visible": true,
+        "x": 383,
+        "y": 331,
+        "width": 281,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Segoe UI\"",
+          "color": "rgb(26, 115, 232)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "reload-button",
+        "classes": [
+          "blue-button",
+          "text-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Reload",
+        "placeholder": null,
+        "visible": true,
+        "x": 383,
+        "y": 443,
+        "width": 74,
+        "height": 31,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.125px",
+          "fontFamily": "Arial",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(26, 115, 232)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 2,
+    "imagesWithoutAlt": 2,
+    "layout": {
+      "totalElements": 42,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 0
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 164,
+      "wordCount": 22
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": "diagnose-link",
+        "classes": [],
+        "text": "Try running Windows Network Diagnostics"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "reload-button",
+        "classes": [
+          "blue-button",
+          "text-button"
+        ],
+        "text": "Reload"
+      }
+    ],
+    "domStructureHash": "SDE="
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,254)",
+      "rgb(164,163,164)",
+      "rgb(208,213,222)",
+      "rgb(97,97,97)"
+    ],
+    "whitespace_ratio": 0.9959809663250366
+  },
+  "ui_events": []
+}

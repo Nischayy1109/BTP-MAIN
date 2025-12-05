@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_151302",
+  "capture_id": "20251205-154539_039_auto",
+  "timestamp": "2025-12-05T15:45:45.542732",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.663)",
+  "sequence": 39,
+  "page": {
+    "url": "https://www.coursera.org/enterprise/resources/ebooks/micro-credentials-report-2025/get-report",
+    "title": "Download the 2025 Micro-Credentials Impact Report | Coursera",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-12-05T10:15:42.825Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,254)",
+      "rgb(0,86,210)",
+      "rgb(192,196,202)",
+      "rgb(90,145,224)"
+    ],
+    "whitespace_ratio": 0.9815627750783961
+  },
+  "ui_events": []
+}

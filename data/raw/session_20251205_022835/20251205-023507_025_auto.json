@@ -1,0 +1,1164 @@
+{
+  "session_id": "session_20251205_022835",
+  "capture_id": "20251205-023507_025_auto",
+  "timestamp": "2025-12-05T02:35:11.740873",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.641)",
+  "sequence": 25,
+  "page": {
+    "url": "https://nptel.ac.in/careers",
+    "title": "",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSc3ZlbHRlLTFlbHhhdWJIMnN2",
+  "dom": {
+    "timestamp": "2025-12-04T21:05:09.828Z",
+    "url": "https://nptel.ac.in/careers",
+    "title": "",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H2",
+        "text": "Initiatives",
+        "fontSize": "17px"
+      },
+      {
+        "tag": "H2",
+        "text": "Courses",
+        "fontSize": "17px"
+      },
+      {
+        "tag": "H2",
+        "text": "Inspired Learners",
+        "fontSize": "17px"
+      },
+      {
+        "tag": "H2",
+        "text": "Exams",
+        "fontSize": "17px"
+      },
+      {
+        "tag": "H2",
+        "text": "More",
+        "fontSize": "17px"
+      },
+      {
+        "tag": "H2",
+        "text": "Careers",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H4",
+        "text": "Join Us",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H4",
+        "text": "Contact Us",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H4",
+        "text": "Feedback",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H2",
+        "text": "Careers@NPTEL",
+        "fontSize": "36px"
+      },
+      {
+        "tag": "H2",
+        "text": "We're always eager to meet fresh talent, so check out our open positions. Open positions ↓",
+        "fontSize": "23px"
+      },
+      {
+        "tag": "H3",
+        "text": "Join Us",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H3",
+        "text": "Contact Us",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H3",
+        "text": "Feedback",
+        "fontSize": "18px"
+      }
+    ],
+    "interactive_count": 20,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 27,
+        "y": 16,
+        "width": 124,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/initiative",
+        "text": "Learn about NPTEL",
+        "placeholder": null,
+        "visible": true,
+        "x": 346,
+        "y": 73,
+        "width": 250,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/localchapter",
+        "text": "Local Chapters",
+        "placeholder": null,
+        "visible": true,
+        "x": 346,
+        "y": 129,
+        "width": 250,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/nia",
+        "text": "Industry Associates",
+        "placeholder": null,
+        "visible": true,
+        "x": 346,
+        "y": 185,
+        "width": 250,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/translation",
+        "text": "Translation",
+        "placeholder": null,
+        "visible": true,
+        "x": 346,
+        "y": 241,
+        "width": 250,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://gate.nptel.ac.in/",
+        "text": "GATE Preparation",
+        "placeholder": null,
+        "visible": true,
+        "x": 346,
+        "y": 297,
+        "width": 250,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/csr",
+        "text": "CSR",
+        "placeholder": null,
+        "visible": true,
+        "x": 346,
+        "y": 353,
+        "width": 250,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/internship",
+        "text": "Internship",
+        "placeholder": null,
+        "visible": true,
+        "x": 346,
+        "y": 409,
+        "width": 250,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/predocfellowship",
+        "text": "PreDoc Fellowship",
+        "placeholder": null,
+        "visible": true,
+        "x": 346,
+        "y": 465,
+        "width": 250,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/fdp",
+        "text": "Faculty Initiatives",
+        "placeholder": null,
+        "visible": true,
+        "x": 346,
+        "y": 521,
+        "width": 250,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/workshops",
+        "text": "Workshops",
+        "placeholder": null,
+        "visible": true,
+        "x": 346,
+        "y": 577,
+        "width": 250,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/conference",
+        "text": "Conference Support",
+        "placeholder": null,
+        "visible": true,
+        "x": 346,
+        "y": 633,
+        "width": 250,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/courses",
+        "text": "NPTEL Courses",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://dth.ac.in/medical/national.php",
+        "text": "Medical Courses",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/nc_details/NPTEL",
+        "text": "SWAYAM & NPTEL",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/domains",
+        "text": "Domains",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://elearn.nptel.ac.in/",
+        "text": "NPTEL+",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/nptelstars",
+        "text": "NPTEL STARS",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/walloflove",
+        "text": "NPTEL Testimonials",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://stories.nptel.ac.in/",
+        "text": "NPTEL Blog",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 15,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 261,
+      "flexContainers": 4,
+      "gridContainers": 1,
+      "fixedElements": 0
+    },
+    "accessibility": {
+      "linksWithoutText": 6
+    },
+    "textDensity": {
+      "totalTextLength": 1409,
+      "wordCount": 202
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-1elxaub"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Learn about NPTEL"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Local Chapters"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Industry Associates"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Translation"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "GATE Preparation"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "CSR"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Internship"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "PreDoc Fellowship"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Faculty Initiatives"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Workshops"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Conference Support"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "NPTEL Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Medical Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "SWAYAM & NPTEL"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Domains"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "NPTEL+"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "NPTEL STARS"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "NPTEL Testimonials"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "NPTEL Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-1elxaub"
+        ],
+        "text": "Exams"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Courses on YT"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "About us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Merchandise"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Special Lecture Series"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "FAQ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Documents"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Books"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "login-button",
+          "svelte-1elxaub"
+        ],
+        "text": "Log in"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-1thlcsk"
+        ],
+        "text": "NPTEL"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-1thlcsk"
+        ],
+        "text": "recruit@nptel.iitm.ac.in."
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "feedback-link-card",
+          "svelte-1thlcsk"
+        ],
+        "text": "NPTEL STARS Feedbacks ↗"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "feedback-link-card",
+          "svelte-1thlcsk"
+        ],
+        "text": "NPTEL STARS Video Feedback ↗"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "feedback-link-card",
+          "svelte-1thlcsk"
+        ],
+        "text": "Learners' Feedbacks ↗"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Documents"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Help Videos"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Live Sessions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Code of Conduct"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "NPTEL Hard-disk"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Information on NPTEL semesters"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-jz8lnl"
+        ],
+        "text": "(044) 2257 5905"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-jz8lnl"
+        ],
+        "text": "(044) 2257 5908"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-jz8lnl"
+        ],
+        "text": "9363218521"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-jz8lnl"
+        ],
+        "text": "support@nptel.iitm.ac.in"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      }
+    ],
+    "domStructureHash": "SEVBREVSc3ZlbHRlLTFlbHhhdWJIMnN2"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(252,251,251)",
+      "rgb(72,71,79)",
+      "rgb(147,188,16)",
+      "rgb(198,183,178)"
+    ],
+    "whitespace_ratio": 0.96533186920449
+  },
+  "ui_events": []
+}

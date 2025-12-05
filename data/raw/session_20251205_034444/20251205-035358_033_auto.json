@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_034444",
+  "capture_id": "20251205-035358_033_auto",
+  "timestamp": "2025-12-05T03:54:01.636104",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.676)",
+  "sequence": 33,
+  "page": {
+    "url": "https://diksha.gov.in/help/observations/overview/index.html",
+    "title": "Overview",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-12-04T22:24:00.078Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(247,248,248)",
+      "rgb(5,83,157)",
+      "rgb(187,195,202)",
+      "rgb(5,53,90)"
+    ],
+    "whitespace_ratio": 0.9579004810392233
+  },
+  "ui_events": []
+}

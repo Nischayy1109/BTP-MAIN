@@ -1,0 +1,1213 @@
+{
+  "session_id": "session_20251205_151302",
+  "capture_id": "20251205-154137_030_auto_click_0",
+  "timestamp": "2025-12-05T15:41:42.531555",
+  "label": "auto_click_0",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.559)",
+  "sequence": 31,
+  "page": {
+    "url": "https://www.spotify.com/in-en/about-us/contact/",
+    "title": "Contact - Spotify",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSbWgtaGVhZGVyLWhvdmVydW5k",
+  "dom": {
+    "timestamp": "2025-12-05T10:11:37.893Z",
+    "url": "https://www.spotify.com/in-en/about-us/contact/",
+    "title": "Contact - Spotify",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "About Us",
+        "fontSize": "48px"
+      },
+      {
+        "tag": "H2",
+        "text": "Customer Service and Support",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Or pick a topic:",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H1",
+        "text": "Spotify HQ",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H1",
+        "text": "Spotify around the world",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Company",
+        "fontSize": "12px"
+      },
+      {
+        "tag": "H2",
+        "text": "Communities",
+        "fontSize": "12px"
+      },
+      {
+        "tag": "H2",
+        "text": "Useful links",
+        "fontSize": "12px"
+      },
+      {
+        "tag": "H2",
+        "text": "Spotify Plans",
+        "fontSize": "12px"
+      }
+    ],
+    "interactive_count": 23,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "multi-language-link",
+          "alert-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.spotify.com/in-hi/about-us/contact/",
+        "text": "भारत (हिन्दी)",
+        "placeholder": null,
+        "visible": true,
+        "x": 113,
+        "y": 19,
+        "width": 59,
+        "height": 17,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-skip-link",
+          "svelte-2b53f"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#start-of-content",
+        "text": "Skip to content",
+        "placeholder": null,
+        "visible": true,
+        "x": 635,
+        "y": 71,
+        "width": 96,
+        "height": 32,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(18, 18, 18)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-header-primary",
+          "svelte-1h79n8m"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.spotify.com/in-en/",
+        "text": "Spotify",
+        "placeholder": null,
+        "visible": true,
+        "x": 130,
+        "y": 75,
+        "width": 118,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-13f29x1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.spotify.com/in-en/premium/?ref=spotifycom_header_lite",
+        "text": "Premium Lite All the Premium essentials - 1 account.",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(30, 215, 96)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-13f29x1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.spotify.com/in-en/premium/?ref=spotifycom_header_premium_individual",
+        "text": "Premium Standard Your music. Your way. Everywhere - 1 account.",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(30, 215, 96)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-13f29x1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.spotify.com/in-en/platinum/?ref=spotifycom_header_platinum",
+        "text": "Premium Platinum Listen on a whole new level - Up to 3 accounts.",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(30, 215, 96)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-13f29x1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.spotify.com/in-en/student/?ref=spotifycom_header_premium_student",
+        "text": "Premium Student 1 account - Discount for eligible students.",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(30, 215, 96)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-header-primary",
+          "svelte-1mp8ppq"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://support.spotify.com/",
+        "text": "Support",
+        "placeholder": null,
+        "visible": true,
+        "x": 798,
+        "y": 55,
+        "width": 101,
+        "height": 72,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-header-primary",
+          "svelte-1mp8ppq"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.spotify.com/in-en/download/",
+        "text": "Download",
+        "placeholder": null,
+        "visible": true,
+        "x": 899,
+        "y": 55,
+        "width": 117,
+        "height": 72,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-header-secondary",
+          "mh-tier-2",
+          "svelte-1mp8ppq"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.spotify.com/in-en/signup/",
+        "text": "Sign up",
+        "placeholder": null,
+        "visible": true,
+        "x": 1057,
+        "y": 55,
+        "width": 95,
+        "height": 72,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(217, 218, 220)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-header-secondary",
+          "mh-tier-2",
+          "svelte-1mp8ppq"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.spotify.com/in-en/login/?continue=https%3A%2F%2Fopen.spotify.com%2F__noul__%3Fl2l%3D1%26nd%3D1",
+        "text": "Log in",
+        "placeholder": null,
+        "visible": true,
+        "x": 1152,
+        "y": 55,
+        "width": 84,
+        "height": 72,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(217, 218, 220)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://support.spotify.com",
+        "text": "Help site",
+        "placeholder": null,
+        "visible": true,
+        "x": 145,
+        "y": 648,
+        "width": 65,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(29, 185, 84)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://community.spotify.com",
+        "text": "Community",
+        "placeholder": null,
+        "visible": true,
+        "x": 145,
+        "y": 712,
+        "width": 86,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(29, 185, 84)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://support.spotify.com/in-en/contact-spotify-support",
+        "text": "Contact us",
+        "placeholder": null,
+        "visible": true,
+        "x": 145,
+        "y": 824,
+        "width": 78,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(29, 185, 84)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://ads.spotify.com",
+        "text": "Advertisers section",
+        "placeholder": null,
+        "visible": true,
+        "x": 317,
+        "y": 973,
+        "width": 140,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(29, 185, 84)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://newsroom.spotify.com/press-inquiries",
+        "text": "Press section",
+        "placeholder": null,
+        "visible": true,
+        "x": 241,
+        "y": 996,
+        "width": 95,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(29, 185, 84)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.lifeatspotify.com/",
+        "text": "Jobs section",
+        "placeholder": null,
+        "visible": true,
+        "x": 284,
+        "y": 1018,
+        "width": 91,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(29, 185, 84)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-primary",
+          "svelte-1h79n8m"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.spotify.com/in-en/",
+        "text": "Spotify",
+        "placeholder": null,
+        "visible": true,
+        "x": 142,
+        "y": 2114,
+        "width": 96,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-primary",
+          "svelte-6klert"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.spotify.com/in-en/about-us/contact/",
+        "text": "About",
+        "placeholder": null,
+        "visible": true,
+        "x": 328,
+        "y": 2146,
+        "width": 46,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-primary",
+          "svelte-6klert"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.lifeatspotify.com/",
+        "text": "Jobs",
+        "placeholder": null,
+        "visible": true,
+        "x": 328,
+        "y": 2186,
+        "width": 35,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mh-close",
+          "svelte-94nbhz"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "✕ Close",
+        "placeholder": null,
+        "visible": true,
+        "x": 1238,
+        "y": 15,
+        "width": 15,
+        "height": 25,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mh-header-primary",
+          "svelte-y2fjiu"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Premium plans",
+        "placeholder": null,
+        "visible": true,
+        "x": 668,
+        "y": 55,
+        "width": 130,
+        "height": 72,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mh-header-primary",
+          "svelte-12a9yvf",
+          "mh-menu-closed"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Menu",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 0,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 404,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 0
+    },
+    "accessibility": {
+      "linksWithoutText": 3
+    },
+    "textDensity": {
+      "totalTextLength": 3328,
+      "wordCount": 509
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "multi-language-link",
+          "alert-link"
+        ],
+        "text": "भारत (हिन्दी)"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mh-close",
+          "svelte-94nbhz"
+        ],
+        "text": "✕ Close"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-skip-link",
+          "svelte-2b53f"
+        ],
+        "text": "Skip to content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-header-primary",
+          "svelte-1h79n8m"
+        ],
+        "text": "Spotify"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mh-header-primary",
+          "svelte-y2fjiu"
+        ],
+        "text": "Premium plans"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-13f29x1"
+        ],
+        "text": "Premium Lite All the Premium essentials "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-13f29x1"
+        ],
+        "text": "Premium Standard Your music. Your way. E"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-13f29x1"
+        ],
+        "text": "Premium Platinum Listen on a whole new l"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-13f29x1"
+        ],
+        "text": "Premium Student 1 account - Discount for"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-header-primary",
+          "svelte-1mp8ppq"
+        ],
+        "text": "Support"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-header-primary",
+          "svelte-1mp8ppq"
+        ],
+        "text": "Download"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-header-secondary",
+          "mh-tier-2",
+          "svelte-1mp8ppq"
+        ],
+        "text": "Sign up"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-header-secondary",
+          "mh-tier-2",
+          "svelte-1mp8ppq"
+        ],
+        "text": "Log in"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mh-header-primary",
+          "svelte-12a9yvf",
+          "mh-menu-closed"
+        ],
+        "text": "Menu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Help site"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Community"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Contact us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Advertisers section"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Press section"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Jobs section"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-primary",
+          "svelte-1h79n8m"
+        ],
+        "text": "Spotify"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-primary",
+          "svelte-6klert"
+        ],
+        "text": "About"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-primary",
+          "svelte-6klert"
+        ],
+        "text": "Jobs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-primary",
+          "svelte-6klert"
+        ],
+        "text": "For the Record"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-primary",
+          "svelte-6klert"
+        ],
+        "text": "For Artists"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-primary",
+          "svelte-6klert"
+        ],
+        "text": "Developers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-primary",
+          "svelte-6klert"
+        ],
+        "text": "Advertising"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-primary",
+          "svelte-6klert"
+        ],
+        "text": "Investors"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-primary",
+          "svelte-6klert"
+        ],
+        "text": "Vendors"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-primary",
+          "svelte-6klert"
+        ],
+        "text": "Support"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-primary",
+          "svelte-6klert"
+        ],
+        "text": "Web Player"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-primary",
+          "svelte-6klert"
+        ],
+        "text": "Free Mobile App"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-primary",
+          "svelte-6klert"
+        ],
+        "text": "Import your music"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-primary",
+          "svelte-6klert"
+        ],
+        "text": "Premium Lite"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-primary",
+          "svelte-6klert"
+        ],
+        "text": "Premium Standard"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-primary",
+          "svelte-6klert"
+        ],
+        "text": "Premium Platinum"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-primary",
+          "svelte-6klert"
+        ],
+        "text": "Premium Student"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-primary",
+          "svelte-6klert"
+        ],
+        "text": "Spotify Free"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-primary",
+          "svelte-1ejq8k3"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-primary",
+          "svelte-1ejq8k3"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-primary",
+          "svelte-1ejq8k3"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-secondary",
+          "mh-compact",
+          "svelte-1uudie4"
+        ],
+        "text": "India (English)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-secondary",
+          "svelte-1uudie4"
+        ],
+        "text": "Legal"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-secondary",
+          "svelte-1uudie4"
+        ],
+        "text": "Safety & Privacy Center"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-secondary",
+          "svelte-1uudie4"
+        ],
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-secondary",
+          "svelte-1uudie4"
+        ],
+        "text": "Cookies"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-secondary",
+          "svelte-1uudie4"
+        ],
+        "text": "About Ads"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mh-footer-secondary",
+          "svelte-1uudie4"
+        ],
+        "text": "Accessibility"
+      }
+    ],
+    "domStructureHash": "SEVBREVSbWgtaGVhZGVyLWhvdmVydW5k"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(3,3,4)",
+      "rgb(253,253,253)",
+      "rgb(203,204,204)",
+      "rgb(46,112,192)"
+    ],
+    "whitespace_ratio": 0.9671170938552551
+  },
+  "ui_events": []
+}

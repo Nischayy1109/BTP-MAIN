@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251105_004901",
+  "capture_id": "20251105-021553_148_auto",
+  "timestamp": "2025-11-05T02:15:55.581327",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.688)",
+  "sequence": 148,
+  "page": {
+    "url": "https://onlinecourses.nptel.ac.in/noc25_ge68/course?user_email=nischay.sharma.ug22@nsut.ac.in",
+    "title": "Conservation Geography - Course",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-11-04T20:45:53.955Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(253,253,253)",
+      "rgb(197,193,194)",
+      "rgb(149,69,69)",
+      "rgb(224,223,224)"
+    ],
+    "whitespace_ratio": 0.9579903386036392
+  },
+  "ui_events": []
+}

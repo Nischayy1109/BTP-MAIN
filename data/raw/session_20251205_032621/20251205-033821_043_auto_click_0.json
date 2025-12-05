@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_032621",
+  "capture_id": "20251205-033821_043_auto_click_0",
+  "timestamp": "2025-12-05T03:38:25.411427",
+  "label": "auto_click_0",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.565)",
+  "sequence": 43,
+  "page": {
+    "url": "https://cec.nic.in/cec/hindi/swayamprabha",
+    "title": "स्वयं प्रभा | शैक्षिक संचार संकाय",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+    "timestamp": "2025-12-05T03:38:22.243306",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(253,243,234)",
+      "rgb(54,43,44)",
+      "rgb(139,171,187)",
+      "rgb(209,218,222)"
+    ],
+    "whitespace_ratio": 0.9567586406124408
+  },
+  "ui_events": []
+}

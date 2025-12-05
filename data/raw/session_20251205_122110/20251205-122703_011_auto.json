@@ -1,0 +1,518 @@
+{
+  "session_id": "session_20251205_122110",
+  "capture_id": "20251205-122703_011_auto",
+  "timestamp": "2025-12-05T12:27:08.077448",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.149)",
+  "sequence": 11,
+  "page": {
+    "url": "https://www.codecademy.com/code-challenges/code-challenge-fizzbuzz-python",
+    "title": "FizzBuzz: FizzBuzz | Codecademy",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSZ2FtdXQtbGppM3lxLUJveGVi",
+  "dom": {
+    "timestamp": "2025-12-05T06:57:05.072Z",
+    "url": "https://www.codecademy.com/code-challenges/code-challenge-fizzbuzz-python",
+    "title": "FizzBuzz: FizzBuzz | Codecademy",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Code Challenges",
+        "fontSize": "64px"
+      },
+      {
+        "tag": "H3",
+        "text": "FizzBuzz",
+        "fontSize": "26px"
+      }
+    ],
+    "interactive_count": 11,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": "skip-to-content",
+        "classes": [
+          "gamut-q4okk-SkipToContentLink",
+          "e1ojr4z31"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#page-skip-to-content-target",
+        "text": "Skip to Content",
+        "placeholder": null,
+        "visible": true,
+        "x": 587,
+        "y": -72,
+        "width": 192,
+        "height": 72,
+        "zIndex": "16",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(16, 22, 47)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "gamut-f1o16y-AnchorBase",
+          "e14vpv2g0"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Codecademy Home",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "gamut-1vevnut-AnchorBase",
+          "e14vpv2g0"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Codecademy Home",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 44,
+        "y": 12,
+        "width": 40,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g-md-a",
+          "gamut-1r92bn9-AnchorBase",
+          "e14vpv2g0"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.codecademy.com/learn/paths/pass-the-technical-interview-with-python",
+        "text": "Pass the Technical Interview with Python",
+        "placeholder": null,
+        "visible": true,
+        "x": 24,
+        "y": 492,
+        "width": 378,
+        "height": 46,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "17.6px",
+          "fontFamily": "Apercu",
+          "color": "rgb(255, 211, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e116l7sm0",
+          "gamut-7af8ju-ResetElement-createButtonComponent",
+          "e1bhhzie1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "submit",
+        "href": null,
+        "text": "Continue",
+        "placeholder": null,
+        "visible": true,
+        "x": 502,
+        "y": 551,
+        "width": 346,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(58, 16, 229)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e116l7sm0",
+          "gamut-1oinxdv-ResetElement-createButtonComponent",
+          "e1bhhzie1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Log In",
+        "placeholder": null,
+        "visible": true,
+        "x": 738,
+        "y": 615,
+        "width": 57,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Apercu",
+          "color": "rgb(58, 16, 229)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "mobile",
+        "classes": [
+          "gamut-1pty0pr-InputElement",
+          "evkw8cl0",
+          "focus-visible"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "mobile",
+        "type": "tel",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 502,
+        "y": 342,
+        "width": 346,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(16, 22, 47)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "whatsapp_opt_in-checkbox",
+        "classes": [
+          "gamut-1xftn5a-Input-screenReaderOnly",
+          "e1ni3uy11"
+        ],
+        "role": null,
+        "aria": {
+          "label": "I want to receive regular updates on WhatsApp about new Codecademy features or promotions",
+          "hidden": null
+        },
+        "name": "whatsapp_opt_in",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 502,
+        "y": 419,
+        "width": 1,
+        "height": 1,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "gamut-1sqfuw9-Label",
+          "e1t0n89n0"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Mobile number*",
+        "placeholder": null,
+        "visible": true,
+        "x": 502,
+        "y": 314,
+        "width": 114,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(16, 22, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "gamut-1sqfuw9-Label",
+          "e1t0n89n0"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "(optional)",
+        "placeholder": null,
+        "visible": true,
+        "x": 502,
+        "y": 415,
+        "width": 70,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(16, 22, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "gamut-ri6th1-CheckboxLabel-noSelect",
+          "e1ni3uy16"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "I want to receive regular updates on WhatsApp about new Codecademy features or p",
+        "placeholder": null,
+        "visible": true,
+        "x": 506,
+        "y": 419,
+        "width": 338,
+        "height": 104,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(16, 22, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": null,
+        "method": "post",
+        "input_count": 2
+      }
+    ],
+    "images_count": 0,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 274,
+      "flexContainers": 4,
+      "gridContainers": 0,
+      "fixedElements": 4
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 962,
+      "wordCount": 159
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": "skip-to-content",
+        "classes": [
+          "gamut-q4okk-SkipToContentLink",
+          "e1ojr4z31"
+        ],
+        "text": "Skip to Content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "gamut-f1o16y-AnchorBase",
+          "e14vpv2g0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "gamut-1vevnut-AnchorBase",
+          "e14vpv2g0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": "page-skip-to-content-target",
+        "classes": [
+          "gamut-1c0ytds-StyledSkipToContentTarget-StyledSkipToContentTarget",
+          "e1ojr4z30"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g-md-a",
+          "gamut-1r92bn9-AnchorBase",
+          "e14vpv2g0"
+        ],
+        "text": "Pass the Technical Interview with Python"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "mobile",
+        "classes": [
+          "gamut-1pty0pr-InputElement",
+          "evkw8cl0",
+          "focus-visible"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "whatsapp_opt_in-checkbox",
+        "classes": [
+          "gamut-1xftn5a-Input-screenReaderOnly",
+          "e1ni3uy11"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e116l7sm0",
+          "gamut-7af8ju-ResetElement-createButtonComponent",
+          "e1bhhzie1"
+        ],
+        "text": "Continue"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e116l7sm0",
+          "gamut-1oinxdv-ResetElement-createButtonComponent",
+          "e1bhhzie1"
+        ],
+        "text": "Log In"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [],
+        "text": null
+      }
+    ],
+    "domStructureHash": "SEVBREVSZ2FtdXQtbGppM3lxLUJveGVi"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(18,22,43)",
+      "rgb(100,102,118)",
+      "rgb(218,218,224)",
+      "rgb(0,0,0)"
+    ],
+    "whitespace_ratio": 0.971992842036766
+  },
+  "ui_events": []
+}

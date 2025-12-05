@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_040933",
+  "capture_id": "20251205-041830_016_auto",
+  "timestamp": "2025-12-05T04:18:33.673875",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.485)",
+  "sequence": 16,
+  "page": {
+    "url": "https://www.khanacademy.org/science/middle-school-earth-and-space-science/x87d03b443efbea0a:weather-and-climate/x87d03b443efbea0a:weather/quiz/x87d03b443efbea0a:weather-and-climate-quiz-1?referrer=upsell",
+    "title": "Khan Academy | Khan Academy",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+    "timestamp": "2025-12-05T04:18:32.575493",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(255,255,255)",
+      "rgb(255,255,255)",
+      "rgb(255,255,255)",
+      "rgb(255,255,255)"
+    ],
+    "whitespace_ratio": 1.0
+  },
+  "ui_events": []
+}

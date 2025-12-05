@@ -1,0 +1,684 @@
+{
+  "session_id": "session_20251205_131306",
+  "capture_id": "20251205-132105_029_auto",
+  "timestamp": "2025-12-05T13:21:10.262837",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.560)",
+  "sequence": 30,
+  "page": {
+    "url": "https://appleid.apple.com/auth/authorize?client_id=org.edx.serviceid.prod&redirect_uri=https://courses.edx.org/auth/complete/apple-id/&state=X0rha9suQ0UdEHe498T1AhH7LqxSTPY9&response_type=code&response_mode=form_post&scope=email+name",
+    "title": "Sign in to Apple Account",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "TkFWZ2xvYmFsbmF2Z2xvYmFsbmF2bm8t",
+  "dom": {
+    "timestamp": "2025-12-05T07:51:07.838Z",
+    "url": "https://appleid.apple.com/auth/authorize?client_id=org.edx.serviceid.prod&redirect_uri=https://courses.edx.org/auth/complete/apple-id/&state=X0rha9suQ0UdEHe498T1AhH7LqxSTPY9&response_type=code&response_mode=form_post&scope=email+name",
+    "title": "Sign in to Apple Account",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Use your Apple Account to sign in to edX.",
+        "fontSize": "17px"
+      },
+      {
+        "tag": "H2",
+        "text": "Apple Footer",
+        "fontSize": "12px"
+      }
+    ],
+    "interactive_count": 16,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "globalnav-link",
+          "globalnav-link-apple"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Apple",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.apple.com/",
+        "text": "Apple",
+        "placeholder": null,
+        "visible": true,
+        "x": 185,
+        "y": 0,
+        "width": 30,
+        "height": 44,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "17px",
+          "fontFamily": "\"SF Pro Text\"",
+          "color": "rgba(0, 0, 0, 0.8)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "ac-localnav-menustate-open",
+        "classes": [
+          "ac-localnav-menucta-anchor",
+          "ac-localnav-menucta-anchor-open"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#ac-localnav-menustate",
+        "text": "Open Menu",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "10",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"SF Pro Text\"",
+          "color": "rgb(0, 102, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "ac-localnav-menustate-close",
+        "classes": [
+          "ac-localnav-menucta-anchor",
+          "ac-localnav-menucta-anchor-close"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": "Close Menu",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "10",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"SF Pro Text\"",
+          "color": "rgb(0, 102, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.apple.com/privacy/",
+        "text": "See how your data is managed... Opens in a new window.",
+        "placeholder": null,
+        "visible": true,
+        "x": 618,
+        "y": 422,
+        "width": 274,
+        "height": 30,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"SF Pro Text\"",
+          "color": "rgb(0, 102, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ac-gf-footer-legal-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "\nhttps://www.apple.com/legal/privacy/",
+        "text": "Privacy Policy",
+        "placeholder": null,
+        "visible": true,
+        "x": 629,
+        "y": 855,
+        "width": 78,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"SF Pro Text\"",
+          "color": "rgb(66, 66, 69)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "globalnav-menuback-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Main menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "17px",
+          "fontFamily": "\"SF Pro Text\"",
+          "color": "rgb(29, 29, 31)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "globalnav-menutrigger-button",
+        "classes": [
+          "globalnav-menutrigger-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "17px",
+          "fontFamily": "\"SF Pro Text\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "sign-in",
+        "classes": [
+          "tk-subbody",
+          "button",
+          "button-rounded-rectangle",
+          "signin-v2__buttons-wrapper__button-wrapper__button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Continue",
+        "placeholder": null,
+        "visible": true,
+        "x": 453,
+        "y": 485,
+        "width": 225,
+        "height": 38,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"SF Pro Text\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(0, 113, 227)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "swp",
+        "classes": [
+          "button-neutral",
+          "button-block",
+          "button-rounded-rectangle",
+          "tk-subbody",
+          "button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Sign in with iPhone",
+        "placeholder": null,
+        "visible": true,
+        "x": 688,
+        "y": 485,
+        "width": 225,
+        "height": 38,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"SF Pro Text\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(29, 29, 31)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "ac-localnav-menustate",
+        "classes": [
+          "ac-localnav-menustate"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "account_name_text_field",
+        "classes": [
+          "force-ltr",
+          "form-textbox-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 453,
+        "y": 276,
+        "width": 460,
+        "height": 56,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "17px",
+          "fontFamily": "\"SF Pro Text\"",
+          "color": "rgb(73, 73, 73)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "password_text_field",
+        "classes": [
+          "form-textbox-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "password",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 453,
+        "y": 332,
+        "width": 460,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "17px",
+          "fontFamily": "\"SF Pro Text\"",
+          "color": "rgb(73, 73, 73)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "state",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "fdcBrowserData",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "ac-localnav-menucta"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"SF Pro Text\"",
+          "color": "rgb(29, 29, 31)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "ac-localnav-curtain",
+        "classes": [
+          "ac-localnav-curtain"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "9996",
+        "computed": {
+          "fontSize": "17px",
+          "fontFamily": "\"SF Pro Text\"",
+          "color": "rgb(29, 29, 31)",
+          "backgroundColor": "rgba(0, 0, 0, 0.4)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": "https://courses.edx.org/auth/complete/apple-id/",
+        "method": "post",
+        "input_count": 1
+      }
+    ],
+    "images_count": 1,
+    "imagesWithoutAlt": 1,
+    "layout": {
+      "totalElements": 190,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 2
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 425,
+      "wordCount": 76
+    },
+    "focusable": [
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "globalnav-menuback-button"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "globalnav-link",
+          "globalnav-link-apple"
+        ],
+        "text": "Apple"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "globalnav-menutrigger-button",
+        "classes": [
+          "globalnav-menutrigger-button"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "ac-localnav-menustate",
+        "classes": [
+          "ac-localnav-menustate"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": "ac-localnav-menustate-open",
+        "classes": [
+          "ac-localnav-menucta-anchor",
+          "ac-localnav-menucta-anchor-open"
+        ],
+        "text": "Open Menu"
+      },
+      {
+        "tag": "A",
+        "id": "ac-localnav-menustate-close",
+        "classes": [
+          "ac-localnav-menucta-anchor",
+          "ac-localnav-menucta-anchor-close"
+        ],
+        "text": "Close Menu"
+      },
+      {
+        "tag": "H1",
+        "id": "contentheader",
+        "classes": [
+          "si-container-title",
+          "tk-intro"
+        ],
+        "text": "Use your Apple Account to sign in to edX"
+      },
+      {
+        "tag": "INPUT",
+        "id": "account_name_text_field",
+        "classes": [
+          "force-ltr",
+          "form-textbox-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "password_text_field",
+        "classes": [
+          "form-textbox-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "See how your data is managed... Opens in"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "sign-in",
+        "classes": [
+          "tk-subbody",
+          "button",
+          "button-rounded-rectangle"
+        ],
+        "text": "Continue"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "swp",
+        "classes": [
+          "button-neutral",
+          "button-block",
+          "button-rounded-rectangle"
+        ],
+        "text": "Sign in with iPhone"
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ac-gf-footer-legal-link"
+        ],
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "INPUT",
+        "id": "fdcBrowserData",
+        "classes": [],
+        "text": null
+      }
+    ],
+    "domStructureHash": "TkFWZ2xvYmFsbmF2Z2xvYmFsbmF2bm8t"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(253,253,254)",
+      "rgb(99,107,114)",
+      "rgb(189,207,226)",
+      "rgb(32,33,35)"
+    ],
+    "whitespace_ratio": 0.990357084756792
+  },
+  "ui_events": []
+}

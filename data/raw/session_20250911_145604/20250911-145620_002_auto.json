@@ -1,0 +1,837 @@
+{
+  "session_id": "session_20250911_145604",
+  "capture_id": "20250911-145620_002_auto",
+  "timestamp": "2025-09-11T14:56:24.196958",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.731)",
+  "sequence": 2,
+  "page": {
+    "url": "https://www.rfc-editor.org/rfc/rfc2606.html",
+    "title": "RFC 2606: Reserved Top Level DNS Names",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "",
+  "dom": {
+    "timestamp": "2025-09-11T09:26:22.745Z",
+    "url": "https://www.rfc-editor.org/rfc/rfc2606.html",
+    "title": "RFC 2606: Reserved Top Level DNS Names",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 2250.39990234375
+    },
+    "headings": [],
+    "interactive_count": 20,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.rfc-editor.org",
+        "text": "RFC Home",
+        "placeholder": null,
+        "visible": true,
+        "x": 61,
+        "y": -2250,
+        "width": 59,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "monospace",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/rfc/rfc2606.txt",
+        "text": "TEXT",
+        "placeholder": null,
+        "visible": true,
+        "x": 141,
+        "y": -2250,
+        "width": 29,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "monospace",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/rfc/pdfrfc/rfc2606.txt.pdf",
+        "text": "PDF",
+        "placeholder": null,
+        "visible": true,
+        "x": 178,
+        "y": -2250,
+        "width": 22,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "monospace",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/rfc/rfc2606.html",
+        "text": "HTML",
+        "placeholder": null,
+        "visible": true,
+        "x": 207,
+        "y": -2250,
+        "width": 29,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "monospace",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://datatracker.ietf.org/doc/rfc2606",
+        "text": "Tracker",
+        "placeholder": null,
+        "visible": true,
+        "x": 259,
+        "y": -2250,
+        "width": 51,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "monospace",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://datatracker.ietf.org/ipr/search/?rfc=2606&submit=rfc",
+        "text": "IPR",
+        "placeholder": null,
+        "visible": true,
+        "x": 332,
+        "y": -2250,
+        "width": 22,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "monospace",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "boldtext"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/errata/rfc2606",
+        "text": "Errata",
+        "placeholder": null,
+        "visible": true,
+        "x": 376,
+        "y": -2250,
+        "width": 44,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "monospace",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.rfc-editor.org/info/rfc2606",
+        "text": "Info page",
+        "placeholder": null,
+        "visible": true,
+        "x": 442,
+        "y": -2250,
+        "width": 66,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "monospace",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/rfc/rfc6761",
+        "text": "6761",
+        "placeholder": null,
+        "visible": true,
+        "x": 141,
+        "y": -2205,
+        "width": 29,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "monospace",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#section-1",
+        "text": "1",
+        "placeholder": null,
+        "visible": true,
+        "x": 75,
+        "y": -1779,
+        "width": 7,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "monospace",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#page-1",
+        "text": "1",
+        "placeholder": null,
+        "visible": true,
+        "x": 508,
+        "y": -1779,
+        "width": 7,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "monospace",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#section-2",
+        "text": "2",
+        "placeholder": null,
+        "visible": true,
+        "x": 75,
+        "y": -1764,
+        "width": 7,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "monospace",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#page-2",
+        "text": "2",
+        "placeholder": null,
+        "visible": true,
+        "x": 508,
+        "y": -1764,
+        "width": 7,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "monospace",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#section-3",
+        "text": "3",
+        "placeholder": null,
+        "visible": true,
+        "x": 75,
+        "y": -1749,
+        "width": 7,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "monospace",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#page-2",
+        "text": "2",
+        "placeholder": null,
+        "visible": true,
+        "x": 508,
+        "y": -1749,
+        "width": 7,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "monospace",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#section-4",
+        "text": "4",
+        "placeholder": null,
+        "visible": true,
+        "x": 75,
+        "y": -1734,
+        "width": 7,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "monospace",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#page-3",
+        "text": "3",
+        "placeholder": null,
+        "visible": true,
+        "x": 508,
+        "y": -1734,
+        "width": 7,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "monospace",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#section-5",
+        "text": "5",
+        "placeholder": null,
+        "visible": true,
+        "x": 75,
+        "y": -1718,
+        "width": 7,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "monospace",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#page-3",
+        "text": "3",
+        "placeholder": null,
+        "visible": true,
+        "x": 508,
+        "y": -1718,
+        "width": 7,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "monospace",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#page-3",
+        "text": "3",
+        "placeholder": null,
+        "visible": true,
+        "x": 508,
+        "y": -1703,
+        "width": 7,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "monospace",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 0,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 89,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 0
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 8288,
+      "wordCount": 1098
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "RFC Home"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "TEXT"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "PDF"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "HTML"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Tracker"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "IPR"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "boldtext"
+        ],
+        "text": "Errata"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Info page"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "6761"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "1"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "1"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "2"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "2"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "3"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "2"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "4"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "3"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "5"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "3"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "3"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "4"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "5"
+      },
+      {
+        "tag": "A",
+        "id": "section-1",
+        "classes": [
+          "selflink"
+        ],
+        "text": "1"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "RFC 2606"
+      },
+      {
+        "tag": "A",
+        "id": "section-2",
+        "classes": [
+          "selflink"
+        ],
+        "text": "2"
+      },
+      {
+        "tag": "A",
+        "id": "section-3",
+        "classes": [
+          "selflink"
+        ],
+        "text": "3"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "RFC 2606"
+      },
+      {
+        "tag": "A",
+        "id": "section-4",
+        "classes": [
+          "selflink"
+        ],
+        "text": "4"
+      },
+      {
+        "tag": "A",
+        "id": "section-5",
+        "classes": [
+          "selflink"
+        ],
+        "text": "5"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "RFC 1034"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "RFC 1035"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "RFC 1591"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "RFC 2606"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "RFC 2606"
+      }
+    ],
+    "domStructureHash": ""
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,254)",
+      "rgb(226,225,226)",
+      "rgb(239,239,239)",
+      "rgb(210,210,211)"
+    ],
+    "whitespace_ratio": 0.9709904927459082
+  },
+  "ui_events": []
+}

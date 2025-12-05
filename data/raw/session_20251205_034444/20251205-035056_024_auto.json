@@ -1,0 +1,870 @@
+{
+  "session_id": "session_20251205_034444",
+  "capture_id": "20251205-035056_024_auto",
+  "timestamp": "2025-12-05T03:50:59.673789",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.592)",
+  "sequence": 24,
+  "page": {
+    "url": "https://diksha.gov.in/screenreaderaccess.html",
+    "title": "Accessibility Corner",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSaGVhZGVybm8tc3RpY2t5LXRv",
+  "dom": {
+    "timestamp": "2025-12-04T22:20:58.520Z",
+    "url": "https://diksha.gov.in/screenreaderaccess.html",
+    "title": "Accessibility Corner",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Accessibility Corner",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Accessibility for Blind/Low vision users",
+        "fontSize": "28px"
+      },
+      {
+        "tag": "H2",
+        "text": "Keyboard access & Swipe navigation",
+        "fontSize": "28px"
+      },
+      {
+        "tag": "H2",
+        "text": "Do you have trouble consuming audio/video and PDF content?",
+        "fontSize": "28px"
+      },
+      {
+        "tag": "H2",
+        "text": "Coming soon on DIKSHA",
+        "fontSize": "28px"
+      },
+      {
+        "tag": "H2",
+        "text": "Our Accessibility Journey so Far",
+        "fontSize": "28px"
+      },
+      {
+        "tag": "H2",
+        "text": "User testing: Become a DIKSHA Volunteer!",
+        "fontSize": "28px"
+      },
+      {
+        "tag": "H2",
+        "text": "Need help? Contact Us!",
+        "fontSize": "28px"
+      }
+    ],
+    "interactive_count": 21,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "javascript: scrollMainContent();",
+        "text": "Skip to Main Content",
+        "placeholder": null,
+        "visible": true,
+        "x": 830,
+        "y": 16,
+        "width": 118,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"Noto Sans\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "active"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/screenreaderaccess.html",
+        "text": "Accessibility Corner",
+        "placeholder": null,
+        "visible": true,
+        "x": 962,
+        "y": 16,
+        "width": 110,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"Noto Sans\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/sitemap.html",
+        "text": "Site Map",
+        "placeholder": null,
+        "visible": true,
+        "x": 1087,
+        "y": 16,
+        "width": 49,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"Noto Sans\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "navbar-brand",
+          "py-0",
+          "domain-binder"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 40,
+        "y": 58,
+        "width": 100,
+        "height": 56,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "20px",
+          "fontFamily": "\"Noto Sans\"",
+          "color": "rgb(2, 79, 157)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://guidelines.india.gov.in/",
+        "text": "Accessibility Guidelines prescribed by the Government of India",
+        "placeholder": null,
+        "visible": true,
+        "x": 717,
+        "y": 339,
+        "width": 411,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Noto Sans\"",
+          "color": "rgb(2, 79, 157)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.w3.org/WAI/standards-guidelines/wcag/#:~:text=Web%20Content%20Accessibility%20Guidelines%20(WCAG)%20is%20developed%20through%20the%20W3C,%2C%20organizations%2C%20and%20governments%20internationally.",
+        "text": "Web Content Accessibility Guidelines (WCAG)",
+        "placeholder": null,
+        "visible": true,
+        "x": 436,
+        "y": 361,
+        "width": 299,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Noto Sans\"",
+          "color": "rgb(2, 79, 157)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://www.nvda-project.org/",
+        "text": "http://www.nvda-project.org/",
+        "placeholder": null,
+        "visible": true,
+        "x": 498,
+        "y": 702,
+        "width": 196,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Noto Sans\"",
+          "color": "rgb(2, 79, 157)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://www.satogo.com",
+        "text": "http://www.satogo.com",
+        "placeholder": null,
+        "visible": true,
+        "x": 498,
+        "y": 777,
+        "width": 157,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Noto Sans\"",
+          "color": "rgb(2, 79, 157)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://www.yourdolphin.co.uk/productdetail.asp?id=5",
+        "text": "http://www.yourdolphin.co.uk/productdetail.asp?id=5",
+        "placeholder": null,
+        "visible": true,
+        "x": 498,
+        "y": 852,
+        "width": 355,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Noto Sans\"",
+          "color": "rgb(2, 79, 157)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://www.freedomscientific.com/jaws-hq.asp",
+        "text": "http://www.freedomscientific.com/jaws-hq.asp",
+        "placeholder": null,
+        "visible": true,
+        "x": 498,
+        "y": 927,
+        "width": 310,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Noto Sans\"",
+          "color": "rgb(2, 79, 157)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://www.yourdolphin.co.uk/productdetail.asp?id=1",
+        "text": "http://www.yourdolphin.co.uk/productdetail.asp?id=1",
+        "placeholder": null,
+        "visible": true,
+        "x": 498,
+        "y": 1001,
+        "width": 355,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Noto Sans\"",
+          "color": "rgb(2, 79, 157)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://www.gwmicro.com/Window-Eyes/",
+        "text": "http://www.gwmicro.com/Window-Eyes/",
+        "placeholder": null,
+        "visible": true,
+        "x": 498,
+        "y": 1076,
+        "width": 269,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Noto Sans\"",
+          "color": "rgb(2, 79, 157)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://ncert.nic.in/pdf/notice_Usertesting.pdf",
+        "text": "Public Notice inviting blind and low vision users to test the usability of DIKSH",
+        "placeholder": null,
+        "visible": true,
+        "x": 485,
+        "y": 2520,
+        "width": 622,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Noto Sans\"",
+          "color": "rgb(2, 79, 157)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSciihC7cCTkL5oV0HuLIx4i7yth6cfHXVYXmqsgYi-9XOsKdw/viewform",
+        "text": "register on this google form",
+        "placeholder": null,
+        "visible": true,
+        "x": 618,
+        "y": 2567,
+        "width": 188,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Noto Sans\"",
+          "color": "rgb(2, 79, 157)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-link",
+          "footer-link",
+          "d-inline-block",
+          "px-0"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/term-of-use.html",
+        "text": "Terms and Policies",
+        "placeholder": null,
+        "visible": true,
+        "x": 27,
+        "y": 2814,
+        "width": 122,
+        "height": 21,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Noto Sans\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "DecreaseFontSize",
+        "classes": [
+          "fontResizeBtn",
+          "fontResizeBtn_A-"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "A-",
+        "placeholder": null,
+        "visible": true,
+        "x": 1154,
+        "y": 8,
+        "width": 32,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"Noto Sans\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "ResetFontSize",
+        "classes": [
+          "fontResizeBtn",
+          "fontResizeBtn_A"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "A",
+        "placeholder": null,
+        "visible": true,
+        "x": 1194,
+        "y": 8,
+        "width": 32,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.6px",
+          "fontFamily": "\"Noto Sans\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "IncreaseFontSize",
+        "classes": [
+          "fontResizeBtn",
+          "fontResizeBtn_A+"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "A+",
+        "placeholder": null,
+        "visible": true,
+        "x": 1234,
+        "y": 8,
+        "width": 32,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"Noto Sans\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "dark-mode-toggle",
+        "classes": [
+          "dark-mode-toggle"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 1284,
+        "y": 8,
+        "width": 32,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"Noto Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sb-btn",
+          "sb-btn-xs",
+          "sb-btn-outline-primary",
+          "d-flex",
+          "flex-ai-center"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Go Back",
+        "placeholder": null,
+        "visible": true,
+        "x": 43,
+        "y": 156,
+        "width": 74,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Noto Sans\"",
+          "color": "rgb(2, 78, 157)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Contact for queries: diksha17[at]ncert[dot]nic[dot]in",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Noto Sans\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 2,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 200,
+      "flexContainers": 6,
+      "gridContainers": 0,
+      "fixedElements": 0
+    },
+    "accessibility": {
+      "linksWithoutText": 1
+    },
+    "textDensity": {
+      "totalTextLength": 7651,
+      "wordCount": 1172
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Skip to Main Content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "active"
+        ],
+        "text": "Accessibility Corner"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Site Map"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "DecreaseFontSize",
+        "classes": [
+          "fontResizeBtn",
+          "fontResizeBtn_A-"
+        ],
+        "text": "A-"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "ResetFontSize",
+        "classes": [
+          "fontResizeBtn",
+          "fontResizeBtn_A"
+        ],
+        "text": "A"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "IncreaseFontSize",
+        "classes": [
+          "fontResizeBtn",
+          "fontResizeBtn_A+"
+        ],
+        "text": "A+"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "dark-mode-toggle",
+        "classes": [
+          "dark-mode-toggle"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "navbar-brand",
+          "py-0",
+          "domain-binder"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sb-btn",
+          "sb-btn-xs",
+          "sb-btn-outline-primary"
+        ],
+        "text": "Go Back"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Accessibility Guidelines prescribed by t"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Web Content Accessibility Guidelines (WC"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.nvda-project.org/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.satogo.com"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.yourdolphin.co.uk/productdeta"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.freedomscientific.com/jaws-hq"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.yourdolphin.co.uk/productdeta"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.gwmicro.com/Window-Eyes/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Public Notice inviting blind and low vis"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "register on this google form"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-link",
+          "footer-link"
+        ],
+        "text": "Terms and Policies"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [
+          "dk-copyright-text"
+        ],
+        "text": "© 2021, DIKSHA"
+      }
+    ],
+    "domStructureHash": "SEVBREVSaGVhZGVybm8tc3RpY2t5LXRv"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(251,251,251)",
+      "rgb(9,82,159)",
+      "rgb(38,42,47)",
+      "rgb(210,212,214)"
+    ],
+    "whitespace_ratio": 0.9494976317160847
+  },
+  "ui_events": []
+}

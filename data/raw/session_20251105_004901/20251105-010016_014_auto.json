@@ -1,0 +1,1366 @@
+{
+  "session_id": "session_20251105_004901",
+  "capture_id": "20251105-010016_014_auto",
+  "timestamp": "2025-11-05T01:00:23.108538",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.670)",
+  "sequence": 14,
+  "page": {
+    "url": "https://onlinecourses.swayam2.ac.in/cec26_ge03/preview",
+    "title": "ANIMATIONs - Course",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSaGVhZGVySDFjb3Vyc2VUaXRs",
+  "dom": {
+    "timestamp": "2025-11-04T19:30:18.424Z",
+    "url": "https://onlinecourses.swayam2.ac.in/cec26_ge03/preview",
+    "title": "ANIMATIONs - Course",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "ANIMATIONs",
+        "fontSize": "22px"
+      },
+      {
+        "tag": "H4",
+        "text": "Page Visits",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H3",
+        "text": "Course layout",
+        "fontSize": "22px"
+      },
+      {
+        "tag": "H3",
+        "text": "Books and references",
+        "fontSize": "22px"
+      },
+      {
+        "tag": "H3",
+        "text": "Instructor bio",
+        "fontSize": "22px"
+      },
+      {
+        "tag": "H3",
+        "text": "Dr. Abhishek Kumar & Dr. Achintya Singhal*",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H3",
+        "text": "Course certificate",
+        "fontSize": "22px"
+      },
+      {
+        "tag": "H4",
+        "text": "DOWNLOAD APP",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H4",
+        "text": "FOLLOW US",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H4",
+        "text": "SWAYAM SUPPORT",
+        "fontSize": "20px"
+      }
+    ],
+    "interactive_count": 28,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": "gcb-butterbar-close",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "X",
+        "placeholder": null,
+        "visible": true,
+        "x": -12921,
+        "y": 58,
+        "width": 8,
+        "height": 14,
+        "zIndex": "1002",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(136, 136, 136)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "navbar-brand"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 95,
+        "y": 5,
+        "width": 115,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/nc_details/CEC",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 218,
+        "y": 24,
+        "width": 48,
+        "height": 14,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/about",
+        "text": "About Swayam",
+        "placeholder": null,
+        "visible": true,
+        "x": 877,
+        "y": 6,
+        "width": 93,
+        "height": 47,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": "All Courses",
+        "placeholder": null,
+        "visible": true,
+        "x": 989,
+        "y": 6,
+        "width": 71,
+        "height": 47,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Sign-In / Register",
+        "placeholder": null,
+        "visible": true,
+        "x": 1078,
+        "y": 21,
+        "width": 183,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in",
+        "text": "Home",
+        "placeholder": null,
+        "visible": true,
+        "x": 95,
+        "y": 132,
+        "width": 43,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(156, 156, 156)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/explorer",
+        "text": "Courses",
+        "placeholder": null,
+        "visible": true,
+        "x": 159,
+        "y": 132,
+        "width": 59,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(156, 156, 156)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "register-button",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/update_profile_and_register?user_email=&raw_slug=/cec26_ge03",
+        "text": "Join",
+        "placeholder": null,
+        "visible": true,
+        "x": 95,
+        "y": 270,
+        "width": 90,
+        "height": 14,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.ugc.gov.in/pdfnews/9028476_Report-of-National-Credit-Framework.pdf",
+        "text": ":",
+        "placeholder": null,
+        "visible": true,
+        "x": 966,
+        "y": 815,
+        "width": 30,
+        "height": 17,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "a2a_button_facebook"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/#facebook",
+        "text": "Facebook",
+        "placeholder": null,
+        "visible": true,
+        "x": 895,
+        "y": 988,
+        "width": 44,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "a2a_button_x"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/#x",
+        "text": "X",
+        "placeholder": null,
+        "visible": true,
+        "x": 939,
+        "y": 988,
+        "width": 44,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "a2a_button_microsoft_teams"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/#microsoft_teams",
+        "text": "Teams",
+        "placeholder": null,
+        "visible": true,
+        "x": 983,
+        "y": 988,
+        "width": 44,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "a2a_button_linkedin"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/#linkedin",
+        "text": "LinkedIn",
+        "placeholder": null,
+        "visible": true,
+        "x": 1027,
+        "y": 988,
+        "width": 44,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "a2a_button_whatsapp"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/#whatsapp",
+        "text": "WhatsApp",
+        "placeholder": null,
+        "visible": true,
+        "x": 1071,
+        "y": 988,
+        "width": 44,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "a2a_dd"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.addtoany.com/share#url=https%3A%2F%2Fonlinecourses.swayam2.ac.in%2Fcec26_ge03%2Fpreview&title=ANIMATIONs%20-%20Course",
+        "text": "Share",
+        "placeholder": null,
+        "visible": true,
+        "x": 1115,
+        "y": 988,
+        "width": 44,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "decorated-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.amazon.com/Animators-Survival-Kit-Principles-Classical/dp/0571202284",
+        "text": "https://www.amazon.com/Animators-Survival-Kit-Principles-Classical/dp/0571202284",
+        "placeholder": null,
+        "visible": true,
+        "x": 188,
+        "y": 2722,
+        "width": 555,
+        "height": 17,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "decorated-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.amazon.com/Illusion-Life-Disney-Animation/dp/0786860707?utm_source=chatgpt.com",
+        "text": "https://www.amazon.com/Illusion-Life-Disney-Animation/dp/0786860707",
+        "placeholder": null,
+        "visible": true,
+        "x": 242,
+        "y": 2770,
+        "width": 477,
+        "height": 17,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "decorated-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.amazon.com/Cartoon-Animation-Collectors-Preston-Blair/dp/1560100842",
+        "text": "https://www.amazon.com/Cartoon-Animation-Collectors-Preston-Blair/dp/1560100842",
+        "placeholder": null,
+        "visible": true,
+        "x": 125,
+        "y": 2818,
+        "width": 560,
+        "height": 17,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "decorated-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.routledge.com/Elemental-Magic-Volume-I-The-Art-of-Special-Effects-Animation/Gilland/p/book/9780240811635?utm_source=chatgpt.com",
+        "text": "https://www.routledge.com/Elemental-Magic-Volume-I-The-Art-of-Special-Effects-An",
+        "placeholder": null,
+        "visible": true,
+        "x": 125,
+        "y": 2862,
+        "width": 610,
+        "height": 43,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-primary",
+          "btn-lg"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "submit",
+        "type": "submit",
+        "href": null,
+        "text": "Sign-In / Register",
+        "placeholder": null,
+        "visible": true,
+        "x": 1078,
+        "y": 15,
+        "width": 183,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(215, 62, 15)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-primary",
+          "btn-lg",
+          "joinCourse"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Join",
+        "placeholder": null,
+        "visible": true,
+        "x": 95,
+        "y": 260,
+        "width": 90,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(215, 62, 15)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "close"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "×",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "21px",
+          "fontFamily": "Roboto-Light",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "a2a_copy_link_text",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "sans-serif-light",
+          "color": "rgb(42, 42, 42)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "a2apage_find",
+        "classes": [
+          "a2a_menu_find",
+          "a2a_localize"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "sans-serif-light",
+          "color": "rgb(42, 42, 42)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "nc_drop_down",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "select CEC IIMB IGNOU NCERT NITTTR NIOS AICTE NPTEL UGC INI",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto-Light",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "a2a_copy_link_icon",
+        "classes": [
+          "a2a_svg",
+          "a2a_s_link",
+          "a2a_logo_color"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Copy link",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "sans-serif-light",
+          "color": "rgb(117, 117, 117)",
+          "backgroundColor": "rgb(1, 102, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "a2apage_find_icon",
+        "classes": [
+          "a2a_svg",
+          "a2a_s_find"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Find any service",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "sans-serif-light",
+          "color": "rgb(117, 117, 117)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 10,
+    "imagesWithoutAlt": 1,
+    "layout": {
+      "totalElements": 714,
+      "flexContainers": 10,
+      "gridContainers": 0,
+      "fixedElements": 6
+    },
+    "accessibility": {
+      "linksWithoutText": 6
+    },
+    "textDensity": {
+      "totalTextLength": 12564,
+      "wordCount": 1636
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "navbar-brand"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "About Swayam"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "All Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Sign-In / Register"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-primary",
+          "btn-lg"
+        ],
+        "text": "Sign-In / Register"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Home"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Courses"
+      },
+      {
+        "tag": "A",
+        "id": "register-button",
+        "classes": [],
+        "text": "Join"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-primary",
+          "btn-lg"
+        ],
+        "text": "Join"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ":"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "a2a_button_facebook"
+        ],
+        "text": "Facebook"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "a2a_button_x"
+        ],
+        "text": "X"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "a2a_button_microsoft_teams"
+        ],
+        "text": "Teams"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "a2a_button_linkedin"
+        ],
+        "text": "LinkedIn"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "a2a_button_whatsapp"
+        ],
+        "text": "WhatsApp"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "a2a_dd"
+        ],
+        "text": "Share"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "decorated-link"
+        ],
+        "text": "https://www.amazon.com/Animators-Surviva"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "decorated-link"
+        ],
+        "text": "https://www.amazon.com/Illusion-Life-Dis"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "decorated-link"
+        ],
+        "text": "https://www.amazon.com/Cartoon-Animation"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "decorated-link"
+        ],
+        "text": "https://www.routledge.com/Elemental-Magi"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "flex",
+          "h-4.5",
+          "overflow-hidden"
+        ],
+        "text": "Routledge+1"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "decorated-link"
+        ],
+        "text": "https://www.amazon.com/Cracking-Animatio"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "decorated-link"
+        ],
+        "text": "https://www.amazon.com/Anime-Machine-Med"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "decorated-link"
+        ],
+        "text": "https://www.amazon.com/Cartoon-Character"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "decorated-link"
+        ],
+        "text": "https://www.amazon.com/Directing-Story-P"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "decorated-link"
+        ],
+        "text": "https://www.amazon.com/Save-Cat-Last-Boo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "decorated-link"
+        ],
+        "text": "https://www.amazon.com/Constructing-Stor"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "decorated-link"
+        ],
+        "text": "https://www.chroniclebooks.com/products/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "flex",
+          "h-4.5",
+          "overflow-hidden"
+        ],
+        "text": "Chronicle Books+1"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "decorated-link"
+        ],
+        "text": "https://link.springer.com/book/10.1007/9"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "decorated-link"
+        ],
+        "text": "https://www.sdcpublications.com/Textbook"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "decorated-link"
+        ],
+        "text": "https://www.routledge.com/An-Essential-I"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "decorated-link"
+        ],
+        "text": "https://www.amazon.com/Maya-Games-Modeli"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "decorated-link"
+        ],
+        "text": "https://www.amazon.com/Animation-Methods"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "SWAYAM"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "."
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms of Use"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Honor Code"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "FAQs"
+      },
+      {
+        "tag": "A",
+        "id": "support_popup",
+        "classes": [],
+        "text": "SWAYAM Helpline / Support"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "close"
+        ],
+        "text": "×"
+      },
+      {
+        "tag": "SELECT",
+        "id": "nc_drop_down",
+        "classes": [],
+        "text": "select CEC IIMB IGNOU NCERT NITTTR NIOS "
+      },
+      {
+        "tag": "DIV",
+        "id": "a2a_overlay",
+        "classes": [
+          "a2a_overlay"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": "a2a_modal",
+        "classes": [
+          "a2a_modal",
+          "a2a_hide"
+        ],
+        "text": "Copy link✓Thanks for sharing!"
+      },
+      {
+        "tag": "INPUT",
+        "id": "a2a_copy_link_text",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": "a2a_thanks",
+        "classes": [
+          "a2a_modal_body",
+          "a2a_menu",
+          "a2a_thanks"
+        ],
+        "text": "Thanks for sharing!"
+      },
+      {
+        "tag": "DIV",
+        "id": "a2apage_full",
+        "classes": [
+          "a2a_menu",
+          "a2a_full",
+          "a2a_localize"
+        ],
+        "text": "Find any serviceAddToAny"
+      },
+      {
+        "tag": "INPUT",
+        "id": "a2apage_find",
+        "classes": [
+          "a2a_menu_find",
+          "a2a_localize"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "AddToAny"
+      },
+      {
+        "tag": "DIV",
+        "id": "a2apage_dropdown",
+        "classes": [
+          "a2a_menu",
+          "a2a_mini",
+          "a2a_localize"
+        ],
+        "text": "More…"
+      },
+      {
+        "tag": "A",
+        "id": "a2apage_show_more_less",
+        "classes": [
+          "a2a_more",
+          "a2a_localize"
+        ],
+        "text": "More…"
+      }
+    ],
+    "domStructureHash": "SEVBREVSaGVhZGVySDFjb3Vyc2VUaXRs"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(253,253,254)",
+      "rgb(23,41,59)",
+      "rgb(126,120,122)",
+      "rgb(229,230,237)"
+    ],
+    "whitespace_ratio": 0.9578898281961536
+  },
+  "ui_events": []
+}

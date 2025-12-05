@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251105_004901",
+  "capture_id": "20251105-014004_114_auto",
+  "timestamp": "2025-11-05T01:40:07.879806",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.766)",
+  "sequence": 114,
+  "page": {
+    "url": "https://onlinecourses.swayam2.ac.in/signup?user_email=sharmanischay189@gmail.com&raw_slug=/cec26_ge03&origin=%2Fcec26_ge03%2Fregister%3Fautojoin%3Dyes%26user_email%3Dsharmanischay189%40gmail.com&join=true",
+    "title": "National Programme on Technology Enhanced Learning",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-11-04T20:10:05.640Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,254)",
+      "rgb(0,50,101)",
+      "rgb(135,168,189)",
+      "rgb(31,113,150)"
+    ],
+    "whitespace_ratio": 0.9938674033149171
+  },
+  "ui_events": []
+}

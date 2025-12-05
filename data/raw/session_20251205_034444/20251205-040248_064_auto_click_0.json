@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_034444",
+  "capture_id": "20251205-040248_064_auto_click_0",
+  "timestamp": "2025-12-05T04:02:50.894081",
+  "label": "auto_click_0",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.694)",
+  "sequence": 64,
+  "page": {
+    "url": "chrome-error://chromewebdata/",
+    "title": "ciet.nic.in",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+    "timestamp": "2025-12-05T04:02:49.297055",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,254)",
+      "rgb(47,128,234)",
+      "rgb(210,216,225)",
+      "rgb(159,160,163)"
+    ],
+    "whitespace_ratio": 0.9952968927932325
+  },
+  "ui_events": []
+}

@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_020501",
+  "capture_id": "20251205-022140_070_auto",
+  "timestamp": "2025-12-05T02:21:46.838260",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.684)",
+  "sequence": 70,
+  "page": {
+    "url": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S-986732115%3A1764881504716964&access_type=offline&client_id=883336560887-6gra4qqj5tt3lksedebf58gvkntifco0.apps.googleusercontent.com&o2v=1&redirect_uri=https%3A%2F%2Felearn.nptel.ac.in%2Fopenidcallback%2Fgoogle&response_type=code&scope=email+profile&service=lso&flowName=GeneralOAuthFlow&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAPaV0OnSbp-yNbZNGXNC4cd1yusGaM_cvMpKauzef7F9pnjOhgOpC43DwbyFXHynAfi8wy--Xhrpk55fAQanPzjLPOMUmAI7wyaL9IxJK09sk5dTxk5AVNJnVD8aynMfzKQSpFJf3MGY9zUpD5u_a1HGiArj1RkN-4OHPwJt0eK8XOX74GDhgarCpUZR19AuCjviSwhrfUR8eTojbVQ5YwuVn8qxXtUzxRPgjjR8muEI36Qtb2AdU79gjV7-7dwUkSKVZCvPcemcb3Dx2N-mIZfuqVE8VNdAji9RS6dXeLgJ2S3KX8RveNiBL0UlCtVT-1pv9YRn0CKpapMXM-S5RxGppCu2bqkiKPc63RRauUfeQ-hnb6clca0tdrK0jkgikDNvPLFw4Gw4Q5THzE1Wfclp80_GqfPHdUohBYAMISlT73BZH8twWgJCFX0L23rvlZCvfH-YYdx8tjafS7uz2zw2WPpfg%26flowName%3DGeneralOAuthFlow%26as%3DS-986732115%253A1764881504716964%26client_id%3D883336560887-6gra4qqj5tt3lksedebf58gvkntifco0.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fconsent%23&app_domain=https%3A%2F%2Felearn.nptel.ac.in&rart=ANgoxcddlnzNTUSEdqRhEFIxQHqqqH5hSZDW9wGNo_uM-eFOG489tZvqPwdN6jDJc3YZxGCbK2mUAwtDGmBZzrLWoQdim_XYpFA-iCAtqaMQB-1AQqT3yHo",
+    "title": "Sign in - Google Accounts",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+    "timestamp": "2025-12-05T02:21:45.763662",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(239,243,248)",
+      "rgb(22,94,208)",
+      "rgb(254,254,254)",
+      "rgb(183,191,202)"
+    ],
+    "whitespace_ratio": 0.991350252155523
+  },
+  "ui_events": []
+}

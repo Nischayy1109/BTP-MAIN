@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251105_004901",
+  "capture_id": "20251105-021121_136_auto",
+  "timestamp": "2025-11-05T02:11:22.779987",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.867)",
+  "sequence": 136,
+  "page": {
+    "url": "https://onlinecourses.nptel.ac.in/noc25_ge68/unit?unit=162&lesson=163",
+    "title": "Conservation Geography - - Unit 20 - Book",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-11-04T20:41:21.755Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(253,253,253)",
+      "rgb(155,56,55)",
+      "rgb(206,198,199)",
+      "rgb(177,151,152)"
+    ],
+    "whitespace_ratio": 0.9861282022597606
+  },
+  "ui_events": []
+}

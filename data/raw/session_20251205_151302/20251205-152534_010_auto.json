@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_151302",
+  "capture_id": "20251205-152534_010_auto",
+  "timestamp": "2025-12-05T15:25:40.393106",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.677)",
+  "sequence": 10,
+  "page": {
+    "url": "https://www.coursera.org/degrees",
+    "title": "Online Degrees and Postgraduate Studies from Top Universities | Coursera",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-12-05T09:55:36.941Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,254)",
+      "rgb(4,35,82)",
+      "rgb(95,117,149)",
+      "rgb(199,203,211)"
+    ],
+    "whitespace_ratio": 0.9691231495038231
+  },
+  "ui_events": []
+}

@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251105_004901",
+  "capture_id": "20251105-021500_144_auto",
+  "timestamp": "2025-11-05T02:15:05.856106",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.586)",
+  "sequence": 144,
+  "page": {
+    "url": "https://onlinecourses.nptel.ac.in/noc25_ge68/announcements",
+    "title": "Conservation Geography - - Announcements",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-11-04T20:45:01.802Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,254)",
+      "rgb(234,234,234)",
+      "rgb(171,172,169)",
+      "rgb(246,246,246)"
+    ],
+    "whitespace_ratio": 0.9673330335459622
+  },
+  "ui_events": []
+}

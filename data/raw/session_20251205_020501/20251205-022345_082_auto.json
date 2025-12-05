@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_020501",
+  "capture_id": "20251205-022345_082_auto",
+  "timestamp": "2025-12-05T02:23:48.427950",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.424)",
+  "sequence": 82,
+  "page": {
+    "url": "https://elearn.nptel.ac.in/product-category/partnering-courses/registration-ongoing/?orderby=price&v=13b5bfe96f3e",
+    "title": "Partnering Courses: ONGOING – NPTEL+",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-12-04T20:53:46.933Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(49,66,85)",
+      "rgb(251,251,251)",
+      "rgb(158,164,168)",
+      "rgb(5,8,12)"
+    ],
+    "whitespace_ratio": 0.9506257762043052
+  },
+  "ui_events": []
+}

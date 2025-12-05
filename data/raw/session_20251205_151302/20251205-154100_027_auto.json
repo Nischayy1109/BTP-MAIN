@@ -1,0 +1,57 @@
+{
+  "session_id": "session_20251205_151302",
+  "capture_id": "20251205-154100_027_auto",
+  "timestamp": "2025-12-05T15:41:15.084242",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.129)",
+  "sequence": 27,
+  "page": {
+    "url": "https://open.spotify.com/show/58M36bneU7REOofdPZxe6A",
+    "title": "Spotify – Web Player",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "",
+  "dom": {
+    "timestamp": "2025-12-05T10:11:02.215Z",
+    "url": "https://open.spotify.com/show/58M36bneU7REOofdPZxe6A",
+    "title": "Spotify – Web Player",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [],
+    "interactive_count": 0,
+    "interactive": [],
+    "forms": [],
+    "images_count": 0,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 52,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 0
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 0,
+      "wordCount": 0
+    },
+    "focusable": [],
+    "domStructureHash": ""
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(1,1,1)",
+      "rgb(18,18,18)",
+      "rgb(242,242,242)",
+      "rgb(87,87,87)"
+    ],
+    "whitespace_ratio": 0.9960688140556369
+  },
+  "ui_events": []
+}

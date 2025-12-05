@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_155639",
+  "capture_id": "20251205-161536_073_auto",
+  "timestamp": "2025-12-05T16:15:39.857575",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.591)",
+  "sequence": 73,
+  "page": {
+    "url": "https://www.open.edu/openlearn/science-maths-technology",
+    "title": "Science, Maths & Technology - Featured content | OpenLearn - Open University",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-12-05T10:45:36.550Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(253,253,253)",
+      "rgb(14,14,28)",
+      "rgb(224,222,222)",
+      "rgb(103,71,125)"
+    ],
+    "whitespace_ratio": 0.9471871519402616
+  },
+  "ui_events": []
+}

@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_122110",
+  "capture_id": "20251205-125143_058_auto",
+  "timestamp": "2025-12-05T12:51:52.656823",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.542)",
+  "sequence": 58,
+  "page": {
+    "url": "https://www.codecademy.com/catalog",
+    "title": "Catalog Home | Codecademy",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+    "timestamp": "2025-12-05T12:51:45.810410",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(252,243,235)",
+      "rgb(139,142,148)",
+      "rgb(227,224,216)",
+      "rgb(29,35,58)"
+    ],
+    "whitespace_ratio": 0.9513748704887377
+  },
+  "ui_events": []
+}

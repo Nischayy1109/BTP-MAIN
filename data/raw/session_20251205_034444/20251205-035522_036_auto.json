@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_034444",
+  "capture_id": "20251205-035522_036_auto",
+  "timestamp": "2025-12-05T03:55:36.537817",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.597)",
+  "sequence": 36,
+  "page": {
+    "url": "https://diksha.gov.in/help/release-notes/index.html",
+    "title": "Release Notes - Version 5.5.0",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+    "timestamp": "2025-12-05T03:55:32.842044",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(247,248,248)",
+      "rgb(2,81,156)",
+      "rgb(194,203,209)",
+      "rgb(101,147,182)"
+    ],
+    "whitespace_ratio": 0.9561265658044574
+  },
+  "ui_events": []
+}

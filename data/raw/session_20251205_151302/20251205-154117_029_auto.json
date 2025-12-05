@@ -1,0 +1,4077 @@
+{
+  "session_id": "session_20251205_151302",
+  "capture_id": "20251205-154117_029_auto",
+  "timestamp": "2025-12-05T15:41:22.901992",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.655)",
+  "sequence": 29,
+  "page": {
+    "url": "https://open.spotify.com/show/58M36bneU7REOofdPZxe6A",
+    "title": "The Coursera Podcast | Podcast on Spotify",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "TkFWRjJvOTluczNGUUZvRFRoRTdRaVZI",
+  "dom": {
+    "timestamp": "2025-12-05T10:11:19.472Z",
+    "url": "https://open.spotify.com/show/58M36bneU7REOofdPZxe6A",
+    "title": "The Coursera Podcast | Podcast on Spotify",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Your Library",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H1",
+        "text": "The Coursera Podcast",
+        "fontSize": "72px"
+      },
+      {
+        "tag": "H2",
+        "text": "About",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "All Episodes",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "Redefining Career Readiness with Texas A&M",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H3",
+        "text": "Building the Workforce of Tomorrow with AWS",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H3",
+        "text": "Embracing Creativity in the Age of AI with Jerry Wind",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H3",
+        "text": "Building for the Age of AI with Yahoo",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H3",
+        "text": "Innovating College to Career Pathways with Texas State University",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H3",
+        "text": "The Evolution of Online Learning with Dhawal Shah",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H2",
+        "text": "More podcasts like this",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H1",
+        "text": "Choose a language",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "Location",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H2",
+        "text": "Privacy Preference Center",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H3",
+        "text": "Manage Consent Preferences",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H4",
+        "text": "Strictly Necessary Cookies",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H4",
+        "text": "First Party Functional Cookies",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H4",
+        "text": "First Party Performance Cookies",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H4",
+        "text": "First Party Targeting Cookies",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H4",
+        "text": "Store and access information on a device",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H4",
+        "text": "Content Selection, Delivery, and Reporting",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H4",
+        "text": "Match and combine data from other sources",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H3",
+        "text": "Cookie List",
+        "fontSize": "16px"
+      }
+    ],
+    "interactive_count": 70,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link-sc-1rnxmqt-0",
+          "fVqYHJ",
+          "encore-inverted-dark-set"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#main-view",
+        "text": "Skip to main content",
+        "placeholder": null,
+        "visible": true,
+        "x": -1,
+        "y": -1,
+        "width": 1,
+        "height": 1,
+        "zIndex": "9999",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgb(0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "XkJKUsFLQrqnS2jNdVe4"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": "Spotify",
+        "placeholder": null,
+        "visible": true,
+        "x": 28,
+        "y": 16,
+        "width": 32,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "dzIYeQ",
+          "encore-text-body-small-bold",
+          "e-91000-overflow-wrap-anywhere",
+          "e-91000-button--small"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/download",
+        "text": "Install App",
+        "placeholder": null,
+        "visible": true,
+        "x": 1048,
+        "y": 16,
+        "width": 121,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "encore-text-body-small-bold",
+          "e-91000-button-primary",
+          "e-91000-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/genre/podcasts-web",
+        "text": "Browse podcasts",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 417,
+        "width": 142,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91000-text-link",
+          "e-91000-baseline",
+          "e-91000-overflow-wrap-anywhere",
+          "encore-internal-color-text-subdued",
+          "e-91000-text-link--standalone"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.spotify.com/in-en/legal/",
+        "text": "Legal",
+        "placeholder": null,
+        "visible": true,
+        "x": 32,
+        "y": 648,
+        "width": 27,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91000-text-link",
+          "e-91000-baseline",
+          "e-91000-overflow-wrap-anywhere",
+          "encore-internal-color-text-subdued",
+          "e-91000-text-link--standalone"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.spotify.com/in-en/safetyandprivacy/",
+        "text": "Safety & Privacy Center",
+        "placeholder": null,
+        "visible": true,
+        "x": 75,
+        "y": 648,
+        "width": 116,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91000-text-link",
+          "e-91000-baseline",
+          "e-91000-overflow-wrap-anywhere",
+          "encore-internal-color-text-subdued",
+          "e-91000-text-link--standalone"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.spotify.com/in-en/legal/privacy-policy/",
+        "text": "Privacy Policy",
+        "placeholder": null,
+        "visible": true,
+        "x": 207,
+        "y": 648,
+        "width": 67,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91000-text-link",
+          "e-91000-baseline",
+          "e-91000-overflow-wrap-anywhere",
+          "encore-internal-color-text-subdued",
+          "e-91000-text-link--standalone"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.spotify.com/in-en/legal/cookies-policy/",
+        "text": "Cookies",
+        "placeholder": null,
+        "visible": true,
+        "x": 32,
+        "y": 676,
+        "width": 40,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91000-text-link",
+          "e-91000-baseline",
+          "e-91000-overflow-wrap-anywhere",
+          "encore-internal-color-text-subdued",
+          "e-91000-text-link--standalone"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.spotify.com/in-en/legal/privacy-policy/#s3",
+        "text": "About Ads",
+        "placeholder": null,
+        "visible": true,
+        "x": 88,
+        "y": 676,
+        "width": 53,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91000-text-link",
+          "e-91000-baseline",
+          "e-91000-overflow-wrap-anywhere",
+          "encore-internal-color-text-subdued",
+          "e-91000-text-link--standalone"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.spotify.com/in-en/accessibility/",
+        "text": "Accessibility",
+        "placeholder": null,
+        "visible": true,
+        "x": 157,
+        "y": 676,
+        "width": 62,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "u718uzqdcpnx60Mzh8wA"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.spotify.com/legal/cookies-policy/",
+        "text": "Cookies",
+        "placeholder": null,
+        "visible": true,
+        "x": 32,
+        "y": 700,
+        "width": 60,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "SBaKXIpGfdDMmyqHVDvT",
+          "JCO709m7jB1C6Yp1vSH2"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Education",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/genre/0JQ5DAqbMKFEKYLBUxreJF",
+        "text": "Education",
+        "placeholder": null,
+        "visible": true,
+        "x": 1132,
+        "y": 641,
+        "width": 88,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/episode/0ZzUUN1Hv4VHocivMVqftY",
+        "text": "Redefining Career Readiness with Texas A&M",
+        "placeholder": null,
+        "visible": true,
+        "x": 566,
+        "y": 522,
+        "width": 327,
+        "height": 22,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/show/58M36bneU7REOofdPZxe6A",
+        "text": "The Coursera Podcast",
+        "placeholder": null,
+        "visible": true,
+        "x": 566,
+        "y": 549,
+        "width": 137,
+        "height": 19,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/episode/5kW2CwVvMk77uq5dess17p",
+        "text": "Building the Workforce of Tomorrow with AWS",
+        "placeholder": null,
+        "visible": true,
+        "x": 566,
+        "y": 743,
+        "width": 335,
+        "height": 22,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/show/58M36bneU7REOofdPZxe6A",
+        "text": "The Coursera Podcast",
+        "placeholder": null,
+        "visible": true,
+        "x": 566,
+        "y": 770,
+        "width": 137,
+        "height": 19,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/episode/30fA77gcvxtXDmp4rloAY2",
+        "text": "Embracing Creativity in the Age of AI with Jerry Wind",
+        "placeholder": null,
+        "visible": true,
+        "x": 566,
+        "y": 964,
+        "width": 381,
+        "height": 22,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/show/58M36bneU7REOofdPZxe6A",
+        "text": "The Coursera Podcast",
+        "placeholder": null,
+        "visible": true,
+        "x": 566,
+        "y": 990,
+        "width": 137,
+        "height": 19,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/episode/6UpF8qRfdWlSI7M8M8GmxU",
+        "text": "Building for the Age of AI with Yahoo",
+        "placeholder": null,
+        "visible": true,
+        "x": 566,
+        "y": 1185,
+        "width": 263,
+        "height": 22,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/show/58M36bneU7REOofdPZxe6A",
+        "text": "The Coursera Podcast",
+        "placeholder": null,
+        "visible": true,
+        "x": 566,
+        "y": 1211,
+        "width": 137,
+        "height": 19,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "LlNsd",
+          "e-91000-overflow-wrap-anywhere",
+          "e-91000-button-tertiary--icon-only",
+          "DoxYADBBjYMvoYwl7QPg"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Home",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 88,
+        "y": 8,
+        "width": 48,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgb(31, 31, 31)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "imSSKJ",
+          "e-91000-overflow-wrap-anywhere",
+          "e-91000-button-tertiary--icon-only",
+          "e-91000-button-tertiary--condensed"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Search",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "iBjBCb",
+          "e-91000-overflow-wrap-anywhere",
+          "e-91000-button-tertiary--icon-only",
+          "e-91000-button-tertiary--condensed"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Clear search field",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "iBjBCb",
+          "e-91000-overflow-wrap-anywhere",
+          "e-91000-button-tertiary--icon-only",
+          "e-91000-button-tertiary--condensed"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Browse",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 578,
+        "y": 20,
+        "width": 24,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "enYihQ",
+          "encore-text-body-medium-bold",
+          "e-91000-overflow-wrap-anywhere",
+          "e-91000-button-tertiary--condensed"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Premium",
+        "placeholder": null,
+        "visible": true,
+        "x": 778,
+        "y": 8,
+        "width": 67,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "enYihQ",
+          "encore-text-body-medium-bold",
+          "e-91000-overflow-wrap-anywhere",
+          "e-91000-button-tertiary--condensed"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Support",
+        "placeholder": null,
+        "visible": true,
+        "x": 853,
+        "y": 8,
+        "width": 61,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "enYihQ",
+          "encore-text-body-medium-bold",
+          "e-91000-overflow-wrap-anywhere",
+          "e-91000-button-tertiary--condensed"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Download",
+        "placeholder": null,
+        "visible": true,
+        "x": 923,
+        "y": 8,
+        "width": 77,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "cOUXAp",
+          "encore-text-body-small-bold",
+          "e-91000-overflow-wrap-anywhere",
+          "iRW3PWSODvPGXVgNQ9cz"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Sign up",
+        "placeholder": null,
+        "visible": true,
+        "x": 1178,
+        "y": 16,
+        "width": 72,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "encore-text-body-medium-bold",
+          "e-91000-button-primary",
+          "e-91000-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Log in",
+        "placeholder": null,
+        "visible": true,
+        "x": 1250,
+        "y": 8,
+        "width": 108,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "fprjoI",
+          "e-91000-overflow-wrap-anywhere",
+          "e-91000-button-tertiary--icon-only",
+          "dzzX3EujtAPhmLCH_P4S"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Create playlist or folder",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 271,
+        "y": 80,
+        "width": 35,
+        "height": 35,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "encore-text-body-small-bold",
+          "e-91000-button-primary",
+          "e-91000-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Create playlist",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 241,
+        "width": 126,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-y0gtbx-0",
+          "iEnZvo",
+          "encore-text-body-small-bold",
+          "e-91000-button--small",
+          "e-91000-button--leading"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "English",
+        "placeholder": null,
+        "visible": true,
+        "x": 32,
+        "y": 754,
+        "width": 101,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "encore-text-body-medium-bold",
+          "e-91000-button-primary",
+          "e-91000-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Sign up free",
+        "placeholder": null,
+        "visible": true,
+        "x": 1181,
+        "y": 837,
+        "width": 153,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "fprjoI",
+          "e-91000-overflow-wrap-anywhere",
+          "e-91000-button-tertiary--icon-only"
+        ],
+        "role": "switch",
+        "aria": {
+          "label": "Enable shuffle",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 579,
+        "y": 864,
+        "width": 32,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "fprjoI",
+          "e-91000-overflow-wrap-anywhere",
+          "e-91000-button-tertiary--icon-only"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Previous",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 619,
+        "y": 864,
+        "width": 32,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e-91000-button-primary",
+          "e-91000-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Pause",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 667,
+        "y": 864,
+        "width": 32,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "fprjoI",
+          "e-91000-overflow-wrap-anywhere",
+          "e-91000-button-tertiary--icon-only"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Next",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 715,
+        "y": 864,
+        "width": 32,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "fprjoI",
+          "e-91000-overflow-wrap-anywhere",
+          "e-91000-button-tertiary--icon-only"
+        ],
+        "role": "checkbox",
+        "aria": {
+          "label": "Disable repeat",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 755,
+        "y": 864,
+        "width": 32,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "fprjoI",
+          "e-91000-overflow-wrap-anywhere",
+          "e-91000-button-tertiary--icon-only",
+          "pJ7RQa2Lqdi9JOvfKGAA"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Now playing view",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1193,
+        "y": 876,
+        "width": 32,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "fprjoI",
+          "e-91000-overflow-wrap-anywhere",
+          "e-91000-button-tertiary--icon-only",
+          "GI7bVF6DBlyfIpWQKQs1"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Mute",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1225,
+        "y": 876,
+        "width": 32,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "e-91000-form-input",
+          "e-91000-baseline",
+          "e-91000-form-control",
+          "encore-text-body-medium",
+          "CFfhVwF52u3lETJ8lRWE"
+        ],
+        "role": "combobox",
+        "aria": {
+          "label": "What do you want to play?",
+          "hidden": null
+        },
+        "name": null,
+        "type": "search",
+        "href": null,
+        "text": null,
+        "placeholder": "What do you want to play?",
+        "visible": true,
+        "x": 144,
+        "y": 8,
+        "width": 474,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(31, 31, 31)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "LayoutResizer__input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "range",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 328,
+        "y": 510,
+        "width": 129,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(16, 16, 16)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "range",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 472,
+        "y": 952,
+        "width": 129,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(197, 197, 197)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "range",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1258,
+        "y": 932,
+        "width": 129,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(16, 16, 16)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "e-91000-form-input",
+          "e-91000-baseline",
+          "e-91000-form-control",
+          "encore-text-body-medium"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": "Search locations",
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(18, 18, 18)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-f00",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "role": "switch",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "ot-group-id-f00",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-m00",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "role": "switch",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "ot-group-id-m00",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-t00",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "role": "switch",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "ot-group-id-t00",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-i00",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "role": "switch",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "ot-group-id-i00",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-f11",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "role": "switch",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "ot-group-id-f11",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-m03",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "role": "switch",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "ot-group-id-m03",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "vendor-search-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Cookie list search",
+          "hidden": null
+        },
+        "name": "vendor-search-handler",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search…",
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12.8px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "chkbox-id",
+        "classes": [
+          "category-filter-handler"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-hosts-groups-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-vendor-groups-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-vendor-leg-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "g-recaptcha-response-100000",
+        "classes": [
+          "g-recaptcha-response"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "g-recaptcha-response",
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "hidden-visually"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Resize main navigation",
+        "placeholder": null,
+        "visible": true,
+        "x": 326,
+        "y": 441,
+        "width": 1,
+        "height": 1,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "hidden-visually"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Change progress",
+        "placeholder": null,
+        "visible": true,
+        "x": 470,
+        "y": 905,
+        "width": 1,
+        "height": 1,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "hidden-visually"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Change volume",
+        "placeholder": null,
+        "visible": true,
+        "x": 1256,
+        "y": 885,
+        "width": 1,
+        "height": 1,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "ot-switch"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "First Party Functional Cookies",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "ot-switch"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "First Party Performance Cookies",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "ot-switch"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "First Party Targeting Cookies",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "ot-switch"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Store and access information on a device",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "ot-switch"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Content Selection, Delivery, and Reporting",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "ot-switch"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Match and combine data from other sources",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "checkbox label",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "checkbox label",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "checkbox label",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "checkbox label",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SpotifyMixUI",
+          "color": "rgb(179, 179, 179)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": null,
+        "method": "get",
+        "input_count": 1
+      }
+    ],
+    "images_count": 18,
+    "imagesWithoutAlt": 10,
+    "layout": {
+      "totalElements": 1811,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 6
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 9970,
+      "wordCount": 1484
+    },
+    "focusable": [
+      {
+        "tag": "TEXTAREA",
+        "id": "g-recaptcha-response-100000",
+        "classes": [
+          "g-recaptcha-response"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link-sc-1rnxmqt-0",
+          "fVqYHJ",
+          "encore-inverted-dark-set"
+        ],
+        "text": "Skip to main content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "XkJKUsFLQrqnS2jNdVe4"
+        ],
+        "text": "Spotify"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "LlNsd",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "imSSKJ",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "e-91000-form-input",
+          "e-91000-baseline",
+          "e-91000-form-control"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "iBjBCb",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "iBjBCb",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "enYihQ",
+          "encore-text-body-medium-bold"
+        ],
+        "text": "Premium"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "enYihQ",
+          "encore-text-body-medium-bold"
+        ],
+        "text": "Support"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "enYihQ",
+          "encore-text-body-medium-bold"
+        ],
+        "text": "Download"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "dzIYeQ",
+          "encore-text-body-small-bold"
+        ],
+        "text": "Install App"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "cOUXAp",
+          "encore-text-body-small-bold"
+        ],
+        "text": "Sign up"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "encore-text-body-medium-bold",
+          "e-91000-button-primary",
+          "e-91000-button"
+        ],
+        "text": "Log in"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "vlH99nxvCKwDGQrD0B0M",
+          "YourLibraryX"
+        ],
+        "text": "Your LibraryCreate your first playlistIt"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "fprjoI",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [],
+        "text": "Create your first playlistIt's easy, we'"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "encore-text-body-small-bold",
+          "e-91000-button-primary",
+          "e-91000-button"
+        ],
+        "text": "Create playlist"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "encore-text-body-small-bold",
+          "e-91000-button-primary",
+          "e-91000-button"
+        ],
+        "text": "Browse podcasts"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91000-text-link",
+          "e-91000-baseline",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": "Legal"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91000-text-link",
+          "e-91000-baseline",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": "Safety & Privacy Center"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91000-text-link",
+          "e-91000-baseline",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91000-text-link",
+          "e-91000-baseline",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": "Cookies"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91000-text-link",
+          "e-91000-baseline",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": "About Ads"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91000-text-link",
+          "e-91000-baseline",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": "Accessibility"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "u718uzqdcpnx60Mzh8wA"
+        ],
+        "text": "Cookies"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-y0gtbx-0",
+          "iEnZvo",
+          "encore-text-body-small-bold"
+        ],
+        "text": "English"
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "LayoutResizer__input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "encore-text-body-medium-bold",
+          "e-91000-button-primary",
+          "e-91000-button"
+        ],
+        "text": "Sign up free"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "fprjoI",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "fprjoI",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e-91000-button-primary",
+          "e-91000-button"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "fprjoI",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "fprjoI",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "fprjoI",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "fprjoI",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [],
+        "text": "PodcastThe Coursera PodcastCourseraFollo"
+      },
+      {
+        "tag": "MAIN",
+        "id": null,
+        "classes": [
+          "hy5GSmgGlKpqnNN19mRv"
+        ],
+        "text": "PodcastThe Coursera PodcastCourseraFollo"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [],
+        "text": "Follow"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-y0gtbx-0",
+          "iEnZvo",
+          "encore-text-body-small-bold"
+        ],
+        "text": "Follow"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "iwlsM",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "YsDZWKGocaBFORjA7Fdw"
+        ],
+        "text": "… Show more"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "b9Kcg1EhPM183QfPHEAg"
+        ],
+        "text": "4.9(16)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "SBaKXIpGfdDMmyqHVDvT",
+          "JCO709m7jB1C6Yp1vSH2"
+        ],
+        "text": "Education"
+      },
+      {
+        "tag": "UL",
+        "id": null,
+        "classes": [],
+        "text": "Redefining Career Readiness with Texas A"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "RowButton-sc-xxkq4e-0",
+          "cRPTAY"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Redefining Career Readiness with Texas A"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "The Coursera Podcast"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "imSSKJ",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "imSSKJ",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "imSSKJ",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e-91000-button-primary",
+          "e-91000-button"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "RowButton-sc-xxkq4e-0",
+          "cRPTAY"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Building the Workforce of Tomorrow with "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "The Coursera Podcast"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "imSSKJ",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "imSSKJ",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "imSSKJ",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e-91000-button-primary",
+          "e-91000-button"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "RowButton-sc-xxkq4e-0",
+          "cRPTAY"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Embracing Creativity in the Age of AI wi"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "The Coursera Podcast"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "imSSKJ",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "imSSKJ",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "imSSKJ",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e-91000-button-primary",
+          "e-91000-button"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "RowButton-sc-xxkq4e-0",
+          "cRPTAY"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Building for the Age of AI with Yahoo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "The Coursera Podcast"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "imSSKJ",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "imSSKJ",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "imSSKJ",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e-91000-button-primary",
+          "e-91000-button"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "RowButton-sc-xxkq4e-0",
+          "cRPTAY"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Innovating College to Career Pathways wi"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "The Coursera Podcast"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "imSSKJ",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "imSSKJ",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "imSSKJ",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e-91000-button-primary",
+          "e-91000-button"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "RowButton-sc-xxkq4e-0",
+          "cRPTAY"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "The Evolution of Online Learning with Dh"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "The Coursera Podcast"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "imSSKJ",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "imSSKJ",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button-sc-1dqy6lx-0",
+          "imSSKJ",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e-91000-button-primary",
+          "e-91000-button"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "LegacyChip__LegacyChipComponent-sc-tzfq94-0",
+          "fJQBhR",
+          "encore-text-body-small"
+        ],
+        "text": "Load more episodes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "More podcasts like this"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "aNW1Eyl3YoZRIPtOlqLB",
+          "VVtXhfvtZ5NhDf5Rgn0W"
+        ],
+        "text": "Show all"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CardButton-sc-g9vf2u-0",
+          "eWZOJQ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Szfh3AX4vGXxz0BQw5Uw"
+        ],
+        "text": "Learning Uncut"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CardButton-sc-g9vf2u-0",
+          "eWZOJQ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Szfh3AX4vGXxz0BQw5Uw"
+        ],
+        "text": "AI+HI Project"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CardButton-sc-g9vf2u-0",
+          "eWZOJQ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Szfh3AX4vGXxz0BQw5Uw"
+        ],
+        "text": "Boundaryless Conversations Podcast"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CardButton-sc-g9vf2u-0",
+          "eWZOJQ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Szfh3AX4vGXxz0BQw5Uw"
+        ],
+        "text": "AI Product Leader"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CardButton-sc-g9vf2u-0",
+          "eWZOJQ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Szfh3AX4vGXxz0BQw5Uw"
+        ],
+        "text": "AI-volution: Redefining HR"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CardButton-sc-g9vf2u-0",
+          "eWZOJQ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Szfh3AX4vGXxz0BQw5Uw"
+        ],
+        "text": "Humans of AI: Presented by WRITER"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CardButton-sc-g9vf2u-0",
+          "eWZOJQ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Szfh3AX4vGXxz0BQw5Uw"
+        ],
+        "text": "Shift AI Podcast"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CardButton-sc-g9vf2u-0",
+          "eWZOJQ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Szfh3AX4vGXxz0BQw5Uw"
+        ],
+        "text": "Inside Learning | Unlocking human potent"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CardButton-sc-g9vf2u-0",
+          "eWZOJQ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Szfh3AX4vGXxz0BQw5Uw"
+        ],
+        "text": "The International Classroom"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91000-text-link",
+          "e-91000-baseline",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": "About"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91000-text-link",
+          "e-91000-baseline",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": "Jobs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91000-text-link",
+          "e-91000-baseline",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": "For the Record"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91000-text-link",
+          "e-91000-baseline",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": "For Artists"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91000-text-link",
+          "e-91000-baseline",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": "Developers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91000-text-link",
+          "e-91000-baseline",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": "Advertising"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91000-text-link",
+          "e-91000-baseline",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": "Investors"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91000-text-link",
+          "e-91000-baseline",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": "Vendors"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91000-text-link",
+          "e-91000-baseline",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": "Support"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91000-text-link",
+          "e-91000-baseline",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": "Free Mobile App"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91000-text-link",
+          "e-91000-baseline",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": "Popular by Country"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91000-text-link",
+          "e-91000-baseline",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": "Import your music"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91000-text-link",
+          "e-91000-baseline",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": "Premium Lite"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91000-text-link",
+          "e-91000-baseline",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": "Premium Standard"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91000-text-link",
+          "e-91000-baseline",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": "Premium Platinum"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91000-text-link",
+          "e-91000-baseline",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": "Premium Student"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91000-text-link",
+          "e-91000-baseline",
+          "e-91000-overflow-wrap-anywhere"
+        ],
+        "text": "Spotify Free"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button-sc-me270r-0",
+          "iUHXuf",
+          "e-91000-button-icon"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button-sc-me270r-0",
+          "iUHXuf",
+          "e-91000-button-icon"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button-sc-me270r-0",
+          "kOQsuv",
+          "e-91000-button-icon"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "CA18C6gJaEyA1SpK0G8C"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "en",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "EnglishEnglish"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "af",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "AfrikaansAfrikaans"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "am",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "አማርኛAmharic"
+      },
+      {
+        "tag": "A",
+        "id": "ar",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "العَرَبِيَّةArabic"
+      },
+      {
+        "tag": "A",
+        "id": "ar-EG",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "عربي مصريArabic (Egypt)"
+      },
+      {
+        "tag": "A",
+        "id": "ar-MA",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "العَرَبِيَّة مغربيArabic (Morocco)"
+      },
+      {
+        "tag": "A",
+        "id": "ar-SA",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "العربية السعوديةArabic (Saudi Arabia)"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "az",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "AzərbaycancaAzerbaijani"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "bg",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "БългарскиBulgarian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "bho",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "भोजपुरीBhojpuri"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "bn",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "বাংলাBengali"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "bs",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "BosanskiBosnian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "ca",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "CatalàCatalan"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "cs",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "ČeštinaCzech"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "da",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "DanskDanish"
+      },
+      {
+        "tag": "A",
+        "id": "de",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "DeutschGerman"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "el",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "EλληνικάGreek"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "en-GB",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "EnglishUnited Kingdom"
+      },
+      {
+        "tag": "A",
+        "id": "es",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "Español de EspañaEuropean Spanish"
+      },
+      {
+        "tag": "A",
+        "id": "es-419",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "Español de LatinoaméricaLatin American S"
+      },
+      {
+        "tag": "A",
+        "id": "es-AR",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "Español (Argentina)Spanish (Argentina)"
+      },
+      {
+        "tag": "A",
+        "id": "es-MX",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "Español (México)Spanish (Mexico)"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "et",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "EestiEstonian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "eu",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "EuskaraBasque"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "fa",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "فارسیPersian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "fi",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "SuomeksiFinnish"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "fil",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "FilipinoFilipino"
+      },
+      {
+        "tag": "A",
+        "id": "fr",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "FrançaisFrench"
+      },
+      {
+        "tag": "A",
+        "id": "fr-CA",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "Français CanadienCanadian French"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "gl",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "GalegoGalician"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "gu",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "ગુજરાતીGujarati"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "he",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "עבריתHebrew"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "hi",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "हिन्दीHindi"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "hr",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "HrvatskiCroatian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "hu",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "MagyarHungarian"
+      },
+      {
+        "tag": "A",
+        "id": "id",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "Bahasa IndonesiaIndonesian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "is",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "ÍslenskaIcelandic"
+      },
+      {
+        "tag": "A",
+        "id": "it",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "ItalianoItalian"
+      },
+      {
+        "tag": "A",
+        "id": "ja",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "日本語Japanese"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "kn",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "ಕನ್ನಡKannada"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "ko",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "한국어Korean"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "lt",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "LietuviųLithuanian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "lv",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "LatviešuLatvian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "mk",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "МакедонскиMacedonian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "ml",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "മലയാളംMalayalam"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "mr",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "मराठीMarathi"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "ms",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "MelayuMalay"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "nb",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "NorskNorwegian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "ne",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "नेपालीNepali"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "nl",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "NederlandsDutch"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "or",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "ଓଡ଼ିଆOdia"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "pa-IN",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "ਪੰਜਾਬੀPunjabi"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "pa-PK",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "پنجابیPunjabi (Naskh)"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "pl",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "PolskiPolish"
+      },
+      {
+        "tag": "A",
+        "id": "pt-BR",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "Português do BrasilBrazilian Portuguese"
+      },
+      {
+        "tag": "A",
+        "id": "pt-PT",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "PortuguêsEuropean Portuguese"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "ro",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "RomânăRomanian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "ru",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "РусскийRussian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "sk",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "SlovenčinaSlovak"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "sl",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "SlovenskiSlovenian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "sr",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "SrpskiSerbian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "sv",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "SvenskaSwedish"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "sw",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "KiswahiliSwahili"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "ta",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "தமிழ்Tamil"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "te",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "తెలుగుTelugu"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "th",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "ภาษาไทยThai"
+      },
+      {
+        "tag": "A",
+        "id": "tr",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "TürkçeTurkish"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "uk",
+        "classes": [
+          "_4oel5PYEi1kIvPp8Fk7Q"
+        ],
+        "text": "УкраїнськаUkrainian"
+      }
+    ],
+    "domStructureHash": "TkFWRjJvOTluczNGUUZvRFRoRTdRaVZI"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(36,65,146)",
+      "rgb(18,21,29)",
+      "rgb(243,245,249)",
+      "rgb(130,118,186)"
+    ],
+    "whitespace_ratio": 0.956966813079551
+  },
+  "ui_events": []
+}

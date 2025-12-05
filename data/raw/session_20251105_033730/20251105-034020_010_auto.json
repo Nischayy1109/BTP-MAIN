@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251105_033730",
+  "capture_id": "20251105-034020_010_auto",
+  "timestamp": "2025-11-05T03:40:23.325169",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.542)",
+  "sequence": 10,
+  "page": {
+    "url": "https://swayam.gov.in/NCERT",
+    "title": "Swayam",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-11-04T22:10:22.215Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(236,236,236)",
+      "rgb(192,210,226)",
+      "rgb(155,155,161)",
+      "rgb(186,197,213)"
+    ],
+    "whitespace_ratio": 0.9898934439564014
+  },
+  "ui_events": []
+}

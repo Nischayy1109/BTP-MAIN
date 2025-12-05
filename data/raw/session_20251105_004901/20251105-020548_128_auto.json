@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251105_004901",
+  "capture_id": "20251105-020548_128_auto",
+  "timestamp": "2025-11-05T02:05:50.905597",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.757)",
+  "sequence": 128,
+  "page": {
+    "url": "https://onlinecourses.nptel.ac.in/noc25_ge68/unit?unit=1&lesson=15",
+    "title": "Conservation Geography - - Unit 2 - How does an NPTEL online course work?",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-11-04T20:35:49.432Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(252,252,252)",
+      "rgb(156,58,58)",
+      "rgb(212,209,210)",
+      "rgb(168,141,150)"
+    ],
+    "whitespace_ratio": 0.9855539652699082
+  },
+  "ui_events": []
+}

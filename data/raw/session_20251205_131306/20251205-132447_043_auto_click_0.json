@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_131306",
+  "capture_id": "20251205-132447_043_auto_click_0",
+  "timestamp": "2025-12-05T13:24:49.719253",
+  "label": "auto_click_0",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.660)",
+  "sequence": 43,
+  "page": {
+    "url": "https://www.edx.org/search?q=artificial+intelligence&learning_type=Certificate&learning_type=Executive+Education&learning_type=MicroBachelors&learning_type=MicroMasters&learning_type=Professional+Certificate&learning_type=XSeries&learning_type=Course",
+    "title": "edX Courses | View all online courses on edX.org",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+    "timestamp": "2025-12-05T13:24:47.229785",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(1,39,44)",
+      "rgb(231,235,235)",
+      "rgb(73,100,104)",
+      "rgb(254,254,254)"
+    ],
+    "whitespace_ratio": 0.980977282312368
+  },
+  "ui_events": []
+}

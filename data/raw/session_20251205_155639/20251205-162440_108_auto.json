@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_155639",
+  "capture_id": "20251205-162440_108_auto",
+  "timestamp": "2025-12-05T16:24:47.762393",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.497)",
+  "sequence": 108,
+  "page": {
+    "url": "https://www.open.edu/openlearn/about-openlearn/frequently-asked-questions-on-openlearn",
+    "title": "Frequently asked questions | OpenLearn - Open University",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-12-05T10:54:40.887Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(231,232,233)",
+      "rgb(205,210,216)",
+      "rgb(248,249,250)",
+      "rgb(126,134,149)"
+    ],
+    "whitespace_ratio": 0.9500698548616293
+  },
+  "ui_events": []
+}

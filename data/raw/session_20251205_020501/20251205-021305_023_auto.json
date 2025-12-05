@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_020501",
+  "capture_id": "20251205-021305_023_auto",
+  "timestamp": "2025-12-05T02:13:09.545335",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.504)",
+  "sequence": 23,
+  "page": {
+    "url": "https://elearn.nptel.ac.in/shop/?v=13b5bfe96f3e",
+    "title": "Courses – NPTEL+",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-12-04T20:43:07.960Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(175,180,173)",
+      "rgb(1,1,1)",
+      "rgb(252,252,252)",
+      "rgb(48,64,81)"
+    ],
+    "whitespace_ratio": 0.9645685665806033
+  },
+  "ui_events": []
+}

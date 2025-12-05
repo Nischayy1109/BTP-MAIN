@@ -1,0 +1,2650 @@
+{
+  "session_id": "session_20251205_040933",
+  "capture_id": "20251205-045220_095_auto",
+  "timestamp": "2025-12-05T04:52:28.275406",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.617)",
+  "sequence": 95,
+  "page": {
+    "url": "https://www.khanacademy.org/profile/me/progress",
+    "title": "Dashboard | Khan Academy",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "TkFWXzlibDN3aU1BSU5tYWluLWNvbnRl",
+  "dom": {
+    "timestamp": "2025-12-04T23:22:22.376Z",
+    "url": "https://www.khanacademy.org/profile/me/progress",
+    "title": "Dashboard | Khan Academy",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H2",
+        "text": "Start leveling up and building your weekly streak!",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H1",
+        "text": "Learner home",
+        "fontSize": "25px"
+      },
+      {
+        "tag": "H2",
+        "text": "nish shar",
+        "fontSize": "28px"
+      },
+      {
+        "tag": "H2",
+        "text": "My stuff",
+        "fontSize": "12px"
+      },
+      {
+        "tag": "H2",
+        "text": "My account",
+        "fontSize": "12px"
+      },
+      {
+        "tag": "H2",
+        "text": "My progress Learn more.",
+        "fontSize": "28px"
+      },
+      {
+        "tag": "H2",
+        "text": "Site Navigation",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "About",
+        "fontSize": "12px"
+      },
+      {
+        "tag": "H3",
+        "text": "Contact",
+        "fontSize": "12px"
+      },
+      {
+        "tag": "H3",
+        "text": "Download our apps",
+        "fontSize": "12px"
+      },
+      {
+        "tag": "H3",
+        "text": "Courses",
+        "fontSize": "12px"
+      },
+      {
+        "tag": "H2",
+        "text": "Privacy Preference Center",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H3",
+        "text": "Manage Consent Preferences",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H4",
+        "text": "Strictly Necessary Cookies",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H4",
+        "text": "Functional Cookies",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H4",
+        "text": "Targeting Cookies",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H4",
+        "text": "Performance Cookies",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H3",
+        "text": "Cookie List",
+        "fontSize": "16px"
+      }
+    ],
+    "interactive_count": 58,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": "triggerless-modal-focus-anchor",
+        "classes": [
+          "_1wupxga"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#main-content",
+        "text": "Skip to main content",
+        "placeholder": null,
+        "visible": true,
+        "x": 63,
+        "y": 63,
+        "width": 21,
+        "height": 1,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "profile-badge-count-container",
+          "visited-no-recolor"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/profile/kaid_1048227187791665272029317/badges",
+        "text": "0 0 0 0 0 00 badges total.",
+        "placeholder": null,
+        "visible": true,
+        "x": 1070,
+        "y": 204,
+        "width": 178,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_sdyfgnu"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/profile/me/courses",
+        "text": "Courses",
+        "placeholder": null,
+        "visible": true,
+        "x": 123,
+        "y": 314,
+        "width": 250,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1nq63tw0"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/profile/me/progress",
+        "text": "Progress",
+        "placeholder": null,
+        "visible": true,
+        "x": 123,
+        "y": 418,
+        "width": 250,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(24, 101, 242)",
+          "backgroundColor": "rgb(247, 248, 250)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_sdyfgnu"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/profile/me/",
+        "text": "Profile",
+        "placeholder": null,
+        "visible": true,
+        "x": 123,
+        "y": 461,
+        "width": 250,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_sdyfgnu"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/profile/me/teachers",
+        "text": "Teachers",
+        "placeholder": null,
+        "visible": true,
+        "x": 123,
+        "y": 505,
+        "width": 250,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1w75y4n0"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://khanacademy.zendesk.com/hc/articles/360032987591",
+        "text": "Learn more.",
+        "placeholder": null,
+        "visible": true,
+        "x": 566,
+        "y": 280,
+        "width": 72,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "28px",
+          "fontFamily": "Lato",
+          "color": "rgb(24, 101, 242)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://india.khanacademy.org/donate",
+        "text": "Donate",
+        "placeholder": null,
+        "visible": true,
+        "x": 222,
+        "y": 1416,
+        "width": 85,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "20px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/contribute",
+        "text": "volunteer",
+        "placeholder": null,
+        "visible": true,
+        "x": 335,
+        "y": 1416,
+        "width": 83,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "20px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/about",
+        "text": "About",
+        "placeholder": null,
+        "visible": true,
+        "x": 567,
+        "y": 1316,
+        "width": 36,
+        "height": 12,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://blog.khanacademy.org/news/",
+        "text": "News",
+        "placeholder": null,
+        "visible": true,
+        "x": 567,
+        "y": 1348,
+        "width": 30,
+        "height": 12,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://blog.khanacademy.org/research/",
+        "text": "Impact",
+        "placeholder": null,
+        "visible": true,
+        "x": 567,
+        "y": 1383,
+        "width": 56,
+        "height": 12,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/about/the-team",
+        "text": "Our team",
+        "placeholder": null,
+        "visible": true,
+        "x": 567,
+        "y": 1412,
+        "width": 50,
+        "height": 12,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/about/our-interns",
+        "text": "Our interns",
+        "placeholder": null,
+        "visible": true,
+        "x": 567,
+        "y": 1444,
+        "width": 60,
+        "height": 12,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/about/our-content-specialists",
+        "text": "Our content specialists",
+        "placeholder": null,
+        "visible": true,
+        "x": 567,
+        "y": 1476,
+        "width": 120,
+        "height": 12,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/about/our-board",
+        "text": "Our leadership",
+        "placeholder": null,
+        "visible": true,
+        "x": 567,
+        "y": 1508,
+        "width": 77,
+        "height": 12,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/about/our-supporters",
+        "text": "Our supporters",
+        "placeholder": null,
+        "visible": true,
+        "x": 567,
+        "y": 1540,
+        "width": 80,
+        "height": 12,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/contribute/credits",
+        "text": "Our contributors",
+        "placeholder": null,
+        "visible": true,
+        "x": 567,
+        "y": 1572,
+        "width": 88,
+        "height": 12,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://khanacademyannualreport.org/#finances",
+        "text": "Our finances",
+        "placeholder": null,
+        "visible": true,
+        "x": 567,
+        "y": 1604,
+        "width": 67,
+        "height": 12,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Careers at Khan Academy",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/careers",
+        "text": "Careers",
+        "placeholder": null,
+        "visible": true,
+        "x": 567,
+        "y": 1636,
+        "width": 40,
+        "height": 12,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_uf0gna5"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Close search",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 103,
+        "y": 11,
+        "width": 40,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(24, 101, 242)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": ":r3:-anchor",
+        "classes": [
+          "_54f1bzg"
+        ],
+        "role": null,
+        "aria": {
+          "label": "View progress for all courses",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 942,
+        "y": 77,
+        "width": 32,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_xbeutlr"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "nish sharPick a username - Add your bio",
+        "placeholder": null,
+        "visible": true,
+        "x": 223,
+        "y": 134,
+        "width": 190,
+        "height": 110,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_1cdr2p7j"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Edit Profile",
+        "placeholder": null,
+        "visible": true,
+        "x": 1118,
+        "y": 158,
+        "width": 125,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(24, 101, 242)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": ":r8:",
+        "classes": [
+          "_1ln4of7j"
+        ],
+        "role": "combobox",
+        "aria": {
+          "label": "Date range",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "This week",
+        "placeholder": null,
+        "visible": true,
+        "x": 406,
+        "y": 370,
+        "width": 202,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": ":ra:",
+        "classes": [
+          "_1ln4of7j"
+        ],
+        "role": "combobox",
+        "aria": {
+          "label": "Course type",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "All content",
+        "placeholder": null,
+        "visible": true,
+        "x": 624,
+        "y": 370,
+        "width": 202,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": ":rc:",
+        "classes": [
+          "_1ln4of7j"
+        ],
+        "role": "combobox",
+        "aria": {
+          "label": "Activity type",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "All activities",
+        "placeholder": null,
+        "visible": true,
+        "x": 842,
+        "y": 370,
+        "width": 202,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_1l5q0wnf"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Previous",
+        "placeholder": null,
+        "visible": true,
+        "x": 422,
+        "y": 1206,
+        "width": 62,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(184, 185, 187)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_1yrh6clt"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Next",
+        "placeholder": null,
+        "visible": true,
+        "x": 519,
+        "y": 1206,
+        "width": 35,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(24, 101, 242)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "close-pc-btn-handler",
+        "classes": [
+          "ot-close-icon"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Close",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "Lato",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "accept-recommended-btn-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Allow All",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(24, 101, 242)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "Lato",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "Lato",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "Lato",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "Lato",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ot-link-btn",
+          "back-btn-handler"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Back",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Back Button",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-btn-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Filter",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Filter Icon",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "Lato",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgb(56, 96, 190)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "clear-filters-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Clear",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "Lato",
+          "color": "rgb(105, 105, 105)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-apply-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Apply",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(24, 101, 242)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-cancel-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Cancel",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(24, 101, 242)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "referer",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "page_search_query",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r5:",
+        "classes": [
+          "_mpl1lk0"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Search for courses, skills, and videos",
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search for courses, skills, and videos",
+        "visible": true,
+        "x": 260,
+        "y": 11,
+        "width": 376,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0003",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "role": "switch",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "ot-group-id-C0003",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Lato",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0004",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "role": "switch",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "ot-group-id-C0004",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Lato",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0002",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "role": "switch",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "ot-group-id-C0002",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Lato",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "vendor-search-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Cookie list search",
+          "hidden": null
+        },
+        "name": "vendor-search-handler",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search…",
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12.8px",
+          "fontFamily": "Lato",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "chkbox-id",
+        "classes": [
+          "category-filter-handler"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Lato",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-hosts-groups-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Lato",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-vendor-groups-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Lato",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-vendor-leg-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Lato",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "ot-switch"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Functional Cookies",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "ot-switch"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Targeting Cookies",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "ot-switch"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Performance Cookies",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "checkbox label",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "checkbox label",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "checkbox label",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "checkbox label",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": "/search",
+        "method": "get",
+        "input_count": 3
+      }
+    ],
+    "images_count": 5,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 875,
+      "flexContainers": 0,
+      "gridContainers": 1,
+      "fixedElements": 4
+    },
+    "accessibility": {
+      "linksWithoutText": 2
+    },
+    "textDensity": {
+      "totalTextLength": 2350,
+      "wordCount": 390
+    },
+    "focusable": [
+      {
+        "tag": "DIV",
+        "id": "skip-to-target-mount",
+        "classes": [],
+        "text": "Skip to main content"
+      },
+      {
+        "tag": "A",
+        "id": "triggerless-modal-focus-anchor",
+        "classes": [
+          "_1wupxga"
+        ],
+        "text": "Skip to main content"
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r5:",
+        "classes": [
+          "_mpl1lk0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_uf0gna5"
+        ],
+        "text": null
+      },
+      {
+        "tag": "MAIN",
+        "id": "main-content",
+        "classes": [
+          "_qm59m0"
+        ],
+        "text": "Start leveling up and building your week"
+      },
+      {
+        "tag": "H2",
+        "id": null,
+        "classes": [
+          "_rk0znio"
+        ],
+        "text": "Start leveling up and building your week"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "_kvaw62f"
+        ],
+        "text": "0week streak"
+      },
+      {
+        "tag": "BUTTON",
+        "id": ":r3:-anchor",
+        "classes": [
+          "_54f1bzg"
+        ],
+        "text": null
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [
+          "_h7mu6io"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "avatar-pic-container",
+          "editable"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_xbeutlr"
+        ],
+        "text": "nish sharPick a username - Add your bio"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_1cdr2p7j"
+        ],
+        "text": "Edit Profile"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "profile-badge-count-container",
+          "visited-no-recolor"
+        ],
+        "text": "0 0 0 0 0 00 badges total."
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_sdyfgnu"
+        ],
+        "text": "Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1nq63tw0"
+        ],
+        "text": "Progress"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_sdyfgnu"
+        ],
+        "text": "Profile"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_sdyfgnu"
+        ],
+        "text": "Teachers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1w75y4n0"
+        ],
+        "text": "Learn more."
+      },
+      {
+        "tag": "BUTTON",
+        "id": ":r8:",
+        "classes": [
+          "_1ln4of7j"
+        ],
+        "text": "This week"
+      },
+      {
+        "tag": "BUTTON",
+        "id": ":ra:",
+        "classes": [
+          "_1ln4of7j"
+        ],
+        "text": "All content"
+      },
+      {
+        "tag": "BUTTON",
+        "id": ":rc:",
+        "classes": [
+          "_1ln4of7j"
+        ],
+        "text": "All activities"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "_i46qhw"
+        ],
+        "text": "Correct/Total Problems"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_1l5q0wnf"
+        ],
+        "text": "Previous"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_1yrh6clt"
+        ],
+        "text": "Next"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Donate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "volunteer"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "About"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "News"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Impact"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Our team"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Our interns"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Our content specialists"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Our leadership"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Our supporters"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Our contributors"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Our finances"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Internships"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Cookie Preferences"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Help center"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Support community"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Share your story"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Press"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Download our apps"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_wilhdph"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_wilhdph"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Math (NCERT)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Math (Bridge - NCERT)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Science (NCERT)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Science (Bridge)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Math (Karnataka)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Math (Bridge - Maharashtra)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Math (Maharashtra)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Math (Telangana)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Science (Karnataka)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Science (Maharashtra)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Science (Telangana)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "English (Grammar)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Computer Science"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Economics"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "All boards"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Explore more"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Khan for Educators"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Change language"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Terms of use"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Cookie Notice"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Accessibility Statement"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_ajgqimb"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_ajgqimb"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_ajgqimb"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "close-pc-btn-handler",
+        "classes": [
+          "ot-close-icon"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "privacy-notice-link"
+        ],
+        "text": "More information"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "accept-recommended-btn-handler",
+        "classes": [],
+        "text": "Allow All"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0003",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0004",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0002",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ot-link-btn",
+          "back-btn-handler"
+        ],
+        "text": "Back Button"
+      },
+      {
+        "tag": "INPUT",
+        "id": "vendor-search-handler",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-btn-handler",
+        "classes": [],
+        "text": "Filter Icon"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "clear-filters-handler",
+        "classes": [],
+        "text": "Clear"
+      },
+      {
+        "tag": "INPUT",
+        "id": "chkbox-id",
+        "classes": [
+          "category-filter-handler"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-apply-handler",
+        "classes": [],
+        "text": "Apply"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-cancel-handler",
+        "classes": [],
+        "text": "Cancel"
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-hosts-groups-handler",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-vendor-groups-handler",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-vendor-leg-handler",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ot-pc-refuse-all-handler"
+        ],
+        "text": "Reject All"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "save-preference-btn-handler",
+          "onetrust-close-btn-handler"
+        ],
+        "text": "Confirm My Choices"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "_1vaqaipk",
+          "avatar-customizer"
+        ],
+        "text": "StylePreview avatarCancelSave changes"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "button-reset",
+          "prev-model-button"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "button-reset",
+          "next-model-button"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "button-reset",
+          "view-select-button"
+        ],
+        "text": "Preview avatar"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_1umuq2yn"
+        ],
+        "text": "Cancel"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_xf37iwq"
+        ],
+        "text": "Save changes"
+      }
+    ],
+    "domStructureHash": "TkFWXzlibDN3aU1BSU5tYWluLWNvbnRl"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,254)",
+      "rgb(224,225,227)",
+      "rgb(246,245,245)",
+      "rgb(189,191,184)"
+    ],
+    "whitespace_ratio": 1.0
+  },
+  "ui_events": []
+}

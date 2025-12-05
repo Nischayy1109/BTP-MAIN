@@ -1,0 +1,888 @@
+{
+  "session_id": "session_20251105_004901",
+  "capture_id": "20251105-010415_017_auto",
+  "timestamp": "2025-11-05T01:04:19.372913",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.604)",
+  "sequence": 17,
+  "page": {
+    "url": "https://swayam-sso.swayam2.ac.in/signin?response_type=code&client_id=swayam-node2-production&redirect_uri=%2Fupdate_profile_and_register%3Fuser_email%253D%2526raw_slug%253D%2Fcec26_ge03&state=Jl8gY8P0ydhwyNKyiZAPXYMbMajzdC",
+    "title": "Swayam",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSbWFpbi1oZWFkZXJodi1yb21h",
+  "dom": {
+    "timestamp": "2025-11-04T19:34:17.230Z",
+    "url": "https://swayam-sso.swayam2.ac.in/signin?response_type=code&client_id=swayam-node2-production&redirect_uri=%2Fupdate_profile_and_register%3Fuser_email%253D%2526raw_slug%253D%2Fcec26_ge03&state=Jl8gY8P0ydhwyNKyiZAPXYMbMajzdC",
+    "title": "Swayam",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H2",
+        "text": "Sign in with your social account",
+        "fontSize": "25px"
+      },
+      {
+        "tag": "H2",
+        "text": "OR",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H3",
+        "text": "Sign in with your Email",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "OR",
+        "fontSize": "18px"
+      }
+    ],
+    "interactive_count": 23,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "navbar-brand"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 98,
+        "y": 10,
+        "width": 151,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": "Click here",
+        "placeholder": null,
+        "visible": true,
+        "x": 470,
+        "y": 161,
+        "width": 63,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "forgotPassword",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Forgot your password?",
+        "placeholder": null,
+        "visible": true,
+        "x": 731,
+        "y": 405,
+        "width": 191,
+        "height": 49,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "createAccount",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/create_account",
+        "text": "Sign up now",
+        "placeholder": null,
+        "visible": true,
+        "x": 990,
+        "y": 662,
+        "width": 114,
+        "height": 27,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "20px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(0, 0, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/terms_of_use",
+        "text": "Terms of Use",
+        "placeholder": null,
+        "visible": true,
+        "x": 128,
+        "y": 711,
+        "width": 73,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/privacy_policy",
+        "text": "Privacy Policy",
+        "placeholder": null,
+        "visible": true,
+        "x": 221,
+        "y": 711,
+        "width": 75,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "mhdfhf",
+        "classes": [
+          "accountButton",
+          "firstButton"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Microsoft Login",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgb(240, 240, 240)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "firebaseui-idp-button",
+          "mdl-button",
+          "mdl-js-button",
+          "mdl-button--raised",
+          "firebaseui-idp-google"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Sign in with GoogleGoogle",
+        "placeholder": null,
+        "visible": true,
+        "x": 333,
+        "y": 249,
+        "width": 220,
+        "height": 45,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Roboto",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "firebaseui-idp-button",
+          "mdl-button",
+          "mdl-js-button",
+          "mdl-button--raised",
+          "firebaseui-idp-generic"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Sign in with MicrosoftMicrosoft",
+        "placeholder": null,
+        "visible": true,
+        "x": 333,
+        "y": 324,
+        "width": 220,
+        "height": 45,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Roboto",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(47, 47, 47)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "next",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Sign in",
+        "placeholder": null,
+        "visible": true,
+        "x": 882,
+        "y": 579,
+        "width": 100,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgb(245, 245, 245)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "send_reset_password_email",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Continue",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Continue",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgb(240, 240, 240)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "cancel_reset_password",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Cancel",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Cancel",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgb(240, 240, 240)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "new_email_confirm",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Continue",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Continue",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgb(240, 240, 240)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "new_email_cancel",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Cancel",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Cancel",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgb(240, 240, 240)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "logonIdentifier",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "LogonIdentifier",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Email",
+        "visible": true,
+        "x": 731,
+        "y": 297,
+        "width": 405,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "password",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "Password",
+        "type": "password",
+        "href": null,
+        "text": null,
+        "placeholder": "Password",
+        "visible": true,
+        "x": 731,
+        "y": 372,
+        "width": 405,
+        "height": 40,
+        "zIndex": "3",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "reset_password_email",
+        "classes": [
+          "textInput",
+          "invalid"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Please enter a valid email address., Email Address",
+          "hidden": null
+        },
+        "name": null,
+        "type": "email",
+        "href": null,
+        "text": null,
+        "placeholder": "Email Address",
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "new_email",
+        "classes": [
+          "textInput"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Please enter a valid email address., Email Address",
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Email Address",
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "g-recaptcha-response",
+        "classes": [
+          "g-recaptcha-response"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "g-recaptcha-response",
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Email Address",
+        "placeholder": null,
+        "visible": true,
+        "x": 731,
+        "y": 272,
+        "width": 95,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Password",
+        "placeholder": null,
+        "visible": true,
+        "x": 731,
+        "y": 347,
+        "width": 65,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Enter Registered Email:",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Email Address",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": null,
+        "method": "get",
+        "input_count": 0
+      }
+    ],
+    "images_count": 4,
+    "imagesWithoutAlt": 3,
+    "layout": {
+      "totalElements": 148,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 1
+    },
+    "accessibility": {
+      "linksWithoutText": 1
+    },
+    "textDensity": {
+      "totalTextLength": 617,
+      "wordCount": 104
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "navbar-brand"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Click here"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "mhdfhf",
+        "classes": [
+          "accountButton",
+          "firstButton"
+        ],
+        "text": "Microsoft Login"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "firebaseui-idp-button",
+          "mdl-button",
+          "mdl-js-button"
+        ],
+        "text": "Sign in with GoogleGoogle"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "firebaseui-idp-button",
+          "mdl-button",
+          "mdl-js-button"
+        ],
+        "text": "Sign in with MicrosoftMicrosoft"
+      },
+      {
+        "tag": "INPUT",
+        "id": "logonIdentifier",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "password",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": "forgotPassword",
+        "classes": [],
+        "text": "Forgot your password?"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "g-recaptcha-response",
+        "classes": [
+          "g-recaptcha-response"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "next",
+        "classes": [],
+        "text": "Sign in"
+      },
+      {
+        "tag": "A",
+        "id": "createAccount",
+        "classes": [],
+        "text": "Sign up now"
+      },
+      {
+        "tag": "INPUT",
+        "id": "reset_password_email",
+        "classes": [
+          "textInput",
+          "invalid"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "send_reset_password_email",
+        "classes": [],
+        "text": "Continue"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "cancel_reset_password",
+        "classes": [],
+        "text": "Cancel"
+      },
+      {
+        "tag": "INPUT",
+        "id": "new_email",
+        "classes": [
+          "textInput"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "new_email_confirm",
+        "classes": [],
+        "text": "Continue"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "new_email_cancel",
+        "classes": [],
+        "text": "Cancel"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms of Use"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy Policy"
+      }
+    ],
+    "domStructureHash": "SEVBREVSbWFpbi1oZWFkZXJodi1yb21h"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(253,253,253)",
+      "rgb(67,70,72)",
+      "rgb(222,222,224)",
+      "rgb(180,182,187)"
+    ],
+    "whitespace_ratio": 0.9703156011062307
+  },
+  "ui_events": []
+}

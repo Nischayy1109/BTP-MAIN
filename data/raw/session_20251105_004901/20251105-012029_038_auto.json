@@ -1,0 +1,2221 @@
+{
+  "session_id": "session_20251105_004901",
+  "capture_id": "20251105-012029_038_auto",
+  "timestamp": "2025-11-05T01:20:35.996143",
+  "label": "auto",
+  "manual": false,
+  "reason": "Visual changed (sim=0.573)",
+  "sequence": 38,
+  "page": {
+    "url": "https://swayam.gov.in/INI",
+    "title": "Swayam",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSaGVhZGVySDNzdHlsZS1zY29w",
+  "dom": {
+    "timestamp": "2025-11-04T19:50:31.131Z",
+    "url": "https://swayam.gov.in/INI",
+    "title": "Swayam",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H4",
+        "text": null,
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Filters",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H3",
+        "text": "Category",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H2",
+        "text": "Sorry, we couldn't find any results for \"\"",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "Try adjusting your search. Here are some ideas:",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H2",
+        "text": "Sorry, we couldn't find any results",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H4",
+        "text": "DOWNLOAD APP",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H4",
+        "text": "FOLLOW US",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H4",
+        "text": "SWAYAM SUPPORT",
+        "fontSize": "20px"
+      }
+    ],
+    "interactive_count": 55,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": "popup-link",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Continue",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Poppins-Light",
+          "color": "rgb(66, 139, 202)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mv-swayam-logo"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 30,
+        "y": 41,
+        "width": 161,
+        "height": 57,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Poppins",
+          "color": "rgb(66, 139, 202)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mv-btn-tag"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam-sso.swayam2.ac.in/signin?response_type=code&client_id=swayam-central-production&redirect_uri=%2F&state=qsWweYjyxwNYZiUWxTkFZQoYXyvzfJ",
+        "text": "Sign-In / Register",
+        "placeholder": null,
+        "visible": false,
+        "x": 30,
+        "y": 100,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Poppins",
+          "color": "rgb(66, 139, 202)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/about",
+        "text": "About Swayam",
+        "placeholder": null,
+        "visible": true,
+        "x": 222,
+        "y": 47,
+        "width": 134,
+        "height": 57,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/explorer",
+        "text": "All Courses",
+        "placeholder": null,
+        "visible": true,
+        "x": 364,
+        "y": 47,
+        "width": 100,
+        "height": 57,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/nc_details/",
+        "text": "National Coordinator",
+        "placeholder": null,
+        "visible": true,
+        "x": 472,
+        "y": 47,
+        "width": 180,
+        "height": 57,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://nptel.ac.in/LocalChapter/",
+        "text": "Local Chapters",
+        "placeholder": null,
+        "visible": true,
+        "x": 660,
+        "y": 47,
+        "width": 132,
+        "height": 57,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/faq",
+        "text": "FAQ",
+        "placeholder": null,
+        "visible": true,
+        "x": 804,
+        "y": 47,
+        "width": 43,
+        "height": 57,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam-plus.swayam2.ac.in",
+        "text": "Swayam Plus",
+        "placeholder": null,
+        "visible": true,
+        "x": 859,
+        "y": 47,
+        "width": 122,
+        "height": 57,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://storage.googleapis.com/swayam2_central/reports/UGC_V3.html",
+        "text": "Framework for Universities to conduct examinations for SWAYAM Courses",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://docs.google.com/spreadsheets/u/2/d/e/2PACX-1vSJ8bOdQOcMPTSADcqznwBr-Em2zzbMGae5e-wKj7SoRuo6CrgF6Csj8n-xfTYyCA/pubhtml",
+        "text": "Approved list of SWAYAM courses for Jan 2026 semester",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.nta.ac.in/Download/Notice/Notice_20250730120757.pdf",
+        "text": "Exam dates for July 2025 Semester - 11th, 12th, 13th, 14th December 2025 have be",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://nta.ac.in/Download/Notice/Notice_20251030173229.pdf",
+        "text": "Exam Registration date has been extended for July 2025 Semester courses",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "VIpgJd-ZVi9od-l4eHX-hSRGPd"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://translate.google.com",
+        "text": "Translate",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "arial",
+          "color": "rgb(68, 68, 68)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam-sso.swayam2.ac.in/signin?response_type=code&client_id=swayam-central-production&redirect_uri=%2F&state=qsWweYjyxwNYZiUWxTkFZQoYXyvzfJ",
+        "text": "Sign-In / Register",
+        "placeholder": null,
+        "visible": true,
+        "x": 1128,
+        "y": 59,
+        "width": 161,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Poppins",
+          "color": "rgb(66, 139, 202)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "style-scope",
+          "course-explorer"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/",
+        "text": "Home",
+        "placeholder": null,
+        "visible": true,
+        "x": 125,
+        "y": 200,
+        "width": 33,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "Poppins",
+          "color": "rgb(156, 156, 156)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "style-scope",
+          "course-explorer"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Course Catalog",
+        "placeholder": null,
+        "visible": true,
+        "x": 183,
+        "y": 200,
+        "width": 87,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "Poppins",
+          "color": "rgb(156, 156, 156)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "style-scope",
+          "course-explorer"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": "Clear All",
+        "placeholder": null,
+        "visible": true,
+        "x": 420,
+        "y": 307,
+        "width": 49,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "style-scope",
+          "course-explorer"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#Upcoming",
+        "text": "Upcoming (Enrollment Open)",
+        "placeholder": null,
+        "visible": true,
+        "x": 408,
+        "y": 387,
+        "width": 417,
+        "height": 31,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Poppins",
+          "color": "rgb(215, 62, 15)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "style-scope",
+          "course-explorer"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#Ongoing",
+        "text": "Ongoing (Enrollment Closed)",
+        "placeholder": null,
+        "visible": true,
+        "x": 825,
+        "y": 388,
+        "width": 415,
+        "height": 31,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Poppins",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "close"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "×",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "21px",
+          "fontFamily": "Roboto-Light",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Continue",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Poppins-Light",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(240, 240, 240)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Close",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Poppins-Light",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(240, 240, 240)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-primary-v2",
+          "mv-signin-btn",
+          "mv-display"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "submit",
+        "type": "submit",
+        "href": null,
+        "text": "Sign-In / Register",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Poppins",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(38, 111, 210)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "dropdownMenuButton",
+        "classes": [
+          "btn",
+          "btn-secondary",
+          "dropdown-toggle"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 988,
+        "y": 58,
+        "width": 58,
+        "height": 34,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Poppins",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(240, 240, 240)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-primary-v2",
+          "dv-hide"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "submit",
+        "type": "submit",
+        "href": null,
+        "text": "Sign-In / Register",
+        "placeholder": null,
+        "visible": true,
+        "x": 1128,
+        "y": 59,
+        "width": 161,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "Poppins",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(38, 111, 210)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "goog-gt-thumbUpButton",
+        "classes": [
+          "VIpgJd-yAWNEb-hvhgNd-bgm6sf"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Good translation",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "goog-gt-thumbDownButton",
+        "classes": [
+          "VIpgJd-yAWNEb-hvhgNd-bgm6sf"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Poor translation",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "course_recommendation_third_party_url",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Poppins",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "keyword-input",
+        "classes": [
+          "form-control",
+          "style-scope",
+          "course-explorer"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Search",
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search",
+        "visible": true,
+        "x": 120,
+        "y": 300,
+        "width": 250,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Poppins",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "input",
+        "classes": [
+          "style-scope",
+          "paper-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto",
+          "color": "rgb(33, 33, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "input",
+        "classes": [
+          "style-scope",
+          "paper-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto",
+          "color": "rgb(33, 33, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "goog-gt-votingInputSrcLang",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "sl",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "goog-gt-votingInputTrgLang",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "tl",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "goog-gt-votingInputSrcText",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "query",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "goog-gt-votingInputTrgText",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "gtrans",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "goog-gt-votingInputVote",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "vote",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": null,
+        "classes": [
+          "goog-te-combo"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Language Translate Widget",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Select LanguageBengaliGujaratiHindiKannadaMalayalamMarathiTamilTelugu",
+        "placeholder": null,
+        "visible": true,
+        "x": 1050,
+        "y": 64,
+        "width": 47,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "arial",
+          "color": "rgba(0, 0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": null,
+        "classes": [
+          "form-control",
+          "blubarCheckbox",
+          "style-scope",
+          "course-explorer"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Course Title Duration",
+        "placeholder": null,
+        "visible": true,
+        "x": 1068,
+        "y": 300,
+        "width": 170,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto-Regular",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "nc-select",
+        "classes": [
+          "form-control",
+          "select-control-sm",
+          "style-scope",
+          "national-coordinator-selector"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "All AICTE CEC IGNOU IIMB INI NCERT NIOS NITTTR NPTEL UGC",
+        "placeholder": null,
+        "visible": true,
+        "x": 120,
+        "y": 458,
+        "width": 258,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Poppins",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "type-select",
+        "classes": [
+          "form-control",
+          "style-scope",
+          "course-type-selector"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "All Self Paced Regular",
+        "placeholder": null,
+        "visible": true,
+        "x": 120,
+        "y": 524,
+        "width": 258,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Poppins",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "duration-select",
+        "classes": [
+          "form-control",
+          "style-scope",
+          "course-duration-selector"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "All 4 Weeks 6 Weeks 8 Weeks 10 Weeks 12 Weeks 15 Weeks 16 Weeks 24 Weeks",
+        "placeholder": null,
+        "visible": true,
+        "x": 120,
+        "y": 589,
+        "width": 258,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Poppins",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": null,
+        "classes": [
+          "form-control",
+          "style-scope",
+          "course-language-selector"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "All Spanish Odia Kannada Malayalam English Gujarati Assamese Punjabi Urdu Sanskr",
+        "placeholder": null,
+        "visible": true,
+        "x": 120,
+        "y": 655,
+        "width": 258,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Poppins",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": null,
+        "classes": [
+          "form-control",
+          "style-scope",
+          "course-examdate-filter"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "All Tue Mar 03 2026 Fri Dec 12 2025 Sat Dec 13 2025 Thu Dec 11 2025 Sun Dec 14 2",
+        "placeholder": null,
+        "visible": true,
+        "x": 120,
+        "y": 721,
+        "width": 258,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Poppins",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "credits-select",
+        "classes": [
+          "form-control",
+          "style-scope",
+          "course-credits-selector"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "All Yes No",
+        "placeholder": null,
+        "visible": true,
+        "x": 120,
+        "y": 787,
+        "width": 258,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Poppins",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "category-select",
+        "classes": [
+          "form-control",
+          "style-scope",
+          "course-category-selector"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "All Annual Refresher Programme in Teaching (ARPIT) Architecture and Planning Des",
+        "placeholder": null,
+        "visible": true,
+        "x": 120,
+        "y": 898,
+        "width": 258,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Poppins",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "nc_drop_down",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "select CEC IIMB IGNOU NCERT NITTTR NIOS AICTE NPTEL UGC INI",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Poppins",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "paper-input-label-1",
+        "classes": [
+          "style-scope",
+          "paper-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto",
+          "color": "rgb(115, 115, 115)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "style-scope",
+          "national-coordinator-selector"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "National Coordinator",
+        "placeholder": null,
+        "visible": true,
+        "x": 120,
+        "y": 436,
+        "width": 118,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "Poppins",
+          "color": "rgb(117, 117, 117)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "style-scope",
+          "course-type-selector"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Course Mode",
+        "placeholder": null,
+        "visible": true,
+        "x": 120,
+        "y": 502,
+        "width": 76,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "Poppins",
+          "color": "rgb(117, 117, 117)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "style-scope",
+          "course-duration-selector"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Course Duration",
+        "placeholder": null,
+        "visible": true,
+        "x": 120,
+        "y": 567,
+        "width": 92,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "Poppins",
+          "color": "rgb(117, 117, 117)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "style-scope",
+          "course-language-selector"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Course Language",
+        "placeholder": null,
+        "visible": true,
+        "x": 120,
+        "y": 633,
+        "width": 101,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "Poppins",
+          "color": "rgb(117, 117, 117)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "style-scope",
+          "course-examdate-filter"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Course Exam Date",
+        "placeholder": null,
+        "visible": true,
+        "x": 120,
+        "y": 699,
+        "width": 104,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "Poppins",
+          "color": "rgb(117, 117, 117)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "style-scope",
+          "course-credits-selector"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Course Credits",
+        "placeholder": null,
+        "visible": true,
+        "x": 120,
+        "y": 765,
+        "width": 84,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "Poppins",
+          "color": "rgb(117, 117, 117)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "paper-input-label-2",
+        "classes": [
+          "style-scope",
+          "paper-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto",
+          "color": "rgb(115, 115, 115)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": "//translate.googleapis.com/translate_voting?client=te",
+        "method": "post",
+        "input_count": 5
+      }
+    ],
+    "images_count": 14,
+    "imagesWithoutAlt": 5,
+    "layout": {
+      "totalElements": 708,
+      "flexContainers": 2,
+      "gridContainers": 0,
+      "fixedElements": 9
+    },
+    "accessibility": {
+      "linksWithoutText": 5
+    },
+    "textDensity": {
+      "totalTextLength": 1371,
+      "wordCount": 220
+    },
+    "focusable": [
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "close"
+        ],
+        "text": "×"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn"
+        ],
+        "text": "Continue"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn"
+        ],
+        "text": "Close"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mv-swayam-logo"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mv-btn-tag"
+        ],
+        "text": "Sign-In / Register"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-primary-v2",
+          "mv-signin-btn"
+        ],
+        "text": "Sign-In / Register"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "About Swayam"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "All Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "National Coordinator"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Local Chapters"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "FAQ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Swayam Plus"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "dropdownMenuButton",
+        "classes": [
+          "btn",
+          "btn-secondary",
+          "dropdown-toggle"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Framework for Universities to conduct ex"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Approved list of SWAYAM courses for Jan "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Exam dates for July 2025 Semester - 11th"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Exam Registration date has been extended"
+      },
+      {
+        "tag": "SELECT",
+        "id": null,
+        "classes": [
+          "goog-te-combo"
+        ],
+        "text": "Select LanguageBengaliGujaratiHindiKanna"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "VIpgJd-ZVi9od-l4eHX-hSRGPd"
+        ],
+        "text": "Translate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Sign-In / Register"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-primary-v2",
+          "dv-hide"
+        ],
+        "text": "Sign-In / Register"
+      },
+      {
+        "tag": "INPUT",
+        "id": "course_recommendation_third_party_url",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "style-scope",
+          "course-explorer"
+        ],
+        "text": "Home"
+      },
+      {
+        "tag": "INPUT",
+        "id": "keyword-input",
+        "classes": [
+          "form-control",
+          "style-scope",
+          "course-explorer"
+        ],
+        "text": null
+      },
+      {
+        "tag": "PAPER-INPUT",
+        "id": "binded-keyword-input",
+        "classes": [
+          "style-scope",
+          "course-explorer",
+          "x-scope"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "INPUT",
+        "id": "input",
+        "classes": [
+          "style-scope",
+          "paper-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "style-scope",
+          "course-explorer"
+        ],
+        "text": "Clear All"
+      },
+      {
+        "tag": "SELECT",
+        "id": null,
+        "classes": [
+          "form-control",
+          "blubarCheckbox",
+          "style-scope"
+        ],
+        "text": "Course Title Duration"
+      },
+      {
+        "tag": "SELECT",
+        "id": "nc-select",
+        "classes": [
+          "form-control",
+          "select-control-sm",
+          "style-scope"
+        ],
+        "text": "All AICTE CEC IGNOU IIMB INI NCERT NIOS "
+      },
+      {
+        "tag": "SELECT",
+        "id": "type-select",
+        "classes": [
+          "form-control",
+          "style-scope",
+          "course-type-selector"
+        ],
+        "text": "All Self Paced Regular"
+      },
+      {
+        "tag": "SELECT",
+        "id": "duration-select",
+        "classes": [
+          "form-control",
+          "style-scope",
+          "course-duration-selector"
+        ],
+        "text": "All 4 Weeks 6 Weeks 8 Weeks 10 Weeks 12 "
+      },
+      {
+        "tag": "SELECT",
+        "id": null,
+        "classes": [
+          "form-control",
+          "style-scope",
+          "course-language-selector"
+        ],
+        "text": "All Spanish Odia Kannada Malayalam Engli"
+      },
+      {
+        "tag": "SELECT",
+        "id": null,
+        "classes": [
+          "form-control",
+          "style-scope",
+          "course-examdate-filter"
+        ],
+        "text": "All Tue Mar 03 2026 Fri Dec 12 2025 Sat "
+      },
+      {
+        "tag": "SELECT",
+        "id": "credits-select",
+        "classes": [
+          "form-control",
+          "style-scope",
+          "course-credits-selector"
+        ],
+        "text": "All Yes No"
+      },
+      {
+        "tag": "SELECT",
+        "id": "category-select",
+        "classes": [
+          "form-control",
+          "style-scope",
+          "course-category-selector"
+        ],
+        "text": "All Annual Refresher Programme in Teachi"
+      },
+      {
+        "tag": "PAPER-INPUT",
+        "id": "binded-category-input",
+        "classes": [
+          "style-scope",
+          "course-category-selector",
+          "x-scope"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "INPUT",
+        "id": "input",
+        "classes": [
+          "style-scope",
+          "paper-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "style-scope",
+          "course-explorer"
+        ],
+        "text": "Upcoming (Enrollment Open)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "style-scope",
+          "course-explorer"
+        ],
+        "text": "Ongoing (Enrollment Closed)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "style-scope",
+          "course-explorer"
+        ],
+        "text": "Upcoming (Enrollment Open)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "style-scope",
+          "course-explorer"
+        ],
+        "text": "Ongoing (Enrollment Closed)"
+      },
+      {
+        "tag": "PAPER-BUTTON",
+        "id": "load-more-button",
+        "classes": [
+          "btn",
+          "btn-primary-v2",
+          "btn-lg"
+        ],
+        "text": "Load More"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms of Use"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Honor Code"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "FAQs"
+      },
+      {
+        "tag": "A",
+        "id": "support_popup",
+        "classes": [],
+        "text": "SWAYAM Helpline / Support"
+      },
+      {
+        "tag": "SELECT",
+        "id": "nc_drop_down",
+        "classes": [],
+        "text": "select CEC IIMB IGNOU NCERT NITTTR NIOS "
+      },
+      {
+        "tag": "BUTTON",
+        "id": "goog-gt-thumbUpButton",
+        "classes": [
+          "VIpgJd-yAWNEb-hvhgNd-bgm6sf"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "goog-gt-thumbDownButton",
+        "classes": [
+          "VIpgJd-yAWNEb-hvhgNd-bgm6sf"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "goog-gt-votingInputSrcLang",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "goog-gt-votingInputTrgLang",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "goog-gt-votingInputSrcText",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "goog-gt-votingInputTrgText",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "goog-gt-votingInputVote",
+        "classes": [],
+        "text": null
+      }
+    ],
+    "domStructureHash": "SEVBREVSaGVhZGVySDNzdHlsZS1zY29w"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,254)",
+      "rgb(1,52,104)",
+      "rgb(132,161,191)",
+      "rgb(6,116,207)"
+    ],
+    "whitespace_ratio": 0.9842623637887679
+  },
+  "ui_events": []
+}

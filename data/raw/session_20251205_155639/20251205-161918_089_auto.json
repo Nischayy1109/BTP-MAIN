@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_155639",
+  "capture_id": "20251205-161918_089_auto",
+  "timestamp": "2025-12-05T16:19:24.495342",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.571)",
+  "sequence": 89,
+  "page": {
+    "url": "https://www.open.ac.uk/postgraduate/qualifications/f89",
+    "title": "MA in History | Open University | F89",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-12-05T10:49:20.195Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(243,245,246)",
+      "rgb(38,40,83)",
+      "rgb(202,120,91)",
+      "rgb(114,113,143)"
+    ],
+    "whitespace_ratio": 0.9525461044010034
+  },
+  "ui_events": []
+}

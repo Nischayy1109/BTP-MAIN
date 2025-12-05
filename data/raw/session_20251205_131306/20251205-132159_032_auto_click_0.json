@@ -1,0 +1,952 @@
+{
+  "session_id": "session_20251205_131306",
+  "capture_id": "20251205-132159_032_auto_click_0",
+  "timestamp": "2025-12-05T13:22:00.570345",
+  "label": "auto_click_0",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.582)",
+  "sequence": 32,
+  "page": {
+    "url": "https://login.microsoftonline.com/common/oauth2/authorize?client_id=5ea2d1b0-1713-4069-a764-1be8f40a6210&redirect_uri=https://courses.edx.org/auth/complete/azuread-oauth2/&state=6s3jxur0xRuOLlmbIwZRlhDu0M79cmBc&response_type=code&scope=openid+profile+user_impersonation+email&msafed=0&sso_reload=true",
+    "title": "Sign in to your account",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "",
+  "dom": {
+    "timestamp": "2025-12-05T07:51:59.797Z",
+    "url": "https://login.microsoftonline.com/common/oauth2/authorize?client_id=5ea2d1b0-1713-4069-a764-1be8f40a6210&redirect_uri=https://courses.edx.org/auth/complete/azuread-oauth2/&state=6s3jxur0xRuOLlmbIwZRlhDu0M79cmBc&response_type=code&scope=openid+profile+user_impersonation+email&msafed=0&sso_reload=true",
+    "title": "Sign in to your account",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [],
+    "interactive_count": 24,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": "cantAccessAccount",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "cannotAccessAccount",
+        "type": null,
+        "href": "#",
+        "text": "Can’t access your account?",
+        "placeholder": null,
+        "visible": true,
+        "x": 509,
+        "y": 410,
+        "width": 154,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "\"Segoe UI Webfont\"",
+          "color": "rgb(0, 103, 184)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "ftrTerms",
+        "classes": [
+          "footer-content",
+          "ext-footer-content",
+          "footer-item",
+          "ext-footer-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.microsoft.com/en-US/servicesagreement/",
+        "text": "Terms of use",
+        "placeholder": null,
+        "visible": true,
+        "x": 1139,
+        "y": 872,
+        "width": 67,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"Segoe UI Webfont\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "ftrPrivacy",
+        "classes": [
+          "footer-content",
+          "ext-footer-content",
+          "footer-item",
+          "ext-footer-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://privacy.microsoft.com/en-US/privacystatement",
+        "text": "Privacy & cookies",
+        "placeholder": null,
+        "visible": true,
+        "x": 1225,
+        "y": 872,
+        "width": 93,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"Segoe UI Webfont\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "moreOptions",
+        "classes": [
+          "footer-content",
+          "ext-footer-content",
+          "footer-item",
+          "ext-footer-item",
+          "debug-item"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "Click here for troubleshooting information",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": "...",
+        "placeholder": null,
+        "visible": true,
+        "x": 1338,
+        "y": 872,
+        "width": 21,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Segoe UI Webfont\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "i0116",
+        "classes": [
+          "form-control",
+          "ltr_override",
+          "input",
+          "ext-input",
+          "text-box"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Enter your email or phone",
+          "hidden": null
+        },
+        "name": "loginfmt",
+        "type": "email",
+        "href": null,
+        "text": null,
+        "placeholder": "Email or phone",
+        "visible": true,
+        "x": 509,
+        "y": 357,
+        "width": 348,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Segoe UI Webfont\"",
+          "color": "rgb(27, 27, 27)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "i0118",
+        "classes": [
+          "moveOffScreen"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": "passwd",
+        "type": "password",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1356,
+        "y": 887,
+        "width": 10,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Segoe UI Webfont\"",
+          "color": "rgb(27, 27, 27)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "idSIButton9",
+        "classes": [
+          "win-button",
+          "button_primary",
+          "high-contrast-overrides",
+          "button",
+          "ext-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "submit",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 751,
+        "y": 491,
+        "width": 108,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Segoe UI Webfont\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(0, 103, 184)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "ps",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Segoe UI Webfont\"",
+          "color": "rgb(27, 27, 27)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "psRNGCDefaultType",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Segoe UI Webfont\"",
+          "color": "rgb(27, 27, 27)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "psRNGCEntropy",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Segoe UI Webfont\"",
+          "color": "rgb(27, 27, 27)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "psRNGCSLK",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Segoe UI Webfont\"",
+          "color": "rgb(27, 27, 27)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "canary",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Segoe UI Webfont\"",
+          "color": "rgb(27, 27, 27)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "ctx",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Segoe UI Webfont\"",
+          "color": "rgb(27, 27, 27)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "hpgrequestid",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Segoe UI Webfont\"",
+          "color": "rgb(27, 27, 27)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "i0327",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "flowToken",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Segoe UI Webfont\"",
+          "color": "rgb(27, 27, 27)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "PPSX",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Segoe UI Webfont\"",
+          "color": "rgb(27, 27, 27)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "NewUser",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Segoe UI Webfont\"",
+          "color": "rgb(27, 27, 27)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "FoundMSAs",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Segoe UI Webfont\"",
+          "color": "rgb(27, 27, 27)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "fspost",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Segoe UI Webfont\"",
+          "color": "rgb(27, 27, 27)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "i21",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Segoe UI Webfont\"",
+          "color": "rgb(27, 27, 27)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "CookieDisclosure",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Segoe UI Webfont\"",
+          "color": "rgb(27, 27, 27)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "IsFidoSupported",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Segoe UI Webfont\"",
+          "color": "rgb(27, 27, 27)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "isSignupPost",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Segoe UI Webfont\"",
+          "color": "rgb(27, 27, 27)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "DfpArtifact",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Segoe UI Webfont\"",
+          "color": "rgb(27, 27, 27)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": "https://login.microsoftonline.com/common/login",
+        "method": "post",
+        "input_count": 21
+      },
+      {
+        "action": null,
+        "method": "post",
+        "input_count": 0
+      }
+    ],
+    "images_count": 2,
+    "imagesWithoutAlt": 1,
+    "layout": {
+      "totalElements": 114,
+      "flexContainers": 1,
+      "gridContainers": 0,
+      "fixedElements": 3
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 89,
+      "wordCount": 15
+    },
+    "focusable": [
+      {
+        "tag": "INPUT",
+        "id": "i0116",
+        "classes": [
+          "form-control",
+          "ltr_override",
+          "input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "i0118",
+        "classes": [
+          "moveOffScreen"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": "cantAccessAccount",
+        "classes": [],
+        "text": "Can’t access your account?"
+      },
+      {
+        "tag": "INPUT",
+        "id": "idSIButton9",
+        "classes": [
+          "win-button",
+          "button_primary",
+          "high-contrast-overrides"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "i0327",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "table"
+        ],
+        "text": "Sign-in options"
+      },
+      {
+        "tag": "A",
+        "id": "ftrTerms",
+        "classes": [
+          "footer-content",
+          "ext-footer-content",
+          "footer-item"
+        ],
+        "text": "Terms of use"
+      },
+      {
+        "tag": "A",
+        "id": "ftrPrivacy",
+        "classes": [
+          "footer-content",
+          "ext-footer-content",
+          "footer-item"
+        ],
+        "text": "Privacy & cookies"
+      },
+      {
+        "tag": "A",
+        "id": "moreOptions",
+        "classes": [
+          "footer-content",
+          "ext-footer-content",
+          "footer-item"
+        ],
+        "text": "..."
+      }
+    ],
+    "domStructureHash": ""
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,254)",
+      "rgb(13,111,187)",
+      "rgb(174,180,184)",
+      "rgb(220,227,233)"
+    ],
+    "whitespace_ratio": 0.9970725557182365
+  },
+  "ui_events": []
+}

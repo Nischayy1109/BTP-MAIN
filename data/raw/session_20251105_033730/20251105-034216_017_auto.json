@@ -1,0 +1,2287 @@
+{
+  "session_id": "session_20251105_033730",
+  "capture_id": "20251105-034216_017_auto",
+  "timestamp": "2025-11-05T03:42:19.858031",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.815)",
+  "sequence": 17,
+  "page": {
+    "url": "https://play.google.com/store/apps/details?id=in.gov.swayam.app",
+    "title": "Swayam - Apps on Google Play",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "TkFWeXlhR3BiSEVBREVSUzNXTE1kUUty",
+  "dom": {
+    "timestamp": "2025-11-04T22:12:18.025Z",
+    "url": "https://play.google.com/store/apps/details?id=in.gov.swayam.app",
+    "title": "Swayam - Apps on Google Play",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 1280
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Swayam",
+        "fontSize": "64px"
+      },
+      {
+        "tag": "H2",
+        "text": "About this app",
+        "fontSize": "22px"
+      },
+      {
+        "tag": "H2",
+        "text": "Data safety",
+        "fontSize": "22px"
+      },
+      {
+        "tag": "H2",
+        "text": "Ratings and reviews",
+        "fontSize": "22px"
+      },
+      {
+        "tag": "H2",
+        "text": "What’s new",
+        "fontSize": "22px"
+      },
+      {
+        "tag": "H2",
+        "text": "App support",
+        "fontSize": "22px"
+      },
+      {
+        "tag": "H2",
+        "text": "Similar apps",
+        "fontSize": "22px"
+      }
+    ],
+    "interactive_count": 41,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "uEz1ib",
+          "Y4jiDf"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/store/games",
+        "text": "Games",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(95, 99, 104)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "uEz1ib",
+          "VuUAje"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/store/apps",
+        "text": "Apps",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(1, 135, 95)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "uEz1ib",
+          "Y4jiDf"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/store/books",
+        "text": "Books",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(95, 99, 104)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "uEz1ib",
+          "Y4jiDf"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/store/apps/category/FAMILY",
+        "text": "Kids",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(95, 99, 104)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "f0UV3d"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Google Play logo",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/store/games",
+        "text": "google_logo Play",
+        "placeholder": null,
+        "visible": true,
+        "x": 28,
+        "y": 0,
+        "width": 168,
+        "height": 64,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "22px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(95, 99, 104)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Afmgcd"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://policies.google.com/privacy",
+        "text": "Privacy Policy",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(95, 99, 104)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Afmgcd"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://myaccount.google.com/termsofservice",
+        "text": "Terms of Service",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(95, 99, 104)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "uEz1ib",
+          "Y4jiDf"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/store/games",
+        "text": "Games",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(95, 99, 104)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "uEz1ib",
+          "VuUAje"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/store/apps",
+        "text": "Apps",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(1, 135, 95)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "uEz1ib",
+          "Y4jiDf"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/store/books",
+        "text": "Books",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(95, 99, 104)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "uEz1ib",
+          "Y4jiDf"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/store/apps/category/FAMILY",
+        "text": "Kids",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(95, 99, 104)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/store/apps/developer?id=SWAYAM+IITM",
+        "text": "SWAYAM IITM",
+        "placeholder": null,
+        "visible": true,
+        "x": 72,
+        "y": -1074,
+        "width": 104,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(1, 135, 95)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "WpHeLc",
+          "VfPpkd-mRLv6",
+          "VfPpkd-RLmnJb"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Education",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/store/apps/category/EDUCATION",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 72,
+        "y": -215,
+        "width": 98,
+        "height": 30,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(95, 99, 104)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "WpHeLc",
+          "VfPpkd-mRLv6"
+        ],
+        "role": null,
+        "aria": {
+          "label": "See more information on Data safety",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/store/apps/datasafety?id=in.gov.swayam.app",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 194,
+        "y": -151,
+        "width": 48,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://support.google.com/googleplay?p=data-safety&hl=en",
+        "text": "Learn more",
+        "placeholder": null,
+        "visible": true,
+        "x": 133,
+        "y": 20,
+        "width": 64,
+        "height": 14,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Roboto",
+          "color": "rgb(95, 99, 104)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "WpHeLc",
+          "VfPpkd-mRLv6",
+          "VfPpkd-RLmnJb"
+        ],
+        "role": null,
+        "aria": {
+          "label": "See more details on data safety",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/store/apps/datasafety?id=in.gov.swayam.app",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 93,
+        "y": 175,
+        "width": 88,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(1, 135, 95)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "aA0Vnf"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://support.google.com/googleplay/?p=report_content",
+        "text": "flagFlag as inappropriate",
+        "placeholder": null,
+        "visible": true,
+        "x": 72,
+        "y": 1583,
+        "width": 786,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Si6A0c",
+          "RrSxVb"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Website https://swayam.gov.in will open in a new window or tab.",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in",
+        "text": "publicWebsite",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Roboto",
+          "color": "rgb(95, 99, 104)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Si6A0c",
+          "RrSxVb"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Support email mailto:support@swayam2.ac.in will open in a new window or tab.",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "mailto:support@swayam2.ac.in",
+        "text": "emailSupport emailsupport@swayam2.ac.in",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Roboto",
+          "color": "rgb(95, 99, 104)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Si6A0c",
+          "RrSxVb"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Privacy Policy https://swayam.gov.in/m/privacy_policy will open in a new window or tab.",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/m/privacy_policy",
+        "text": "shieldPrivacy Policy",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Roboto",
+          "color": "rgb(95, 99, 104)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "11",
+        "classes": [
+          "VfPpkd-AznF2e",
+          "VfPpkd-AznF2e-OWXEXe-jJNx8e-QBLLGd",
+          "WbUJNb",
+          "FEsNhd",
+          "YmRZ5d"
+        ],
+        "role": "tab",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/store/games",
+        "text": "Games",
+        "placeholder": null,
+        "visible": true,
+        "x": 210,
+        "y": 0,
+        "width": 79,
+        "height": 64,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "1",
+        "classes": [
+          "VfPpkd-AznF2e",
+          "VfPpkd-AznF2e-OWXEXe-auswjd",
+          "VfPpkd-AznF2e-OWXEXe-jJNx8e-QBLLGd",
+          "WbUJNb",
+          "FEsNhd"
+        ],
+        "role": "tab",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/store/apps",
+        "text": "Apps",
+        "placeholder": null,
+        "visible": true,
+        "x": 289,
+        "y": 0,
+        "width": 67,
+        "height": 64,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "5",
+        "classes": [
+          "VfPpkd-AznF2e",
+          "VfPpkd-AznF2e-OWXEXe-jJNx8e-QBLLGd",
+          "WbUJNb",
+          "FEsNhd",
+          "YmRZ5d"
+        ],
+        "role": "tab",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/store/books",
+        "text": "Books",
+        "placeholder": null,
+        "visible": true,
+        "x": 355,
+        "y": 0,
+        "width": 73,
+        "height": 64,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "13",
+        "classes": [
+          "VfPpkd-AznF2e",
+          "VfPpkd-AznF2e-OWXEXe-jJNx8e-QBLLGd",
+          "WbUJNb",
+          "FEsNhd",
+          "YmRZ5d"
+        ],
+        "role": "tab",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/store/apps/category/FAMILY",
+        "text": "Kids",
+        "placeholder": null,
+        "visible": true,
+        "x": 429,
+        "y": 0,
+        "width": 61,
+        "height": 64,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "none",
+        "classes": [
+          "VfPpkd-AznF2e",
+          "VfPpkd-AznF2e-OWXEXe-jJNx8e-QBLLGd",
+          "WbUJNb",
+          "FEsNhd",
+          "YmRZ5d"
+        ],
+        "role": "tab",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "none",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-Bz112c-LgbsSe",
+          "yHy1rc",
+          "eT1oJ",
+          "mN1ivc"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Search",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "search",
+        "placeholder": null,
+        "visible": true,
+        "x": 1212,
+        "y": 8,
+        "width": 48,
+        "height": 48,
+        "zIndex": "0",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-Bz112c-LgbsSe",
+          "yHy1rc",
+          "eT1oJ",
+          "QDwDD",
+          "mN1ivc"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Help Center",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "help_outline",
+        "placeholder": null,
+        "visible": true,
+        "x": 1260,
+        "y": 8,
+        "width": 48,
+        "height": 48,
+        "zIndex": "0",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-Bz112c-LgbsSe",
+          "yHy1rc",
+          "eT1oJ",
+          "mN1ivc",
+          "PeWVCc"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Open account menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1308,
+        "y": 8,
+        "width": 48,
+        "height": 48,
+        "zIndex": "0",
+        "computed": {
+          "fontSize": "32px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-LgbsSe",
+          "VfPpkd-LgbsSe-OWXEXe-k8QpJ",
+          "VfPpkd-LgbsSe-OWXEXe-dgl2Hf",
+          "nCP5yc",
+          "AjY5Oe"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Install",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Install",
+        "placeholder": null,
+        "visible": true,
+        "x": 72,
+        "y": -944,
+        "width": 200,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(1, 135, 95)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-LgbsSe",
+          "VfPpkd-LgbsSe-OWXEXe-Bz112c-M1Soyc",
+          "VfPpkd-LgbsSe-OWXEXe-dgl2Hf",
+          "ksBjEc",
+          "lKxP2d"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Share",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Share",
+        "placeholder": null,
+        "visible": true,
+        "x": 288,
+        "y": -942,
+        "width": 86,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(1, 135, 95)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-Bz112c-LgbsSe",
+          "yHy1rc",
+          "eT1oJ",
+          "mN1ivc",
+          "yIoKuc"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Share",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "0",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-LgbsSe",
+          "VfPpkd-LgbsSe-OWXEXe-Bz112c-M1Soyc",
+          "VfPpkd-LgbsSe-OWXEXe-dgl2Hf",
+          "ksBjEc",
+          "lKxP2d"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Add to wishlist",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Add to wishlist",
+        "placeholder": null,
+        "visible": true,
+        "x": 382,
+        "y": -942,
+        "width": 146,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(1, 135, 95)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-Bz112c-LgbsSe",
+          "yHy1rc",
+          "eT1oJ",
+          "mN1ivc",
+          "LS2TS"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Add to wishlist",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "0",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-BIzmGd",
+          "SaBhMc",
+          "NNFoTc",
+          "zI3eKe",
+          "N7pe4e"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Scroll Next",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "chevron_right",
+        "placeholder": null,
+        "visible": true,
+        "x": 830,
+        "y": -703,
+        "width": 56,
+        "height": 56,
+        "zIndex": "0",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-Bz112c-LgbsSe",
+          "yHy1rc",
+          "eT1oJ",
+          "QDwDD",
+          "mN1ivc"
+        ],
+        "role": null,
+        "aria": {
+          "label": "See more information on About this app",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "arrow_forward",
+        "placeholder": null,
+        "visible": true,
+        "x": 227,
+        "y": -492,
+        "width": 48,
+        "height": 48,
+        "zIndex": "0",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-LgbsSe",
+          "VfPpkd-LgbsSe-OWXEXe-Bz112c-UbuQg",
+          "VfPpkd-LgbsSe-OWXEXe-dgl2Hf",
+          "LjDxcd",
+          "XhPA0b"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Ratings and reviews are verifiedinfo_outline",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(95, 99, 104)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-Bz112c-LgbsSe",
+          "yHy1rc",
+          "eT1oJ",
+          "QDwDD",
+          "mN1ivc"
+        ],
+        "role": null,
+        "aria": {
+          "label": "See more information on Ratings and reviews",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "arrow_forward",
+        "placeholder": null,
+        "visible": true,
+        "x": 280,
+        "y": 261,
+        "width": 48,
+        "height": 48,
+        "zIndex": "0",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-LgbsSe",
+          "VfPpkd-LgbsSe-OWXEXe-Bz112c-UbuQg",
+          "VfPpkd-LgbsSe-OWXEXe-dgl2Hf",
+          "LjDxcd",
+          "XhPA0b"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Ratings and reviews are verifiedinfo_outline",
+        "placeholder": null,
+        "visible": true,
+        "x": 614,
+        "y": 262,
+        "width": 244,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(95, 99, 104)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-Bz112c-LgbsSe",
+          "yHy1rc",
+          "eT1oJ",
+          "mN1ivc"
+        ],
+        "role": null,
+        "aria": {
+          "label": "More review actions",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "more_vert",
+        "placeholder": null,
+        "visible": true,
+        "x": 810,
+        "y": 555,
+        "width": 48,
+        "height": 48,
+        "zIndex": "0",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "Roboto",
+          "color": "rgb(95, 99, 104)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-Bz112c-LgbsSe",
+          "yHy1rc",
+          "eT1oJ",
+          "mN1ivc"
+        ],
+        "role": null,
+        "aria": {
+          "label": "More review actions",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "more_vert",
+        "placeholder": null,
+        "visible": true,
+        "x": 810,
+        "y": 823,
+        "width": 48,
+        "height": 48,
+        "zIndex": "0",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "Roboto",
+          "color": "rgb(95, 99, 104)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "g-recaptcha-response-100000",
+        "classes": [
+          "g-recaptcha-response"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "g-recaptcha-response",
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 27,
+    "imagesWithoutAlt": 6,
+    "layout": {
+      "totalElements": 1192,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 5
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 4866,
+      "wordCount": 795
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "uEz1ib",
+          "Y4jiDf"
+        ],
+        "text": "Games"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "uEz1ib",
+          "VuUAje"
+        ],
+        "text": "Apps"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "uEz1ib",
+          "Y4jiDf"
+        ],
+        "text": "Books"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "uEz1ib",
+          "Y4jiDf"
+        ],
+        "text": "Kids"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "f0UV3d"
+        ],
+        "text": "google_logo Play"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "11",
+        "classes": [
+          "VfPpkd-AznF2e",
+          "VfPpkd-AznF2e-OWXEXe-jJNx8e-QBLLGd",
+          "WbUJNb"
+        ],
+        "text": "Games"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "1",
+        "classes": [
+          "VfPpkd-AznF2e",
+          "VfPpkd-AznF2e-OWXEXe-auswjd",
+          "VfPpkd-AznF2e-OWXEXe-jJNx8e-QBLLGd"
+        ],
+        "text": "Apps"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "5",
+        "classes": [
+          "VfPpkd-AznF2e",
+          "VfPpkd-AznF2e-OWXEXe-jJNx8e-QBLLGd",
+          "WbUJNb"
+        ],
+        "text": "Books"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "13",
+        "classes": [
+          "VfPpkd-AznF2e",
+          "VfPpkd-AznF2e-OWXEXe-jJNx8e-QBLLGd",
+          "WbUJNb"
+        ],
+        "text": "Kids"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "none",
+        "classes": [
+          "VfPpkd-AznF2e",
+          "VfPpkd-AznF2e-OWXEXe-jJNx8e-QBLLGd",
+          "WbUJNb"
+        ],
+        "text": "none"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-Bz112c-LgbsSe",
+          "yHy1rc",
+          "eT1oJ"
+        ],
+        "text": "search"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-Bz112c-LgbsSe",
+          "yHy1rc",
+          "eT1oJ"
+        ],
+        "text": "help_outline"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-Bz112c-LgbsSe",
+          "yHy1rc",
+          "eT1oJ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "UL",
+        "id": null,
+        "classes": [
+          "VfPpkd-StrnGf-rymPhb",
+          "DMZ54e",
+          "Ll1HQd"
+        ],
+        "text": "Sign in with Googleplay_appsLibrary & de"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "VfPpkd-StrnGf-rymPhb-ibnC6b"
+        ],
+        "text": "Sign in with Google"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "VfPpkd-StrnGf-rymPhb-ibnC6b"
+        ],
+        "text": "play_appsLibrary & devices"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "VfPpkd-StrnGf-rymPhb-ibnC6b"
+        ],
+        "text": "paymentPayments & subscriptions"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "VfPpkd-StrnGf-rymPhb-ibnC6b"
+        ],
+        "text": "reviewsMy Play activity"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "VfPpkd-StrnGf-rymPhb-ibnC6b"
+        ],
+        "text": "redeemOffers"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "VfPpkd-StrnGf-rymPhb-ibnC6b"
+        ],
+        "text": "Play Pass"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "VfPpkd-StrnGf-rymPhb-ibnC6b"
+        ],
+        "text": "Personalization in Play"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "VfPpkd-StrnGf-rymPhb-ibnC6b"
+        ],
+        "text": "settingsSettings"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Afmgcd"
+        ],
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Afmgcd"
+        ],
+        "text": "Terms of Service"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "uEz1ib",
+          "Y4jiDf"
+        ],
+        "text": "Games"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "uEz1ib",
+          "VuUAje"
+        ],
+        "text": "Apps"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "uEz1ib",
+          "Y4jiDf"
+        ],
+        "text": "Books"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "uEz1ib",
+          "Y4jiDf"
+        ],
+        "text": "Kids"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "SWAYAM IITM"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "rXZODf"
+        ],
+        "text": "info"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "MKV5ee"
+        ],
+        "text": "info"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-LgbsSe",
+          "VfPpkd-LgbsSe-OWXEXe-k8QpJ",
+          "VfPpkd-LgbsSe-OWXEXe-dgl2Hf"
+        ],
+        "text": "Install"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-LgbsSe",
+          "VfPpkd-LgbsSe-OWXEXe-Bz112c-M1Soyc",
+          "VfPpkd-LgbsSe-OWXEXe-dgl2Hf"
+        ],
+        "text": "Share"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-Bz112c-LgbsSe",
+          "yHy1rc",
+          "eT1oJ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-LgbsSe",
+          "VfPpkd-LgbsSe-OWXEXe-Bz112c-M1Soyc",
+          "VfPpkd-LgbsSe-OWXEXe-dgl2Hf"
+        ],
+        "text": "Add to wishlist"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-Bz112c-LgbsSe",
+          "yHy1rc",
+          "eT1oJ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "IMG",
+        "id": null,
+        "classes": [
+          "T75of",
+          "B5GQxf"
+        ],
+        "text": null
+      },
+      {
+        "tag": "IMG",
+        "id": null,
+        "classes": [
+          "T75of",
+          "B5GQxf"
+        ],
+        "text": null
+      },
+      {
+        "tag": "IMG",
+        "id": null,
+        "classes": [
+          "T75of",
+          "B5GQxf"
+        ],
+        "text": null
+      },
+      {
+        "tag": "IMG",
+        "id": null,
+        "classes": [
+          "T75of",
+          "B5GQxf"
+        ],
+        "text": null
+      },
+      {
+        "tag": "IMG",
+        "id": null,
+        "classes": [
+          "T75of",
+          "B5GQxf"
+        ],
+        "text": null
+      },
+      {
+        "tag": "IMG",
+        "id": null,
+        "classes": [
+          "T75of",
+          "B5GQxf"
+        ],
+        "text": null
+      },
+      {
+        "tag": "IMG",
+        "id": null,
+        "classes": [
+          "T75of",
+          "B5GQxf"
+        ],
+        "text": null
+      },
+      {
+        "tag": "IMG",
+        "id": null,
+        "classes": [
+          "T75of",
+          "B5GQxf"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-BIzmGd",
+          "SaBhMc",
+          "NNFoTc"
+        ],
+        "text": "chevron_right"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-Bz112c-LgbsSe",
+          "yHy1rc",
+          "eT1oJ"
+        ],
+        "text": "arrow_forward"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "WpHeLc",
+          "VfPpkd-mRLv6",
+          "VfPpkd-RLmnJb"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "WpHeLc",
+          "VfPpkd-mRLv6"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Learn more"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "WpHeLc",
+          "VfPpkd-mRLv6",
+          "VfPpkd-RLmnJb"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-LgbsSe",
+          "VfPpkd-LgbsSe-OWXEXe-Bz112c-UbuQg",
+          "VfPpkd-LgbsSe-OWXEXe-dgl2Hf"
+        ],
+        "text": "Ratings and reviews are verifiedinfo_out"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-Bz112c-LgbsSe",
+          "yHy1rc",
+          "eT1oJ"
+        ],
+        "text": "arrow_forward"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-LgbsSe",
+          "VfPpkd-LgbsSe-OWXEXe-Bz112c-UbuQg",
+          "VfPpkd-LgbsSe-OWXEXe-dgl2Hf"
+        ],
+        "text": "Ratings and reviews are verifiedinfo_out"
+      },
+      {
+        "tag": "DIV",
+        "id": "formFactor_2",
+        "classes": [
+          "D3Qfie",
+          "VfPpkd-ksKsZd-XxIAqe",
+          "KKjvXb"
+        ],
+        "text": "phone_androidPhone"
+      },
+      {
+        "tag": "DIV",
+        "id": "formFactor_3",
+        "classes": [
+          "D3Qfie",
+          "VfPpkd-ksKsZd-XxIAqe",
+          "kofMvc"
+        ],
+        "text": "tablet_androidTablet"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-Bz112c-LgbsSe",
+          "yHy1rc",
+          "eT1oJ"
+        ],
+        "text": "more_vert"
+      },
+      {
+        "tag": "UL",
+        "id": null,
+        "classes": [
+          "VfPpkd-StrnGf-rymPhb",
+          "DMZ54e"
+        ],
+        "text": "Flag inappropriate"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "bO7Z3c",
+          "VfPpkd-StrnGf-rymPhb-ibnC6b"
+        ],
+        "text": "Flag inappropriate"
+      },
+      {
+        "tag": "DIV",
+        "id": "ee87d249-1dd9-4729-855c-347324ee02b0::1",
+        "classes": [
+          "D3Qfie",
+          "VfPpkd-ksKsZd-XxIAqe",
+          "UQI9cd"
+        ],
+        "text": "Yes"
+      },
+      {
+        "tag": "DIV",
+        "id": "ee87d249-1dd9-4729-855c-347324ee02b0::2",
+        "classes": [
+          "D3Qfie",
+          "VfPpkd-ksKsZd-XxIAqe",
+          "UQI9cd"
+        ],
+        "text": "No"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-Bz112c-LgbsSe",
+          "yHy1rc",
+          "eT1oJ"
+        ],
+        "text": "more_vert"
+      },
+      {
+        "tag": "UL",
+        "id": null,
+        "classes": [
+          "VfPpkd-StrnGf-rymPhb",
+          "DMZ54e"
+        ],
+        "text": "Flag inappropriate"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "bO7Z3c",
+          "VfPpkd-StrnGf-rymPhb-ibnC6b"
+        ],
+        "text": "Flag inappropriate"
+      },
+      {
+        "tag": "DIV",
+        "id": "1db8ee00-4d9d-42d3-bec6-9c1ecde6f176::1",
+        "classes": [
+          "D3Qfie",
+          "VfPpkd-ksKsZd-XxIAqe",
+          "UQI9cd"
+        ],
+        "text": "Yes"
+      },
+      {
+        "tag": "DIV",
+        "id": "1db8ee00-4d9d-42d3-bec6-9c1ecde6f176::2",
+        "classes": [
+          "D3Qfie",
+          "VfPpkd-ksKsZd-XxIAqe",
+          "UQI9cd"
+        ],
+        "text": "No"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-Bz112c-LgbsSe",
+          "yHy1rc",
+          "eT1oJ"
+        ],
+        "text": "more_vert"
+      },
+      {
+        "tag": "UL",
+        "id": null,
+        "classes": [
+          "VfPpkd-StrnGf-rymPhb",
+          "DMZ54e"
+        ],
+        "text": "Flag inappropriate"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "bO7Z3c",
+          "VfPpkd-StrnGf-rymPhb-ibnC6b"
+        ],
+        "text": "Flag inappropriate"
+      },
+      {
+        "tag": "DIV",
+        "id": "da8d9311-b904-4b7e-be3b-f0321cca15e7::1",
+        "classes": [
+          "D3Qfie",
+          "VfPpkd-ksKsZd-XxIAqe",
+          "UQI9cd"
+        ],
+        "text": "Yes"
+      },
+      {
+        "tag": "DIV",
+        "id": "da8d9311-b904-4b7e-be3b-f0321cca15e7::2",
+        "classes": [
+          "D3Qfie",
+          "VfPpkd-ksKsZd-XxIAqe",
+          "UQI9cd"
+        ],
+        "text": "No"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-LgbsSe",
+          "VfPpkd-LgbsSe-OWXEXe-dgl2Hf",
+          "ksBjEc"
+        ],
+        "text": "See all reviews"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "aA0Vnf"
+        ],
+        "text": "flagFlag as inappropriate"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-Bz112c-LgbsSe",
+          "yHy1rc",
+          "eT1oJ"
+        ],
+        "text": "expand_more"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Si6A0c",
+          "RrSxVb"
+        ],
+        "text": "publicWebsite"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Si6A0c",
+          "RrSxVb"
+        ],
+        "text": "emailSupport emailsupport@swayam2.ac.in"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Si6A0c",
+          "RrSxVb"
+        ],
+        "text": "shieldPrivacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "WpHeLc",
+          "VfPpkd-mRLv6"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Si6A0c",
+          "nT2RTe"
+        ],
+        "text": "HCL GUVIGUVI Geek Network4.5star"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Si6A0c",
+          "nT2RTe"
+        ],
+        "text": "StudycallerSTUDYCALLER4.8star"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Si6A0c",
+          "nT2RTe"
+        ],
+        "text": "NextOS (NextLearningPlatform)NextEducati"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Si6A0c",
+          "nT2RTe"
+        ],
+        "text": "ExamGOAL: Exam Preparation AppExamGOAL4."
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Si6A0c",
+          "nT2RTe"
+        ],
+        "text": "UPPSC App:Previous Year PapersEduRev: Le"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Si6A0c",
+          "nT2RTe"
+        ],
+        "text": "Exam Preparation: Live ClassesGradeup4.3"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "aA0Vnf"
+        ],
+        "text": "flagFlag as inappropriate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AU8vyc"
+        ],
+        "text": "Play Pass"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AU8vyc"
+        ],
+        "text": "Play Points"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AU8vyc"
+        ],
+        "text": "Gift cards"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AU8vyc"
+        ],
+        "text": "Redeem"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AU8vyc"
+        ],
+        "text": "Refund policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AU8vyc"
+        ],
+        "text": "Parent Guide"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AU8vyc"
+        ],
+        "text": "Family sharing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AU8vyc"
+        ],
+        "text": "Terms of Service"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AU8vyc"
+        ],
+        "text": "Privacy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AU8vyc"
+        ],
+        "text": "About Google Play"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AU8vyc"
+        ],
+        "text": "Developers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AU8vyc"
+        ],
+        "text": "Google Store"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "g-recaptcha-response-100000",
+        "classes": [
+          "g-recaptcha-response"
+        ],
+        "text": null
+      }
+    ],
+    "domStructureHash": "TkFWeXlhR3BiSEVBREVSUzNXTE1kUUty"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,254)",
+      "rgb(73,102,108)",
+      "rgb(225,227,228)",
+      "rgb(152,171,174)"
+    ],
+    "whitespace_ratio": 0.9710580224356345
+  },
+  "ui_events": []
+}

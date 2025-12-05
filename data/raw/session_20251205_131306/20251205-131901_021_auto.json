@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_131306",
+  "capture_id": "20251205-131901_021_auto",
+  "timestamp": "2025-12-05T13:19:07.246728",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.555)",
+  "sequence": 21,
+  "page": {
+    "url": "https://www.edx.org/bachelors/online-bachelors-degree-finance",
+    "title": "Online bachelor's in finance degrees | edX",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-12-05T07:49:02.813Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(252,252,252)",
+      "rgb(10,46,50)",
+      "rgb(228,229,228)",
+      "rgb(153,152,144)"
+    ],
+    "whitespace_ratio": 0.9583441460684488
+  },
+  "ui_events": []
+}

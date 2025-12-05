@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_020501",
+  "capture_id": "20251205-021023_013_auto_click_1",
+  "timestamp": "2025-12-05T02:10:25.580029",
+  "label": "auto_click_1",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.620)",
+  "sequence": 13,
+  "page": {
+    "url": "https://nptel.ac.in/localchapter",
+    "title": "",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation.",
+    "timestamp": "2025-12-05T02:10:23.863627",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(251,251,252)",
+      "rgb(77,80,119)",
+      "rgb(192,190,197)",
+      "rgb(198,150,79)"
+    ],
+    "whitespace_ratio": 0.9356954612005857
+  },
+  "ui_events": []
+}

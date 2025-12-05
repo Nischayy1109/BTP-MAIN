@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_131306",
+  "capture_id": "20251205-133832_089_auto",
+  "timestamp": "2025-12-05T13:38:38.902225",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.646)",
+  "sequence": 89,
+  "page": {
+    "url": "https://www.edx.org/learn/architecture",
+    "title": "Learn architecture online | Courses and degrees | edX",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-12-05T08:08:33.646Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(36,67,67)",
+      "rgb(245,244,243)",
+      "rgb(2,33,36)",
+      "rgb(136,149,147)"
+    ],
+    "whitespace_ratio": 0.9676771851172058
+  },
+  "ui_events": []
+}

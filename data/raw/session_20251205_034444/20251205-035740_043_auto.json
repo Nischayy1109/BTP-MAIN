@@ -1,0 +1,1095 @@
+{
+  "session_id": "session_20251205_034444",
+  "capture_id": "20251205-035740_043_auto",
+  "timestamp": "2025-12-05T03:57:44.313252",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.453)",
+  "sequence": 43,
+  "page": {
+    "url": "https://diksha.gov.in/help/administrator/manage-users/index.html",
+    "title": "Manage Users",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSb2xkLWhlYWRlck5BVm5hdmJh",
+  "dom": {
+    "timestamp": "2025-12-04T22:27:43.452Z",
+    "url": "https://diksha.gov.in/help/administrator/manage-users/index.html",
+    "title": "Manage Users",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H4",
+        "text": "Manage Users",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H1",
+        "text": "Manage Users",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H2",
+        "text": "Contents",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H2",
+        "text": "Prerequisites",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H2",
+        "text": "Uploading User",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H2",
+        "text": "Searching for User",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H2",
+        "text": "Assigning User Roles",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H2",
+        "text": "User and Organisation Data",
+        "fontSize": "20px"
+      }
+    ],
+    "interactive_count": 25,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "navbar-brand",
+          "p-0"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/#",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 81,
+        "y": 1,
+        "width": 140,
+        "height": 72,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "20px",
+          "fontFamily": "Lato",
+          "color": "rgb(74, 74, 74)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "brd-none",
+          "btn",
+          "btn-header"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/resources",
+        "text": "Sign In",
+        "placeholder": null,
+        "visible": true,
+        "x": 843,
+        "y": 21,
+        "width": 158,
+        "height": 37,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(2, 79, 157)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/getting-started/explore-diksha/index.html",
+        "text": "Getting Started",
+        "placeholder": null,
+        "visible": true,
+        "x": 91,
+        "y": 75,
+        "width": 117,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/administrator/manage-users/index.html",
+        "text": "Administrator",
+        "placeholder": null,
+        "visible": true,
+        "x": 208,
+        "y": 75,
+        "width": 104,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/creator/content-lifecycle/index.html",
+        "text": "Creator",
+        "placeholder": null,
+        "visible": true,
+        "x": 312,
+        "y": 75,
+        "width": 66,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/reviewer/review-content/index.html",
+        "text": "Reviewer",
+        "placeholder": null,
+        "visible": true,
+        "x": 378,
+        "y": 75,
+        "width": 79,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/energised-textbooks/book-material-creation/index.html",
+        "text": "Energised Textbooks",
+        "placeholder": null,
+        "visible": true,
+        "x": 456,
+        "y": 75,
+        "width": 155,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/courses/overview/index.html",
+        "text": "Courses",
+        "placeholder": null,
+        "visible": true,
+        "x": 611,
+        "y": 75,
+        "width": 72,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/surveys/overview/index.html",
+        "text": "Surveys",
+        "placeholder": null,
+        "visible": true,
+        "x": 683,
+        "y": 75,
+        "width": 70,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/observations/overview/index.html",
+        "text": "Observations",
+        "placeholder": null,
+        "visible": true,
+        "x": 753,
+        "y": 75,
+        "width": 104,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/projects/overview/index.html",
+        "text": "Projects",
+        "placeholder": null,
+        "visible": true,
+        "x": 858,
+        "y": 75,
+        "width": 70,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/programs/overview/index.html",
+        "text": "Programs",
+        "placeholder": null,
+        "visible": true,
+        "x": 928,
+        "y": 75,
+        "width": 81,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/release-notes/index.html",
+        "text": "Release Notes",
+        "placeholder": null,
+        "visible": true,
+        "x": 1009,
+        "y": 75,
+        "width": 114,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/faqs/user/index.html",
+        "text": "FAQs",
+        "placeholder": null,
+        "visible": true,
+        "x": 1123,
+        "y": 75,
+        "width": 54,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/diksha-oss/index.html",
+        "text": "DIKSHA - OSS",
+        "placeholder": null,
+        "visible": true,
+        "x": 1177,
+        "y": 75,
+        "width": 116,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/administrator/manage-users/index.html",
+        "text": "Manage Users",
+        "placeholder": null,
+        "visible": true,
+        "x": 114,
+        "y": 150,
+        "width": 116,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Lato",
+          "color": "rgb(0, 50, 87)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/administrator/view-dashboard/index.html",
+        "text": "View Dashboard",
+        "placeholder": null,
+        "visible": true,
+        "x": 248,
+        "y": 150,
+        "width": 127,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/administrator/communication-console/index.html",
+        "text": "Communication Console",
+        "placeholder": null,
+        "visible": true,
+        "x": 393,
+        "y": 150,
+        "width": 173,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/administrator/program-dashboard/index.html",
+        "text": "Program Dashboard",
+        "placeholder": null,
+        "visible": true,
+        "x": 584,
+        "y": 150,
+        "width": 149,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/administrator/manage-users/",
+        "text": "Manage Users",
+        "placeholder": null,
+        "visible": true,
+        "x": 136,
+        "y": 309,
+        "width": 119,
+        "height": 23,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(0, 93, 162)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "navbar-toggle",
+          "collapsed"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(74, 74, 74)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "searchBox__button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "submit",
+        "href": null,
+        "text": "search",
+        "placeholder": null,
+        "visible": true,
+        "x": 1194,
+        "y": 21,
+        "width": 36,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "30px",
+          "fontFamily": "Lato",
+          "color": "rgb(170, 170, 170)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "pull-right",
+          "btn-pdf"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Print page",
+        "placeholder": null,
+        "visible": true,
+        "x": 1123,
+        "y": 218,
+        "width": 127,
+        "height": 56,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(0, 93, 176)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "searchBoxInput",
+        "classes": [
+          "searchBox__input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "q",
+        "type": "search",
+        "href": null,
+        "text": null,
+        "placeholder": "Search",
+        "visible": true,
+        "x": 1021,
+        "y": 21,
+        "width": 214,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(74, 74, 74)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "d-block",
+          "hide"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Contact for queries: support[at]teamdiksha[dot]org",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": "/search.html",
+        "method": "get",
+        "input_count": 1
+      }
+    ],
+    "images_count": 15,
+    "imagesWithoutAlt": 1,
+    "layout": {
+      "totalElements": 236,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 2
+    },
+    "accessibility": {
+      "linksWithoutText": 1
+    },
+    "textDensity": {
+      "totalTextLength": 1850,
+      "wordCount": 290
+    },
+    "focusable": [
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "navbar-toggle",
+          "collapsed"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "navbar-brand",
+          "p-0"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "brd-none",
+          "btn",
+          "btn-header"
+        ],
+        "text": "Sign In"
+      },
+      {
+        "tag": "INPUT",
+        "id": "searchBoxInput",
+        "classes": [
+          "searchBox__input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "searchBox__button"
+        ],
+        "text": "search"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Getting Started"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Administrator"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Creator"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Reviewer"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Energised Textbooks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Surveys"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Observations"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Projects"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Programs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Release Notes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "FAQs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "DIKSHA - OSS"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Manage Users"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "View Dashboard"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Communication Console"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Program Dashboard"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Manage Users"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Search and Update User Profiles"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Assign User Roles"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "User and Organisation Data"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "pull-right",
+          "btn-pdf"
+        ],
+        "text": "Print page"
+      },
+      {
+        "tag": "A",
+        "id": "toctogglelink",
+        "classes": [
+          "internal"
+        ],
+        "text": "Hide"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "1 . Prerequisites"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "2 . Uploading User"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "3 . Searching for User"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "4 . Assigning User Roles"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "5 . User and Organisation Data"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Uploading User"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Searching user"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Assigning User Roles"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "User and Organisation Data"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-link",
+          "footer-link"
+        ],
+        "text": "View DIKSHA Strategy and Approach paper"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-link",
+          "d-inline-block"
+        ],
+        "text": "Terms and Policies"
+      },
+      {
+        "tag": "A",
+        "id": "toTop",
+        "classes": [
+          "scrollup"
+        ],
+        "text": "To Top"
+      }
+    ],
+    "domStructureHash": "SEVBREVSb2xkLWhlYWRlck5BVm5hdmJh"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(246,247,248)",
+      "rgb(6,88,160)",
+      "rgb(177,189,200)",
+      "rgb(9,57,93)"
+    ],
+    "whitespace_ratio": 0.964315028838191
+  },
+  "ui_events": []
+}

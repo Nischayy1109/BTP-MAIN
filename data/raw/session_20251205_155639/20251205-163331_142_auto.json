@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_155639",
+  "capture_id": "20251205-163331_142_auto",
+  "timestamp": "2025-12-05T16:33:35.404407",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.639)",
+  "sequence": 142,
+  "page": {
+    "url": "https://login.microsoftonline.com/0e2ed455-96af-4100-bed3-a8e5fd981685/oauth2/authorize?client%5Fid=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&response%5Fmode=form%5Fpost&response%5Ftype=code%20id%5Ftoken&resource=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&scope=openid&nonce=B0A79F2DDBDE1BBF03E6A0D0245E3A75974382F42E72CBE0%2DDAB66BFA1121CAC9EAAA05BBF086311C32A573FB2CDFA31300A215CBF0BCE131&redirect%5Furi=https%3A%2F%2Fopenuniv%2Esharepoint%2Ecom%2F%5Fforms%2Fdefault%2Easpx&state=OD0w&claims=%7B%22id%5Ftoken%22%3A%7B%22xms%5Fcc%22%3A%7B%22values%22%3A%5B%22CP1%22%5D%7D%7D%7D&wsucxt=1&cobrandid=11bd8083%2D87e0%2D41b5%2Dbb78%2D0bc43c8a8e8a&client%2Drequest%2Did=b405e0a1%2D4085%2De000%2Dae5a%2D5a5ffc4ee3ec&sso_reload=true",
+    "title": "Sign in to your account",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-12-05T11:03:32.941Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(242,242,242)",
+      "rgb(255,255,255)",
+      "rgb(229,229,229)",
+      "rgb(236,236,236)"
+    ],
+    "whitespace_ratio": 0.9987367821701643
+  },
+  "ui_events": []
+}

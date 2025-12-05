@@ -1,0 +1,496 @@
+{
+  "session_id": "session_20251205_151302",
+  "capture_id": "20251205-154434_036_auto",
+  "timestamp": "2025-12-05T15:44:46.457136",
+  "label": "auto",
+  "manual": false,
+  "reason": "Visual changed (sim=0.110)",
+  "sequence": 36,
+  "page": {
+    "url": "https://www.spotify.com/in-en/about-us/contact/",
+    "title": "Contact - Spotify",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "TUFJTnNjLWVjMDAwM2ZhLTBkdWxwU0lI",
+  "dom": {
+    "timestamp": "2025-12-05T10:14:35.666Z",
+    "url": "https://accounts.spotify.com/en/login?continue=https%3A%2F%2Fopen.spotify.com%2F__noul__%3Fl2l%3D1%26nd%3D1&_locale=en-IN",
+    "title": "Spotify",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Welcome back",
+        "fontSize": "48px"
+      }
+    ],
+    "interactive_count": 10,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "encore-text-body-medium-bold",
+          "e-91132-focus-border",
+          "e-91132-button--medium",
+          "e-91132-button--leading",
+          "e-91132-button-secondary--text-base"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/en/login/phone?continue=https%3A%2F%2Fopen.spotify.com%2F__noul__%3Fl2l%3D1%26nd%3D1%26flow_ctx%3D44fff878-cc54-4641-bc87-5a9174a469b7%253A1764951275&flow_ctx=44fff878-cc54-4641-bc87-5a9174a469b7%3A1764951275",
+        "text": "Continue with phone number",
+        "placeholder": null,
+        "visible": true,
+        "x": 521,
+        "y": 217,
+        "width": 324,
+        "height": 346,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Times New Roman\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "encore-text-body-medium-bold",
+          "e-91132-focus-border",
+          "e-91132-button--medium",
+          "e-91132-button--leading",
+          "e-91132-button-secondary--text-base"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/en/login/google?continue=https%3A%2F%2Fopen.spotify.com%2F__noul__%3Fl2l%3D1%26nd%3D1%26flow_ctx%3D44fff878-cc54-4641-bc87-5a9174a469b7%253A1764951275&flow_ctx=44fff878-cc54-4641-bc87-5a9174a469b7%3A1764951275",
+        "text": "Continue with Google",
+        "placeholder": null,
+        "visible": true,
+        "x": 521,
+        "y": 564,
+        "width": 324,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Times New Roman\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "encore-text-body-medium-bold",
+          "e-91132-focus-border",
+          "e-91132-button--medium",
+          "e-91132-button--leading",
+          "e-91132-button-secondary--text-base"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/en/login/facebook?continue=https%3A%2F%2Fopen.spotify.com%2F__noul__%3Fl2l%3D1%26nd%3D1%26flow_ctx%3D44fff878-cc54-4641-bc87-5a9174a469b7%253A1764951275&flow_ctx=44fff878-cc54-4641-bc87-5a9174a469b7%3A1764951275",
+        "text": "Continue with Facebook",
+        "placeholder": null,
+        "visible": true,
+        "x": 521,
+        "y": 592,
+        "width": 324,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Times New Roman\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "encore-text-body-medium-bold",
+          "e-91132-focus-border",
+          "e-91132-button--medium",
+          "e-91132-button--leading",
+          "e-91132-button-secondary--text-base"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/en/login/apple?continue=https%3A%2F%2Fopen.spotify.com%2F__noul__%3Fl2l%3D1%26nd%3D1%26flow_ctx%3D44fff878-cc54-4641-bc87-5a9174a469b7%253A1764951275&flow_ctx=44fff878-cc54-4641-bc87-5a9174a469b7%3A1764951275",
+        "text": "Continue with Apple",
+        "placeholder": null,
+        "visible": true,
+        "x": 521,
+        "y": 620,
+        "width": 324,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Times New Roman\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91132-button",
+          "e-91132-button-tertiary",
+          "e-91132-overflow-wrap-anywhere",
+          "e-91132-baseline",
+          "encore-text-body-medium-bold"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/en/login/signup?continue=https%3A%2F%2Fopen.spotify.com%2F__noul__%3Fl2l%3D1%26nd%3D1%26flow_ctx%3D44fff878-cc54-4641-bc87-5a9174a469b7%253A1764951275&flow_ctx=44fff878-cc54-4641-bc87-5a9174a469b7%3A1764951275",
+        "text": "Sign up",
+        "placeholder": null,
+        "visible": true,
+        "x": 521,
+        "y": 698,
+        "width": 324,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Times New Roman\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91132-text-link",
+          "e-91132-baseline",
+          "e-91132-overflow-wrap-anywhere",
+          "e-91132-text-link--colors",
+          "e-91132-text-link--use-focus"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://policies.google.com/privacy",
+        "text": "Privacy Policy",
+        "placeholder": null,
+        "visible": true,
+        "x": 592,
+        "y": 847,
+        "width": 94,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Times New Roman\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91132-text-link",
+          "e-91132-baseline",
+          "e-91132-overflow-wrap-anywhere",
+          "e-91132-text-link--colors",
+          "e-91132-text-link--use-focus"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://policies.google.com/terms",
+        "text": "Terms of Service",
+        "placeholder": null,
+        "visible": true,
+        "x": 717,
+        "y": 847,
+        "width": 109,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Times New Roman\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "encore-text-body-medium-bold",
+          "e-91132-focus-border",
+          "e-91132-button-primary",
+          "e-91132-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "submit",
+        "href": null,
+        "text": "Continue",
+        "placeholder": null,
+        "visible": true,
+        "x": 521,
+        "y": 178,
+        "width": 324,
+        "height": 21,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"Times New Roman\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(240, 240, 240)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "username",
+        "classes": [
+          "e-91132-form-input",
+          "e-91132-baseline",
+          "e-91132-form-control",
+          "encore-text-body-medium",
+          "e-91132-focus-border"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 521,
+        "y": 156,
+        "width": 170,
+        "height": 21,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"Times New Roman\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "e-91132-form-group__label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Email or username",
+        "placeholder": null,
+        "visible": true,
+        "x": 521,
+        "y": 138,
+        "width": 121,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Times New Roman\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": null,
+        "method": "get",
+        "input_count": 1
+      }
+    ],
+    "images_count": 0,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 86,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 0
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 261,
+      "wordCount": 42
+    },
+    "focusable": [
+      {
+        "tag": "INPUT",
+        "id": "username",
+        "classes": [
+          "e-91132-form-input",
+          "e-91132-baseline",
+          "e-91132-form-control"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "encore-text-body-medium-bold",
+          "e-91132-focus-border",
+          "e-91132-button-primary"
+        ],
+        "text": "Continue"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "encore-text-body-medium-bold",
+          "e-91132-focus-border",
+          "e-91132-button--medium"
+        ],
+        "text": "Continue with phone number"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "encore-text-body-medium-bold",
+          "e-91132-focus-border",
+          "e-91132-button--medium"
+        ],
+        "text": "Continue with Google"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "encore-text-body-medium-bold",
+          "e-91132-focus-border",
+          "e-91132-button--medium"
+        ],
+        "text": "Continue with Facebook"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "encore-text-body-medium-bold",
+          "e-91132-focus-border",
+          "e-91132-button--medium"
+        ],
+        "text": "Continue with Apple"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91132-button",
+          "e-91132-button-tertiary",
+          "e-91132-overflow-wrap-anywhere"
+        ],
+        "text": "Sign up"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91132-text-link",
+          "e-91132-baseline",
+          "e-91132-overflow-wrap-anywhere"
+        ],
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e-91132-text-link",
+          "e-91132-baseline",
+          "e-91132-overflow-wrap-anywhere"
+        ],
+        "text": "Terms of Service"
+      }
+    ],
+    "domStructureHash": "TUFJTnNjLWVjMDAwM2ZhLTBkdWxwU0lI"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(168,170,169)",
+      "rgb(254,254,254)",
+      "rgb(1,1,1)",
+      "rgb(214,215,215)"
+    ],
+    "whitespace_ratio": 0.9662190230184627
+  },
+  "ui_events": []
+}

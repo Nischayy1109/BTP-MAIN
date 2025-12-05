@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251105_004901",
+  "capture_id": "20251105-021317_140_auto",
+  "timestamp": "2025-11-05T02:13:21.503584",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.795)",
+  "sequence": 140,
+  "page": {
+    "url": "https://onlinecourses.nptel.ac.in/noc25_ge68/unit?unit=82&assessment=200",
+    "title": "Conservation Geography - - Unit 15 - Week-12 Special topics in Geography and conservation",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-11-04T20:43:19.464Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(250,250,250)",
+      "rgb(157,68,66)",
+      "rgb(201,200,197)",
+      "rgb(224,226,224)"
+    ],
+    "whitespace_ratio": 0.975382758893501
+  },
+  "ui_events": []
+}

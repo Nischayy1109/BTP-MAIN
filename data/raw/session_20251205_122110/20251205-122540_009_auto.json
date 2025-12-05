@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_122110",
+  "capture_id": "20251205-122540_009_auto",
+  "timestamp": "2025-12-05T12:25:48.279227",
+  "label": "auto",
+  "manual": false,
+  "reason": "Visual changed (sim=0.498)",
+  "sequence": 9,
+  "page": {
+    "url": "https://www.codecademy.com/pages/interview-prep",
+    "title": "Technical Interview Prep | Codecademy",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+    "timestamp": "2025-12-05T12:25:43.554461",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(248,233,224)",
+      "rgb(21,27,49)",
+      "rgb(72,39,215)",
+      "rgb(243,202,2)"
+    ],
+    "whitespace_ratio": 0.9716010205206546
+  },
+  "ui_events": []
+}

@@ -1,0 +1,670 @@
+{
+  "session_id": "session_20251205_022835",
+  "capture_id": "20251205-023514_026_auto",
+  "timestamp": "2025-12-05T02:35:17.088450",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.567)",
+  "sequence": 26,
+  "page": {
+    "url": "https://nptel.ac.in/internship",
+    "title": "",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SDFzdmVsdGUtMW1oeHI1blNFQ1RJT05z",
+  "dom": {
+    "timestamp": "2025-12-04T21:05:16.114Z",
+    "url": "https://nptel.ac.in/internship",
+    "title": "",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 552
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "NPTEL Summer/ Winter Internship",
+        "fontSize": "22.7724px"
+      },
+      {
+        "tag": "H3",
+        "text": "About Us",
+        "fontSize": "19px"
+      }
+    ],
+    "interactive_count": 17,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nptellogo",
+          "svelte-1mhxr5n"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 127,
+        "y": -540,
+        "width": 148,
+        "height": 34,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 99, 247)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/documents",
+        "text": "Documents",
+        "placeholder": null,
+        "visible": true,
+        "x": 98,
+        "y": 655,
+        "width": 211,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(143, 144, 166)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/careers",
+        "text": "Careers",
+        "placeholder": null,
+        "visible": true,
+        "x": 98,
+        "y": 691,
+        "width": 211,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(143, 144, 166)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/initiative",
+        "text": "Help Videos",
+        "placeholder": null,
+        "visible": true,
+        "x": 98,
+        "y": 727,
+        "width": 211,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(143, 144, 166)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://bit.ly/NPTELLIVE",
+        "text": "Live Sessions",
+        "placeholder": null,
+        "visible": true,
+        "x": 98,
+        "y": 763,
+        "width": 211,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(143, 144, 166)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://drive.google.com/open?id=1-rayyPpKUzm36Yc-zjHZS485ng8VHjbQ",
+        "text": "Code of Conduct",
+        "placeholder": null,
+        "visible": true,
+        "x": 98,
+        "y": 799,
+        "width": 211,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(143, 144, 166)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/harddisk",
+        "text": "NPTEL Hard-disk",
+        "placeholder": null,
+        "visible": true,
+        "x": 98,
+        "y": 835,
+        "width": 211,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(143, 144, 166)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/semester",
+        "text": "Information on NPTEL semesters",
+        "placeholder": null,
+        "visible": true,
+        "x": 98,
+        "y": 871,
+        "width": 211,
+        "height": 72,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(143, 144, 166)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-jz8lnl"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "tel:044 2257 5905",
+        "text": "(044) 2257 5905",
+        "placeholder": null,
+        "visible": true,
+        "x": 804,
+        "y": 773,
+        "width": 128,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(96, 125, 139)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-jz8lnl"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "tel:044 2257 5908",
+        "text": "(044) 2257 5908",
+        "placeholder": null,
+        "visible": true,
+        "x": 942,
+        "y": 773,
+        "width": 129,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(96, 125, 139)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-jz8lnl"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "tel:9363218521",
+        "text": "9363218521",
+        "placeholder": null,
+        "visible": true,
+        "x": 1079,
+        "y": 773,
+        "width": 94,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(96, 125, 139)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-jz8lnl"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "mailto:support@nptel.iitm.ac.in",
+        "text": "support@nptel.iitm.ac.in",
+        "placeholder": null,
+        "visible": true,
+        "x": 822,
+        "y": 811,
+        "width": 184,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(96, 125, 139)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.facebook.com/pages/Nptel-India/1413735098927291",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 941,
+        "y": 1053,
+        "width": 70,
+        "height": 70,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://twitter.com/nptel_official",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1011,
+        "y": 1053,
+        "width": 70,
+        "height": 70,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.instagram.com/nptel_india/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1081,
+        "y": 1053,
+        "width": 70,
+        "height": 70,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.linkedin.com/company/nptel/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1151,
+        "y": 1053,
+        "width": 70,
+        "height": 70,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.youtube.com/user/nptelhrd",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1221,
+        "y": 1053,
+        "width": 70,
+        "height": 70,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 9,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 166,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 0
+    },
+    "accessibility": {
+      "linksWithoutText": 6
+    },
+    "textDensity": {
+      "totalTextLength": 2353,
+      "wordCount": 337
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nptellogo",
+          "svelte-1mhxr5n"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Documents"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Help Videos"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Live Sessions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Code of Conduct"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "NPTEL Hard-disk"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Information on NPTEL semesters"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-jz8lnl"
+        ],
+        "text": "(044) 2257 5905"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-jz8lnl"
+        ],
+        "text": "(044) 2257 5908"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-jz8lnl"
+        ],
+        "text": "9363218521"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-jz8lnl"
+        ],
+        "text": "support@nptel.iitm.ac.in"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      }
+    ],
+    "domStructureHash": "SDFzdmVsdGUtMW1oeHI1blNFQ1RJT05z"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(251,251,252)",
+      "rgb(36,74,136)",
+      "rgb(90,144,199)",
+      "rgb(205,202,209)"
+    ],
+    "whitespace_ratio": 0.9551594828020158
+  },
+  "ui_events": []
+}

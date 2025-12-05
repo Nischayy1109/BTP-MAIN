@@ -1,0 +1,32 @@
+{
+  "nodes": {
+    "https://example.com/": {
+      "first_seen": "2025-09-11T14:56:10.283687",
+      "title": "Example Domain"
+    },
+    "https://www.iana.org/help/example-domains": {
+      "first_seen": "2025-09-11T14:56:18.375057",
+      "title": "Example Domains"
+    },
+    "https://www.rfc-editor.org/rfc/rfc2606.html": {
+      "first_seen": "2025-09-11T14:56:24.203963",
+      "title": "RFC 2606: Reserved Top Level DNS Names"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://example.com/",
+      "to": "https://www.iana.org/help/example-domains",
+      "action": "auto",
+      "capture_id": "20250911-145610_001_auto",
+      "ts": "2025-09-11T14:56:18.375057"
+    },
+    {
+      "from": "https://www.iana.org/help/example-domains",
+      "to": "https://www.rfc-editor.org/rfc/rfc2606.html",
+      "action": "auto",
+      "capture_id": "20250911-145620_002_auto",
+      "ts": "2025-09-11T14:56:24.203963"
+    }
+  ]
+}

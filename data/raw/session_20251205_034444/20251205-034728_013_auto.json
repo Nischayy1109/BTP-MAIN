@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_034444",
+  "capture_id": "20251205-034728_013_auto",
+  "timestamp": "2025-12-05T03:47:31.635110",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.429)",
+  "sequence": 13,
+  "page": {
+    "url": "https://epathshala.nic.in/pages.php?id=privacy-policy&ln=en",
+    "title": "",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-12-04T22:17:29.590Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(253,253,253)",
+      "rgb(112,53,10)",
+      "rgb(214,213,212)",
+      "rgb(179,154,133)"
+    ],
+    "whitespace_ratio": 0.935165835020365
+  },
+  "ui_events": []
+}

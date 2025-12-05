@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251105_004901",
+  "capture_id": "20251105-020857_134_auto",
+  "timestamp": "2025-11-05T02:09:01.047979",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.620)",
+  "sequence": 134,
+  "page": {
+    "url": "https://onlinecourses.nptel.ac.in/noc25_ge68/unit?unit=16&assessment=189",
+    "title": "Conservation Geography - - Unit 4 - Week-1: Introduction to the course",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-11-04T20:38:59.736Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(250,250,250)",
+      "rgb(159,64,63)",
+      "rgb(202,203,199)",
+      "rgb(228,228,227)"
+    ],
+    "whitespace_ratio": 0.9765926636100994
+  },
+  "ui_events": []
+}

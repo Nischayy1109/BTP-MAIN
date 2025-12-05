@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_034444",
+  "capture_id": "20251205-034617_006_auto_click_1",
+  "timestamp": "2025-12-05T03:46:19.332629",
+  "label": "auto_click_1",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.518)",
+  "sequence": 6,
+  "page": {
+    "url": "https://epathshala.nic.in/epathshala.php?id=Students&ln=en",
+    "title": "Epathshala | Learning On The Go",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-12-04T22:16:17.986Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(131,136,88)",
+      "rgb(254,253,253)",
+      "rgb(107,49,8)",
+      "rgb(217,223,194)"
+    ],
+    "whitespace_ratio": 0.9527005652754632
+  },
+  "ui_events": []
+}

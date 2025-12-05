@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_131306",
+  "capture_id": "20251205-133539_080_auto",
+  "timestamp": "2025-12-05T13:35:49.013156",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.513)",
+  "sequence": 80,
+  "page": {
+    "url": "https://www.edx.org/resources",
+    "title": "Explore learning resources and guides | edX",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+    "timestamp": "2025-12-05T13:35:41.715154",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(252,252,252)",
+      "rgb(14,44,48)",
+      "rgb(204,222,227)",
+      "rgb(232,235,234)"
+    ],
+    "whitespace_ratio": 0.9375873929528687
+  },
+  "ui_events": []
+}

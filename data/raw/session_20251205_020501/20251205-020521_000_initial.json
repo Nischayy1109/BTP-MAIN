@@ -1,0 +1,2183 @@
+{
+  "session_id": "session_20251205_020501",
+  "capture_id": "20251205-020521_000_initial",
+  "timestamp": "2025-12-05T02:05:23.182973",
+  "label": "initial",
+  "manual": true,
+  "reason": "DOM changed, Visual changed (sim=1.000)",
+  "sequence": 0,
+  "page": {
+    "url": "https://nptel.ac.in/",
+    "title": "",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSc3ZlbHRlLTFlbHhhdWJIMnN2",
+  "dom": {
+    "timestamp": "2025-12-04T20:35:21.333Z",
+    "url": "https://nptel.ac.in/",
+    "title": "",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H2",
+        "text": "Initiatives",
+        "fontSize": "17px"
+      },
+      {
+        "tag": "H2",
+        "text": "Courses",
+        "fontSize": "17px"
+      },
+      {
+        "tag": "H2",
+        "text": "Inspired Learners",
+        "fontSize": "17px"
+      },
+      {
+        "tag": "H2",
+        "text": "Exams",
+        "fontSize": "17px"
+      },
+      {
+        "tag": "H2",
+        "text": "More",
+        "fontSize": "17px"
+      },
+      {
+        "tag": "H2",
+        "text": "Online Learning Initiatives by IITs and IISc",
+        "fontSize": "25px"
+      },
+      {
+        "tag": "H2",
+        "text": "News & Announcements",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "Feedback from Learners",
+        "fontSize": "25px"
+      }
+    ],
+    "interactive_count": 45,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 27,
+        "y": 16,
+        "width": 124,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/initiative",
+        "text": "Learn about NPTEL",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/localchapter",
+        "text": "Local Chapters",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/nia",
+        "text": "Industry Associates",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/translation",
+        "text": "Translation",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://gate.nptel.ac.in/",
+        "text": "GATE Preparation",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/csr",
+        "text": "CSR",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/internship",
+        "text": "Internship",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/predocfellowship",
+        "text": "PreDoc Fellowship",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/fdp",
+        "text": "Faculty Initiatives",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/workshops",
+        "text": "Workshops",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/conference",
+        "text": "Conference Support",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/courses",
+        "text": "NPTEL Courses",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://dth.ac.in/medical/national.php",
+        "text": "Medical Courses",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://swayam.gov.in/nc_details/NPTEL",
+        "text": "SWAYAM & NPTEL",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/domains",
+        "text": "Domains",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://elearn.nptel.ac.in/",
+        "text": "NPTEL+",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/nptelstars",
+        "text": "NPTEL STARS",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/walloflove",
+        "text": "NPTEL Testimonials",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://stories.nptel.ac.in/",
+        "text": "NPTEL Blog",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "h-3",
+          "w-3",
+          "rounded-full",
+          "svelte-1uha8ag",
+          "bg-white"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Slide 1",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 562,
+        "y": 374,
+        "width": 12,
+        "height": 12,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "h-3",
+          "w-3",
+          "rounded-full",
+          "svelte-1uha8ag",
+          "bg-white/50"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Slide 2",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 586,
+        "y": 374,
+        "width": 12,
+        "height": 12,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "oklab(0.999994 0.0000455678 0.0000200868 / 0.5)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "h-3",
+          "w-3",
+          "rounded-full",
+          "svelte-1uha8ag",
+          "bg-white/50"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Slide 3",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 610,
+        "y": 374,
+        "width": 12,
+        "height": 12,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "oklab(0.999994 0.0000455678 0.0000200868 / 0.5)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "h-3",
+          "w-3",
+          "rounded-full",
+          "svelte-1uha8ag",
+          "bg-white/50"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Slide 4",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 634,
+        "y": 374,
+        "width": 12,
+        "height": 12,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "oklab(0.999994 0.0000455678 0.0000200868 / 0.5)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "h-3",
+          "w-3",
+          "rounded-full",
+          "svelte-1uha8ag",
+          "bg-white/50"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Slide 5",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 658,
+        "y": 374,
+        "width": 12,
+        "height": 12,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "oklab(0.999994 0.0000455678 0.0000200868 / 0.5)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "h-3",
+          "w-3",
+          "rounded-full",
+          "svelte-1uha8ag",
+          "bg-white/50"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Slide 6",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 682,
+        "y": 374,
+        "width": 12,
+        "height": 12,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "oklab(0.999994 0.0000455678 0.0000200868 / 0.5)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "h-3",
+          "w-3",
+          "rounded-full",
+          "svelte-1uha8ag",
+          "bg-white/50"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Slide 7",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 706,
+        "y": 374,
+        "width": 12,
+        "height": 12,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "oklab(0.999994 0.0000455678 0.0000200868 / 0.5)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "h-3",
+          "w-3",
+          "rounded-full",
+          "svelte-1uha8ag",
+          "bg-white/50"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Slide 8",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 730,
+        "y": 374,
+        "width": 12,
+        "height": 12,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "oklab(0.999994 0.0000455678 0.0000200868 / 0.5)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "h-3",
+          "w-3",
+          "rounded-full",
+          "svelte-1uha8ag",
+          "bg-white/50"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Slide 9",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 754,
+        "y": 374,
+        "width": 12,
+        "height": 12,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "oklab(0.999994 0.0000455678 0.0000200868 / 0.5)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "h-3",
+          "w-3",
+          "rounded-full",
+          "svelte-1uha8ag",
+          "bg-white/50"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Slide 10",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 778,
+        "y": 374,
+        "width": 12,
+        "height": 12,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "oklab(0.999994 0.0000455678 0.0000200868 / 0.5)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "group",
+          "absolute",
+          "start-0",
+          "top-0",
+          "z-30"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Previous",
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": 60,
+        "width": 72,
+        "height": 346,
+        "zIndex": "30",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "group",
+          "absolute",
+          "end-0",
+          "top-0",
+          "z-30"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Next",
+        "placeholder": null,
+        "visible": true,
+        "x": 1279,
+        "y": 60,
+        "width": 72,
+        "height": 346,
+        "zIndex": "30",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "heading",
+        "classes": [
+          "news1Selected",
+          "svelte-1uha8ag"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Jan-Apr 2026 semester",
+        "placeholder": null,
+        "visible": true,
+        "x": 130,
+        "y": 1496,
+        "width": 250,
+        "height": 75,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Inter",
+          "color": "rgb(28, 147, 237)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "heading1",
+        "classes": [
+          "svelte-1uha8ag"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Jul-Dec 2025 semester",
+        "placeholder": null,
+        "visible": true,
+        "x": 380,
+        "y": 1496,
+        "width": 247,
+        "height": 75,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "heading2",
+        "classes": [
+          "svelte-1uha8ag"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "General",
+        "placeholder": null,
+        "visible": true,
+        "x": 628,
+        "y": 1496,
+        "width": 114,
+        "height": 75,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "heading3",
+        "classes": [
+          "svelte-1uha8ag"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Events",
+        "placeholder": null,
+        "visible": true,
+        "x": 742,
+        "y": 1496,
+        "width": 105,
+        "height": 75,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "imprzd-button",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "VIEW MORE POSTS",
+        "placeholder": null,
+        "visible": true,
+        "x": 540,
+        "y": 2517,
+        "width": 340,
+        "height": 58,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "17px",
+          "fontFamily": "Inter",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(200, 16, 59)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "svelte-1uha8ag"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "IIT Bombay",
+        "placeholder": null,
+        "visible": true,
+        "x": 160,
+        "y": 954,
+        "width": 85,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "svelte-1uha8ag"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "IIT Delhi",
+        "placeholder": null,
+        "visible": true,
+        "x": 294,
+        "y": 954,
+        "width": 61,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "svelte-1uha8ag"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "IIT Kanpur",
+        "placeholder": null,
+        "visible": true,
+        "x": 405,
+        "y": 954,
+        "width": 77,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "svelte-1uha8ag"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "IIT Kharagpur",
+        "placeholder": null,
+        "visible": true,
+        "x": 530,
+        "y": 954,
+        "width": 102,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "svelte-1uha8ag"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "IIT Guwahati",
+        "placeholder": null,
+        "visible": true,
+        "x": 680,
+        "y": 954,
+        "width": 95,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "svelte-1uha8ag"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "IIT Roorkee",
+        "placeholder": null,
+        "visible": true,
+        "x": 822,
+        "y": 954,
+        "width": 85,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "svelte-1uha8ag"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "IIT Madras",
+        "placeholder": null,
+        "visible": true,
+        "x": 956,
+        "y": 954,
+        "width": 80,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "svelte-1uha8ag"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "IISc Bangalore",
+        "placeholder": null,
+        "visible": true,
+        "x": 1083,
+        "y": 954,
+        "width": 108,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 51,
+    "imagesWithoutAlt": 20,
+    "layout": {
+      "totalElements": 612,
+      "flexContainers": 6,
+      "gridContainers": 0,
+      "fixedElements": 0
+    },
+    "accessibility": {
+      "linksWithoutText": 7
+    },
+    "textDensity": {
+      "totalTextLength": 2638,
+      "wordCount": 414
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-1elxaub"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Learn about NPTEL"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Local Chapters"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Industry Associates"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Translation"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "GATE Preparation"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "CSR"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Internship"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "PreDoc Fellowship"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Faculty Initiatives"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Workshops"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Conference Support"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "NPTEL Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Medical Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "SWAYAM & NPTEL"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Domains"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "NPTEL+"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "NPTEL STARS"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "NPTEL Testimonials"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "NPTEL Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-1elxaub"
+        ],
+        "text": "Exams"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Courses on YT"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "About us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Merchandise"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Special Lecture Series"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "FAQ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Documents"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-card",
+          "svelte-1elxaub"
+        ],
+        "text": "Books"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "login-button",
+          "svelte-1elxaub"
+        ],
+        "text": "Log in"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "h-3",
+          "w-3",
+          "rounded-full"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "h-3",
+          "w-3",
+          "rounded-full"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "h-3",
+          "w-3",
+          "rounded-full"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "h-3",
+          "w-3",
+          "rounded-full"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "h-3",
+          "w-3",
+          "rounded-full"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "h-3",
+          "w-3",
+          "rounded-full"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "h-3",
+          "w-3",
+          "rounded-full"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "h-3",
+          "w-3",
+          "rounded-full"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "h-3",
+          "w-3",
+          "rounded-full"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "h-3",
+          "w-3",
+          "rounded-full"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "group",
+          "absolute",
+          "start-0"
+        ],
+        "text": "Previous"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "group",
+          "absolute",
+          "end-0"
+        ],
+        "text": "Next"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "CTA_button",
+          "svelte-1uha8ag"
+        ],
+        "text": "Explore now"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "CTA_button",
+          "svelte-1uha8ag"
+        ],
+        "text": "Explore now"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "CTA_button",
+          "svelte-1uha8ag"
+        ],
+        "text": "Explore now"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "CTA_button",
+          "svelte-1uha8ag"
+        ],
+        "text": "Explore now"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-container",
+          "svelte-1uha8ag"
+        ],
+        "text": "IIT Bombay"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-container",
+          "svelte-1uha8ag"
+        ],
+        "text": "IIT Delhi"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-container",
+          "svelte-1uha8ag"
+        ],
+        "text": "IIT Kanpur"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-container",
+          "svelte-1uha8ag"
+        ],
+        "text": "IIT Kharagpur"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-container",
+          "svelte-1uha8ag"
+        ],
+        "text": "IIT Guwahati"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-container",
+          "svelte-1uha8ag"
+        ],
+        "text": "IIT Roorkee"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-container",
+          "svelte-1uha8ag"
+        ],
+        "text": "IIT Madras"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-container",
+          "svelte-1uha8ag"
+        ],
+        "text": "IISc Bangalore"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "heading",
+        "classes": [
+          "news1Selected",
+          "svelte-1uha8ag"
+        ],
+        "text": "Jan-Apr 2026 semester"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "heading1",
+        "classes": [
+          "svelte-1uha8ag"
+        ],
+        "text": "Jul-Dec 2025 semester"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "heading2",
+        "classes": [
+          "svelte-1uha8ag"
+        ],
+        "text": "General"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "heading3",
+        "classes": [
+          "svelte-1uha8ag"
+        ],
+        "text": "Events"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "newslinks",
+          "news-link",
+          "svelte-1uha8ag"
+        ],
+        "text": "Timelines and Guidelines"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "newslinks",
+          "news-link",
+          "svelte-1uha8ag"
+        ],
+        "text": "List of courses"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "imprzd-button",
+        "classes": [],
+        "text": "VIEW MORE POSTS"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-1uha8ag"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Documents"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Help Videos"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Live Sessions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Code of Conduct"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "NPTEL Hard-disk"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Information on NPTEL semesters"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-jz8lnl"
+        ],
+        "text": "(044) 2257 5905"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-jz8lnl"
+        ],
+        "text": "(044) 2257 5908"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-jz8lnl"
+        ],
+        "text": "9363218521"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "svelte-jz8lnl"
+        ],
+        "text": "support@nptel.iitm.ac.in"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      }
+    ],
+    "domStructureHash": "SEVBREVSc3ZlbHRlLTFlbHhhdWJIMnN2"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(113,68,69)",
+      "rgb(244,249,246)",
+      "rgb(12,11,10)",
+      "rgb(185,166,158)"
+    ],
+    "whitespace_ratio": 0.9683540878523152
+  },
+  "ui_events": []
+}

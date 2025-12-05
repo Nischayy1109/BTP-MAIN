@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_155639",
+  "capture_id": "20251205-162929_128_auto",
+  "timestamp": "2025-12-05T16:29:34.917465",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.571)",
+  "sequence": 128,
+  "page": {
+    "url": "https://www.open.ac.uk/courses/health-wellbeing/",
+    "title": "Health and Wellbeing Courses | Health and Wellbeing | The Open University",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-12-05T10:59:31.230Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(199,204,217)",
+      "rgb(82,108,139)",
+      "rgb(250,251,252)",
+      "rgb(37,42,92)"
+    ],
+    "whitespace_ratio": 0.9544849145054444
+  },
+  "ui_events": []
+}

@@ -1,0 +1,394 @@
+{
+  "session_id": "session_20251205_122110",
+  "capture_id": "20251205-130615_098_auto_click_3",
+  "timestamp": "2025-12-05T13:06:16.910575",
+  "label": "auto_click_3",
+  "manual": false,
+  "reason": "Visual changed (sim=0.168)",
+  "sequence": 98,
+  "page": {
+    "url": "https://www.codecademy.com/ext-courses/important-devsecops-tools#",
+    "title": "Important DevSecOps Tools | Codecademy",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSZ2FtdXQtbGppM3lxLUJveGVi",
+  "dom": {
+    "timestamp": "2025-12-05T07:36:15.346Z",
+    "url": "https://www.codecademy.com/ext-courses/important-devsecops-tools#",
+    "title": "Important DevSecOps Tools | Codecademy",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [],
+    "interactive_count": 8,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": "skip-to-content",
+        "classes": [
+          "gamut-q4okk-SkipToContentLink",
+          "e1ojr4z31"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#page-skip-to-content-target",
+        "text": "Skip to Content",
+        "placeholder": null,
+        "visible": true,
+        "x": 587,
+        "y": -72,
+        "width": 192,
+        "height": 72,
+        "zIndex": "16",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(16, 22, 47)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "gamut-f1o16y-AnchorBase",
+          "e14vpv2g0"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Codecademy Home",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "gamut-1vevnut-AnchorBase",
+          "e14vpv2g0"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Codecademy Home",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 44,
+        "y": 12,
+        "width": 40,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "gamut-w1p3aa-AnchorBase",
+          "e14vpv2g0"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": "Give feedback",
+        "placeholder": null,
+        "visible": true,
+        "x": 880,
+        "y": 20,
+        "width": 100,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e116l7sm0",
+          "gamut-16whn9h-ResetElementAnchor-createButtonComponent",
+          "e1bhhzie0"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/pro/membership",
+        "text": "Upgrade plan",
+        "placeholder": null,
+        "visible": true,
+        "x": 1191,
+        "y": 12,
+        "width": 131,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(255, 211, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e116l7sm0",
+          "gamut-1ovku3w-ResetElement-createButtonComponent",
+          "e1bhhzie1"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Open navigation menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e14vpv2g0",
+          "gamut-198mm2q-ResetElement-AnchorBase",
+          "e1bhhzie1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Get Unstuck",
+        "placeholder": null,
+        "visible": true,
+        "x": 1004,
+        "y": 20,
+        "width": 96,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "dropdown-toggle",
+        "classes": [
+          "gamut-1mmbfaq",
+          "ehh2mkf0"
+        ],
+        "role": null,
+        "aria": {
+          "label": "my account dropdown toggle",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1124,
+        "y": 10,
+        "width": 43,
+        "height": 43,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Apercu",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 1,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 130,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 1
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 54,
+      "wordCount": 9
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": "skip-to-content",
+        "classes": [
+          "gamut-q4okk-SkipToContentLink",
+          "e1ojr4z31"
+        ],
+        "text": "Skip to Content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "gamut-f1o16y-AnchorBase",
+          "e14vpv2g0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e116l7sm0",
+          "gamut-1ovku3w-ResetElement-createButtonComponent",
+          "e1bhhzie1"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "gamut-1vevnut-AnchorBase",
+          "e14vpv2g0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "gamut-w1p3aa-AnchorBase",
+          "e14vpv2g0"
+        ],
+        "text": "Give feedback"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "e14vpv2g0",
+          "gamut-198mm2q-ResetElement-AnchorBase",
+          "e1bhhzie1"
+        ],
+        "text": "Get Unstuck"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "dropdown-toggle",
+        "classes": [
+          "gamut-1mmbfaq",
+          "ehh2mkf0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "e116l7sm0",
+          "gamut-16whn9h-ResetElementAnchor-createButtonComponent",
+          "e1bhhzie0"
+        ],
+        "text": "Upgrade plan"
+      },
+      {
+        "tag": "DIV",
+        "id": "page-skip-to-content-target",
+        "classes": [
+          "gamut-1c0ytds-StyledSkipToContentTarget-StyledSkipToContentTarget",
+          "e1ojr4z30"
+        ],
+        "text": null
+      }
+    ],
+    "domStructureHash": "SEVBREVSZ2FtdXQtbGppM3lxLUJveGVi"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(234,237,241)",
+      "rgb(0,0,0)",
+      "rgb(118,107,115)",
+      "rgb(83,62,16)"
+    ],
+    "whitespace_ratio": 0.9969074345209045
+  },
+  "ui_events": []
+}

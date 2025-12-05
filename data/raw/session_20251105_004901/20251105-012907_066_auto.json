@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251105_004901",
+  "capture_id": "20251105-012907_066_auto",
+  "timestamp": "2025-11-05T01:29:08.855650",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.564)",
+  "sequence": 66,
+  "page": {
+    "url": "https://swayam.gov.in/nc_details/NPTEL",
+    "title": "Swayam Central",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-11-04T19:59:07.857Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(253,253,253)",
+      "rgb(1,52,105)",
+      "rgb(53,123,186)",
+      "rgb(202,192,198)"
+    ],
+    "whitespace_ratio": 0.9582089306310759
+  },
+  "ui_events": []
+}

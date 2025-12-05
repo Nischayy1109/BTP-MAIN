@@ -1,0 +1,925 @@
+{
+  "session_id": "session_20251205_020501",
+  "capture_id": "20251205-021552_044_auto",
+  "timestamp": "2025-12-05T02:15:55.207465",
+  "label": "auto",
+  "manual": false,
+  "reason": "Visual changed (sim=0.561)",
+  "sequence": 44,
+  "page": {
+    "url": "https://elearn.nptel.ac.in/nptel-self-paced/?v=13b5bfe96f3e",
+    "title": "NPTEL – NPTEL+",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SDJ3aWRnZXR0aXRsZUgyd2lkZ2V0dGl0",
+  "dom": {
+    "timestamp": "2025-12-04T20:45:54.066Z",
+    "url": "https://elearn.nptel.ac.in/nptel-self-paced/?v=13b5bfe96f3e",
+    "title": "NPTEL – NPTEL+",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 632.7999877929688
+    },
+    "headings": [
+      {
+        "tag": "H2",
+        "text": "Cart",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H2",
+        "text": "Cart",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H1",
+        "text": "NPTEL",
+        "fontSize": "28px"
+      }
+    ],
+    "interactive_count": 21,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "skip-link",
+          "screen-reader-text"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#content",
+        "text": "Skip to content",
+        "placeholder": null,
+        "visible": true,
+        "x": -1,
+        "y": -634,
+        "width": 1,
+        "height": 1,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Poppins",
+          "color": "rgb(0, 122, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cart-contents",
+          "cart-customlocation"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://elearn.nptel.ac.in/cart/",
+        "text": "0",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "21px",
+          "fontFamily": "Poppins",
+          "color": "rgb(170, 170, 170)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "custom-logo-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://elearn.nptel.ac.in/?v=13b5bfe96f3e",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 106,
+        "y": 0,
+        "width": 228,
+        "height": 62,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Poppins",
+          "color": "rgb(0, 122, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cart-contents",
+          "cart-customlocation"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://elearn.nptel.ac.in/cart/",
+        "text": "0",
+        "placeholder": null,
+        "visible": true,
+        "x": 1197,
+        "y": 17,
+        "width": 45,
+        "height": 30,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "21px",
+          "fontFamily": "Poppins",
+          "color": "rgb(170, 170, 170)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://elearn.nptel.ac.in/?v=13b5bfe96f3e",
+        "text": "Home",
+        "placeholder": null,
+        "visible": true,
+        "x": 454,
+        "y": 0,
+        "width": 80,
+        "height": 68,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://elearn.nptel.ac.in/shop?v=13b5bfe96f3e",
+        "text": "Programs",
+        "placeholder": null,
+        "visible": true,
+        "x": 538,
+        "y": 0,
+        "width": 108,
+        "height": 68,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://elearn.nptel.ac.in/product-category/nptel/?v=13b5bfe96f3e",
+        "text": "NPTEL self paced courses",
+        "placeholder": null,
+        "visible": true,
+        "x": -13448,
+        "y": 68,
+        "width": 200,
+        "height": 73,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://elearn.nptel.ac.in/product-category/nptel-lab-workshops/?v=13b5bfe96f3e",
+        "text": "NPTEL LAB Workshops",
+        "placeholder": null,
+        "visible": true,
+        "x": -13245,
+        "y": 93,
+        "width": 200,
+        "height": 49,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://elearn.nptel.ac.in/product-category/iit-workshops/?v=13b5bfe96f3e",
+        "text": "Short-Term Programs",
+        "placeholder": null,
+        "visible": true,
+        "x": -13041,
+        "y": 93,
+        "width": 200,
+        "height": 49,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://elearn.nptel.ac.in/product-category/iit-workshops/ongoing/computer-science/?v=13b5bfe96f3e",
+        "text": "Computer science",
+        "placeholder": null,
+        "visible": true,
+        "x": -27027,
+        "y": 93,
+        "width": 200,
+        "height": 49,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://elearn.nptel.ac.in/product-category/iit-workshops/ongoing/life-science-computer-science/?v=13b5bfe96f3e",
+        "text": "Life Science",
+        "placeholder": null,
+        "visible": true,
+        "x": -26823,
+        "y": 93,
+        "width": 200,
+        "height": 49,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://elearn.nptel.ac.in/product-category/iit-workshops/ongoing/management-computer-science/?v=13b5bfe96f3e",
+        "text": "Management",
+        "placeholder": null,
+        "visible": true,
+        "x": -26619,
+        "y": 93,
+        "width": 200,
+        "height": 49,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://elearn.nptel.ac.in/product-category/iit-workshops/ongoing/mathematics/?v=13b5bfe96f3e",
+        "text": "Mathematics",
+        "placeholder": null,
+        "visible": true,
+        "x": -26416,
+        "y": 93,
+        "width": 200,
+        "height": 49,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://elearn.nptel.ac.in/product-category/iit-workshops/ongoing/physics-chemistry/?v=13b5bfe96f3e",
+        "text": "Physics/Chemistry",
+        "placeholder": null,
+        "visible": true,
+        "x": -26212,
+        "y": 93,
+        "width": 200,
+        "height": 49,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://elearn.nptel.ac.in/product-category/iit-workshops/ongoing/engineering/?v=13b5bfe96f3e",
+        "text": "Engineering",
+        "placeholder": null,
+        "visible": true,
+        "x": -26008,
+        "y": 93,
+        "width": 200,
+        "height": 49,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://elearn.nptel.ac.in/product-category/iit-workshops/ongoing/others/?v=13b5bfe96f3e",
+        "text": "Others",
+        "placeholder": null,
+        "visible": true,
+        "x": -25804,
+        "y": 93,
+        "width": 200,
+        "height": 49,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://elearn.nptel.ac.in/product-category/executive-workshops/?v=13b5bfe96f3e",
+        "text": "Executive Education Programs",
+        "placeholder": null,
+        "visible": true,
+        "x": -12837,
+        "y": 68,
+        "width": 200,
+        "height": 73,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://elearn.nptel.ac.in/product-category/exec-edu-ongoing/?v=13b5bfe96f3e",
+        "text": "Exec Edu – Ongoing",
+        "placeholder": null,
+        "visible": true,
+        "x": -26823,
+        "y": 68,
+        "width": 200,
+        "height": 49,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://elearn.nptel.ac.in/product-category/c-minds-iit-bombay/?v=13b5bfe96f3e",
+        "text": "C-MInDS, IIT Bombay",
+        "placeholder": null,
+        "visible": true,
+        "x": -12633,
+        "y": 93,
+        "width": 200,
+        "height": 49,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://elearn.nptel.ac.in/product-category/masterclasss-workshops/?v=13b5bfe96f3e",
+        "text": "Masterclass Series",
+        "placeholder": null,
+        "visible": true,
+        "x": -12430,
+        "y": 93,
+        "width": 200,
+        "height": 49,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "navbar-toggle"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "22px",
+          "fontFamily": "Poppins",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(0, 0, 0)",
+          "display": "none"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 2,
+    "imagesWithoutAlt": 1,
+    "layout": {
+      "totalElements": 257,
+      "flexContainers": 0,
+      "gridContainers": 2,
+      "fixedElements": 2
+    },
+    "accessibility": {
+      "linksWithoutText": 2
+    },
+    "textDensity": {
+      "totalTextLength": 2634,
+      "wordCount": 369
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "skip-link",
+          "screen-reader-text"
+        ],
+        "text": "Skip to content"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "navbar-toggle"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cart-contents",
+          "cart-customlocation"
+        ],
+        "text": "0"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "custom-logo-link"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cart-contents",
+          "cart-customlocation"
+        ],
+        "text": "0"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Home"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Programs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "NPTEL self paced courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "NPTEL LAB Workshops"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Short-Term Programs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Computer science"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Life Science"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Management"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Mathematics"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Physics/Chemistry"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Engineering"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Others"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Executive Education Programs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Exec Edu – Ongoing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "C-MInDS, IIT Bombay"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Masterclass Series"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Masterclass Series: ONGOING"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Partnering courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Partnering Courses: ONGOING"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Completed courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "ExecEdu: CLOSED"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Masterclass Series: CLOSED"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Partnering Courses: CLOSED"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Short Term Programs: CLOSED"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "About us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "My Account"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Contact us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "NCIIPC and NPTEL+"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://nptel.ac.in"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.youtube.com/iit"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "support-elearn@nptel.iitm.ac.in"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "(044) 2257 5908"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Acme Themes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sm-up-container"
+        ],
+        "text": null
+      }
+    ],
+    "domStructureHash": "SDJ3aWRnZXR0aXRsZUgyd2lkZ2V0dGl0"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(201,207,212)",
+      "rgb(11,23,34)",
+      "rgb(93,166,201)",
+      "rgb(253,253,253)"
+    ],
+    "whitespace_ratio": 0.9623877942120137
+  },
+  "ui_events": []
+}

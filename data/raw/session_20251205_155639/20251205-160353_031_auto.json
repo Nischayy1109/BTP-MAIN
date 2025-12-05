@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_155639",
+  "capture_id": "20251205-160353_031_auto",
+  "timestamp": "2025-12-05T16:03:57.074690",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.639)",
+  "sequence": 31,
+  "page": {
+    "url": "https://www.open.ac.uk/postgraduate/qualifications/f80",
+    "title": "MA in Social Work | Open University | F80",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-12-05T10:33:54.719Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(38,42,94)",
+      "rgb(244,246,248)",
+      "rgb(112,116,146)",
+      "rgb(221,33,134)"
+    ],
+    "whitespace_ratio": 0.9593125039024556
+  },
+  "ui_events": []
+}

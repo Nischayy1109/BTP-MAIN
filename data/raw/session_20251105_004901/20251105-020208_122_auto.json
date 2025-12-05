@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251105_004901",
+  "capture_id": "20251105-020208_122_auto",
+  "timestamp": "2025-11-05T02:02:12.443828",
+  "label": "auto",
+  "manual": false,
+  "reason": "Visual changed (sim=0.653)",
+  "sequence": 122,
+  "page": {
+    "url": "https://swayam.gov.in/mycourses",
+    "title": "SWAYAM",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-11-04T20:32:11.214Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(153,167,173)",
+      "rgb(250,250,250)",
+      "rgb(1,53,109)",
+      "rgb(15,121,209)"
+    ],
+    "whitespace_ratio": 0.9790342938794951
+  },
+  "ui_events": []
+}

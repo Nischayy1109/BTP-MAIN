@@ -1,0 +1,394 @@
+{
+  "nodes": {
+    "https://swayam.gov.in/": {
+      "first_seen": "2025-11-05T03:37:36.371525",
+      "title": "Swayam Central"
+    },
+    "https://swayam.gov.in/nc_details/UGC": {
+      "first_seen": "2025-11-05T03:37:56.680068",
+      "title": "Swayam Central"
+    },
+    "https://swayam.gov.in/UGC": {
+      "first_seen": "2025-11-05T03:38:16.779594",
+      "title": "Swayam"
+    },
+    "https://swayam.gov.in/honor_code": {
+      "first_seen": "2025-11-05T03:38:36.040365",
+      "title": "Swayam Central"
+    },
+    "https://swayam.gov.in/about": {
+      "first_seen": "2025-11-05T03:38:56.610070",
+      "title": "Swayam Central"
+    },
+    "https://swayam.gov.in/terms_of_use": {
+      "first_seen": "2025-11-05T03:39:23.274456",
+      "title": "Swayam Central"
+    },
+    "https://swayam.gov.in/nc_details/": {
+      "first_seen": "2025-11-05T03:39:49.251984",
+      "title": "Swayam Central"
+    },
+    "https://swayam.gov.in/nc_details/NCERT": {
+      "first_seen": "2025-11-05T03:40:03.542671",
+      "title": "Swayam Central"
+    },
+    "https://swayam.gov.in/NCERT": {
+      "first_seen": "2025-11-05T03:40:23.325877",
+      "title": "Swayam"
+    },
+    "https://onlinecourses.swayam2.ac.in/nce25_sc31/preview": {
+      "first_seen": "2025-11-05T03:40:48.974324",
+      "title": "Biology XI Part-II - Course"
+    },
+    "https://swayam-sso.swayam2.ac.in/signin?response_type=code&client_id=swayam-node2-production&redirect_uri=%2Fupdate_profile_and_register%3Fuser_email%253D%2526raw_slug%253D%2Fnce25_sc31&state=t8iVOWBfKIvSZj7p3XBS88iChi3kVB": {
+      "first_seen": "2025-11-05T03:41:09.905875",
+      "title": "Swayam"
+    },
+    "https://swayam.gov.in/privacy_policy": {
+      "first_seen": "2025-11-05T03:41:34.757985",
+      "title": "Swayam Central"
+    },
+    "https://play.google.com/store/apps/details?id=in.gov.swayam.app": {
+      "first_seen": "2025-11-05T03:42:02.109757",
+      "title": "Swayam - Apps on Google Play"
+    },
+    "https://swayam.gov.in/faq": {
+      "first_seen": "2025-11-05T03:43:04.791731",
+      "title": "Swayam Central"
+    },
+    "https://swayam-sso.swayam2.ac.in/signin?response_type=code&client_id=swayam-central-production&redirect_uri=%2F&state=yboSf58qWU8Ew5oORbPk0hwgXsb7UY": {
+      "first_seen": "2025-11-05T03:45:08.514764",
+      "title": "Swayam"
+    },
+    "https://swayam-sso.swayam2.ac.in/create_account": {
+      "first_seen": "2025-11-05T03:46:12.798880",
+      "title": "SWAYAM"
+    },
+    "https://swayam.gov.in/nc_details/INI": {
+      "first_seen": "2025-11-05T03:46:55.525872",
+      "title": "Swayam Central"
+    },
+    "https://swayam.gov.in/explorer": {
+      "first_seen": "2025-11-05T03:47:35.295208",
+      "title": "Swayam"
+    },
+    "https://onlinecourses.swayam2.ac.in/nou24_ge32/preview": {
+      "first_seen": "2025-11-05T03:48:13.469939",
+      "title": "Development of Online Courses for SWAYAM - Course"
+    },
+    "https://swayam.gov.in/explorer?category=Humanities_and_Arts": {
+      "first_seen": "2025-11-05T03:48:54.013500",
+      "title": "Swayam"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://swayam.gov.in/",
+      "to": "https://swayam.gov.in/nc_details/UGC",
+      "action": "auto",
+      "capture_id": "20251105-033753_001_auto",
+      "ts": "2025-11-05T03:37:56.680068"
+    },
+    {
+      "from": "https://swayam.gov.in/nc_details/UGC",
+      "to": "https://swayam.gov.in/UGC",
+      "action": "auto",
+      "capture_id": "20251105-033814_002_auto",
+      "ts": "2025-11-05T03:38:16.779594"
+    },
+    {
+      "from": "https://swayam.gov.in/UGC",
+      "to": "https://swayam.gov.in/UGC",
+      "action": "auto",
+      "capture_id": "20251105-033819_003_auto",
+      "ts": "2025-11-05T03:38:21.815195"
+    },
+    {
+      "from": "https://swayam.gov.in/UGC",
+      "to": "https://swayam.gov.in/honor_code",
+      "action": "auto",
+      "capture_id": "20251105-033834_004_auto",
+      "ts": "2025-11-05T03:38:36.040365"
+    },
+    {
+      "from": "https://swayam.gov.in/honor_code",
+      "to": "https://swayam.gov.in/about",
+      "action": "auto",
+      "capture_id": "20251105-033853_005_auto",
+      "ts": "2025-11-05T03:38:56.610070"
+    },
+    {
+      "from": "https://swayam.gov.in/about",
+      "to": "https://swayam.gov.in/terms_of_use",
+      "action": "auto",
+      "capture_id": "20251105-033919_006_auto",
+      "ts": "2025-11-05T03:39:23.274456"
+    },
+    {
+      "from": "https://swayam.gov.in/terms_of_use",
+      "to": "https://swayam.gov.in/nc_details/",
+      "action": "auto",
+      "capture_id": "20251105-033945_007_auto",
+      "ts": "2025-11-05T03:39:49.251984"
+    },
+    {
+      "from": "https://swayam.gov.in/nc_details/",
+      "to": "https://swayam.gov.in/nc_details/NCERT",
+      "action": "auto",
+      "capture_id": "20251105-034002_008_auto",
+      "ts": "2025-11-05T03:40:03.542671"
+    },
+    {
+      "from": "https://swayam.gov.in/nc_details/NCERT",
+      "to": "https://swayam.gov.in/nc_details/NCERT",
+      "action": "auto_click_0",
+      "capture_id": "20251105-034007_009_auto_click_0",
+      "ts": "2025-11-05T03:40:08.307317"
+    },
+    {
+      "from": "https://swayam.gov.in/nc_details/NCERT",
+      "to": "https://swayam.gov.in/NCERT",
+      "action": "auto",
+      "capture_id": "20251105-034020_010_auto",
+      "ts": "2025-11-05T03:40:23.325877"
+    },
+    {
+      "from": "https://swayam.gov.in/NCERT",
+      "to": "https://swayam.gov.in/NCERT",
+      "action": "auto_click_0",
+      "capture_id": "20251105-034026_011_auto_click_0",
+      "ts": "2025-11-05T03:40:28.447727"
+    },
+    {
+      "from": "https://swayam.gov.in/NCERT",
+      "to": "https://onlinecourses.swayam2.ac.in/nce25_sc31/preview",
+      "action": "auto",
+      "capture_id": "20251105-034044_012_auto",
+      "ts": "2025-11-05T03:40:48.974324"
+    },
+    {
+      "from": "https://onlinecourses.swayam2.ac.in/nce25_sc31/preview",
+      "to": "https://swayam-sso.swayam2.ac.in/signin?response_type=code&client_id=swayam-node2-production&redirect_uri=%2Fupdate_profile_and_register%3Fuser_email%253D%2526raw_slug%253D%2Fnce25_sc31&state=t8iVOWBfKIvSZj7p3XBS88iChi3kVB",
+      "action": "auto",
+      "capture_id": "20251105-034105_013_auto",
+      "ts": "2025-11-05T03:41:09.905875"
+    },
+    {
+      "from": "https://swayam-sso.swayam2.ac.in/signin?response_type=code&client_id=swayam-node2-production&redirect_uri=%2Fupdate_profile_and_register%3Fuser_email%253D%2526raw_slug%253D%2Fnce25_sc31&state=t8iVOWBfKIvSZj7p3XBS88iChi3kVB",
+      "to": "https://swayam.gov.in/privacy_policy",
+      "action": "auto",
+      "capture_id": "20251105-034132_014_auto",
+      "ts": "2025-11-05T03:41:34.757985"
+    },
+    {
+      "from": "https://swayam.gov.in/privacy_policy",
+      "to": "https://play.google.com/store/apps/details?id=in.gov.swayam.app",
+      "action": "auto",
+      "capture_id": "20251105-034158_015_auto",
+      "ts": "2025-11-05T03:42:02.109757"
+    },
+    {
+      "from": "https://play.google.com/store/apps/details?id=in.gov.swayam.app",
+      "to": "https://play.google.com/store/apps/details?id=in.gov.swayam.app",
+      "action": "auto_click_2",
+      "capture_id": "20251105-034205_016_auto_click_2",
+      "ts": "2025-11-05T03:42:07.054428"
+    },
+    {
+      "from": "https://play.google.com/store/apps/details?id=in.gov.swayam.app",
+      "to": "https://play.google.com/store/apps/details?id=in.gov.swayam.app",
+      "action": "auto",
+      "capture_id": "20251105-034216_017_auto",
+      "ts": "2025-11-05T03:42:19.864982"
+    },
+    {
+      "from": "https://play.google.com/store/apps/details?id=in.gov.swayam.app",
+      "to": "https://play.google.com/store/apps/details?id=in.gov.swayam.app",
+      "action": "auto",
+      "capture_id": "20251105-034251_018_auto",
+      "ts": "2025-11-05T03:42:54.888225"
+    },
+    {
+      "from": "https://play.google.com/store/apps/details?id=in.gov.swayam.app",
+      "to": "https://swayam.gov.in/privacy_policy",
+      "action": "auto",
+      "capture_id": "20251105-034257_019_auto",
+      "ts": "2025-11-05T03:42:59.578839"
+    },
+    {
+      "from": "https://swayam.gov.in/privacy_policy",
+      "to": "https://swayam.gov.in/faq",
+      "action": "auto",
+      "capture_id": "20251105-034302_020_auto",
+      "ts": "2025-11-05T03:43:04.791731"
+    },
+    {
+      "from": "https://swayam.gov.in/faq",
+      "to": "https://swayam.gov.in/terms_of_use",
+      "action": "auto",
+      "capture_id": "20251105-034307_021_auto",
+      "ts": "2025-11-05T03:43:11.069110"
+    },
+    {
+      "from": "https://swayam.gov.in/terms_of_use",
+      "to": "https://swayam.gov.in/",
+      "action": "auto",
+      "capture_id": "20251105-034333_022_auto",
+      "ts": "2025-11-05T03:43:36.960780"
+    },
+    {
+      "from": "https://swayam.gov.in/",
+      "to": "https://swayam.gov.in/",
+      "action": "auto_click_0",
+      "capture_id": "20251105-034340_023_auto_click_0",
+      "ts": "2025-11-05T03:43:41.232775"
+    },
+    {
+      "from": "https://swayam.gov.in/",
+      "to": "https://swayam.gov.in/nc_details/UGC",
+      "action": "auto",
+      "capture_id": "20251105-034406_024_auto",
+      "ts": "2025-11-05T03:44:10.425263"
+    },
+    {
+      "from": "https://swayam.gov.in/nc_details/UGC",
+      "to": "https://swayam.gov.in/nc_details/UGC",
+      "action": "auto_click_1",
+      "capture_id": "20251105-034413_025_auto_click_1",
+      "ts": "2025-11-05T03:44:13.857392"
+    },
+    {
+      "from": "https://swayam.gov.in/nc_details/UGC",
+      "to": "https://swayam.gov.in/faq",
+      "action": "auto",
+      "capture_id": "20251105-034422_026_auto",
+      "ts": "2025-11-05T03:44:24.810326"
+    },
+    {
+      "from": "https://swayam.gov.in/faq",
+      "to": "https://swayam.gov.in/privacy_policy",
+      "action": "auto",
+      "capture_id": "20251105-034432_027_auto",
+      "ts": "2025-11-05T03:44:36.355443"
+    },
+    {
+      "from": "https://swayam.gov.in/privacy_policy",
+      "to": "https://swayam.gov.in/privacy_policy",
+      "action": "auto_click_1",
+      "capture_id": "20251105-034440_028_auto_click_1",
+      "ts": "2025-11-05T03:44:41.121495"
+    },
+    {
+      "from": "https://swayam.gov.in/privacy_policy",
+      "to": "https://swayam.gov.in/terms_of_use",
+      "action": "auto",
+      "capture_id": "20251105-034459_029_auto",
+      "ts": "2025-11-05T03:45:02.544971"
+    },
+    {
+      "from": "https://swayam.gov.in/terms_of_use",
+      "to": "https://swayam-sso.swayam2.ac.in/signin?response_type=code&client_id=swayam-central-production&redirect_uri=%2F&state=yboSf58qWU8Ew5oORbPk0hwgXsb7UY",
+      "action": "auto",
+      "capture_id": "20251105-034505_030_auto",
+      "ts": "2025-11-05T03:45:08.514764"
+    },
+    {
+      "from": "https://swayam-sso.swayam2.ac.in/signin?response_type=code&client_id=swayam-central-production&redirect_uri=%2F&state=yboSf58qWU8Ew5oORbPk0hwgXsb7UY",
+      "to": "https://swayam.gov.in/terms_of_use",
+      "action": "auto",
+      "capture_id": "20251105-034520_031_auto",
+      "ts": "2025-11-05T03:45:22.607871"
+    },
+    {
+      "from": "https://swayam.gov.in/terms_of_use",
+      "to": "https://swayam-sso.swayam2.ac.in/signin?response_type=code&client_id=swayam-central-production&redirect_uri=%2F&state=yboSf58qWU8Ew5oORbPk0hwgXsb7UY",
+      "action": "auto",
+      "capture_id": "20251105-034545_032_auto",
+      "ts": "2025-11-05T03:45:48.660602"
+    },
+    {
+      "from": "https://swayam-sso.swayam2.ac.in/signin?response_type=code&client_id=swayam-central-production&redirect_uri=%2F&state=yboSf58qWU8Ew5oORbPk0hwgXsb7UY",
+      "to": "https://swayam-sso.swayam2.ac.in/create_account",
+      "action": "auto",
+      "capture_id": "20251105-034610_033_auto",
+      "ts": "2025-11-05T03:46:12.798880"
+    },
+    {
+      "from": "https://swayam-sso.swayam2.ac.in/create_account",
+      "to": "https://swayam.gov.in/privacy_policy",
+      "action": "auto",
+      "capture_id": "20251105-034629_034_auto",
+      "ts": "2025-11-05T03:46:31.666520"
+    },
+    {
+      "from": "https://swayam.gov.in/privacy_policy",
+      "to": "https://swayam.gov.in/nc_details/",
+      "action": "auto",
+      "capture_id": "20251105-034634_035_auto",
+      "ts": "2025-11-05T03:46:35.227467"
+    },
+    {
+      "from": "https://swayam.gov.in/nc_details/",
+      "to": "https://swayam.gov.in/nc_details/INI",
+      "action": "auto",
+      "capture_id": "20251105-034652_036_auto",
+      "ts": "2025-11-05T03:46:55.525872"
+    },
+    {
+      "from": "https://swayam.gov.in/nc_details/INI",
+      "to": "https://swayam.gov.in/explorer",
+      "action": "auto",
+      "capture_id": "20251105-034732_037_auto",
+      "ts": "2025-11-05T03:47:35.295208"
+    },
+    {
+      "from": "https://swayam.gov.in/explorer",
+      "to": "https://swayam.gov.in/explorer",
+      "action": "auto_click_0",
+      "capture_id": "20251105-034739_038_auto_click_0",
+      "ts": "2025-11-05T03:47:47.092442"
+    },
+    {
+      "from": "https://swayam.gov.in/explorer",
+      "to": "https://swayam.gov.in/explorer",
+      "action": "auto",
+      "capture_id": "20251105-034737_038_auto",
+      "ts": "2025-11-05T03:47:47.100340"
+    },
+    {
+      "from": "https://swayam.gov.in/explorer",
+      "to": "https://onlinecourses.swayam2.ac.in/nou24_ge32/preview",
+      "action": "auto",
+      "capture_id": "20251105-034802_040_auto",
+      "ts": "2025-11-05T03:48:13.469939"
+    },
+    {
+      "from": "https://onlinecourses.swayam2.ac.in/nou24_ge32/preview",
+      "to": "https://onlinecourses.swayam2.ac.in/nou24_ge32/preview",
+      "action": "auto",
+      "capture_id": "20251105-034815_041_auto",
+      "ts": "2025-11-05T03:48:21.117196"
+    },
+    {
+      "from": "https://onlinecourses.swayam2.ac.in/nou24_ge32/preview",
+      "to": "https://swayam.gov.in/",
+      "action": "auto",
+      "capture_id": "20251105-034834_042_auto",
+      "ts": "2025-11-05T03:48:38.554529"
+    },
+    {
+      "from": "https://swayam.gov.in/",
+      "to": "https://swayam.gov.in/explorer?category=Humanities_and_Arts",
+      "action": "auto",
+      "capture_id": "20251105-034852_043_auto",
+      "ts": "2025-11-05T03:48:54.013500"
+    },
+    {
+      "from": "https://swayam.gov.in/explorer?category=Humanities_and_Arts",
+      "to": "https://swayam.gov.in/explorer?category=Humanities_and_Arts",
+      "action": "auto_click_0",
+      "capture_id": "20251105-034857_044_auto_click_0",
+      "ts": "2025-11-05T03:49:04.096968"
+    }
+  ]
+}

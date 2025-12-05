@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_122110",
+  "capture_id": "20251205-130853_116_auto",
+  "timestamp": "2025-12-05T13:09:01.543573",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.295)",
+  "sequence": 116,
+  "page": {
+    "url": "https://www.codecademy.com/ext-courses/important-devsecops-tools#",
+    "title": "",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+    "timestamp": "2025-12-05T13:08:58.817417",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(16,22,47)",
+      "rgb(16,22,47)",
+      "rgb(16,22,47)",
+      "rgb(16,22,47)"
+    ],
+    "whitespace_ratio": 1.0
+  },
+  "ui_events": []
+}

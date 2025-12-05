@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_122110",
+  "capture_id": "20251205-123359_024_auto",
+  "timestamp": "2025-12-05T12:34:06.428581",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.580)",
+  "sequence": 24,
+  "page": {
+    "url": "https://www.codecademy.com/pages/paid-plans",
+    "title": "Paid Plans | Codecademy",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+    "timestamp": "2025-12-05T12:34:01.897567",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(249,249,249)",
+      "rgb(99,95,97)",
+      "rgb(247,205,2)",
+      "rgb(10,14,30)"
+    ],
+    "whitespace_ratio": 0.9730345485494099
+  },
+  "ui_events": []
+}

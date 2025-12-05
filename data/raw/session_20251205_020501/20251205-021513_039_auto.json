@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_020501",
+  "capture_id": "20251205-021513_039_auto",
+  "timestamp": "2025-12-05T02:15:20.666760",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.684)",
+  "sequence": 39,
+  "page": {
+    "url": "https://elearn.nptel.ac.in/shop/nptel/introduction-to-machine-learning-iitm/?v=13b5bfe96f3e",
+    "title": "Introduction to Machine Learning – NPTEL+",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-12-04T20:45:18.549Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,254)",
+      "rgb(0,0,0)",
+      "rgb(48,67,84)",
+      "rgb(226,225,226)"
+    ],
+    "whitespace_ratio": 0.9674008784633092
+  },
+  "ui_events": []
+}

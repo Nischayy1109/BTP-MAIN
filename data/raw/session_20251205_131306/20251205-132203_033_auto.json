@@ -1,0 +1,275 @@
+{
+  "session_id": "session_20251205_131306",
+  "capture_id": "20251205-132203_033_auto",
+  "timestamp": "2025-12-05T13:22:06.050116",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.659)",
+  "sequence": 33,
+  "page": {
+    "url": "https://authn.edx.org/register",
+    "title": "Register | edX",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SDFkaXNwbGF5LTJ0ZXh0LXdoaXRlbXct",
+  "dom": {
+    "timestamp": "2025-12-05T07:52:05.297Z",
+    "url": "https://authn.edx.org/register",
+    "title": "Register | edX",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Start learningwith edX",
+        "fontSize": "78px"
+      }
+    ],
+    "interactive_count": 5,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pgn__hyperlink",
+          "default-link",
+          "standalone-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.edx.org",
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 12,
+        "y": 29,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 104, 141)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "controlled-tab-tab-/register",
+        "classes": [
+          "nav-item",
+          "nav-link",
+          "active"
+        ],
+        "role": "tab",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": "Register",
+        "placeholder": null,
+        "visible": true,
+        "x": 780,
+        "y": 72,
+        "width": 102,
+        "height": 46,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 38, 43)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "controlled-tab-tab-/login",
+        "classes": [
+          "nav-item",
+          "nav-link"
+        ],
+        "role": "tab",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": "Sign in",
+        "placeholder": null,
+        "visible": true,
+        "x": 881,
+        "y": 72,
+        "width": 90,
+        "height": 46,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Inter",
+          "color": "rgb(69, 69, 69)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "controlled-tab-tab-null",
+        "classes": [
+          "pgn__tab_invisible",
+          "pgn__tab_more",
+          "nav-item",
+          "nav-link"
+        ],
+        "role": "tab",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": "More...",
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": 72,
+        "width": 108,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Inter",
+          "color": "rgb(69, 69, 69)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "pgn__tab-toggle",
+        "classes": [
+          "nav-link",
+          "dropdown-toggle",
+          "btn",
+          "btn-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "More...",
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": 72,
+        "width": 108,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Inter",
+          "color": "rgb(69, 69, 69)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 1,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 74,
+      "flexContainers": 2,
+      "gridContainers": 0,
+      "fixedElements": 1
+    },
+    "accessibility": {
+      "linksWithoutText": 1
+    },
+    "textDensity": {
+      "totalTextLength": 40,
+      "wordCount": 7
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pgn__hyperlink",
+          "default-link",
+          "standalone-link"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": "controlled-tab-tab-/register",
+        "classes": [
+          "nav-item",
+          "nav-link",
+          "active"
+        ],
+        "text": "Register"
+      },
+      {
+        "tag": "A",
+        "id": "controlled-tab-tab-/login",
+        "classes": [
+          "nav-item",
+          "nav-link"
+        ],
+        "text": "Sign in"
+      },
+      {
+        "tag": "A",
+        "id": "controlled-tab-tab-null",
+        "classes": [
+          "pgn__tab_invisible",
+          "pgn__tab_more",
+          "nav-item"
+        ],
+        "text": "More..."
+      },
+      {
+        "tag": "BUTTON",
+        "id": "pgn__tab-toggle",
+        "classes": [
+          "nav-link",
+          "dropdown-toggle",
+          "btn"
+        ],
+        "text": "More..."
+      }
+    ],
+    "domStructureHash": "SDFkaXNwbGF5LTJ0ZXh0LXdoaXRlbXct"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(14,54,57)",
+      "rgb(254,254,254)",
+      "rgb(118,183,172)",
+      "rgb(176,60,9)"
+    ],
+    "whitespace_ratio": 0.9930464613107101
+  },
+  "ui_events": []
+}

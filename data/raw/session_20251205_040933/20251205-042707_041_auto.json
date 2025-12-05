@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_040933",
+  "capture_id": "20251205-042707_041_auto",
+  "timestamp": "2025-12-05T04:27:10.255657",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.478)",
+  "sequence": 41,
+  "page": {
+    "url": "https://www.khanacademy.org/science/hs-physics-tx/x52b5e54e482d5bbe:electromagnetic-radiation#x52b5e54e482d5bbe:electromagnetic-radiation-unit-test",
+    "title": "Khan Academy | Khan Academy",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-12-04T22:57:09.423Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(255,255,255)",
+      "rgb(255,255,255)",
+      "rgb(255,255,255)",
+      "rgb(255,255,255)"
+    ],
+    "whitespace_ratio": 1.0
+  },
+  "ui_events": []
+}

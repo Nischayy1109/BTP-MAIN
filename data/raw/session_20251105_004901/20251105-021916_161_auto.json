@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251105_004901",
+  "capture_id": "20251105-021916_161_auto",
+  "timestamp": "2025-11-05T02:19:25.946587",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.794)",
+  "sequence": 161,
+  "page": {
+    "url": "https://onlinecourses.nptel.ac.in/profile?action=edit",
+    "title": "National Programme on Technology Enhanced Learning",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-11-04T20:49:16.531Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,254)",
+      "rgb(4,53,102)",
+      "rgb(135,167,189)",
+      "rgb(5,127,169)"
+    ],
+    "whitespace_ratio": 0.9938625284367891
+  },
+  "ui_events": []
+}

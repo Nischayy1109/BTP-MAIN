@@ -1,0 +1,1554 @@
+{
+  "session_id": "session_20251205_151302",
+  "capture_id": "20251205-154516_038_auto",
+  "timestamp": "2025-12-05T15:45:22.667111",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.597)",
+  "sequence": 38,
+  "page": {
+    "url": "https://www.coursera.org/enterprise/resources/ebooks/micro-credentials-report-2025?utm_campaign=website&utm_content=corp-to-landing-for-government&utm_medium=coursera&utm_source=header",
+    "title": "2025 Micro-Credentials Impact Report | Coursera",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVScmMtRW50V2Vic2l0ZVBhZ2VI",
+  "dom": {
+    "timestamp": "2025-12-05T10:15:18.757Z",
+    "url": "https://www.coursera.org/enterprise/resources/ebooks/micro-credentials-report-2025?utm_campaign=website&utm_content=corp-to-landing-for-government&utm_medium=coursera&utm_source=header",
+    "title": "2025 Micro-Credentials Impact Report | Coursera",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Micro-Credentials Impact Report",
+        "fontSize": "64px"
+      },
+      {
+        "tag": "H2",
+        "text": "Inside this report",
+        "fontSize": "48px"
+      },
+      {
+        "tag": "H2",
+        "text": "Employers pay more for micro-credential holders",
+        "fontSize": "48px"
+      },
+      {
+        "tag": "H2",
+        "text": "Students prefer programs with credit-bearing micro-credentials",
+        "fontSize": "48px"
+      },
+      {
+        "tag": "H2",
+        "text": "Get the Micro-Credentials Impact Report 2025",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H3",
+        "text": "Coursera",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Community",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "More",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Mobile App",
+        "fontSize": "20px"
+      }
+    ],
+    "interactive_count": 26,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-119",
+          "cds-113",
+          "cds-115",
+          "css-17o9yjk",
+          "cds-142"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.coursera.org/",
+        "text": "For Individuals",
+        "placeholder": null,
+        "visible": true,
+        "x": 56,
+        "y": 0,
+        "width": 117,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-119",
+          "cds-113",
+          "cds-115",
+          "css-17achto",
+          "cds-142"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.coursera.org/business",
+        "text": "For Businesses",
+        "placeholder": null,
+        "visible": true,
+        "x": 189,
+        "y": 0,
+        "width": 115,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-119",
+          "cds-113",
+          "cds-115",
+          "css-17achto",
+          "cds-142"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.coursera.org/campus",
+        "text": "For Universities",
+        "placeholder": null,
+        "visible": true,
+        "x": 320,
+        "y": 0,
+        "width": 120,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-119",
+          "cds-113",
+          "cds-115",
+          "css-17achto",
+          "cds-142"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.coursera.org/government",
+        "text": "For Governments",
+        "placeholder": null,
+        "visible": true,
+        "x": 456,
+        "y": 0,
+        "width": 131,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-119",
+          "cds-113",
+          "cds-115",
+          "css-15wx6v4",
+          "cds-142"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/enterprise/resources",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 48,
+        "y": 77,
+        "width": 240,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(0, 86, 210)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-119",
+          "cds-113",
+          "cds-115",
+          "css-mn05gc",
+          "cds-142"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Why Coursera",
+        "placeholder": null,
+        "visible": true,
+        "x": 376,
+        "y": 80,
+        "width": 100,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(91, 103, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-119",
+          "cds-113",
+          "cds-115",
+          "css-mn05gc",
+          "cds-142"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.coursera.org/skills-reports/global",
+        "text": "Global Reports",
+        "placeholder": null,
+        "visible": true,
+        "x": 508,
+        "y": 80,
+        "width": 106,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(91, 103, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-119",
+          "cds-113",
+          "cds-115",
+          "css-mn05gc",
+          "cds-142"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Resources",
+        "placeholder": null,
+        "visible": true,
+        "x": 647,
+        "y": 80,
+        "width": 79,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(91, 103, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-149",
+          "cds-button-disableElevation",
+          "cds-button-primary",
+          "css-brj4hj"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.coursera.org/enterprise/contact?utm_campaign=website&utm_content=corp-to-landing-for-government&utm_medium=coursera&utm_source=header",
+        "text": "Contact sales",
+        "placeholder": null,
+        "visible": true,
+        "x": 1162,
+        "y": 66,
+        "width": 141,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(0, 86, 210)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-149",
+          "cds-button-disableElevation",
+          "cds-button-ghost",
+          "css-1989ak2"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "Open Menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(15, 17, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-149",
+          "ContentfulButton",
+          "cds-button-disableElevation",
+          "cds-button-primary",
+          "css-1co7akh"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.coursera.org/enterprise/resources/ebooks/micro-credentials-report-2025/get-report",
+        "text": "Get report",
+        "placeholder": null,
+        "visible": true,
+        "x": 48,
+        "y": 594,
+        "width": 120,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(0, 86, 210)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-149",
+          "ContentfulButton",
+          "cds-button-disableElevation",
+          "cds-button-ghostInvert",
+          "css-nd88j7"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.coursera.org/enterprise/resources/ebooks/micro-credentials-report-2025/get-report",
+        "text": "Get report",
+        "placeholder": null,
+        "visible": true,
+        "x": 708,
+        "y": 1166,
+        "width": 132,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-149",
+          "ContentfulButton",
+          "cds-button-disableElevation",
+          "cds-button-ghost",
+          "css-bl0cs0"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.coursera.org/enterprise/resources/ebooks/micro-credentials-report-2025/get-report",
+        "text": "See employer insights",
+        "placeholder": null,
+        "visible": true,
+        "x": 32,
+        "y": 1812,
+        "width": 214,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(0, 86, 210)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-149",
+          "ContentfulButton",
+          "cds-button-disableElevation",
+          "cds-button-ghost",
+          "css-bl0cs0"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.coursera.org/enterprise/resources/ebooks/micro-credentials-report-2025/get-report",
+        "text": "See student views",
+        "placeholder": null,
+        "visible": true,
+        "x": 708,
+        "y": 2424,
+        "width": 186,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(0, 86, 210)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-9",
+          "css-1a7jh55",
+          "cds-11",
+          "cds-grid-item",
+          "cds-56"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.coursera.org/enterprise/resources/ebooks/micro-credentials-report-2025/get-report",
+        "text": "Get the Micro-Credentials Impact Report 2025 Insights on industry-aligned learni",
+        "placeholder": null,
+        "visible": true,
+        "x": 40,
+        "y": 3091,
+        "width": 1271,
+        "height": 388,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(0, 86, 210)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://about.coursera.org/",
+        "text": "About",
+        "placeholder": null,
+        "visible": true,
+        "x": 63,
+        "y": 3636,
+        "width": 35,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(15, 17, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://about.coursera.org/how-coursera-works/",
+        "text": "What We Offer",
+        "placeholder": null,
+        "visible": true,
+        "x": 63,
+        "y": 3660,
+        "width": 83,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(15, 17, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://about.coursera.org/leadership",
+        "text": "Leadership",
+        "placeholder": null,
+        "visible": true,
+        "x": 63,
+        "y": 3684,
+        "width": 65,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(15, 17, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://careers.coursera.com/",
+        "text": "Careers",
+        "placeholder": null,
+        "visible": true,
+        "x": 63,
+        "y": 3708,
+        "width": 44,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(15, 17, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/browse",
+        "text": "Catalog",
+        "placeholder": null,
+        "visible": true,
+        "x": 63,
+        "y": 3732,
+        "width": 45,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(15, 17, 20)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_18dpu8xp",
+          "slider-button",
+          "slider-left"
+        ],
+        "role": null,
+        "aria": {
+          "label": "go to previous slide",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "go to previous slide",
+        "placeholder": null,
+        "visible": true,
+        "x": 16,
+        "y": 2632,
+        "width": 50,
+        "height": 339,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(15, 17, 20)",
+          "backgroundColor": "rgb(242, 245, 250)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_18dpu8xp",
+          "slider-button",
+          "slider-right"
+        ],
+        "role": null,
+        "aria": {
+          "label": "go to next slide",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "go to next slide",
+        "placeholder": null,
+        "visible": true,
+        "x": 1286,
+        "y": 2632,
+        "width": 50,
+        "height": 339,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(15, 17, 20)",
+          "backgroundColor": "rgb(242, 245, 250)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "slide 1",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 646,
+        "y": 2981,
+        "width": 20,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(242, 245, 250)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "slide 2",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 666,
+        "y": 2981,
+        "width": 20,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(242, 245, 250)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "slide 3",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 686,
+        "y": 2981,
+        "width": 20,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(242, 245, 250)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "cds-149",
+          "cds-button-disableElevation",
+          "cds-button-ghost",
+          "css-1q26igk"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Access insights now",
+        "placeholder": null,
+        "visible": true,
+        "x": 80,
+        "y": 3359,
+        "width": 174,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 24,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 594,
+      "flexContainers": 0,
+      "gridContainers": 44,
+      "fixedElements": 2
+    },
+    "accessibility": {
+      "linksWithoutText": 8
+    },
+    "textDensity": {
+      "totalTextLength": 4077,
+      "wordCount": 558
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-119",
+          "cds-113",
+          "cds-115"
+        ],
+        "text": "For Individuals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-119",
+          "cds-113",
+          "cds-115"
+        ],
+        "text": "For Businesses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-119",
+          "cds-113",
+          "cds-115"
+        ],
+        "text": "For Universities"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-119",
+          "cds-113",
+          "cds-115"
+        ],
+        "text": "For Governments"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-119",
+          "cds-113",
+          "cds-115"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-119",
+          "cds-113",
+          "cds-115"
+        ],
+        "text": "Why Coursera"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-119",
+          "cds-113",
+          "cds-115"
+        ],
+        "text": "Global Reports"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-119",
+          "cds-113",
+          "cds-115"
+        ],
+        "text": "Resources"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-149",
+          "cds-button-disableElevation",
+          "cds-button-primary"
+        ],
+        "text": "Contact sales"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-149",
+          "cds-button-disableElevation",
+          "cds-button-ghost"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [],
+        "text": "2025Micro-Credentials Impact ReportGet e"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-149",
+          "ContentfulButton",
+          "cds-button-disableElevation"
+        ],
+        "text": "Get report"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [],
+        "text": "Inside this reportSee how micro-credenti"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-149",
+          "ContentfulButton",
+          "cds-button-disableElevation"
+        ],
+        "text": "Get report"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [],
+        "text": "Highlight: Hiring trends Employers pay m"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-149",
+          "ContentfulButton",
+          "cds-button-disableElevation"
+        ],
+        "text": "See employer insights"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [],
+        "text": "Highlight: Student trends Students prefe"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-149",
+          "ContentfulButton",
+          "cds-button-disableElevation"
+        ],
+        "text": "See student views"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [],
+        "text": "go to previous slideMy Coursera journey "
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_18dpu8xp",
+          "slider-button",
+          "slider-left"
+        ],
+        "text": "go to previous slide"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "slick-slide",
+          "slick-cloned"
+        ],
+        "text": "My Coursera journey has improved my skil"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "slick-slide",
+          "slick-active",
+          "slick-current"
+        ],
+        "text": "Employer demand for skills-based hiring "
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "slick-slide"
+        ],
+        "text": "In the context of globalization and digi"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "slick-slide"
+        ],
+        "text": "My Coursera journey has improved my skil"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "slick-slide",
+          "slick-cloned"
+        ],
+        "text": "Employer demand for skills-based hiring "
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "slick-slide",
+          "slick-cloned"
+        ],
+        "text": "In the context of globalization and digi"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "slick-slide",
+          "slick-cloned"
+        ],
+        "text": "My Coursera journey has improved my skil"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_18dpu8xp",
+          "slider-button",
+          "slider-right"
+        ],
+        "text": "go to next slide"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [],
+        "text": "Get the Micro-Credentials Impact Report "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cds-9",
+          "css-1a7jh55",
+          "cds-11"
+        ],
+        "text": "Get the Micro-Credentials Impact Report "
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "cds-149",
+          "cds-button-disableElevation",
+          "cds-button-ghost"
+        ],
+        "text": "Access insights now"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "About"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "What We Offer"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "Leadership"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "Catalog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "Coursera Plus"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "Professional Certificates"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "MasterTrack® Certificates"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "Degrees"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "For Enterprise"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "For Government"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "For Campus"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "Become a Partner"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "Social Impact"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "Learners"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "Partners"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "Beta Testers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "The Coursera Podcast"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "Tech Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "Press"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "Investors"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "Terms"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "Privacy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "Help"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "Accessibility"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "Contact"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "Articles"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "Directory"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "Affiliates"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "Modern Slavery Statement"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_column_list_item_link"
+        ],
+        "text": "Manage Cookie Preferences"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mobile-badge",
+          "css-1r7twh3"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mobile-badge",
+          "css-1r7twh3"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_social-media_link"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_social-media_link"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_social-media_link"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_social-media_link"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rc-GlobalFooter_social-media_link"
+        ],
+        "text": null
+      }
+    ],
+    "domStructureHash": "SEVBREVScmMtRW50V2Vic2l0ZVBhZ2VI"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(249,249,251)",
+      "rgb(13,39,79)",
+      "rgb(150,159,178)",
+      "rgb(7,90,209)"
+    ],
+    "whitespace_ratio": 0.9673785604104396
+  },
+  "ui_events": []
+}

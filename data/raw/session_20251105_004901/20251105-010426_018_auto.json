@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251105_004901",
+  "capture_id": "20251105-010426_018_auto",
+  "timestamp": "2025-11-05T01:04:30.182221",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.576)",
+  "sequence": 18,
+  "page": {
+    "url": "https://onlinecourses.swayam2.ac.in/cec26_ge03/preview",
+    "title": "ANIMATIONs - Course",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-11-04T19:34:28.476Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(229,229,235)",
+      "rgb(4,4,4)",
+      "rgb(253,253,253)",
+      "rgb(38,65,94)"
+    ],
+    "whitespace_ratio": 0.9594379210417372
+  },
+  "ui_events": []
+}

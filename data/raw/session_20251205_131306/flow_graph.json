@@ -1,0 +1,980 @@
+{
+  "nodes": {
+    "https://www.edx.org/": {
+      "first_seen": "2025-12-05T13:13:24.038413",
+      "title": "edX | Online Courses, Certificates & Degrees from Leading Institutions"
+    },
+    "https://www.edx.org/executive-education/ibm-ai-developer-microcredential": {
+      "first_seen": "2025-12-05T13:13:54.244003",
+      "title": "IBM: AI Developer | edX"
+    },
+    "https://www.edx.org/masters/online-masters-in-data-science": {
+      "first_seen": "2025-12-05T13:15:20.618104",
+      "title": "Online master's in data science | edX"
+    },
+    "https://www.edx.org/accessibility": {
+      "first_seen": "2025-12-05T13:15:45.392431",
+      "title": "Website accessibility policy | edX"
+    },
+    "https://www.edx.org/become/how-to-become-a-cybersecurity-analyst": {
+      "first_seen": "2025-12-05T13:16:16.728066",
+      "title": "Steps for becoming a cybersecurity analyst | edX"
+    },
+    "https://www.edx.org/become/how-to-become-a-data-scientist": {
+      "first_seen": "2025-12-05T13:16:49.702696",
+      "title": "How to become a data scientist with expert-led courses | edX"
+    },
+    "https://www.edx.org/learn/economics": {
+      "first_seen": "2025-12-05T13:17:15.678536",
+      "title": "Explore online accounting courses and certificates | edX"
+    },
+    "https://www.edx.org/masters": {
+      "first_seen": "2025-12-05T13:17:46.216245",
+      "title": "Earn your online master’s degree | Explore flexible programs"
+    },
+    "https://www.edx.org/learn/business-administration": {
+      "first_seen": "2025-12-05T13:18:10.084918",
+      "title": "Learn business administration | edX"
+    },
+    "https://www.edx.org/certificates/professional-certificate/tecdemonterreyx-essential-quantitative-business-skills": {
+      "first_seen": "2025-12-05T13:18:37.050440",
+      "title": "Essential quantitative business skills Professional Certificate"
+    },
+    "https://www.edx.org/bachelors/online-bachelors-degree-finance": {
+      "first_seen": "2025-12-05T13:19:07.248005",
+      "title": "Online bachelor's in finance degrees | edX"
+    },
+    "https://www.edx.org/masters/online-masters-in-artificial-intelligence": {
+      "first_seen": "2025-12-05T13:19:40.711519",
+      "title": "Online master's in artificial intelligence | edX"
+    },
+    "https://authn.edx.org/login": {
+      "first_seen": "2025-12-05T13:20:05.675779",
+      "title": "Authentication | edX"
+    },
+    "https://authn.edx.org/register": {
+      "first_seen": "2025-12-05T13:20:42.980119",
+      "title": "Register | edX"
+    },
+    "https://appleid.apple.com/auth/authorize?client_id=org.edx.serviceid.prod&redirect_uri=https://courses.edx.org/auth/complete/apple-id/&state=X0rha9suQ0UdEHe498T1AhH7LqxSTPY9&response_type=code&response_mode=form_post&scope=email+name": {
+      "first_seen": "2025-12-05T13:21:09.471028",
+      "title": "Sign in to Apple Account"
+    },
+    "https://login.microsoftonline.com/common/oauth2/authorize?client_id=5ea2d1b0-1713-4069-a764-1be8f40a6210&redirect_uri=https://courses.edx.org/auth/complete/azuread-oauth2/&state=6s3jxur0xRuOLlmbIwZRlhDu0M79cmBc&response_type=code&scope=openid+profile+user_impersonation+email&msafed=0&sso_reload=true": {
+      "first_seen": "2025-12-05T13:22:00.574272",
+      "title": "Sign in to your account"
+    },
+    "https://www.edx.org/learn/project-management": {
+      "first_seen": "2025-12-05T13:22:32.126606",
+      "title": "Learn project management | edX"
+    },
+    "https://www.edx.org/certificates/professional-certificate/idbx-results-based-project-management": {
+      "first_seen": "2025-12-05T13:22:53.672976",
+      "title": "Results-Based Project Management Professional Certificate"
+    },
+    "https://www.edx.org/affiliate-program": {
+      "first_seen": "2025-12-05T13:23:53.816062",
+      "title": "Join the edX affiliate program | edX"
+    },
+    "https://app.impact.com/campaign-promo-signup/edX.brand?execution=e1s1&io=%2BJkqlhduQ3bwdjseoaife0F5cbDX0SuzYMTkIzwI9n08kT8VVYQrly8fMwhf5QKO#/?viewkey=signUpPreStart": {
+      "first_seen": "2025-12-05T13:24:21.620485",
+      "title": "impact.com - Join edX’s partner program powered by impact.com"
+    },
+    "https://www.edx.org/search?q=artificial+intelligence&learning_type=Certificate&learning_type=Executive+Education&learning_type=MicroBachelors&learning_type=MicroMasters&learning_type=Professional+Certificate&learning_type=XSeries&learning_type=Course": {
+      "first_seen": "2025-12-05T13:24:49.720510",
+      "title": "edX Courses | View all online courses on edX.org"
+    },
+    "https://www.edx.org/executive-education/massachusetts-institute-of-technology-artificial-intelligence-in-health-care?index=product&queryId=0fd07c5ac3b86a6fdb9e4aea62086084&position=3": {
+      "first_seen": "2025-12-05T13:25:14.075408",
+      "title": "MIT Sloan School of Management: Artificial Intelligence in Health Care | edX"
+    },
+    "https://business.edx.org/partner/?_gl=1*4owngl*_gcl_au*Nzc1ODIwNTQ0LjE3NDY4MjI5NTY.*_ga*OTc4NDQxMDIzLjE3NTEzMTAxOTY.*_ga_D3KS4KMDT0*czE3NTI1MDM2NjEkbzUyJGcxJHQxNzUyNTAzODY5JGoyOSRsMCRoMA..": {
+      "first_seen": "2025-12-05T13:25:42.372830",
+      "title": "Partners - With Us - Business edX"
+    },
+    "https://business.edx.org/course-library-plans-enterprise/": {
+      "first_seen": "2025-12-05T13:26:05.462427",
+      "title": "Enterprise Plan - Business edX"
+    },
+    "https://business.edx.org/partner/reseller/": {
+      "first_seen": "2025-12-05T13:26:51.968006",
+      "title": "Partners - Reseller - Business edX"
+    },
+    "https://www.edx.org/become/how-to-become-a-software-developer": {
+      "first_seen": "2025-12-05T13:27:40.415054",
+      "title": "Becoming a software developer | Education and experience needed"
+    },
+    "https://www.edx.org/learn/big-data": {
+      "first_seen": "2025-12-05T13:28:43.349503",
+      "title": "Best Online Big Data Courses and Programs | edX"
+    },
+    "https://www.edx.org/certificates/professional-certificate/ibm-data-engineering-fundamentals": {
+      "first_seen": "2025-12-05T13:29:08.251910",
+      "title": "Data Engineering Fundamentals Professional Certificate"
+    },
+    "https://www.edx.org/learn/machine-learning": {
+      "first_seen": "2025-12-05T13:29:37.736171",
+      "title": "Learn machine learning with online courses and programs | edX"
+    },
+    "https://www.edx.org/learn/finance": {
+      "first_seen": "2025-12-05T13:30:19.877118",
+      "title": "Learn finance with online courses | edX"
+    },
+    "https://www.edx.org/learn/blockchain": {
+      "first_seen": "2025-12-05T13:31:00.144461",
+      "title": "Learn blockchain | Start your blockchain journey today"
+    },
+    "https://www.edx.org/bachelors/psychology": {
+      "first_seen": "2025-12-05T13:31:29.901222",
+      "title": "Online Bachelor of Psychology Degrees and Programs | edX"
+    },
+    "https://www.edx.org/masters/masters-in-education-online": {
+      "first_seen": "2025-12-05T13:32:02.335844",
+      "title": "Online master's in education | edX"
+    },
+    "https://www.edx.org/trademarks": {
+      "first_seen": "2025-12-05T13:32:51.244462",
+      "title": "Trademark policy | edX"
+    },
+    "https://www.edx.org/policy/security": {
+      "first_seen": "2025-12-05T13:33:14.121847",
+      "title": "edX responsible security disclosure policy | edX"
+    },
+    "https://www.edx.org/bachelors/bachelors-in-public-health-online": {
+      "first_seen": "2025-12-05T13:33:33.812045",
+      "title": "Bachelor's degrees in public health | edX"
+    },
+    "https://www.edx.org/learn/chatgpt": {
+      "first_seen": "2025-12-05T13:34:30.993371",
+      "title": "Best Online ChatGPT Courses and Programs | edX"
+    },
+    "https://www.edx.org/resources": {
+      "first_seen": "2025-12-05T13:35:49.014697",
+      "title": "Explore learning resources and guides | edX"
+    },
+    "https://www.edx.org/resources/how-is-math-used-in-cybersecurity": {
+      "first_seen": "2025-12-05T13:36:43.854113",
+      "title": "How is math used in cybersecurity? | edX"
+    },
+    "https://www.edx.org/learn": {
+      "first_seen": "2025-12-05T13:37:08.999067",
+      "title": "Best online courses by topic | Start learning today on edX"
+    },
+    "https://www.edx.org/learn/negotiations": {
+      "first_seen": "2025-12-05T13:38:05.965623",
+      "title": "Learn negotiation | edX"
+    },
+    "https://www.edx.org/learn/architecture": {
+      "first_seen": "2025-12-05T13:38:38.903491",
+      "title": "Learn architecture online | Courses and degrees | edX"
+    },
+    "https://www.edx.org/bachelors": {
+      "first_seen": "2025-12-05T13:39:43.586126",
+      "title": "Online bachelor’s degrees | Earn your degree online with edX"
+    },
+    "https://www.edx.org/bachelors/information-science-usc-sl": {
+      "first_seen": "2025-12-05T13:39:50.288552",
+      "title": ""
+    },
+    "https://www.edx.org/learn/artificial-intelligence/harvard-university-cs50-s-introduction-to-artificial-intelligence-with-python": {
+      "first_seen": "2025-12-05T13:39:57.207971",
+      "title": "HarvardX: CS50's Introduction to Artificial Intelligence with Python | edX"
+    },
+    "https://help.edx.org/edxlearner/s/contactsupport?language=en_US": {
+      "first_seen": "2025-12-05T13:40:15.247746",
+      "title": "Contact Support"
+    },
+    "https://www.edx.org/masters/masters-in-public-health-online": {
+      "first_seen": "2025-12-05T13:40:49.758351",
+      "title": "Online MPH programs | edX"
+    },
+    "https://www.edx.org/masters/micromasters/doanex-certified-lifestyle-medicine-executive": {
+      "first_seen": "2025-12-05T13:41:14.384548",
+      "title": "Certified Lifestyle Medicine Executive MicroMasters® Program"
+    },
+    "https://business.edx.org/partner/": {
+      "first_seen": "2025-12-05T13:44:56.171013",
+      "title": "Partners - With Us - Business edX"
+    },
+    "https://www.edx.org/edx-privacy-policy/cookies": {
+      "first_seen": "2025-12-05T13:46:16.708933",
+      "title": "edX’s cookie policy | edX"
+    },
+    "chrome-error://chromewebdata/": {
+      "first_seen": "2025-12-05T13:47:38.961505",
+      "title": "www.edx.org"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://www.edx.org/",
+      "to": "https://www.edx.org/",
+      "action": "auto",
+      "capture_id": "20251205-131334_001_auto",
+      "ts": "2025-12-05T13:13:44.123954"
+    },
+    {
+      "from": "https://www.edx.org/",
+      "to": "https://www.edx.org/executive-education/ibm-ai-developer-microcredential",
+      "action": "auto",
+      "capture_id": "20251205-131346_002_auto",
+      "ts": "2025-12-05T13:13:54.244003"
+    },
+    {
+      "from": "https://www.edx.org/executive-education/ibm-ai-developer-microcredential",
+      "to": "https://www.edx.org/executive-education/ibm-ai-developer-microcredential",
+      "action": "auto",
+      "capture_id": "20251205-131356_003_auto",
+      "ts": "2025-12-05T13:14:01.871926"
+    },
+    {
+      "from": "https://www.edx.org/executive-education/ibm-ai-developer-microcredential",
+      "to": "https://www.edx.org/",
+      "action": "auto_click_0",
+      "capture_id": "20251205-131420_004_auto_click_0",
+      "ts": "2025-12-05T13:14:30.307248"
+    },
+    {
+      "from": "https://www.edx.org/",
+      "to": "https://www.edx.org/",
+      "action": "auto",
+      "capture_id": "20251205-131418_004_auto",
+      "ts": "2025-12-05T13:14:30.386133"
+    },
+    {
+      "from": "https://www.edx.org/",
+      "to": "https://www.edx.org/",
+      "action": "auto",
+      "capture_id": "20251205-131443_006_auto",
+      "ts": "2025-12-05T13:14:51.795740"
+    },
+    {
+      "from": "https://www.edx.org/",
+      "to": "https://www.edx.org/masters/online-masters-in-data-science",
+      "action": "auto",
+      "capture_id": "20251205-131504_007_auto",
+      "ts": "2025-12-05T13:15:20.618104"
+    },
+    {
+      "from": "https://www.edx.org/masters/online-masters-in-data-science",
+      "to": "https://www.edx.org/masters/online-masters-in-data-science",
+      "action": "auto",
+      "capture_id": "20251205-131523_008_auto",
+      "ts": "2025-12-05T13:15:29.339316"
+    },
+    {
+      "from": "https://www.edx.org/masters/online-masters-in-data-science",
+      "to": "https://www.edx.org/accessibility",
+      "action": "auto",
+      "capture_id": "20251205-131540_009_auto",
+      "ts": "2025-12-05T13:15:45.392431"
+    },
+    {
+      "from": "https://www.edx.org/accessibility",
+      "to": "https://www.edx.org/become/how-to-become-a-cybersecurity-analyst",
+      "action": "auto",
+      "capture_id": "20251205-131611_010_auto",
+      "ts": "2025-12-05T13:16:16.728066"
+    },
+    {
+      "from": "https://www.edx.org/become/how-to-become-a-cybersecurity-analyst",
+      "to": "https://www.edx.org/become/how-to-become-a-cybersecurity-analyst",
+      "action": "auto_click_1",
+      "capture_id": "20251205-131619_011_auto_click_1",
+      "ts": "2025-12-05T13:16:23.930021"
+    },
+    {
+      "from": "https://www.edx.org/become/how-to-become-a-cybersecurity-analyst",
+      "to": "https://www.edx.org/become/how-to-become-a-data-scientist",
+      "action": "auto",
+      "capture_id": "20251205-131643_012_auto",
+      "ts": "2025-12-05T13:16:49.702696"
+    },
+    {
+      "from": "https://www.edx.org/become/how-to-become-a-data-scientist",
+      "to": "https://www.edx.org/learn/economics",
+      "action": "auto",
+      "capture_id": "20251205-131707_013_auto",
+      "ts": "2025-12-05T13:17:15.678536"
+    },
+    {
+      "from": "https://www.edx.org/learn/economics",
+      "to": "https://www.edx.org/learn/economics",
+      "action": "auto",
+      "capture_id": "20251205-131728_014_auto",
+      "ts": "2025-12-05T13:17:36.464538"
+    },
+    {
+      "from": "https://www.edx.org/learn/economics",
+      "to": "https://www.edx.org/masters",
+      "action": "auto",
+      "capture_id": "20251205-131738_015_auto",
+      "ts": "2025-12-05T13:17:46.216245"
+    },
+    {
+      "from": "https://www.edx.org/masters",
+      "to": "https://www.edx.org/masters",
+      "action": "auto",
+      "capture_id": "20251205-131748_016_auto",
+      "ts": "2025-12-05T13:17:53.071180"
+    },
+    {
+      "from": "https://www.edx.org/masters",
+      "to": "https://www.edx.org/learn/business-administration",
+      "action": "auto",
+      "capture_id": "20251205-131802_017_auto",
+      "ts": "2025-12-05T13:18:10.084918"
+    },
+    {
+      "from": "https://www.edx.org/learn/business-administration",
+      "to": "https://www.edx.org/certificates/professional-certificate/tecdemonterreyx-essential-quantitative-business-skills",
+      "action": "auto",
+      "capture_id": "20251205-131831_018_auto",
+      "ts": "2025-12-05T13:18:37.050440"
+    },
+    {
+      "from": "https://www.edx.org/certificates/professional-certificate/tecdemonterreyx-essential-quantitative-business-skills",
+      "to": "https://www.edx.org/certificates/professional-certificate/tecdemonterreyx-essential-quantitative-business-skills",
+      "action": "auto_click_0",
+      "capture_id": "20251205-131840_019_auto_click_0",
+      "ts": "2025-12-05T13:18:42.833951"
+    },
+    {
+      "from": "https://www.edx.org/certificates/professional-certificate/tecdemonterreyx-essential-quantitative-business-skills",
+      "to": "https://www.edx.org/certificates/professional-certificate/tecdemonterreyx-essential-quantitative-business-skills",
+      "action": "auto",
+      "capture_id": "20251205-131853_020_auto",
+      "ts": "2025-12-05T13:18:58.959795"
+    },
+    {
+      "from": "https://www.edx.org/certificates/professional-certificate/tecdemonterreyx-essential-quantitative-business-skills",
+      "to": "https://www.edx.org/bachelors/online-bachelors-degree-finance",
+      "action": "auto",
+      "capture_id": "20251205-131901_021_auto",
+      "ts": "2025-12-05T13:19:07.248005"
+    },
+    {
+      "from": "https://www.edx.org/bachelors/online-bachelors-degree-finance",
+      "to": "https://www.edx.org/bachelors/online-bachelors-degree-finance",
+      "action": "auto_click_0",
+      "capture_id": "20251205-131910_022_auto_click_0",
+      "ts": "2025-12-05T13:19:14.798464"
+    },
+    {
+      "from": "https://www.edx.org/bachelors/online-bachelors-degree-finance",
+      "to": "https://www.edx.org/masters/online-masters-in-artificial-intelligence",
+      "action": "auto",
+      "capture_id": "20251205-131934_023_auto",
+      "ts": "2025-12-05T13:19:40.711519"
+    },
+    {
+      "from": "https://www.edx.org/masters/online-masters-in-artificial-intelligence",
+      "to": "https://authn.edx.org/login",
+      "action": "auto",
+      "capture_id": "20251205-131959_024_auto",
+      "ts": "2025-12-05T13:20:05.675779"
+    },
+    {
+      "from": "https://authn.edx.org/login",
+      "to": "https://authn.edx.org/login",
+      "action": "auto_click_0",
+      "capture_id": "20251205-132007_025_auto_click_0",
+      "ts": "2025-12-05T13:20:08.705261"
+    },
+    {
+      "from": "https://authn.edx.org/login",
+      "to": "https://authn.edx.org/login",
+      "action": "auto",
+      "capture_id": "20251205-132033_026_auto",
+      "ts": "2025-12-05T13:20:37.848646"
+    },
+    {
+      "from": "https://authn.edx.org/login",
+      "to": "https://authn.edx.org/login",
+      "action": "auto_click_2",
+      "capture_id": "20251205-132035_026_auto_click_2",
+      "ts": "2025-12-05T13:20:37.857958"
+    },
+    {
+      "from": "https://authn.edx.org/login",
+      "to": "https://authn.edx.org/register",
+      "action": "auto",
+      "capture_id": "20251205-132040_028_auto",
+      "ts": "2025-12-05T13:20:42.980119"
+    },
+    {
+      "from": "https://authn.edx.org/register",
+      "to": "https://appleid.apple.com/auth/authorize?client_id=org.edx.serviceid.prod&redirect_uri=https://courses.edx.org/auth/complete/apple-id/&state=X0rha9suQ0UdEHe498T1AhH7LqxSTPY9&response_type=code&response_mode=form_post&scope=email+name",
+      "action": "auto_click_2",
+      "capture_id": "20251205-132107_029_auto_click_2",
+      "ts": "2025-12-05T13:21:09.471028"
+    },
+    {
+      "from": "https://appleid.apple.com/auth/authorize?client_id=org.edx.serviceid.prod&redirect_uri=https://courses.edx.org/auth/complete/apple-id/&state=X0rha9suQ0UdEHe498T1AhH7LqxSTPY9&response_type=code&response_mode=form_post&scope=email+name",
+      "to": "https://appleid.apple.com/auth/authorize?client_id=org.edx.serviceid.prod&redirect_uri=https://courses.edx.org/auth/complete/apple-id/&state=X0rha9suQ0UdEHe498T1AhH7LqxSTPY9&response_type=code&response_mode=form_post&scope=email+name",
+      "action": "auto",
+      "capture_id": "20251205-132105_029_auto",
+      "ts": "2025-12-05T13:21:10.268209"
+    },
+    {
+      "from": "https://appleid.apple.com/auth/authorize?client_id=org.edx.serviceid.prod&redirect_uri=https://courses.edx.org/auth/complete/apple-id/&state=X0rha9suQ0UdEHe498T1AhH7LqxSTPY9&response_type=code&response_mode=form_post&scope=email+name",
+      "to": "https://authn.edx.org/register",
+      "action": "auto",
+      "capture_id": "20251205-132112_031_auto",
+      "ts": "2025-12-05T13:21:15.404829"
+    },
+    {
+      "from": "https://authn.edx.org/register",
+      "to": "https://login.microsoftonline.com/common/oauth2/authorize?client_id=5ea2d1b0-1713-4069-a764-1be8f40a6210&redirect_uri=https://courses.edx.org/auth/complete/azuread-oauth2/&state=6s3jxur0xRuOLlmbIwZRlhDu0M79cmBc&response_type=code&scope=openid+profile+user_impersonation+email&msafed=0&sso_reload=true",
+      "action": "auto_click_0",
+      "capture_id": "20251205-132159_032_auto_click_0",
+      "ts": "2025-12-05T13:22:00.574272"
+    },
+    {
+      "from": "https://login.microsoftonline.com/common/oauth2/authorize?client_id=5ea2d1b0-1713-4069-a764-1be8f40a6210&redirect_uri=https://courses.edx.org/auth/complete/azuread-oauth2/&state=6s3jxur0xRuOLlmbIwZRlhDu0M79cmBc&response_type=code&scope=openid+profile+user_impersonation+email&msafed=0&sso_reload=true",
+      "to": "https://authn.edx.org/register",
+      "action": "auto",
+      "capture_id": "20251205-132203_033_auto",
+      "ts": "2025-12-05T13:22:06.051982"
+    },
+    {
+      "from": "https://authn.edx.org/register",
+      "to": "https://www.edx.org/masters/online-masters-in-artificial-intelligence",
+      "action": "auto",
+      "capture_id": "20251205-132208_034_auto",
+      "ts": "2025-12-05T13:22:11.637633"
+    },
+    {
+      "from": "https://www.edx.org/masters/online-masters-in-artificial-intelligence",
+      "to": "https://www.edx.org/masters/online-masters-in-artificial-intelligence",
+      "action": "auto",
+      "capture_id": "20251205-132214_035_auto",
+      "ts": "2025-12-05T13:22:20.386255"
+    },
+    {
+      "from": "https://www.edx.org/masters/online-masters-in-artificial-intelligence",
+      "to": "https://www.edx.org/learn/project-management",
+      "action": "auto",
+      "capture_id": "20251205-132222_036_auto",
+      "ts": "2025-12-05T13:22:32.126606"
+    },
+    {
+      "from": "https://www.edx.org/learn/project-management",
+      "to": "https://www.edx.org/certificates/professional-certificate/idbx-results-based-project-management",
+      "action": "auto",
+      "capture_id": "20251205-132246_037_auto",
+      "ts": "2025-12-05T13:22:53.672976"
+    },
+    {
+      "from": "https://www.edx.org/certificates/professional-certificate/idbx-results-based-project-management",
+      "to": "https://www.edx.org/certificates/professional-certificate/idbx-results-based-project-management",
+      "action": "auto",
+      "capture_id": "20251205-132256_038_auto",
+      "ts": "2025-12-05T13:23:01.736628"
+    },
+    {
+      "from": "https://www.edx.org/certificates/professional-certificate/idbx-results-based-project-management",
+      "to": "https://www.edx.org/become/how-to-become-a-cybersecurity-analyst",
+      "action": "auto",
+      "capture_id": "20251205-132312_039_auto",
+      "ts": "2025-12-05T13:23:19.095598"
+    },
+    {
+      "from": "https://www.edx.org/become/how-to-become-a-cybersecurity-analyst",
+      "to": "https://www.edx.org/affiliate-program",
+      "action": "auto",
+      "capture_id": "20251205-132345_040_auto",
+      "ts": "2025-12-05T13:23:53.816062"
+    },
+    {
+      "from": "https://www.edx.org/affiliate-program",
+      "to": "https://app.impact.com/campaign-promo-signup/edX.brand?execution=e1s1&io=%2BJkqlhduQ3bwdjseoaife0F5cbDX0SuzYMTkIzwI9n08kT8VVYQrly8fMwhf5QKO#/?viewkey=signUpPreStart",
+      "action": "auto",
+      "capture_id": "20251205-132417_041_auto",
+      "ts": "2025-12-05T13:24:21.620485"
+    },
+    {
+      "from": "https://app.impact.com/campaign-promo-signup/edX.brand?execution=e1s1&io=%2BJkqlhduQ3bwdjseoaife0F5cbDX0SuzYMTkIzwI9n08kT8VVYQrly8fMwhf5QKO#/?viewkey=signUpPreStart",
+      "to": "https://www.edx.org/affiliate-program",
+      "action": "auto",
+      "capture_id": "20251205-132429_042_auto",
+      "ts": "2025-12-05T13:24:32.828399"
+    },
+    {
+      "from": "https://www.edx.org/affiliate-program",
+      "to": "https://www.edx.org/search?q=artificial+intelligence&learning_type=Certificate&learning_type=Executive+Education&learning_type=MicroBachelors&learning_type=MicroMasters&learning_type=Professional+Certificate&learning_type=XSeries&learning_type=Course",
+      "action": "auto_click_0",
+      "capture_id": "20251205-132447_043_auto_click_0",
+      "ts": "2025-12-05T13:24:49.720510"
+    },
+    {
+      "from": "https://www.edx.org/search?q=artificial+intelligence&learning_type=Certificate&learning_type=Executive+Education&learning_type=MicroBachelors&learning_type=MicroMasters&learning_type=Professional+Certificate&learning_type=XSeries&learning_type=Course",
+      "to": "https://www.edx.org/search?q=artificial+intelligence&learning_type=Certificate&learning_type=Executive+Education&learning_type=MicroBachelors&learning_type=MicroMasters&learning_type=Professional+Certificate&learning_type=XSeries&learning_type=Course",
+      "action": "auto",
+      "capture_id": "20251205-132449_044_auto",
+      "ts": "2025-12-05T13:24:53.584054"
+    },
+    {
+      "from": "https://www.edx.org/search?q=artificial+intelligence&learning_type=Certificate&learning_type=Executive+Education&learning_type=MicroBachelors&learning_type=MicroMasters&learning_type=Professional+Certificate&learning_type=XSeries&learning_type=Course",
+      "to": "https://www.edx.org/search?q=artificial+intelligence&learning_type=Certificate&learning_type=Executive+Education&learning_type=MicroBachelors&learning_type=MicroMasters&learning_type=Professional+Certificate&learning_type=XSeries&learning_type=Course",
+      "action": "auto",
+      "capture_id": "20251205-132456_045_auto",
+      "ts": "2025-12-05T13:25:00.518341"
+    },
+    {
+      "from": "https://www.edx.org/search?q=artificial+intelligence&learning_type=Certificate&learning_type=Executive+Education&learning_type=MicroBachelors&learning_type=MicroMasters&learning_type=Professional+Certificate&learning_type=XSeries&learning_type=Course",
+      "to": "https://www.edx.org/executive-education/massachusetts-institute-of-technology-artificial-intelligence-in-health-care?index=product&queryId=0fd07c5ac3b86a6fdb9e4aea62086084&position=3",
+      "action": "auto",
+      "capture_id": "20251205-132509_046_auto",
+      "ts": "2025-12-05T13:25:14.075408"
+    },
+    {
+      "from": "https://www.edx.org/executive-education/massachusetts-institute-of-technology-artificial-intelligence-in-health-care?index=product&queryId=0fd07c5ac3b86a6fdb9e4aea62086084&position=3",
+      "to": "https://business.edx.org/partner/?_gl=1*4owngl*_gcl_au*Nzc1ODIwNTQ0LjE3NDY4MjI5NTY.*_ga*OTc4NDQxMDIzLjE3NTEzMTAxOTY.*_ga_D3KS4KMDT0*czE3NTI1MDM2NjEkbzUyJGcxJHQxNzUyNTAzODY5JGoyOSRsMCRoMA..",
+      "action": "auto_click_0",
+      "capture_id": "20251205-132538_047_auto_click_0",
+      "ts": "2025-12-05T13:25:42.372830"
+    },
+    {
+      "from": "https://business.edx.org/partner/?_gl=1*4owngl*_gcl_au*Nzc1ODIwNTQ0LjE3NDY4MjI5NTY.*_ga*OTc4NDQxMDIzLjE3NTEzMTAxOTY.*_ga_D3KS4KMDT0*czE3NTI1MDM2NjEkbzUyJGcxJHQxNzUyNTAzODY5JGoyOSRsMCRoMA..",
+      "to": "https://business.edx.org/course-library-plans-enterprise/",
+      "action": "auto",
+      "capture_id": "20251205-132559_048_auto",
+      "ts": "2025-12-05T13:26:05.462427"
+    },
+    {
+      "from": "https://business.edx.org/course-library-plans-enterprise/",
+      "to": "https://business.edx.org/partner/reseller/",
+      "action": "auto",
+      "capture_id": "20251205-132645_049_auto",
+      "ts": "2025-12-05T13:26:51.968006"
+    },
+    {
+      "from": "https://business.edx.org/partner/reseller/",
+      "to": "https://business.edx.org/partner/reseller/",
+      "action": "auto",
+      "capture_id": "20251205-132654_050_auto",
+      "ts": "2025-12-05T13:26:59.345260"
+    },
+    {
+      "from": "https://business.edx.org/partner/reseller/",
+      "to": "https://www.edx.org/executive-education/massachusetts-institute-of-technology-artificial-intelligence-in-health-care?index=product&queryId=0fd07c5ac3b86a6fdb9e4aea62086084&position=3",
+      "action": "auto_click_2",
+      "capture_id": "20251205-132726_051_auto_click_2",
+      "ts": "2025-12-05T13:27:30.307294"
+    },
+    {
+      "from": "https://www.edx.org/executive-education/massachusetts-institute-of-technology-artificial-intelligence-in-health-care?index=product&queryId=0fd07c5ac3b86a6fdb9e4aea62086084&position=3",
+      "to": "https://www.edx.org/become/how-to-become-a-software-developer",
+      "action": "auto",
+      "capture_id": "20251205-132733_052_auto",
+      "ts": "2025-12-05T13:27:40.415054"
+    },
+    {
+      "from": "https://www.edx.org/become/how-to-become-a-software-developer",
+      "to": "https://www.edx.org/become/how-to-become-a-software-developer",
+      "action": "auto",
+      "capture_id": "20251205-132742_053_auto",
+      "ts": "2025-12-05T13:27:48.638782"
+    },
+    {
+      "from": "https://www.edx.org/become/how-to-become-a-software-developer",
+      "to": "https://www.edx.org/",
+      "action": "auto",
+      "capture_id": "20251205-132751_054_auto",
+      "ts": "2025-12-05T13:28:01.520786"
+    },
+    {
+      "from": "https://www.edx.org/",
+      "to": "https://www.edx.org/",
+      "action": "auto",
+      "capture_id": "20251205-132813_055_auto",
+      "ts": "2025-12-05T13:28:22.548807"
+    },
+    {
+      "from": "https://www.edx.org/",
+      "to": "https://www.edx.org/learn/big-data",
+      "action": "auto",
+      "capture_id": "20251205-132835_056_auto",
+      "ts": "2025-12-05T13:28:43.349503"
+    },
+    {
+      "from": "https://www.edx.org/learn/big-data",
+      "to": "https://www.edx.org/certificates/professional-certificate/ibm-data-engineering-fundamentals",
+      "action": "auto",
+      "capture_id": "20251205-132903_057_auto",
+      "ts": "2025-12-05T13:29:08.251910"
+    },
+    {
+      "from": "https://www.edx.org/certificates/professional-certificate/ibm-data-engineering-fundamentals",
+      "to": "https://www.edx.org/certificates/professional-certificate/ibm-data-engineering-fundamentals",
+      "action": "auto_click_0",
+      "capture_id": "20251205-132910_058_auto_click_0",
+      "ts": "2025-12-05T13:29:12.994983"
+    },
+    {
+      "from": "https://www.edx.org/certificates/professional-certificate/ibm-data-engineering-fundamentals",
+      "to": "https://www.edx.org/certificates/professional-certificate/ibm-data-engineering-fundamentals",
+      "action": "auto",
+      "capture_id": "20251205-132923_059_auto",
+      "ts": "2025-12-05T13:29:29.154872"
+    },
+    {
+      "from": "https://www.edx.org/certificates/professional-certificate/ibm-data-engineering-fundamentals",
+      "to": "https://www.edx.org/learn/machine-learning",
+      "action": "auto",
+      "capture_id": "20251205-132931_060_auto",
+      "ts": "2025-12-05T13:29:37.736171"
+    },
+    {
+      "from": "https://www.edx.org/learn/machine-learning",
+      "to": "https://www.edx.org/learn/machine-learning",
+      "action": "auto_click_0",
+      "capture_id": "20251205-132940_061_auto_click_0",
+      "ts": "2025-12-05T13:29:46.847755"
+    },
+    {
+      "from": "https://www.edx.org/learn/machine-learning",
+      "to": "https://www.edx.org/learn/finance",
+      "action": "auto",
+      "capture_id": "20251205-133011_062_auto",
+      "ts": "2025-12-05T13:30:19.877118"
+    },
+    {
+      "from": "https://www.edx.org/learn/finance",
+      "to": "https://www.edx.org/learn/finance",
+      "action": "auto",
+      "capture_id": "20251205-133040_063_auto",
+      "ts": "2025-12-05T13:30:47.775354"
+    },
+    {
+      "from": "https://www.edx.org/learn/finance",
+      "to": "https://www.edx.org/learn/blockchain",
+      "action": "auto",
+      "capture_id": "20251205-133050_064_auto",
+      "ts": "2025-12-05T13:31:00.144461"
+    },
+    {
+      "from": "https://www.edx.org/learn/blockchain",
+      "to": "https://www.edx.org/learn/blockchain",
+      "action": "auto_click_1",
+      "capture_id": "20251205-133103_065_auto_click_1",
+      "ts": "2025-12-05T13:31:09.150464"
+    },
+    {
+      "from": "https://www.edx.org/learn/blockchain",
+      "to": "https://www.edx.org/bachelors/psychology",
+      "action": "auto",
+      "capture_id": "20251205-133122_066_auto",
+      "ts": "2025-12-05T13:31:29.901222"
+    },
+    {
+      "from": "https://www.edx.org/bachelors/psychology",
+      "to": "https://www.edx.org/bachelors/psychology",
+      "action": "auto_click_0",
+      "capture_id": "20251205-133133_067_auto_click_0",
+      "ts": "2025-12-05T13:31:37.540927"
+    },
+    {
+      "from": "https://www.edx.org/bachelors/psychology",
+      "to": "https://www.edx.org/masters/masters-in-education-online",
+      "action": "auto",
+      "capture_id": "20251205-133156_068_auto",
+      "ts": "2025-12-05T13:32:02.335844"
+    },
+    {
+      "from": "https://www.edx.org/masters/masters-in-education-online",
+      "to": "https://www.edx.org/bachelors/online-bachelors-degree-finance",
+      "action": "auto",
+      "capture_id": "20251205-133220_069_auto",
+      "ts": "2025-12-05T13:32:26.029851"
+    },
+    {
+      "from": "https://www.edx.org/bachelors/online-bachelors-degree-finance",
+      "to": "https://www.edx.org/trademarks",
+      "action": "auto",
+      "capture_id": "20251205-133244_070_auto",
+      "ts": "2025-12-05T13:32:51.244462"
+    },
+    {
+      "from": "https://www.edx.org/trademarks",
+      "to": "https://www.edx.org/policy/security",
+      "action": "auto",
+      "capture_id": "20251205-133309_071_auto",
+      "ts": "2025-12-05T13:33:14.121847"
+    },
+    {
+      "from": "https://www.edx.org/policy/security",
+      "to": "https://www.edx.org/bachelors/bachelors-in-public-health-online",
+      "action": "auto",
+      "capture_id": "20251205-133328_072_auto",
+      "ts": "2025-12-05T13:33:33.812045"
+    },
+    {
+      "from": "https://www.edx.org/bachelors/bachelors-in-public-health-online",
+      "to": "https://www.edx.org/masters/online-masters-in-artificial-intelligence",
+      "action": "auto",
+      "capture_id": "20251205-133359_073_auto",
+      "ts": "2025-12-05T13:34:05.518621"
+    },
+    {
+      "from": "https://www.edx.org/masters/online-masters-in-artificial-intelligence",
+      "to": "https://www.edx.org/learn/chatgpt",
+      "action": "auto",
+      "capture_id": "20251205-133424_074_auto",
+      "ts": "2025-12-05T13:34:30.993371"
+    },
+    {
+      "from": "https://www.edx.org/learn/chatgpt",
+      "to": "https://www.edx.org/learn/chatgpt",
+      "action": "auto_click_0",
+      "capture_id": "20251205-133432_075_auto_click_0",
+      "ts": "2025-12-05T13:34:37.661291"
+    },
+    {
+      "from": "https://www.edx.org/learn/chatgpt",
+      "to": "https://www.edx.org/",
+      "action": "auto",
+      "capture_id": "20251205-133458_076_auto",
+      "ts": "2025-12-05T13:35:02.899921"
+    },
+    {
+      "from": "https://www.edx.org/",
+      "to": "https://www.edx.org/",
+      "action": "auto_click_0",
+      "capture_id": "20251205-133504_077_auto_click_0",
+      "ts": "2025-12-05T13:35:15.769565"
+    },
+    {
+      "from": "https://www.edx.org/",
+      "to": "https://www.edx.org/",
+      "action": "auto",
+      "capture_id": "20251205-133505_077_auto",
+      "ts": "2025-12-05T13:35:15.824660"
+    },
+    {
+      "from": "https://www.edx.org/",
+      "to": "https://www.edx.org/",
+      "action": "auto",
+      "capture_id": "20251205-133528_079_auto",
+      "ts": "2025-12-05T13:35:37.033745"
+    },
+    {
+      "from": "https://www.edx.org/",
+      "to": "https://www.edx.org/resources",
+      "action": "auto",
+      "capture_id": "20251205-133539_080_auto",
+      "ts": "2025-12-05T13:35:49.014697"
+    },
+    {
+      "from": "https://www.edx.org/resources",
+      "to": "https://www.edx.org/resources",
+      "action": "auto_click_0",
+      "capture_id": "20251205-133551_081_auto_click_0",
+      "ts": "2025-12-05T13:36:04.839015"
+    },
+    {
+      "from": "https://www.edx.org/resources",
+      "to": "https://www.edx.org/resources",
+      "action": "auto",
+      "capture_id": "20251205-133551_081_auto",
+      "ts": "2025-12-05T13:36:14.280359"
+    },
+    {
+      "from": "https://www.edx.org/resources",
+      "to": "https://www.edx.org/resources/how-is-math-used-in-cybersecurity",
+      "action": "auto",
+      "capture_id": "20251205-133634_083_auto",
+      "ts": "2025-12-05T13:36:43.854113"
+    },
+    {
+      "from": "https://www.edx.org/resources/how-is-math-used-in-cybersecurity",
+      "to": "https://www.edx.org/learn",
+      "action": "auto",
+      "capture_id": "20251205-133701_084_auto",
+      "ts": "2025-12-05T13:37:08.999067"
+    },
+    {
+      "from": "https://www.edx.org/learn",
+      "to": "https://www.edx.org/learn",
+      "action": "auto_click_0",
+      "capture_id": "20251205-133711_085_auto_click_0",
+      "ts": "2025-12-05T13:37:28.964348"
+    },
+    {
+      "from": "https://www.edx.org/learn",
+      "to": "https://www.edx.org/learn",
+      "action": "auto",
+      "capture_id": "20251205-133711_085_auto",
+      "ts": "2025-12-05T13:37:37.681422"
+    },
+    {
+      "from": "https://www.edx.org/learn",
+      "to": "https://www.edx.org/learn/negotiations",
+      "action": "auto",
+      "capture_id": "20251205-133757_087_auto",
+      "ts": "2025-12-05T13:38:05.965623"
+    },
+    {
+      "from": "https://www.edx.org/learn/negotiations",
+      "to": "https://www.edx.org/learn/negotiations",
+      "action": "auto_click_0",
+      "capture_id": "20251205-133808_088_auto_click_0",
+      "ts": "2025-12-05T13:38:12.899608"
+    },
+    {
+      "from": "https://www.edx.org/learn/negotiations",
+      "to": "https://www.edx.org/learn/architecture",
+      "action": "auto",
+      "capture_id": "20251205-133832_089_auto",
+      "ts": "2025-12-05T13:38:38.903491"
+    },
+    {
+      "from": "https://www.edx.org/learn/architecture",
+      "to": "https://www.edx.org/learn/architecture",
+      "action": "auto_click_0",
+      "capture_id": "20251205-133842_090_auto_click_0",
+      "ts": "2025-12-05T13:38:47.116000"
+    },
+    {
+      "from": "https://www.edx.org/learn/architecture",
+      "to": "https://www.edx.org/bachelors",
+      "action": "auto",
+      "capture_id": "20251205-133936_091_auto",
+      "ts": "2025-12-05T13:39:43.586126"
+    },
+    {
+      "from": "https://www.edx.org/bachelors",
+      "to": "https://www.edx.org/bachelors/information-science-usc-sl",
+      "action": "auto",
+      "capture_id": "20251205-133946_092_auto",
+      "ts": "2025-12-05T13:39:50.288552"
+    },
+    {
+      "from": "https://www.edx.org/bachelors/information-science-usc-sl",
+      "to": "https://www.edx.org/learn/artificial-intelligence/harvard-university-cs50-s-introduction-to-artificial-intelligence-with-python",
+      "action": "auto",
+      "capture_id": "20251205-133952_093_auto",
+      "ts": "2025-12-05T13:39:57.207971"
+    },
+    {
+      "from": "https://www.edx.org/learn/artificial-intelligence/harvard-university-cs50-s-introduction-to-artificial-intelligence-with-python",
+      "to": "https://help.edx.org/edxlearner/s/contactsupport?language=en_US",
+      "action": "auto",
+      "capture_id": "20251205-134007_094_auto",
+      "ts": "2025-12-05T13:40:15.247746"
+    },
+    {
+      "from": "https://help.edx.org/edxlearner/s/contactsupport?language=en_US",
+      "to": "https://www.edx.org/learn/artificial-intelligence/harvard-university-cs50-s-introduction-to-artificial-intelligence-with-python",
+      "action": "auto",
+      "capture_id": "20251205-134022_095_auto",
+      "ts": "2025-12-05T13:40:25.909057"
+    },
+    {
+      "from": "https://www.edx.org/learn/artificial-intelligence/harvard-university-cs50-s-introduction-to-artificial-intelligence-with-python",
+      "to": "https://www.edx.org/learn/artificial-intelligence/harvard-university-cs50-s-introduction-to-artificial-intelligence-with-python",
+      "action": "auto",
+      "capture_id": "20251205-134028_096_auto",
+      "ts": "2025-12-05T13:40:32.769024"
+    },
+    {
+      "from": "https://www.edx.org/learn/artificial-intelligence/harvard-university-cs50-s-introduction-to-artificial-intelligence-with-python",
+      "to": "https://www.edx.org/learn/artificial-intelligence/harvard-university-cs50-s-introduction-to-artificial-intelligence-with-python",
+      "action": "auto",
+      "capture_id": "20251205-134035_097_auto",
+      "ts": "2025-12-05T13:40:40.937624"
+    },
+    {
+      "from": "https://www.edx.org/learn/artificial-intelligence/harvard-university-cs50-s-introduction-to-artificial-intelligence-with-python",
+      "to": "https://www.edx.org/masters/masters-in-public-health-online",
+      "action": "auto",
+      "capture_id": "20251205-134043_098_auto",
+      "ts": "2025-12-05T13:40:49.758351"
+    },
+    {
+      "from": "https://www.edx.org/masters/masters-in-public-health-online",
+      "to": "https://www.edx.org/masters/micromasters/doanex-certified-lifestyle-medicine-executive",
+      "action": "auto",
+      "capture_id": "20251205-134109_099_auto",
+      "ts": "2025-12-05T13:41:14.384548"
+    },
+    {
+      "from": "https://www.edx.org/masters/micromasters/doanex-certified-lifestyle-medicine-executive",
+      "to": "https://www.edx.org/masters/micromasters/doanex-certified-lifestyle-medicine-executive",
+      "action": "auto_click_0",
+      "capture_id": "20251205-134117_100_auto_click_0",
+      "ts": "2025-12-05T13:41:19.791817"
+    },
+    {
+      "from": "https://www.edx.org/masters/micromasters/doanex-certified-lifestyle-medicine-executive",
+      "to": "https://www.edx.org/masters",
+      "action": "auto",
+      "capture_id": "20251205-134138_101_auto",
+      "ts": "2025-12-05T13:41:44.584667"
+    },
+    {
+      "from": "https://www.edx.org/masters",
+      "to": "https://business.edx.org/partner/?_gl=1*4owngl*_gcl_au*Nzc1ODIwNTQ0LjE3NDY4MjI5NTY.*_ga*OTc4NDQxMDIzLjE3NTEzMTAxOTY.*_ga_D3KS4KMDT0*czE3NTI1MDM2NjEkbzUyJGcxJHQxNzUyNTAzODY5JGoyOSRsMCRoMA..",
+      "action": "auto",
+      "capture_id": "20251205-134200_102_auto",
+      "ts": "2025-12-05T13:42:06.973501"
+    },
+    {
+      "from": "https://business.edx.org/partner/?_gl=1*4owngl*_gcl_au*Nzc1ODIwNTQ0LjE3NDY4MjI5NTY.*_ga*OTc4NDQxMDIzLjE3NTEzMTAxOTY.*_ga_D3KS4KMDT0*czE3NTI1MDM2NjEkbzUyJGcxJHQxNzUyNTAzODY5JGoyOSRsMCRoMA..",
+      "to": "https://business.edx.org/course-library-plans-enterprise/",
+      "action": "auto",
+      "capture_id": "20251205-134223_103_auto",
+      "ts": "2025-12-05T13:42:28.839652"
+    },
+    {
+      "from": "https://business.edx.org/course-library-plans-enterprise/",
+      "to": "https://business.edx.org/partner/",
+      "action": "auto",
+      "capture_id": "20251205-134445_104_auto",
+      "ts": "2025-12-05T13:44:56.171013"
+    },
+    {
+      "from": "https://business.edx.org/partner/",
+      "to": "https://business.edx.org/partner/",
+      "action": "auto_click_0",
+      "capture_id": "20251205-134500_105_auto_click_0",
+      "ts": "2025-12-05T13:45:11.992274"
+    },
+    {
+      "from": "https://business.edx.org/partner/",
+      "to": "https://business.edx.org/partner/",
+      "action": "auto",
+      "capture_id": "20251205-134458_105_auto",
+      "ts": "2025-12-05T13:45:12.016358"
+    },
+    {
+      "from": "https://business.edx.org/partner/",
+      "to": "https://www.edx.org/edx-privacy-policy/cookies",
+      "action": "auto",
+      "capture_id": "20251205-134607_107_auto",
+      "ts": "2025-12-05T13:46:16.708933"
+    },
+    {
+      "from": "https://www.edx.org/edx-privacy-policy/cookies",
+      "to": "https://www.edx.org/become/how-to-become-a-cybersecurity-analyst",
+      "action": "auto",
+      "capture_id": "20251205-134702_108_auto",
+      "ts": "2025-12-05T13:47:14.174891"
+    },
+    {
+      "from": "https://www.edx.org/become/how-to-become-a-cybersecurity-analyst",
+      "to": "chrome-error://chromewebdata/",
+      "action": "auto_click_0",
+      "capture_id": "20251205-134725_109_auto_click_0",
+      "ts": "2025-12-05T13:47:38.961505"
+    },
+    {
+      "from": "chrome-error://chromewebdata/",
+      "to": "chrome-error://chromewebdata/",
+      "action": "auto",
+      "capture_id": "20251205-134724_109_auto",
+      "ts": "2025-12-05T13:47:38.973263"
+    }
+  ]
+}

@@ -1,0 +1,3256 @@
+{
+  "session_id": "session_20251205_040933",
+  "capture_id": "20251205-042216_028_auto",
+  "timestamp": "2025-12-05T04:22:20.289228",
+  "label": "auto",
+  "manual": false,
+  "reason": "Visual changed (sim=0.658)",
+  "sequence": 28,
+  "page": {
+    "url": "https://www.khanacademy.org/contribute",
+    "title": "Translators | Khan Academy",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "TkFWXzlibDN3aU5BVl8xdmhpeDVic01B",
+  "dom": {
+    "timestamp": "2025-12-04T22:52:18.660Z",
+    "url": "https://www.khanacademy.org/contribute",
+    "title": "Translators | Khan Academy",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Global Learning, Global Impact.",
+        "fontSize": "52px"
+      },
+      {
+        "tag": "H1",
+        "text": "Supporting over 50 languages and counting",
+        "fontSize": "36px"
+      },
+      {
+        "tag": "H2",
+        "text": "Bring Khan Academy to the world",
+        "fontSize": "44px"
+      },
+      {
+        "tag": "H2",
+        "text": "Learn more",
+        "fontSize": "44px"
+      },
+      {
+        "tag": "H2",
+        "text": "Site Navigation",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "About",
+        "fontSize": "12px"
+      },
+      {
+        "tag": "H3",
+        "text": "Contact",
+        "fontSize": "12px"
+      },
+      {
+        "tag": "H3",
+        "text": "Download our apps",
+        "fontSize": "12px"
+      },
+      {
+        "tag": "H3",
+        "text": "Courses",
+        "fontSize": "12px"
+      },
+      {
+        "tag": "H2",
+        "text": "Privacy Preference Center",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H3",
+        "text": "Manage Consent Preferences",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H4",
+        "text": "Strictly Necessary Cookies",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H4",
+        "text": "Functional Cookies",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H4",
+        "text": "Targeting Cookies",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H4",
+        "text": "Performance Cookies",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H3",
+        "text": "Cookie List",
+        "fontSize": "16px"
+      }
+    ],
+    "interactive_count": 56,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": "triggerless-modal-focus-anchor",
+        "classes": [
+          "_1wupxga"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#main-content",
+        "text": "Skip to main content",
+        "placeholder": null,
+        "visible": true,
+        "x": 63,
+        "y": 63,
+        "width": 21,
+        "height": 1,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1qm8dekt"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Khan Academy",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 588,
+        "y": 1,
+        "width": 175,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(10, 42, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_jur9120"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://khanmigo.ai/teachers",
+        "text": "AI for TeachersFree",
+        "placeholder": null,
+        "visible": true,
+        "x": 858,
+        "y": 1,
+        "width": 175,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(24, 101, 242)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1rlpwehi",
+          "_13hnk7qk"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://india.khanacademy.org/donate",
+        "text": "Donate",
+        "placeholder": null,
+        "visible": true,
+        "x": 1066,
+        "y": 1,
+        "width": 73,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(24, 101, 242)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_8c5m416"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/?learn=1",
+        "text": "Learner home",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(24, 101, 242)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1w75y4n0",
+          "_p8zr6r"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/settings/account",
+        "text": "Settings",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(24, 101, 242)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1w75y4n0",
+          "_p8zr6r"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://khanacademy.zendesk.com",
+        "text": "Help",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(24, 101, 242)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1w75y4n0",
+          "_113ej89q"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/logout?continue=%2Fcontribute",
+        "text": "Log out",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(24, 101, 242)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_2wnqbjh"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/search",
+        "text": "Search for courses, skills, and videos",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "apply-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.khanacademy.org/r/applytotranslate",
+        "text": "Apply to translate",
+        "placeholder": null,
+        "visible": true,
+        "x": 576,
+        "y": 276,
+        "width": 200,
+        "height": 53,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "20px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "about-nav-hamburger"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(48, 68, 82)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/about",
+        "text": "About",
+        "placeholder": null,
+        "visible": true,
+        "x": 222,
+        "y": 429,
+        "width": 82,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://blog.khanacademy.org/research/",
+        "text": "Impact",
+        "placeholder": null,
+        "visible": true,
+        "x": 304,
+        "y": 429,
+        "width": 86,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/about/the-team",
+        "text": "Team",
+        "placeholder": null,
+        "visible": true,
+        "x": 390,
+        "y": 429,
+        "width": 75,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/about/our-interns",
+        "text": "Interns",
+        "placeholder": null,
+        "visible": true,
+        "x": 465,
+        "y": 429,
+        "width": 87,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/about/our-content-specialists",
+        "text": "Content Specialists",
+        "placeholder": null,
+        "visible": true,
+        "x": 552,
+        "y": 429,
+        "width": 167,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/about/our-board",
+        "text": "Leadership",
+        "placeholder": null,
+        "visible": true,
+        "x": 720,
+        "y": 429,
+        "width": 113,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/about/our-supporters",
+        "text": "Supporters",
+        "placeholder": null,
+        "visible": true,
+        "x": 832,
+        "y": 429,
+        "width": 114,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "selected"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/contribute",
+        "text": "Translators",
+        "placeholder": null,
+        "visible": true,
+        "x": 946,
+        "y": 429,
+        "width": 113,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(132, 177, 208)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://blog.khanacademy.org/news/",
+        "text": "Blog",
+        "placeholder": null,
+        "visible": true,
+        "x": 1059,
+        "y": 429,
+        "width": 70,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_ow27sik"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Explore",
+        "placeholder": null,
+        "visible": true,
+        "x": 96,
+        "y": 1,
+        "width": 76,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(24, 101, 242)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "role": "menuitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Math (NCERT)",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "role": "menuitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Math (Bridge - NCERT)",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "role": "menuitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Science (NCERT)",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "role": "menuitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Science (Bridge)",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "role": "menuitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Math (Karnataka)",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "role": "menuitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Math (Bridge - Maharashtra)",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "role": "menuitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Math (Maharashtra)",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "role": "menuitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Math (Telangana)",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "role": "menuitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Science (Karnataka)",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "role": "menuitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Science (Maharashtra)",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "role": "menuitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Science (Telangana)",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "role": "menuitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "English (Grammar)",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "role": "menuitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Computer Science",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "role": "menuitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Economics",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "role": "menuitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "All boards",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "role": "menuitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Explore more",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "role": "menuitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Khan for Educators",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_m0g4q1d"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Search for courses, skills, and videos",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Search",
+        "placeholder": null,
+        "visible": true,
+        "x": 236,
+        "y": 11,
+        "width": 200,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(24, 101, 242)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_dlf1swc"
+        ],
+        "role": null,
+        "aria": {
+          "label": "nish shar",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "nish shar",
+        "placeholder": null,
+        "visible": true,
+        "x": 1170,
+        "y": 1,
+        "width": 85,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(24, 101, 242)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": ":rek:",
+        "classes": [
+          "_mpl1lk0"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search for a language",
+        "visible": true,
+        "x": 156,
+        "y": 642,
+        "width": 275,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0003",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "role": "switch",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "ot-group-id-C0003",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Lato",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0004",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "role": "switch",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "ot-group-id-C0004",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Lato",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0002",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "role": "switch",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "ot-group-id-C0002",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Lato",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "vendor-search-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Cookie list search",
+          "hidden": null
+        },
+        "name": "vendor-search-handler",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search…",
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12.8px",
+          "fontFamily": "Lato",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "chkbox-id",
+        "classes": [
+          "category-filter-handler"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Lato",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-hosts-groups-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Lato",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-vendor-groups-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Lato",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-vendor-leg-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Lato",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "ot-switch"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Functional Cookies",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "ot-switch"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Targeting Cookies",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "ot-switch"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Performance Cookies",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "checkbox label",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "checkbox label",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "checkbox label",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "checkbox label",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(33, 36, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 6,
+    "imagesWithoutAlt": 2,
+    "layout": {
+      "totalElements": 968,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 2
+    },
+    "accessibility": {
+      "linksWithoutText": 3
+    },
+    "textDensity": {
+      "totalTextLength": 1927,
+      "wordCount": 261
+    },
+    "focusable": [
+      {
+        "tag": "DIV",
+        "id": "skip-to-target-mount",
+        "classes": [],
+        "text": "Skip to main content"
+      },
+      {
+        "tag": "A",
+        "id": "triggerless-modal-focus-anchor",
+        "classes": [
+          "_1wupxga"
+        ],
+        "text": "Skip to main content"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_ow27sik"
+        ],
+        "text": "Explore"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "text": "Math (NCERT)"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "text": "Math (Bridge - NCERT)"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "text": "Science (NCERT)"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "text": "Science (Bridge)"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "text": "Math (Karnataka)"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "text": "Math (Bridge - Maharashtra)"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "text": "Math (Maharashtra)"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "text": "Math (Telangana)"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "text": "Science (Karnataka)"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "text": "Science (Maharashtra)"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "text": "Science (Telangana)"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "text": "English (Grammar)"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "text": "Computer Science"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "text": "Economics"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "text": "All boards"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "text": "Explore more"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_17ye19wu"
+        ],
+        "text": "Khan for Educators"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_m0g4q1d"
+        ],
+        "text": "Search"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1qm8dekt"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_jur9120"
+        ],
+        "text": "AI for TeachersFree"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1rlpwehi",
+          "_13hnk7qk"
+        ],
+        "text": "Donate"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_dlf1swc"
+        ],
+        "text": "nish shar"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_d97lw6p"
+        ],
+        "text": "Notifications"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_8c5m416"
+        ],
+        "text": "Learner home"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1w75y4n0",
+          "_p8zr6r"
+        ],
+        "text": "Settings"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1w75y4n0",
+          "_p8zr6r"
+        ],
+        "text": "Help"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1w75y4n0",
+          "_113ej89q"
+        ],
+        "text": "Log out"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_2wnqbjh"
+        ],
+        "text": "Search for courses, skills, and videos"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_1r0cul2l"
+        ],
+        "text": null
+      },
+      {
+        "tag": "MAIN",
+        "id": "main-content",
+        "classes": [
+          "_qm59m0"
+        ],
+        "text": "Global Learning, Global Impact.Apply to "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "apply-button"
+        ],
+        "text": "Apply to translate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "about-nav-hamburger"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "About"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Impact"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Team"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Interns"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Content Specialists"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Leadership"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Supporters"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "selected"
+        ],
+        "text": "Translators"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Blog"
+      },
+      {
+        "tag": "INPUT",
+        "id": ":rek:",
+        "classes": [
+          "_mpl1lk0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Albanian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "American Sign Language"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Amharic"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Arabic"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Armenian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Assamese"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Azerbaijani"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Bangla"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Bulgarian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Burmese"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Chinese (Simplified)"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Chinese (Traditional)"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Czech"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Danish"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Dari"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Dutch"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "English"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "French"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Fulfulde"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Georgian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "German"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Greek"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Gujarati"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Hebrew"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Hindi"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Hungarian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Icelandic"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Indonesian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Italian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Japanese"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Kannada"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Kazakh"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Khmer"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Kinyarwanda"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Korean"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Kyrgyz/Khirgiz"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Latvian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Lithuanian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Malay"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Marathi"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Mongolian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Norwegian Bokmål"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Odia"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Pashto"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Persian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Polish"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Portuguese (Brazil)"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Portuguese (Portugal)"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Punjabi"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Romanian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Russian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Serbian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Slovak"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Slovenian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Somali"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Spanish"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Swahili"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Swedish"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Tamil"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Telugu"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Thai"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Turkish"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Ukrainian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Urdu"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Uzbek"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Vietnamese"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Xhosa"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "_12vdxbbt"
+        ],
+        "text": "Zulu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_yu5ungd"
+        ],
+        "text": "Apply to Translate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_8x9254u"
+        ],
+        "text": "Apply to Translate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_8b24s5c"
+        ],
+        "text": "International Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_8b24s5c"
+        ],
+        "text": "Contributor Credits"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_8b24s5c"
+        ],
+        "text": "Translator Help Desk"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Donate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "volunteer"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "About"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "News"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Impact"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Our team"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Our interns"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Our content specialists"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Our leadership"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Our supporters"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Our contributors"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Our finances"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Internships"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Cookie Preferences"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Help center"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Support community"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Share your story"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Press"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Download our apps"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_wilhdph"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_wilhdph"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Math (NCERT)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Math (Bridge - NCERT)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Science (NCERT)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Science (Bridge)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Math (Karnataka)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Math (Bridge - Maharashtra)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Math (Maharashtra)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Math (Telangana)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Science (Karnataka)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Science (Maharashtra)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Science (Telangana)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "English (Grammar)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Computer Science"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Economics"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "All boards"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Explore more"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Khan for Educators"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Change language"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Terms of use"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Cookie Notice"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_1thyx6xi"
+        ],
+        "text": "Accessibility Statement"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_ajgqimb"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_ajgqimb"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_ajgqimb"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "close-pc-btn-handler",
+        "classes": [
+          "ot-close-icon"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "privacy-notice-link"
+        ],
+        "text": "More information"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "accept-recommended-btn-handler",
+        "classes": [],
+        "text": "Allow All"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0003",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0004",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0002",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ot-link-btn",
+          "back-btn-handler"
+        ],
+        "text": "Back Button"
+      },
+      {
+        "tag": "INPUT",
+        "id": "vendor-search-handler",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-btn-handler",
+        "classes": [],
+        "text": "Filter Icon"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "clear-filters-handler",
+        "classes": [],
+        "text": "Clear"
+      },
+      {
+        "tag": "INPUT",
+        "id": "chkbox-id",
+        "classes": [
+          "category-filter-handler"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-apply-handler",
+        "classes": [],
+        "text": "Apply"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-cancel-handler",
+        "classes": [],
+        "text": "Cancel"
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-hosts-groups-handler",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-vendor-groups-handler",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-vendor-leg-handler",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ot-pc-refuse-all-handler"
+        ],
+        "text": "Reject All"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "save-preference-btn-handler",
+          "onetrust-close-btn-handler"
+        ],
+        "text": "Confirm My Choices"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      }
+    ],
+    "domStructureHash": "TkFWXzlibDN3aU5BVl8xdmhpeDVic01B"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(187,204,226)",
+      "rgb(16,36,75)",
+      "rgb(103,143,168)",
+      "rgb(253,253,253)"
+    ],
+    "whitespace_ratio": 0.9770874313140938
+  },
+  "ui_events": []
+}
