@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_180933",
+  "capture_id": "20251205-181635_012_auto",
+  "timestamp": "2025-12-05T18:16:41.386855",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.650)",
+  "sequence": 12,
+  "page": {
+    "url": "https://oeru.org/",
+    "title": "OERu - Free Online Courses For Students Worldwide",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-12-05T12:46:38.085Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(115,170,49)",
+      "rgb(248,247,244)",
+      "rgb(59,69,79)",
+      "rgb(232,139,83)"
+    ],
+    "whitespace_ratio": 0.9736252387820146
+  },
+  "ui_events": []
+}

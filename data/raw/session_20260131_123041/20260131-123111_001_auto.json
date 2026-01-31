@@ -1,0 +1,1569 @@
+{
+  "session_id": "session_20260131_123041",
+  "capture_id": "20260131-123111_001_auto",
+  "timestamp": "2026-01-31T12:31:15.468171",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.621)",
+  "sequence": 1,
+  "page": {
+    "url": "https://edabit.com/challenges/swift",
+    "title": "350+ Swift Practice Challenges // Edabit",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSTUFJTk1haW5IM2hlYWRlckgz",
+  "dom": {
+    "timestamp": "2026-01-31T07:01:13.548Z",
+    "url": "https://edabit.com/challenges/swift",
+    "title": "350+ Swift Practice Challenges // Edabit",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H3",
+        "text": "How Edabit Works",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Return the Sum of Two Numbers",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Convert Age to Days",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Area of a Triangle",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Return the Next Number from the Integer Passed",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Convert Minutes into Seconds",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Find the Perimeter of a Rectangle",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Is the Number Less than or Equal to Zero?",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Return the Remainder from Two Numbers",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Convert Hours into Seconds",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Buggy Code (Part 1)",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Power Calculator",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Basic Variable Assignment",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Are the Numbers Equal?",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Are the Numbers Equal?",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Return the First Element in an Array",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Correct the Mistakes",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Inches to Feet",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Maximum Edge of a Triangle",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Name Greeting!",
+        "fontSize": "17.92px"
+      }
+    ],
+    "interactive_count": 27,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "active",
+          "link",
+          "item",
+          "edabit-logo"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../",
+        "text": "edabit",
+        "placeholder": null,
+        "visible": true,
+        "x": 94,
+        "y": -0.0,
+        "width": 162,
+        "height": 70,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "40.6px",
+          "fontFamily": "Avenir",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link",
+          "item",
+          "navbar-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../tutorials",
+        "text": "Tutorials",
+        "placeholder": null,
+        "visible": true,
+        "x": 256,
+        "y": 19,
+        "width": 80,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.1px",
+          "fontFamily": "Avenir",
+          "color": "rgba(255, 255, 255, 0.9)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "active",
+          "link",
+          "item",
+          "navbar-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../challenges",
+        "text": "Challenges",
+        "placeholder": null,
+        "visible": true,
+        "x": 336,
+        "y": 18,
+        "width": 100,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.1px",
+          "fontFamily": "Avenir",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link",
+          "item",
+          "navbar-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../practice",
+        "text": "Practice",
+        "placeholder": null,
+        "visible": true,
+        "x": 436,
+        "y": 19,
+        "width": 77,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.1px",
+          "fontFamily": "Avenir",
+          "color": "rgba(255, 255, 255, 0.9)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link",
+          "item",
+          "navbar-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../shuffle",
+        "text": "Shuffle",
+        "placeholder": null,
+        "visible": true,
+        "x": 513,
+        "y": 19,
+        "width": 68,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.1px",
+          "fontFamily": "Avenir",
+          "color": "rgba(255, 255, 255, 0.9)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/challenge/GGprgywyorQnhfDjh",
+        "text": "How Edabit WorksThis is an introduction to how challenges on Edabit work. In the",
+        "placeholder": null,
+        "visible": true,
+        "x": 409,
+        "y": 183,
+        "width": 822,
+        "height": 77,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15.82px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/challenge/C6pdpgxDQFh7KpX9j",
+        "text": "Return the Sum of Two NumbersCreate a function that takes two numbers as argumen",
+        "placeholder": null,
+        "visible": true,
+        "x": 409,
+        "y": 319,
+        "width": 822,
+        "height": 77,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15.82px",
+          "fontFamily": "Lato",
+          "color": "rgb(30, 112, 191)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/challenge/u5HHbopiCmtvGEbxC",
+        "text": "Convert Age to DaysCreate a function that takes the age in years and returns the",
+        "placeholder": null,
+        "visible": true,
+        "x": 409,
+        "y": 455,
+        "width": 822,
+        "height": 77,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15.82px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/challenge/zSmjiQX9jMgh3Kpjr",
+        "text": "Area of a TriangleWrite a function that takes the base and height of a triangle ",
+        "placeholder": null,
+        "visible": true,
+        "x": 409,
+        "y": 591,
+        "width": 822,
+        "height": 77,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15.82px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/challenge/yeCrZRffPjqZQJPEw",
+        "text": "Return the Next Number from the Integer PassedCreate a function that takes a num",
+        "placeholder": null,
+        "visible": true,
+        "x": 409,
+        "y": 727,
+        "width": 822,
+        "height": 77,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15.82px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/challenge/6nkKjnsN7JoF8Pw8r",
+        "text": "Convert Minutes into SecondsWrite a function that takes an integer minutes and c",
+        "placeholder": null,
+        "visible": true,
+        "x": 409,
+        "y": 863,
+        "width": 822,
+        "height": 77,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15.82px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/challenge/Y4ajwwA2FL7uyX8sN",
+        "text": "Find the Perimeter of a RectangleCreate a function that takes length and width a",
+        "placeholder": null,
+        "visible": true,
+        "x": 409,
+        "y": 999,
+        "width": 822,
+        "height": 77,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15.82px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/challenge/ruNyg4CAm2mhpJyZf",
+        "text": "Is the Number Less than or Equal to Zero?Create a function that takes a number a",
+        "placeholder": null,
+        "visible": true,
+        "x": 409,
+        "y": 1135,
+        "width": 822,
+        "height": 77,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15.82px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/challenge/xySkqvaTmYGfmehYL",
+        "text": "Return the Remainder from Two NumbersThere is a single operator in Swift, capabl",
+        "placeholder": null,
+        "visible": true,
+        "x": 409,
+        "y": 1271,
+        "width": 822,
+        "height": 77,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15.82px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/challenge/tdH7jhmH8fZxrus5q",
+        "text": "Convert Hours into SecondsWrite a function that converts hours into seconds. Exa",
+        "placeholder": null,
+        "visible": true,
+        "x": 409,
+        "y": 1407,
+        "width": 822,
+        "height": 77,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15.82px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/challenge/s2XLapbLiC5ys8Fdk",
+        "text": "Buggy Code (Part 1)Fix the code in the code tab to pass this challenge (only syn",
+        "placeholder": null,
+        "visible": true,
+        "x": 409,
+        "y": 1543,
+        "width": 822,
+        "height": 77,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15.82px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/challenge/GKapGRSNrQtJwk6TK",
+        "text": "Power CalculatorCreate a function that takes voltage and current and returns the",
+        "placeholder": null,
+        "visible": true,
+        "x": 409,
+        "y": 1679,
+        "width": 822,
+        "height": 77,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15.82px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/challenge/G7akPxKJaw7qT6MDq",
+        "text": "Basic Variable AssignmentA student learning Swift was trying to make a function.",
+        "placeholder": null,
+        "visible": true,
+        "x": 409,
+        "y": 1815,
+        "width": 822,
+        "height": 77,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15.82px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/challenge/zc5hoKfyhtPiarhSL",
+        "text": "Are the Numbers Equal?Create a function that takes two integers and checks if th",
+        "placeholder": null,
+        "visible": true,
+        "x": 409,
+        "y": 1951,
+        "width": 822,
+        "height": 68,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15.82px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/challenge/3nvowenHHLynoTX9d",
+        "text": "Are the Numbers Equal?Create a function that returns true when num1 is equal to ",
+        "placeholder": null,
+        "visible": true,
+        "x": 409,
+        "y": 2078,
+        "width": 822,
+        "height": 68,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15.82px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "inverted",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Sign In",
+        "placeholder": null,
+        "visible": true,
+        "x": 1040,
+        "y": 15,
+        "width": 84,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "inverted",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Register",
+        "placeholder": null,
+        "visible": true,
+        "x": 1138,
+        "y": 15,
+        "width": 94,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "blue",
+          "tiny",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "WATCH DEMO",
+        "placeholder": null,
+        "visible": true,
+        "x": 1101,
+        "y": 108,
+        "width": 118,
+        "height": 31,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(33, 133, 208)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "fluid",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "LOAD MORE",
+        "placeholder": null,
+        "visible": true,
+        "x": 401,
+        "y": 2881,
+        "width": 838,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgba(0, 0, 0, 0.6)",
+          "backgroundColor": "rgb(224, 225, 226)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "search"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 113,
+        "y": 189,
+        "width": 259,
+        "height": 36,
+        "zIndex": "2",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "hidden"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "-1",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(224, 225, 226)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 315,
+        "y": 248,
+        "width": 49,
+        "height": 21,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": null,
+        "method": "get",
+        "input_count": 1
+      }
+    ],
+    "images_count": 0,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 870,
+      "flexContainers": 0,
+      "gridContainers": 1,
+      "fixedElements": 1
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 8165,
+      "wordCount": 1314
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "active",
+          "link",
+          "item"
+        ],
+        "text": "edabit"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link",
+          "item",
+          "navbar-item"
+        ],
+        "text": "Tutorials"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "active",
+          "link",
+          "item"
+        ],
+        "text": "Challenges"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link",
+          "item",
+          "navbar-item"
+        ],
+        "text": "Practice"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link",
+          "item",
+          "navbar-item"
+        ],
+        "text": "Shuffle"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "inverted",
+          "button"
+        ],
+        "text": "Sign In"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "inverted",
+          "button"
+        ],
+        "text": "Register"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "fluid",
+          "selection"
+        ],
+        "text": "SwiftC#C++JavaJavaScriptPHPPythonRubySwi"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "fluid",
+          "selection"
+        ],
+        "text": "Very EasyVery EasyEasyMediumHardVery Har"
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "search"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "hidden"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "blue",
+          "tiny"
+        ],
+        "text": "WATCH DEMO"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "How Edabit WorksThis is an introduction "
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Return the Sum of Two NumbersCreate a fu"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Convert Age to DaysCreate a function tha"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Area of a TriangleWrite a function that "
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Return the Next Number from the Integer "
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Convert Minutes into SecondsWrite a func"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Find the Perimeter of a RectangleCreate "
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Is the Number Less than or Equal to Zero"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Return the Remainder from Two NumbersThe"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Convert Hours into SecondsWrite a functi"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Buggy Code (Part 1)Fix the code in the c"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Power CalculatorCreate a function that t"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Basic Variable AssignmentA student learn"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Are the Numbers Equal?Create a function "
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Are the Numbers Equal?Create a function "
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Return the First Element in an ArrayCrea"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Correct the MistakesFix the code in the "
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Inches to FeetCreate a function that acc"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Maximum Edge of a TriangleCreate a funct"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Name Greeting!Create a function that tak"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "fluid",
+          "button"
+        ],
+        "text": "LOAD MORE"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "Contact"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "About"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "Terms"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "Privacy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "Roadmap"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "Affiliates"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "Help"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "button",
+          "compact"
+        ],
+        "text": "EnglishEnglishEspañolFrançaisDeutschPort"
+      },
+      {
+        "tag": "IFRAME",
+        "id": "_hjSafeContext_32075509",
+        "classes": [],
+        "text": null
+      }
+    ],
+    "domStructureHash": "SEVBREVSTUFJTk1haW5IM2hlYWRlckgz"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(199,206,206)",
+      "rgb(253,253,253)",
+      "rgb(53,186,84)",
+      "rgb(228,229,229)"
+    ],
+    "whitespace_ratio": 0.9469717977665584
+  },
+  "ui_events": []
+}

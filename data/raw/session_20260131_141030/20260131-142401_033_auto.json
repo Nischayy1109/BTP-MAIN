@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_141030",
+  "capture_id": "20260131-142401_033_auto",
+  "timestamp": "2026-01-31T14:24:05.436140",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.652)",
+  "sequence": 33,
+  "page": {
+    "url": "https://www.sparknotes.com/psychology/",
+    "title": "AP® Psychology Study Guides - SparkNotes",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2026-01-31T08:54:03.139Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(246,245,247)",
+      "rgb(1,23,42)",
+      "rgb(24,65,122)",
+      "rgb(143,141,155)"
+    ],
+    "whitespace_ratio": 0.9714578125709421
+  },
+  "ui_events": []
+}

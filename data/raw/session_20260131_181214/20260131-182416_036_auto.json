@@ -1,0 +1,1097 @@
+{
+  "session_id": "session_20260131_181214",
+  "capture_id": "20260131-182416_036_auto",
+  "timestamp": "2026-01-31T18:24:21.662259",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.509)",
+  "sequence": 36,
+  "page": {
+    "url": "https://trust.kahoot.com/cookie-notice/",
+    "title": "Cookie Notice | Kahoot! Trust Center",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVScGFnZS1oZWFkZXItaWRwYWdl",
+  "dom": {
+    "timestamp": "2026-01-31T12:54:18.022Z",
+    "url": "https://trust.kahoot.com/cookie-notice/",
+    "title": "Cookie Notice | Kahoot! Trust Center",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Cookie Notice",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "1. Introduction",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "2. What are cookies?",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "3. What type of cookies do we use?",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "Strictly necessary cookies",
+        "fontSize": "18.72px"
+      },
+      {
+        "tag": "H3",
+        "text": "Performance cookies",
+        "fontSize": "18.72px"
+      },
+      {
+        "tag": "H3",
+        "text": "Functional Cookies",
+        "fontSize": "18.72px"
+      },
+      {
+        "tag": "H3",
+        "text": "Third-party cookies",
+        "fontSize": "18.72px"
+      },
+      {
+        "tag": "H2",
+        "text": "4. How you can control your cookies",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "5. Third-party websites and plug-ins",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "6. Updates and contact",
+        "fontSize": "24px"
+      }
+    ],
+    "interactive_count": 21,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": "skip-to-content",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#main",
+        "text": "Skip to Page content",
+        "placeholder": null,
+        "visible": true,
+        "x": 7,
+        "y": 7,
+        "width": 1,
+        "height": 1,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Link to kahoot.com homepage",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": "K! Kahoot!",
+        "placeholder": null,
+        "visible": true,
+        "x": 24,
+        "y": 7,
+        "width": 65,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://kahoot.com/",
+        "text": "Go back to kahoot.com",
+        "placeholder": null,
+        "visible": true,
+        "x": 111,
+        "y": 11,
+        "width": 186,
+        "height": 33,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://kahoot.com/contact/",
+        "text": "Contact us ❐",
+        "placeholder": null,
+        "visible": true,
+        "x": 302,
+        "y": 10,
+        "width": 112,
+        "height": 34,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://trust.kahoot.com/cookie-notice/",
+        "text": "Cookie Notice",
+        "placeholder": null,
+        "visible": true,
+        "x": 97,
+        "y": 152,
+        "width": 276,
+        "height": 35,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://trust.kahoot.com/dpa/",
+        "text": "Data Processing Agreement",
+        "placeholder": null,
+        "visible": true,
+        "x": 97,
+        "y": 188,
+        "width": 276,
+        "height": 35,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://trust.kahoot.com/privacy-policy/",
+        "text": "Privacy Notice",
+        "placeholder": null,
+        "visible": true,
+        "x": 97,
+        "y": 224,
+        "width": 276,
+        "height": 35,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sidebar-breadcrumb"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://trust.kahoot.com",
+        "text": "Return to Trust Center",
+        "placeholder": null,
+        "visible": true,
+        "x": 80,
+        "y": 300,
+        "width": 200,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(70, 23, 143)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://www.allaboutcookies.org/",
+        "text": "http://www.allaboutcookies.org/",
+        "placeholder": null,
+        "visible": true,
+        "x": 894,
+        "y": 2158,
+        "width": 258,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(70, 23, 143)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://trust.kahoot.com/privacy-policy/",
+        "text": "Privacy Notice",
+        "placeholder": null,
+        "visible": true,
+        "x": 558,
+        "y": 2551,
+        "width": 114,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(70, 23, 143)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://trust.kahoot.com/privacy-policy/",
+        "text": "privacy policy",
+        "placeholder": null,
+        "visible": true,
+        "x": 1128,
+        "y": 2650,
+        "width": 108,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(70, 23, 143)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://www.allaboutcookies.org/faqs/beacons.html",
+        "text": "http://www.allaboutcookies.org/faqs/beacons.html",
+        "placeholder": null,
+        "visible": true,
+        "x": 422,
+        "y": 2828,
+        "width": 402,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(70, 23, 143)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://www.allaboutcookies.org/manage-cookies/",
+        "text": "http://www.allaboutcookies.org/manage-cookies/",
+        "placeholder": null,
+        "visible": true,
+        "x": 422,
+        "y": 8514,
+        "width": 829,
+        "height": 45,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(70, 23, 143)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://www.aboutads.info/choices/#completed",
+        "text": "http://www.aboutads.info/choices/",
+        "placeholder": null,
+        "visible": true,
+        "x": 944,
+        "y": 8614,
+        "width": 277,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(70, 23, 143)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://www.youronlinechoices.com/",
+        "text": "http://www.youronlinechoices.com/",
+        "placeholder": null,
+        "visible": true,
+        "x": 422,
+        "y": 8640,
+        "width": 282,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(70, 23, 143)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "mailto:privacy@kahoot.com",
+        "text": "privacy@kahoot.com",
+        "placeholder": null,
+        "visible": true,
+        "x": 422,
+        "y": 9203,
+        "width": 169,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(70, 23, 143)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://kahoot.com/contact-sales/",
+        "text": "Contact us",
+        "placeholder": null,
+        "visible": true,
+        "x": 43,
+        "y": 9397,
+        "width": 86,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://kahoot.com/company/",
+        "text": "Company",
+        "placeholder": null,
+        "visible": true,
+        "x": 43,
+        "y": 9436,
+        "width": 78,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://kahoot.com/jobs/",
+        "text": "Careers",
+        "placeholder": null,
+        "visible": true,
+        "x": 43,
+        "y": 9475,
+        "width": 61,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://kahoot.com/news/",
+        "text": "News",
+        "placeholder": null,
+        "visible": true,
+        "x": 43,
+        "y": 9514,
+        "width": 44,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "navigation-toggle",
+          "desktop-hidden",
+          "first-in-focus"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Open navigation",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 6,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 1072,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 0
+    },
+    "accessibility": {
+      "linksWithoutText": 4
+    },
+    "textDensity": {
+      "totalTextLength": 18959,
+      "wordCount": 2576
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": "skip-to-content",
+        "classes": [],
+        "text": "Skip to Page content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-link"
+        ],
+        "text": "K! Kahoot!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Go back to kahoot.com"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Contact us ❐"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "navigation-toggle",
+          "desktop-hidden",
+          "first-in-focus"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Cookie Notice"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Processing Agreement"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy Notice"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sidebar-breadcrumb"
+        ],
+        "text": "Return to Trust Center"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.allaboutcookies.org/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy Notice"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "privacy policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.allaboutcookies.org/faqs/beac"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.allaboutcookies.org/manage-co"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.aboutads.info/choices/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.youronlinechoices.com/"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "privacy@kahoot.com"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Contact us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Company"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "News"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Press"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Events"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "For Businesses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Actimo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Motimate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "For Schools"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Whiteboard.fi"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Clever"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "For Higher Education"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "For Students"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "For Family and Friends"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Drops"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "For Kids and Parents"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "For Communities"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Buy Kahoot! gift card"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Redeem Kahoot! gift card"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Kahoot!+ AccessPass"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Help Center"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Webinars"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Safety center"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Guides and resources"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Kahoot! Certified"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Educator Community"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Student Ambassador Program"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Inclusivity and accessibility"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms and Conditions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy Notice"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Trust Center"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Acceptable Use Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Inclusion and Accessibility Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Cookie Notice"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Cookies preference center"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "X"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Facebook"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "LinkedIn"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Instagram"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "TikTok"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": "to-top",
+        "classes": [],
+        "text": ""
+      }
+    ],
+    "domStructureHash": "SEVBREVScGFnZS1oZWFkZXItaWRwYWdl"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(249,249,249)",
+      "rgb(55,55,55)",
+      "rgb(221,221,222)",
+      "rgb(237,237,237)"
+    ],
+    "whitespace_ratio": 0.9454998874950539
+  },
+  "ui_events": []
+}

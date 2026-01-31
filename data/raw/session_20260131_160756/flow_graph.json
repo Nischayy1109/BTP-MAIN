@@ -1,0 +1,212 @@
+{
+  "nodes": {
+    "https://www.kaggle.com/learn": {
+      "first_seen": "2026-01-31T16:08:03.830782",
+      "title": "Learn Python, Data Viz, Pandas & More | Tutorials | Kaggle"
+    },
+    "https://www.kaggle.com/game-arena": {
+      "first_seen": "2026-01-31T16:08:16.250439",
+      "title": "Game Arena | Kaggle"
+    },
+    "https://www.kaggle.com/": {
+      "first_seen": "2026-01-31T16:08:46.684919",
+      "title": "Kaggle: Your Machine Learning and Data Science Community"
+    },
+    "https://www.kaggle.com/account/login?phase=emailRegister&returnUrl=%2F": {
+      "first_seen": "2026-01-31T16:09:31.752424",
+      "title": "Login or Register | Kaggle"
+    },
+    "https://www.kaggle.com/competitions": {
+      "first_seen": "2026-01-31T16:10:48.286427",
+      "title": "Kaggle Competitions"
+    },
+    "https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database": {
+      "first_seen": "2026-01-31T16:13:00.694211",
+      "title": "Pima Indians Diabetes Database"
+    },
+    "https://www.kaggle.com/btejas": {
+      "first_seen": "2026-01-31T16:13:20.943505",
+      "title": "Pima Indians Diabetes Database"
+    },
+    "https://www.kaggle.com/cookies": {
+      "first_seen": "2026-01-31T16:18:01.269067",
+      "title": "Cookies | Kaggle"
+    },
+    "https://www.kaggle.com/benchmarks": {
+      "first_seen": "2026-01-31T16:18:06.444365",
+      "title": "Find Benchmarks | Kaggle"
+    },
+    "https://www.kaggle.com/code/laurentlanteigne/hull-starter-notebook#Prediction-Function-via-Kaggle-Server": {
+      "first_seen": "2026-01-31T16:19:09.187999",
+      "title": "Hull Starter Notebook"
+    },
+    "https://www.kaggle.com/models": {
+      "first_seen": "2026-01-31T16:20:41.372330",
+      "title": "Find Pre-trained Models | Kaggle"
+    },
+    "https://github.com/Kaggle/kagglehub": {
+      "first_seen": "2026-01-31T16:20:50.899456",
+      "title": "GitHub - Kaggle/kagglehub: Python library to access Kaggle resources"
+    },
+    "https://www.kaggle.com/discussions?sort=hotness": {
+      "first_seen": "2026-01-31T16:29:50.359582",
+      "title": "Machine Learning & Data Science Forum Discussions | Kaggle"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://www.kaggle.com/learn",
+      "to": "https://www.kaggle.com/game-arena",
+      "action": "auto",
+      "capture_id": "20260131-160813_001_auto",
+      "ts": "2026-01-31T16:08:16.250439"
+    },
+    {
+      "from": "https://www.kaggle.com/game-arena",
+      "to": "https://www.kaggle.com/",
+      "action": "auto",
+      "capture_id": "20260131-160843_002_auto",
+      "ts": "2026-01-31T16:08:46.684919"
+    },
+    {
+      "from": "https://www.kaggle.com/",
+      "to": "https://www.kaggle.com/account/login?phase=emailRegister&returnUrl=%2F",
+      "action": "auto",
+      "capture_id": "20260131-160929_003_auto",
+      "ts": "2026-01-31T16:09:31.752424"
+    },
+    {
+      "from": "https://www.kaggle.com/account/login?phase=emailRegister&returnUrl=%2F",
+      "to": "https://www.kaggle.com/competitions",
+      "action": "auto",
+      "capture_id": "20260131-161045_004_auto",
+      "ts": "2026-01-31T16:10:48.286427"
+    },
+    {
+      "from": "https://www.kaggle.com/competitions",
+      "to": "https://www.kaggle.com/",
+      "action": "auto",
+      "capture_id": "20260131-161050_005_auto",
+      "ts": "2026-01-31T16:10:54.184724"
+    },
+    {
+      "from": "https://www.kaggle.com/",
+      "to": "https://www.kaggle.com/competitions",
+      "action": "auto",
+      "capture_id": "20260131-161116_006_auto",
+      "ts": "2026-01-31T16:11:19.564318"
+    },
+    {
+      "from": "https://www.kaggle.com/competitions",
+      "to": "https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database",
+      "action": "auto",
+      "capture_id": "20260131-161257_007_auto",
+      "ts": "2026-01-31T16:13:00.694211"
+    },
+    {
+      "from": "https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database",
+      "to": "https://www.kaggle.com/btejas",
+      "action": "auto",
+      "capture_id": "20260131-161318_008_auto",
+      "ts": "2026-01-31T16:13:20.943505"
+    },
+    {
+      "from": "https://www.kaggle.com/btejas",
+      "to": "https://www.kaggle.com/cookies",
+      "action": "auto",
+      "capture_id": "20260131-161758_009_auto",
+      "ts": "2026-01-31T16:18:01.269067"
+    },
+    {
+      "from": "https://www.kaggle.com/cookies",
+      "to": "https://www.kaggle.com/benchmarks",
+      "action": "auto",
+      "capture_id": "20260131-161803_010_auto",
+      "ts": "2026-01-31T16:18:06.444365"
+    },
+    {
+      "from": "https://www.kaggle.com/benchmarks",
+      "to": "https://www.kaggle.com/game-arena",
+      "action": "auto",
+      "capture_id": "20260131-161808_011_auto",
+      "ts": "2026-01-31T16:18:11.584042"
+    },
+    {
+      "from": "https://www.kaggle.com/game-arena",
+      "to": "https://www.kaggle.com/",
+      "action": "auto",
+      "capture_id": "20260131-161824_012_auto",
+      "ts": "2026-01-31T16:18:27.199197"
+    },
+    {
+      "from": "https://www.kaggle.com/",
+      "to": "https://www.kaggle.com/code/laurentlanteigne/hull-starter-notebook#Prediction-Function-via-Kaggle-Server",
+      "action": "auto",
+      "capture_id": "20260131-161906_013_auto",
+      "ts": "2026-01-31T16:19:09.187999"
+    },
+    {
+      "from": "https://www.kaggle.com/code/laurentlanteigne/hull-starter-notebook#Prediction-Function-via-Kaggle-Server",
+      "to": "https://www.kaggle.com/models",
+      "action": "auto",
+      "capture_id": "20260131-162038_014_auto",
+      "ts": "2026-01-31T16:20:41.372330"
+    },
+    {
+      "from": "https://www.kaggle.com/models",
+      "to": "https://github.com/Kaggle/kagglehub",
+      "action": "auto",
+      "capture_id": "20260131-162043_015_auto",
+      "ts": "2026-01-31T16:20:50.899456"
+    },
+    {
+      "from": "https://github.com/Kaggle/kagglehub",
+      "to": "https://github.com/Kaggle/kagglehub",
+      "action": "auto_click_0",
+      "capture_id": "20260131-162050_015_auto_click_0",
+      "ts": "2026-01-31T16:21:03.642820"
+    },
+    {
+      "from": "https://github.com/Kaggle/kagglehub",
+      "to": "https://www.kaggle.com/cookies",
+      "action": "auto",
+      "capture_id": "20260131-162245_017_auto",
+      "ts": "2026-01-31T16:22:53.719021"
+    },
+    {
+      "from": "https://www.kaggle.com/cookies",
+      "to": "https://www.kaggle.com/models",
+      "action": "auto",
+      "capture_id": "20260131-162256_018_auto",
+      "ts": "2026-01-31T16:22:58.882139"
+    },
+    {
+      "from": "https://www.kaggle.com/models",
+      "to": "https://www.kaggle.com/game-arena",
+      "action": "auto",
+      "capture_id": "20260131-162937_019_auto",
+      "ts": "2026-01-31T16:29:40.096658"
+    },
+    {
+      "from": "https://www.kaggle.com/game-arena",
+      "to": "https://www.kaggle.com/cookies",
+      "action": "auto",
+      "capture_id": "20260131-162942_020_auto",
+      "ts": "2026-01-31T16:29:45.235406"
+    },
+    {
+      "from": "https://www.kaggle.com/cookies",
+      "to": "https://www.kaggle.com/discussions?sort=hotness",
+      "action": "auto",
+      "capture_id": "20260131-162947_021_auto",
+      "ts": "2026-01-31T16:29:50.359582"
+    },
+    {
+      "from": "https://www.kaggle.com/discussions?sort=hotness",
+      "to": "https://www.kaggle.com/game-arena",
+      "action": "auto_click_1",
+      "capture_id": "20260131-163020_022_auto_click_1",
+      "ts": "2026-01-31T16:30:21.024216"
+    }
+  ]
+}

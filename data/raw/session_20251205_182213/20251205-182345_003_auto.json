@@ -1,0 +1,1360 @@
+{
+  "session_id": "session_20251205_182213",
+  "capture_id": "20251205-182345_003_auto",
+  "timestamp": "2025-12-05T18:23:50.838874",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.499)",
+  "sequence": 3,
+  "page": {
+    "url": "https://www.skillshare.com/en/careers",
+    "title": "Careers at Skillshare",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SDFIMkgy",
+  "dom": {
+    "timestamp": "2025-12-05T12:53:47.373Z",
+    "url": "https://www.skillshare.com/en/careers",
+    "title": "Careers at Skillshare",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Come work with us.",
+        "fontSize": "36px"
+      },
+      {
+        "tag": "H2",
+        "text": "Want to be part of a team that believes in creative expression, true work-life balance, and making an impact? Explore wh",
+        "fontSize": "22px"
+      },
+      {
+        "tag": "H2",
+        "text": "We Put People First.",
+        "fontSize": "26px"
+      },
+      {
+        "tag": "H4",
+        "text": "Company",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H4",
+        "text": "Work With Us",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H4",
+        "text": "Teach with Us",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H4",
+        "text": "Shop",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H4",
+        "text": "Mobile",
+        "fontSize": "18px"
+      }
+    ],
+    "interactive_count": 25,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "jss3",
+          "jss8"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.skillshare.com/en/membership/checkout?via=site-banner",
+        "text": "New members: get your first 7 days of Skillshare Premium for free! Click here to",
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": 16,
+        "width": 1239,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(11, 18, 21)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Home",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/en/browse?via=header",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": 48,
+        "width": 1351,
+        "height": 156,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-relative",
+          "sk-inline-flex",
+          "sk-items-center",
+          "sk-text-text-primary",
+          "sk-font-sans"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Browse",
+        "placeholder": null,
+        "visible": true,
+        "x": 24,
+        "y": 209,
+        "width": 70,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(11, 18, 21)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-relative",
+          "sk-inline-flex",
+          "sk-items-center",
+          "sk-text-text-primary",
+          "sk-font-sans"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/en/community?via=header",
+        "text": "Creative FeedNew",
+        "placeholder": null,
+        "visible": true,
+        "x": 94,
+        "y": 214,
+        "width": 149,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-relative",
+          "sk-inline-flex",
+          "sk-items-center",
+          "sk-text-text-primary",
+          "sk-font-sans"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/en/lists/saved-classes?via=header",
+        "text": "My Classes",
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": 254,
+        "width": 93,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-relative",
+          "sk-inline-flex",
+          "sk-items-center",
+          "sk-text-text-primary",
+          "sk-font-sans"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 140,
+        "y": 248,
+        "width": 32,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(11, 18, 21)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-relative",
+          "sk-inline-flex",
+          "sk-items-center",
+          "sk-text-text-primary",
+          "sk-font-sans"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/en/membership/checkout?via=header-upgrade",
+        "text": "Start Now",
+        "placeholder": null,
+        "visible": true,
+        "x": 177,
+        "y": 244,
+        "width": 126,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Home",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/en/?via=header",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": 346,
+        "width": 913,
+        "height": 156,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-relative",
+          "sk-inline-flex",
+          "sk-items-center",
+          "sk-text-text-primary",
+          "sk-font-sans"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 5,
+        "y": 527,
+        "width": 1341,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(11, 18, 21)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "large",
+          "primary"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://jobs.lever.co/skillshare",
+        "text": "Open Positions",
+        "placeholder": null,
+        "visible": true,
+        "x": 605,
+        "y": 854,
+        "width": 142,
+        "height": 31,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(11, 18, 21)",
+          "backgroundColor": "rgb(85, 218, 155)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://builtin.com/remote-work/best-places-remote-work",
+        "text": "BuiltinNYC",
+        "placeholder": null,
+        "visible": true,
+        "x": 604,
+        "y": 1276,
+        "width": 87,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.crainsnewyork.com/best-places-work/introducing-crains-100-best-places-work-2019",
+        "text": "Crain’s",
+        "placeholder": null,
+        "visible": true,
+        "x": 701,
+        "y": 1276,
+        "width": 56,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.forbes.com/americas-best-startup-employers/",
+        "text": "Forbes",
+        "placeholder": null,
+        "visible": true,
+        "x": 802,
+        "y": 1276,
+        "width": 56,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://hackernoon.com/why-we-have-a-no-salary-negotiation-policy-50e3de238376",
+        "text": "fair compensation",
+        "placeholder": null,
+        "visible": true,
+        "x": 360,
+        "y": 1301,
+        "width": 142,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.joincoa.com/",
+        "text": "Coa",
+        "placeholder": null,
+        "visible": true,
+        "x": 625,
+        "y": 1677,
+        "width": 33,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block",
+          "sk-text-white",
+          "sk-no-underline"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/en/about",
+        "text": "About",
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": 2454,
+        "width": 47,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block",
+          "sk-text-white",
+          "sk-no-underline"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/en/careers",
+        "text": "Careers",
+        "placeholder": null,
+        "visible": true,
+        "x": 47,
+        "y": 2454,
+        "width": 64,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block",
+          "sk-text-white",
+          "sk-no-underline"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/en/press",
+        "text": "Press",
+        "placeholder": null,
+        "visible": true,
+        "x": 111,
+        "y": 2454,
+        "width": 46,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block",
+          "sk-text-white",
+          "sk-no-underline"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/en/blog/",
+        "text": "Blog",
+        "placeholder": null,
+        "visible": true,
+        "x": 157,
+        "y": 2454,
+        "width": 36,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block",
+          "sk-text-white",
+          "sk-no-underline"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/en/affiliates",
+        "text": "Affiliate Program",
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": 2550,
+        "width": 133,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-dcJsrY",
+          "ekdlBv",
+          "button",
+          "large",
+          "small"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Start Now",
+        "placeholder": null,
+        "visible": true,
+        "x": 177,
+        "y": 244,
+        "width": 126,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(11, 18, 21)",
+          "backgroundColor": "rgb(85, 218, 155)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "search-box",
+        "classes": [
+          "rbt-input-main",
+          "form-control",
+          "rbt-input",
+          "jss39"
+        ],
+        "role": "combobox",
+        "aria": {
+          "label": "Search box",
+          "hidden": null
+        },
+        "name": "1764939226884",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search classes, digital products, teachers, and more",
+        "visible": true,
+        "x": 259,
+        "y": 204,
+        "width": 500,
+        "height": 40,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "rbt-input-hint"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 259,
+        "y": 204,
+        "width": 500,
+        "height": 21,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgba(0, 0, 0, 0.54)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "search-box",
+        "classes": [
+          "rbt-input-main",
+          "form-control",
+          "rbt-input",
+          "jss39"
+        ],
+        "role": "combobox",
+        "aria": {
+          "label": "Search box",
+          "hidden": null
+        },
+        "name": "1764939226893",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search classes, digital products, teachers, and more",
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "rbt-input-hint"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgba(0, 0, 0, 0.54)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 3,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 496,
+      "flexContainers": 21,
+      "gridContainers": 3,
+      "fixedElements": 0
+    },
+    "accessibility": {
+      "linksWithoutText": 6
+    },
+    "textDensity": {
+      "totalTextLength": 2811,
+      "wordCount": 420
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "jss3",
+          "jss8"
+        ],
+        "text": "New members: get your first 7 days of Sk"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-relative",
+          "sk-inline-flex",
+          "sk-items-center"
+        ],
+        "text": "Creative FeedNew"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "rbt",
+          "has-aux",
+          "jss40"
+        ],
+        "text": "Loading..."
+      },
+      {
+        "tag": "INPUT",
+        "id": "search-box",
+        "classes": [
+          "rbt-input-main",
+          "form-control",
+          "rbt-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "rbt-input-hint"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-relative",
+          "sk-inline-flex",
+          "sk-items-center"
+        ],
+        "text": "My Classes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-relative",
+          "sk-inline-flex",
+          "sk-items-center"
+        ],
+        "text": "Start Now"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-dcJsrY",
+          "ekdlBv",
+          "button"
+        ],
+        "text": "Start Now"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "rbt",
+          "has-aux",
+          "jss40"
+        ],
+        "text": "Loading..."
+      },
+      {
+        "tag": "INPUT",
+        "id": "search-box",
+        "classes": [
+          "rbt-input-main",
+          "form-control",
+          "rbt-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "rbt-input-hint"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "large",
+          "primary"
+        ],
+        "text": "Open Positions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "BuiltinNYC"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Crain’s"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Forbes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "fair compensation"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Coa"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": "About"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": "Press"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": "Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": "Affiliate Program"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": "Partnerships"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": "Become a Teacher"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": "Teacher Help Center"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": "Teacher Rules & Requirements"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": "Gift Memberships"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": "Digital Products"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": "1-on-1 Sessions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": "Live Sessions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Help"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Your Privacy Choices"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Notice to CA Residents"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Instagram"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "LinkedIn"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "YouTube"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Pinterest.group { transform: scale(0.94)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "TikTok.group { transform: scale(0.94) tr"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-block",
+          "sk-h-[40px]"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-block",
+          "sk-h-[40px]"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Instagram"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "LinkedIn"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "YouTube"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Pinterest.group { transform: scale(0.94)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "TikTok.group { transform: scale(0.94) tr"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "About"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Help"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Your Privacy Choices"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Notice to CA Residents"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-rounded-[3px]",
+          "sk-hidden",
+          "sk-p-4"
+        ],
+        "text": "Download the iOS App"
+      }
+    ],
+    "domStructureHash": "SDFIMkgy"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(246,246,246)",
+      "rgb(21,22,24)",
+      "rgb(91,84,79)",
+      "rgb(183,175,169)"
+    ],
+    "whitespace_ratio": 0.9526419840510965
+  },
+  "ui_events": []
+}

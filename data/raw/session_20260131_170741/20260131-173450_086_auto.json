@@ -1,0 +1,1431 @@
+{
+  "session_id": "session_20260131_170741",
+  "capture_id": "20260131-173450_086_auto",
+  "timestamp": "2026-01-31T17:34:54.395127",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.653)",
+  "sequence": 86,
+  "page": {
+    "url": "https://www.saylor.org/2025/09/saylor-team-spotlight-tom-caswell/",
+    "title": "Saylor Team Spotlight: Tom Caswell | Saylor Academy",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "TkFWZml4ZWQtdG9wbmF2YmFybmF2YmFy",
+  "dom": {
+    "timestamp": "2026-01-31T12:04:52.160Z",
+    "url": "https://www.saylor.org/2025/09/saylor-team-spotlight-tom-caswell/",
+    "title": "Saylor Team Spotlight: Tom Caswell | Saylor Academy",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H2",
+        "text": "Post navigation",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H3",
+        "text": "Recent Posts",
+        "fontSize": "28px"
+      },
+      {
+        "tag": "H3",
+        "text": "Categories",
+        "fontSize": "28px"
+      },
+      {
+        "tag": "H3",
+        "text": "Archives",
+        "fontSize": "28px"
+      },
+      {
+        "tag": "H4",
+        "text": "About",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H4",
+        "text": "Partners",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H4",
+        "text": "Blog",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H4",
+        "text": "Contact",
+        "fontSize": "24px"
+      }
+    ],
+    "interactive_count": 28,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/?utm_source=nb&utm_medium=p&utm_campaign=Courses&redirect=0",
+        "text": "Course Catalog",
+        "placeholder": null,
+        "visible": true,
+        "x": 70,
+        "y": 5,
+        "width": 129,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgba(0, 0, 0, 0.5)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "menu-item-dropdown-102173",
+        "classes": [
+          "dropdown-toggle",
+          "nav-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": "Help",
+        "placeholder": null,
+        "visible": true,
+        "x": 199,
+        "y": 5,
+        "width": 64,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgba(0, 0, 0, 0.5)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/getting-started/?utm_source=nb&utm_medium=dd&utm_campaign=Getting%started",
+        "text": "Getting Started",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(33, 37, 41)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://support.saylor.org/hc/",
+        "text": "Help Center & FAQ",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(33, 37, 41)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/local/edwiserpagebuilder/page.php?id=8",
+        "text": "Translation",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(33, 37, 41)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/local/edwiserpagebuilder/page.php?id=9",
+        "text": "Verify Certificate",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(33, 37, 41)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "navbar-brand",
+        "classes": [
+          "navbar-brand",
+          "has-logo",
+          "mx-auto"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.saylor.org/",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 633,
+        "y": 0,
+        "width": 206,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "20px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgba(0, 0, 0, 0.9)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/login/index.php?utm_source=nb&utm_medium=p&utm_campaign=Log%in",
+        "text": "Log in or Sign up",
+        "placeholder": null,
+        "visible": true,
+        "x": 1209,
+        "y": 11,
+        "width": 149,
+        "height": 26,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "19.2px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(70, 157, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.saylor.org/",
+        "text": "Home",
+        "placeholder": null,
+        "visible": true,
+        "x": 149,
+        "y": 162,
+        "width": 45,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(70, 157, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.saylor.org/blog/",
+        "text": "Blog",
+        "placeholder": null,
+        "visible": true,
+        "x": 209,
+        "y": 162,
+        "width": 33,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(70, 157, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.saylor.org/2025/09/saylor-team-spotlight-tom-caswell/",
+        "text": "September 25, 2025 (September 25, 2025)",
+        "placeholder": null,
+        "visible": true,
+        "x": 228,
+        "y": 253,
+        "width": 317,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(70, 157, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "url",
+          "fn",
+          "n"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.saylor.org/author/ryan-mcdonnell/",
+        "text": "Ryan Mcdonnell",
+        "placeholder": null,
+        "visible": true,
+        "x": 567,
+        "y": 253,
+        "width": 119,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(70, 157, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://open.spotify.com/artist/5pYOB7qQt74fz23hY2To4P",
+        "text": "a talented violinist",
+        "placeholder": null,
+        "visible": true,
+        "x": 669,
+        "y": 621,
+        "width": 136,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(70, 157, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.saylor.org/category/interview/",
+        "text": "Interview",
+        "placeholder": null,
+        "visible": true,
+        "x": 223,
+        "y": 1885,
+        "width": 69,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(70, 157, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.saylor.org/tag/employeespotlight/",
+        "text": "employeespotlight",
+        "placeholder": null,
+        "visible": true,
+        "x": 358,
+        "y": 1885,
+        "width": 138,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(70, 157, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.saylor.org/tag/interview/",
+        "text": "interview",
+        "placeholder": null,
+        "visible": true,
+        "x": 504,
+        "y": 1885,
+        "width": 68,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(70, 157, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.saylor.org/tag/saylor/",
+        "text": "saylor",
+        "placeholder": null,
+        "visible": true,
+        "x": 580,
+        "y": 1885,
+        "width": 45,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(70, 157, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.saylor.org/tag/stories/",
+        "text": "stories",
+        "placeholder": null,
+        "visible": true,
+        "x": 633,
+        "y": 1885,
+        "width": 50,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(70, 157, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.saylor.org/2025/09/saylor-academy-and-the-uongozi-institute-partner-to-offer-free-upskilling-for-next-generation-african-leaders/",
+        "text": "Saylor Academy and the Uongozi Institute Partner to offer free upskilling for Ne",
+        "placeholder": null,
+        "visible": true,
+        "x": 164,
+        "y": 1949,
+        "width": 290,
+        "height": 70,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(70, 157, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.saylor.org/2025/11/saylor-academy-and-african-climate-change-movement-partner-to-offer-free-leadership-development-through-online-courses/",
+        "text": "Saylor Academy and African Climate Change Movement Partner to offer Free Leaders",
+        "placeholder": null,
+        "visible": true,
+        "x": 468,
+        "y": 1949,
+        "width": 333,
+        "height": 70,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(70, 157, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "budrawer",
+        "classes": [
+          "btn",
+          "nav-link",
+          "float-sm-left",
+          "mr-1",
+          "btn-secondary"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 16,
+        "y": 4,
+        "width": 50,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Comfortaa",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(238, 238, 238)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "s-1",
+        "classes": [
+          "field",
+          "search-field",
+          "form-control"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "s",
+        "type": "search",
+        "href": null,
+        "text": null,
+        "placeholder": "Search …",
+        "visible": true,
+        "x": 909,
+        "y": 242,
+        "width": 226,
+        "height": 38,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(33, 33, 33)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "submit",
+          "search-submit",
+          "btn",
+          "btn-primary"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "submit",
+        "type": "submit",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1134,
+        "y": 242,
+        "width": 84,
+        "height": 38,
+        "zIndex": "2",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Comfortaa",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(241, 101, 5)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "cat",
+        "classes": [
+          "postform"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "cat",
+        "type": null,
+        "href": null,
+        "text": "Select Category About Allies Announcements College Credit Courses Interview Misc",
+        "placeholder": null,
+        "visible": true,
+        "x": 909,
+        "y": 799,
+        "width": 145,
+        "height": 25,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "archives-dropdown-2",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "archive-dropdown",
+        "type": null,
+        "href": null,
+        "text": "Select Month January 2026 November 2025 September 2025 August 2025 July 2025 Jun",
+        "placeholder": null,
+        "visible": true,
+        "x": 909,
+        "y": 895,
+        "width": 308,
+        "height": 25,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "screen-reader-text"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Search for:",
+        "placeholder": null,
+        "visible": true,
+        "x": 908,
+        "y": 241,
+        "width": 1,
+        "height": 1,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(26, 26, 26)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "screen-reader-text"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Categories",
+        "placeholder": null,
+        "visible": true,
+        "x": 908,
+        "y": 798,
+        "width": 1,
+        "height": 1,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(26, 26, 26)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "screen-reader-text"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Archives",
+        "placeholder": null,
+        "visible": true,
+        "x": 908,
+        "y": 848,
+        "width": 1,
+        "height": 1,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(26, 26, 26)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": "https://www.saylor.org/",
+        "method": "get",
+        "input_count": 2
+      },
+      {
+        "action": "https://www.saylor.org",
+        "method": "get",
+        "input_count": 1
+      }
+    ],
+    "images_count": 5,
+    "imagesWithoutAlt": 1,
+    "layout": {
+      "totalElements": 514,
+      "flexContainers": 19,
+      "gridContainers": 0,
+      "fixedElements": 3
+    },
+    "accessibility": {
+      "linksWithoutText": 13
+    },
+    "textDensity": {
+      "totalTextLength": 6900,
+      "wordCount": 1050
+    },
+    "focusable": [
+      {
+        "tag": "BUTTON",
+        "id": "budrawer",
+        "classes": [
+          "btn",
+          "nav-link",
+          "float-sm-left"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "Course Catalog"
+      },
+      {
+        "tag": "A",
+        "id": "menu-item-dropdown-102173",
+        "classes": [
+          "dropdown-toggle",
+          "nav-link"
+        ],
+        "text": "Help"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "text": "Getting Started"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "text": "Help Center & FAQ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "text": "Translation"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "text": "Verify Certificate"
+      },
+      {
+        "tag": "A",
+        "id": "navbar-brand",
+        "classes": [
+          "navbar-brand",
+          "has-logo",
+          "mx-auto"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Log in or Sign up"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Home"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Blog"
+      },
+      {
+        "tag": "DIV",
+        "id": "content",
+        "classes": [
+          "container"
+        ],
+        "text": "Posted on September 25, 2025 (September "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "September 25, 2025 (September 25, 2025)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "url",
+          "fn",
+          "n"
+        ],
+        "text": "Ryan Mcdonnell"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "a talented violinist"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Interview"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "employeespotlight"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "interview"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "saylor"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "stories"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Saylor Academy and the Uongozi Institute"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Saylor Academy and African Climate Chang"
+      },
+      {
+        "tag": "INPUT",
+        "id": "s-1",
+        "classes": [
+          "field",
+          "search-field",
+          "form-control"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "submit",
+          "search-submit",
+          "btn"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Saylor Academy and Universidade Agostinh"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Saylor Academy and BRCM Partner to offer"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "From Mission to Main Campus: Central Uni"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Saylor Academy and African Climate Chang"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Saylor Team Spotlight: Tom Caswell"
+      },
+      {
+        "tag": "SELECT",
+        "id": "cat",
+        "classes": [
+          "postform"
+        ],
+        "text": "Select Category About Allies Announcemen"
+      },
+      {
+        "tag": "SELECT",
+        "id": "archives-dropdown-2",
+        "classes": [],
+        "text": "Select Month January 2026 November 2025 "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-logo"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "fa",
+          "fa-facebook",
+          "fa-2x"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "fa",
+          "fa-twitter",
+          "fa-2x"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "fa",
+          "fa-instagram",
+          "fa-2x"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "fa",
+          "fa-github",
+          "fa-2x"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "fa",
+          "fa-linkedin",
+          "fa-2x"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "About"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "Partners"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "Contact"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-logo"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "fa",
+          "fa-facebook",
+          "fa-3x"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "fa",
+          "fa-twitter",
+          "fa-3x"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "fa",
+          "fa-instagram",
+          "fa-3x"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "fa",
+          "fa-github",
+          "fa-3x"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "fa",
+          "fa-linkedin",
+          "fa-3x"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "text-secondary"
+        ],
+        "text": "Creative Commons Attribution 3.0 Unporte"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "text-secondary"
+        ],
+        "text": "detailed licensing information"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Sitemap"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms of Use"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "DIV",
+        "id": "nav-drawer",
+        "classes": [
+          "d-print-none",
+          "moodle-has-zindex",
+          "closed"
+        ],
+        "text": "About Saylor Academy Blog Course Catalog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "About Saylor Academy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "Course Catalog"
+      },
+      {
+        "tag": "A",
+        "id": "menu-item-dropdown-102173",
+        "classes": [
+          "dropdown-toggle",
+          "nav-link"
+        ],
+        "text": "Help"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "text": "Getting Started"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "text": "Help Center & FAQ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "text": "Translation"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "text": "Verify Certificate"
+      },
+      {
+        "tag": "IFRAME",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "IFRAME",
+        "id": "launcher",
+        "classes": [],
+        "text": null
+      }
+    ],
+    "domStructureHash": "TkFWZml4ZWQtdG9wbmF2YmFybmF2YmFy"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(247,248,248)",
+      "rgb(93,143,172)",
+      "rgb(203,206,208)",
+      "rgb(76,71,70)"
+    ],
+    "whitespace_ratio": 0.9437985430728444
+  },
+  "ui_events": []
+}

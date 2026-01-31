@@ -1,0 +1,1585 @@
+{
+  "session_id": "session_20260131_160009",
+  "capture_id": "20260131-160710_003_auto",
+  "timestamp": "2026-01-31T16:07:28.144445",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.745)",
+  "sequence": 3,
+  "page": {
+    "url": "https://accounts.google.com/v3/signin/identifier?authuser=0&continue=https%3A%2F%2Fcolab.research.google.com%2F%23scrollTo%3D-Rh3-Vt9Nev9&dsh=S-1056859975%3A1769855828324675&hl=en&ifkv=AXbMIuCZI3ThaLp8z9Y1inM9cYH1apjZATCJFwE477PqwzZoLBnPxhdbIJNbbbJthwCoTRx6XCqdeQ&flowName=GlifWebSignIn&flowEntry=ServiceLogin",
+    "title": "Sign in - Google Accounts",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "TUFJTlN2aGpnY0gxaGVhZGluZ1RleHR2",
+  "dom": {
+    "timestamp": "2026-01-31T10:37:12.794Z",
+    "url": "https://accounts.google.com/v3/signin/identifier?authuser=0&continue=https%3A%2F%2Fcolab.research.google.com%2F%23scrollTo%3D-Rh3-Vt9Nev9&dsh=S-1056859975%3A1769855828324675&hl=en&ifkv=AXbMIuCZI3ThaLp8z9Y1inM9cYH1apjZATCJFwE477PqwzZoLBnPxhdbIJNbbbJthwCoTRx6XCqdeQ&flowName=GlifWebSignIn&flowEntry=ServiceLogin",
+    "title": "Sign in - Google Accounts",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Sign in",
+        "fontSize": "36px"
+      }
+    ],
+    "interactive_count": 16,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://support.google.com/chrome/answer/6130773?hl=en",
+        "text": "Learn more about using Guest mode",
+        "placeholder": null,
+        "visible": true,
+        "x": 707,
+        "y": 463,
+        "width": 398,
+        "height": 38,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(11, 87, 208)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AVAq4d",
+          "TrZEUc"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://support.google.com/accounts?hl=en&p=account_iph",
+        "text": "Help",
+        "placeholder": null,
+        "visible": true,
+        "x": 976,
+        "y": 635,
+        "width": 49,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(31, 31, 31)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AVAq4d",
+          "TrZEUc"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://accounts.google.com/TOS?loc=IN&hl=en&privacy=true",
+        "text": "Privacy",
+        "placeholder": null,
+        "visible": true,
+        "x": 1033,
+        "y": 635,
+        "width": 64,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(31, 31, 31)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AVAq4d",
+          "TrZEUc"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://accounts.google.com/TOS?loc=IN&hl=en",
+        "text": "Terms",
+        "placeholder": null,
+        "visible": true,
+        "x": 1105,
+        "y": 635,
+        "width": 57,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(31, 31, 31)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Forgot email?",
+        "placeholder": null,
+        "visible": true,
+        "x": 707,
+        "y": 399,
+        "width": 92,
+        "height": 18,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(11, 87, 208)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-LgbsSe",
+          "VfPpkd-LgbsSe-OWXEXe-Bz112c-M1Soyc",
+          "VfPpkd-LgbsSe-OWXEXe-dgl2Hf",
+          "ksBjEc",
+          "lKxP2d"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Listen and type the numbers you hear",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(11, 87, 208)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-LgbsSe",
+          "VfPpkd-LgbsSe-OWXEXe-k8QpJ",
+          "VfPpkd-LgbsSe-OWXEXe-dgl2Hf",
+          "nCP5yc",
+          "AjY5Oe"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Next",
+        "placeholder": null,
+        "visible": true,
+        "x": 1052,
+        "y": 543,
+        "width": 78,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(11, 87, 208)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-LgbsSe",
+          "VfPpkd-LgbsSe-OWXEXe-dgl2Hf",
+          "ksBjEc",
+          "lKxP2d",
+          "LQeN7"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Create account",
+        "placeholder": null,
+        "visible": true,
+        "x": 895,
+        "y": 543,
+        "width": 133,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(11, 87, 208)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "identifierId",
+        "classes": [
+          "whsOnd",
+          "zHQkBf"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Email or phone",
+          "hidden": null
+        },
+        "name": "identifier",
+        "type": "email",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 708,
+        "y": 334,
+        "width": 421,
+        "height": 54,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(31, 31, 31)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "Hvu6D"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": "hiddenPassword",
+        "type": "password",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(31, 31, 31)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "ca",
+        "classes": [
+          "whsOnd",
+          "zHQkBf"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Type the text you hear or see",
+          "hidden": null
+        },
+        "name": "ca",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(31, 31, 31)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "ct",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "ct",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(31, 31, 31)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "usi",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(31, 31, 31)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "domain",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(31, 31, 31)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "region",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(31, 31, 31)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "fidoUserHandle",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(31, 31, 31)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 1,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 620,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 1
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 213,
+      "wordCount": 36
+    },
+    "focusable": [
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "TcuCfd",
+          "NQ5OL"
+        ],
+        "text": "Sign inUse your Google AccountEmail or p"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "sZwd7c",
+          "B6Vhqe",
+          "qdulke"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "identifierId",
+        "classes": [
+          "whsOnd",
+          "zHQkBf"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "text": "Forgot email?"
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "Hvu6D"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-LgbsSe",
+          "VfPpkd-LgbsSe-OWXEXe-Bz112c-M1Soyc",
+          "VfPpkd-LgbsSe-OWXEXe-dgl2Hf"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "ca",
+        "classes": [
+          "whsOnd",
+          "zHQkBf"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "ct",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "fidoUserHandle",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Learn more about using Guest mode"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-LgbsSe",
+          "VfPpkd-LgbsSe-OWXEXe-k8QpJ",
+          "VfPpkd-LgbsSe-OWXEXe-dgl2Hf"
+        ],
+        "text": "Next"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "VfPpkd-LgbsSe",
+          "VfPpkd-LgbsSe-OWXEXe-dgl2Hf",
+          "ksBjEc"
+        ],
+        "text": "Create account"
+      },
+      {
+        "tag": "UL",
+        "id": null,
+        "classes": [
+          "VfPpkd-StrnGf-rymPhb",
+          "DMZ54e"
+        ],
+        "text": "For my personal useFor my childFor work "
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "gNVsKb",
+          "G3hhxb",
+          "VfPpkd-StrnGf-rymPhb-ibnC6b"
+        ],
+        "text": "For my personal use"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "gNVsKb",
+          "G3hhxb",
+          "VfPpkd-StrnGf-rymPhb-ibnC6b"
+        ],
+        "text": "For my child"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "gNVsKb",
+          "G3hhxb",
+          "VfPpkd-StrnGf-rymPhb-ibnC6b"
+        ],
+        "text": "For work or my business"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "VfPpkd-TkwUic"
+        ],
+        "text": "English (United States)"
+      },
+      {
+        "tag": "UL",
+        "id": null,
+        "classes": [
+          "VfPpkd-rymPhb",
+          "r6B9Fd",
+          "bwNLcf"
+        ],
+        "text": "AfrikaansazərbaycanbosanskicatalàČeština"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "Afrikaans"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "azərbaycan"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "bosanski"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "català"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "Čeština"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "Cymraeg"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "Dansk"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "Deutsch"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "eesti"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "English (United Kingdom)"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "English (United States)"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "Español (España)"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "Español (Latinoamérica)"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "euskara"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "Filipino"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "Français (Canada)"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "Français (France)"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "Gaeilge"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "galego"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "Hrvatski"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "Indonesia"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "isiZulu"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "íslenska"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "Italiano"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "Kiswahili"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "latviešu"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "lietuvių"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "magyar"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "Melayu"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "Nederlands"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "norsk"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "o‘zbek"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "polski"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "Português (Brasil)"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "Português (Portugal)"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "română"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "shqip"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "Slovenčina"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "slovenščina"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "srpski (latinica)"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "Suomi"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "Svenska"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "Tiếng Việt"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "Türkçe"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "Ελληνικά"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "беларуская"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "български"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "кыргызча"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "қазақ тілі"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "македонски"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "монгол"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "Русский"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "српски (ћирилица)"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "Українська"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "ქართული"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "հայերեն"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "‫עברית‬‎"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "‫اردو‬‎"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "‫العربية‬‎"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "‫فارسی‬‎"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "አማርኛ"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "नेपाली"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "मराठी"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "हिन्दी"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "অসমীয়া"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "বাংলা"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "ਪੰਜਾਬੀ"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "ગુજરાતી"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "ଓଡ଼ିଆ"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "தமிழ்"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "తెలుగు"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "ಕನ್ನಡ"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "മലയാളം"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "සිංහල"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "ไทย"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "ລາວ"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "မြန်မာ"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "ខ្មែរ"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "한국어"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "中文（香港）"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "日本語"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "简体中文"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "MCs1Pd",
+          "HiC7Nc",
+          "VfPpkd-OkbHre"
+        ],
+        "text": "繁體中文"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AVAq4d",
+          "TrZEUc"
+        ],
+        "text": "Help"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AVAq4d",
+          "TrZEUc"
+        ],
+        "text": "Privacy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AVAq4d",
+          "TrZEUc"
+        ],
+        "text": "Terms"
+      },
+      {
+        "tag": "IFRAME",
+        "id": null,
+        "classes": [],
+        "text": null
+      }
+    ],
+    "domStructureHash": "TUFJTlN2aGpnY0gxaGVhZGluZ1RleHR2"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(239,243,248)",
+      "rgb(184,190,201)",
+      "rgb(254,254,254)",
+      "rgb(29,102,202)"
+    ],
+    "whitespace_ratio": 0.9930884984545306
+  },
+  "ui_events": []
+}

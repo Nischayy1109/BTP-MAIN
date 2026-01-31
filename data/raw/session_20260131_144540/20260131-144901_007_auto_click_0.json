@@ -1,0 +1,1573 @@
+{
+  "session_id": "session_20260131_144540",
+  "capture_id": "20260131-144901_007_auto_click_0",
+  "timestamp": "2026-01-31T14:49:02.752806",
+  "label": "auto_click_0",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.595)",
+  "sequence": 7,
+  "page": {
+    "url": "https://fr.brainpop.com/",
+    "title": "BrainPOP Français",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSTkFWbmF2YmFydXRpbGl0eWJh",
+  "dom": {
+    "timestamp": "2026-01-31T09:19:01.655Z",
+    "url": "https://fr.brainpop.com/",
+    "title": "BrainPOP Français",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Un univers de connaissances",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H2",
+        "text": "Film à la une",
+        "fontSize": "30px"
+      },
+      {
+        "tag": "H2",
+        "text": "Découvrir plus de sujets gratuits",
+        "fontSize": "30px"
+      },
+      {
+        "tag": "H2",
+        "text": "Découvrir les sites en anglais de BrainPOP",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "Rencontrer l’équipe BrainPOP",
+        "fontSize": "24px"
+      }
+    ],
+    "interactive_count": 29,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": "skiptocontent",
+        "classes": [
+          "skiptocontent",
+          "link_button"
+        ],
+        "role": null,
+        "aria": {
+          "label": "skipToMainContent",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#content",
+        "text": "skipToMainContent",
+        "placeholder": null,
+        "visible": true,
+        "x": 10,
+        "y": 19,
+        "width": 181,
+        "height": 39,
+        "zIndex": "0",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "ProximaNova-Bold",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "intl_login_button",
+        "classes": [
+          "intl_login_button",
+          "link_button"
+        ],
+        "role": null,
+        "aria": {
+          "label": "SE CONNECTER",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/login/",
+        "text": "SE CONNECTER",
+        "placeholder": null,
+        "visible": true,
+        "x": 1162,
+        "y": 19,
+        "width": 170,
+        "height": 43,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Milliard-Bold",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(19, 121, 150)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "bp_fr_logo",
+        "classes": [
+          "link"
+        ],
+        "role": null,
+        "aria": {
+          "label": "BrainPOP",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://fr.brainpop.com",
+        "text": "BrainPOP",
+        "placeholder": null,
+        "visible": true,
+        "x": 179,
+        "y": 80,
+        "width": 250,
+        "height": 70,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Milliard-Bold",
+          "color": "rgb(0, 128, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "categories_large_layout_category_0",
+        "classes": [
+          "link",
+          "hang_effect",
+          "hang_active_effect",
+          "category-link",
+          "desktop"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/subject/sciences-de-la-terre/",
+        "text": "Sciences de la Terre Sciences de la Terre",
+        "placeholder": null,
+        "visible": true,
+        "x": 167,
+        "y": 523,
+        "width": 125,
+        "height": 177,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Milliard-Bold",
+          "color": "rgb(0, 128, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "categories_large_layout_category_1",
+        "classes": [
+          "link",
+          "hang_effect",
+          "hang_active_effect",
+          "category-link",
+          "desktop"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/subject/mathematiques/",
+        "text": "Mathématiques Mathématiques",
+        "placeholder": null,
+        "visible": true,
+        "x": 315,
+        "y": 523,
+        "width": 125,
+        "height": 177,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Milliard-Bold",
+          "color": "rgb(0, 128, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "categories_large_layout_category_2",
+        "classes": [
+          "link",
+          "hang_effect",
+          "hang_active_effect",
+          "category-link",
+          "desktop"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/subject/histoire-geo-societe/",
+        "text": "Histoire-géo & société Histoire-géo & société",
+        "placeholder": null,
+        "visible": true,
+        "x": 464,
+        "y": 523,
+        "width": 125,
+        "height": 177,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Milliard-Bold",
+          "color": "rgb(0, 128, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "categories_large_layout_category_3",
+        "classes": [
+          "link",
+          "hang_effect",
+          "hang_active_effect",
+          "category-link",
+          "desktop"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/subject/francais/",
+        "text": "Français Français",
+        "placeholder": null,
+        "visible": true,
+        "x": 613,
+        "y": 523,
+        "width": 125,
+        "height": 177,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Milliard-Bold",
+          "color": "rgb(0, 128, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "categories_large_layout_category_4",
+        "classes": [
+          "link",
+          "hang_effect",
+          "hang_active_effect",
+          "category-link",
+          "desktop"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/subject/sciences-de-la-vie/",
+        "text": "Sciences de la vie Sciences de la vie",
+        "placeholder": null,
+        "visible": true,
+        "x": 762,
+        "y": 523,
+        "width": 125,
+        "height": 177,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Milliard-Bold",
+          "color": "rgb(0, 128, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "categories_large_layout_category_5",
+        "classes": [
+          "link",
+          "hang_effect",
+          "hang_active_effect",
+          "category-link",
+          "desktop"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/subject/techno-ingenierie/",
+        "text": "Techno ingénierie Techno ingénierie",
+        "placeholder": null,
+        "visible": true,
+        "x": 911,
+        "y": 523,
+        "width": 125,
+        "height": 177,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Milliard-Bold",
+          "color": "rgb(0, 128, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "categories_large_layout_category_6",
+        "classes": [
+          "link",
+          "hang_effect",
+          "hang_active_effect",
+          "category-link",
+          "desktop"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/subject/art-musique/",
+        "text": "Art & musique Art & musique",
+        "placeholder": null,
+        "visible": true,
+        "x": 1060,
+        "y": 523,
+        "width": 125,
+        "height": 177,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Milliard-Bold",
+          "color": "rgb(0, 128, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "featured_large_layout_movie_name",
+        "classes": [
+          "featured-name",
+          "link"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Fiche de lecture",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/topic/fiche-de-lecture/",
+        "text": "Fiche de lecture",
+        "placeholder": null,
+        "visible": true,
+        "x": 564,
+        "y": 819,
+        "width": 223,
+        "height": 45,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "30px",
+          "fontFamily": "Milliard-Bold",
+          "color": "rgb(0, 128, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "featured_large_layout_movie_link",
+        "classes": [
+          "link"
+        ],
+        "role": null,
+        "aria": {
+          "label": "video about Fiche de lecture",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/topic/fiche-de-lecture/",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 164,
+        "y": 916,
+        "width": 574,
+        "height": 431,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Milliard-Bold",
+          "color": "rgb(0, 128, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "featured_large_layout_card_0",
+        "classes": [
+          "link",
+          "hang_effect",
+          "hang_active_effect",
+          "featured-link",
+          "desktop"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/topic/fiche-de-lecture/quiz/",
+        "text": "Quiz",
+        "placeholder": null,
+        "visible": true,
+        "x": 778,
+        "y": 916,
+        "width": 410,
+        "height": 437,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Milliard-Bold",
+          "color": "rgb(0, 128, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "part_0",
+        "classes": [
+          "link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "topic/chaine-alimentaire/",
+        "text": "Chaîne alimentaire",
+        "placeholder": null,
+        "visible": true,
+        "x": 164,
+        "y": 1489,
+        "width": 321,
+        "height": 75,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Milliard-Bold",
+          "color": "rgb(0, 128, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "part_1",
+        "classes": [
+          "link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "topic/rediger-une-redaction/",
+        "text": "Rédiger une rédaction",
+        "placeholder": null,
+        "visible": true,
+        "x": 515,
+        "y": 1489,
+        "width": 321,
+        "height": 75,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Milliard-Bold",
+          "color": "rgb(0, 128, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "part_2",
+        "classes": [
+          "link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "topic/sources-denergie/",
+        "text": "Sources d'énergie",
+        "placeholder": null,
+        "visible": true,
+        "x": 866,
+        "y": 1489,
+        "width": 321,
+        "height": 75,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Milliard-Bold",
+          "color": "rgb(0, 128, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "tout_item_0",
+        "classes": [
+          "homepage-tout-link",
+          "link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://ell.brainpop.com/",
+        "text": "BrainPOP ELL",
+        "placeholder": null,
+        "visible": true,
+        "x": 311,
+        "y": 1642,
+        "width": 145,
+        "height": 182,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Milliard-Bold",
+          "color": "rgb(0, 128, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "tout_item_1",
+        "classes": [
+          "homepage-tout-link",
+          "link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://jr.brainpop.com/",
+        "text": "BrainPOP Jr.",
+        "placeholder": null,
+        "visible": true,
+        "x": 603,
+        "y": 1642,
+        "width": 145,
+        "height": 182,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Milliard-Bold",
+          "color": "rgb(0, 128, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "tout_item_2",
+        "classes": [
+          "homepage-tout-link",
+          "link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.brainpop.com/",
+        "text": "BrainPOP.com",
+        "placeholder": null,
+        "visible": true,
+        "x": 895,
+        "y": 1642,
+        "width": 145,
+        "height": 182,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Milliard-Bold",
+          "color": "rgb(0, 128, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "cast_Moby",
+        "classes": [
+          "link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.brainpop.com/classroom-solutions/sneak-peek",
+        "text": "(ouvrir dans un nouvel onglet)",
+        "placeholder": null,
+        "visible": true,
+        "x": 255,
+        "y": 1873,
+        "width": 105,
+        "height": 290,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Milliard-Bold",
+          "color": "rgb(0, 128, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "first_focusable",
+        "classes": [
+          "sr-only"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "ProximaNova-Regular",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(240, 240, 240)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "search-button-_y6rrf95yd",
+        "classes": [
+          "search-button",
+          "button-wrapper",
+          "medium"
+        ],
+        "role": null,
+        "aria": {
+          "label": "search",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 1133,
+        "y": 94,
+        "width": 40,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Milliard-Bold",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(241, 109, 54)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "primary-action0",
+        "classes": [
+          "button-wrapper",
+          "medium"
+        ],
+        "role": null,
+        "aria": {
+          "label": "S'abonner ",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "S'abonner",
+        "placeholder": null,
+        "visible": true,
+        "x": 184,
+        "y": 406,
+        "width": 116,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Milliard-Bold",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(241, 109, 54)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "secondary-action1",
+        "classes": [
+          "button-wrapper",
+          "medium"
+        ],
+        "role": null,
+        "aria": {
+          "label": "se connecter",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "se connecter",
+        "placeholder": null,
+        "visible": true,
+        "x": 343,
+        "y": 406,
+        "width": 138,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Milliard-Bold",
+          "color": "rgb(0, 128, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "back_to_top",
+        "classes": [
+          "back_to_top",
+          "button-wrapper",
+          "unset"
+        ],
+        "role": null,
+        "aria": {
+          "label": "backToTop",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1107,
+        "y": 2293,
+        "width": 44,
+        "height": 180,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Milliard-Bold",
+          "color": "rgb(0, 128, 128)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "toggle_collapse",
+          "btn-footer",
+          "collapsed"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Visitez +",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(33, 37, 41)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "toggle_collapse",
+          "btn-footer",
+          "collapsed"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Abonnement +",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(33, 37, 41)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "toggle_collapse",
+          "btn-footer",
+          "collapsed"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "À propos +",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(33, 37, 41)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "search-input-_vlfvzevzj",
+        "classes": [
+          "form-control",
+          "input-wrapper",
+          "medium"
+        ],
+        "role": "combobox",
+        "aria": {
+          "label": "Rechercher",
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Rechercher",
+        "visible": true,
+        "x": 773,
+        "y": 94,
+        "width": 400,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "ProximaNova-Regular",
+          "color": "rgb(73, 80, 87)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 28,
+    "imagesWithoutAlt": 18,
+    "layout": {
+      "totalElements": 526,
+      "flexContainers": 1,
+      "gridContainers": 1,
+      "fixedElements": 0
+    },
+    "accessibility": {
+      "linksWithoutText": 5
+    },
+    "textDensity": {
+      "totalTextLength": 1110,
+      "wordCount": 159
+    },
+    "focusable": [
+      {
+        "tag": "BUTTON",
+        "id": "first_focusable",
+        "classes": [
+          "sr-only"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": "skiptocontent",
+        "classes": [
+          "skiptocontent",
+          "link_button"
+        ],
+        "text": "skipToMainContent"
+      },
+      {
+        "tag": "A",
+        "id": "intl_login_button",
+        "classes": [
+          "intl_login_button",
+          "link_button"
+        ],
+        "text": "SE CONNECTER"
+      },
+      {
+        "tag": "A",
+        "id": "bp_fr_logo",
+        "classes": [
+          "link"
+        ],
+        "text": "BrainPOP"
+      },
+      {
+        "tag": "INPUT",
+        "id": "search-input-_vlfvzevzj",
+        "classes": [
+          "form-control",
+          "input-wrapper",
+          "medium"
+        ],
+        "text": null
+      },
+      {
+        "tag": "SMALL",
+        "id": "__BVID__75__BV_description_",
+        "classes": [
+          "form-text",
+          "text-muted"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "id": "search-button-_y6rrf95yd",
+        "classes": [
+          "search-button",
+          "button-wrapper",
+          "medium"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "id": "primary-action0",
+        "classes": [
+          "button-wrapper",
+          "medium"
+        ],
+        "text": "S'abonner"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "secondary-action1",
+        "classes": [
+          "button-wrapper",
+          "medium"
+        ],
+        "text": "se connecter"
+      },
+      {
+        "tag": "A",
+        "id": "categories_large_layout_category_0",
+        "classes": [
+          "link",
+          "hang_effect",
+          "hang_active_effect"
+        ],
+        "text": "Sciences de la Terre Sciences de la Terr"
+      },
+      {
+        "tag": "A",
+        "id": "categories_large_layout_category_1",
+        "classes": [
+          "link",
+          "hang_effect",
+          "hang_active_effect"
+        ],
+        "text": "Mathématiques Mathématiques"
+      },
+      {
+        "tag": "A",
+        "id": "categories_large_layout_category_2",
+        "classes": [
+          "link",
+          "hang_effect",
+          "hang_active_effect"
+        ],
+        "text": "Histoire-géo & société Histoire-géo & so"
+      },
+      {
+        "tag": "A",
+        "id": "categories_large_layout_category_3",
+        "classes": [
+          "link",
+          "hang_effect",
+          "hang_active_effect"
+        ],
+        "text": "Français Français"
+      },
+      {
+        "tag": "A",
+        "id": "categories_large_layout_category_4",
+        "classes": [
+          "link",
+          "hang_effect",
+          "hang_active_effect"
+        ],
+        "text": "Sciences de la vie Sciences de la vie"
+      },
+      {
+        "tag": "A",
+        "id": "categories_large_layout_category_5",
+        "classes": [
+          "link",
+          "hang_effect",
+          "hang_active_effect"
+        ],
+        "text": "Techno ingénierie Techno ingénierie"
+      },
+      {
+        "tag": "A",
+        "id": "categories_large_layout_category_6",
+        "classes": [
+          "link",
+          "hang_effect",
+          "hang_active_effect"
+        ],
+        "text": "Art & musique Art & musique"
+      },
+      {
+        "tag": "A",
+        "id": "featured_large_layout_movie_name",
+        "classes": [
+          "featured-name",
+          "link"
+        ],
+        "text": "Fiche de lecture"
+      },
+      {
+        "tag": "A",
+        "id": "featured_large_layout_movie_link",
+        "classes": [
+          "link"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": "featured_large_layout_card_0",
+        "classes": [
+          "link",
+          "hang_effect",
+          "hang_active_effect"
+        ],
+        "text": "Quiz"
+      },
+      {
+        "tag": "A",
+        "id": "part_0",
+        "classes": [
+          "link"
+        ],
+        "text": "Chaîne alimentaire"
+      },
+      {
+        "tag": "A",
+        "id": "part_1",
+        "classes": [
+          "link"
+        ],
+        "text": "Rédiger une rédaction"
+      },
+      {
+        "tag": "A",
+        "id": "part_2",
+        "classes": [
+          "link"
+        ],
+        "text": "Sources d'énergie"
+      },
+      {
+        "tag": "A",
+        "id": "tout_item_0",
+        "classes": [
+          "homepage-tout-link",
+          "link"
+        ],
+        "text": "BrainPOP ELL"
+      },
+      {
+        "tag": "A",
+        "id": "tout_item_1",
+        "classes": [
+          "homepage-tout-link",
+          "link"
+        ],
+        "text": "BrainPOP Jr."
+      },
+      {
+        "tag": "A",
+        "id": "tout_item_2",
+        "classes": [
+          "homepage-tout-link",
+          "link"
+        ],
+        "text": "BrainPOP.com"
+      },
+      {
+        "tag": "A",
+        "id": "cast_Moby",
+        "classes": [
+          "link"
+        ],
+        "text": "(ouvrir dans un nouvel onglet)"
+      },
+      {
+        "tag": "A",
+        "id": "cast_Tim",
+        "classes": [
+          "link"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": "cast_Nat",
+        "classes": [
+          "link"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": "cast_Cassie",
+        "classes": [
+          "link"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": "cast_Rita",
+        "classes": [
+          "link"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": "cast_Mateo",
+        "classes": [
+          "link"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": "cast_Annie",
+        "classes": [
+          "link"
+        ],
+        "text": "(ouvrir dans un nouvel onglet)"
+      },
+      {
+        "tag": "A",
+        "id": "cast_Ben",
+        "classes": [
+          "link"
+        ],
+        "text": "(ouvrir dans un nouvel onglet)"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "back_to_top",
+        "classes": [
+          "back_to_top",
+          "button-wrapper",
+          "unset"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "toggle_collapse",
+          "btn-footer"
+        ],
+        "text": "Visitez +"
+      },
+      {
+        "tag": "A",
+        "id": "0_footer_link_a_0",
+        "classes": [
+          "link"
+        ],
+        "text": "BrainPOP"
+      },
+      {
+        "tag": "A",
+        "id": "1_footer_link_a_0",
+        "classes": [
+          "link"
+        ],
+        "text": "BrainPOP Jr. (K-3)"
+      },
+      {
+        "tag": "A",
+        "id": "2_footer_link_a_0",
+        "classes": [
+          "link"
+        ],
+        "text": "BrainPOP Science"
+      },
+      {
+        "tag": "A",
+        "id": "3_footer_link_a_0",
+        "classes": [
+          "link"
+        ],
+        "text": "BrainPOP ELL"
+      },
+      {
+        "tag": "A",
+        "id": "4_footer_link_a_0",
+        "classes": [
+          "link"
+        ],
+        "text": "BrainPOP Español"
+      },
+      {
+        "tag": "A",
+        "id": "5_footer_link_a_0",
+        "classes": [
+          "link"
+        ],
+        "text": "BrainPOP Français"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "toggle_collapse",
+          "btn-footer"
+        ],
+        "text": "Abonnement +"
+      },
+      {
+        "tag": "A",
+        "id": "0_footer_link_a_1",
+        "classes": [
+          "link"
+        ],
+        "text": "S’abonner"
+      },
+      {
+        "tag": "A",
+        "id": "1_footer_link_a_1",
+        "classes": [
+          "link"
+        ],
+        "text": "Contenu gratuit"
+      },
+      {
+        "tag": "A",
+        "id": "2_footer_link_a_1",
+        "classes": [
+          "link"
+        ],
+        "text": "Rappel du mot de passe"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "toggle_collapse",
+          "btn-footer"
+        ],
+        "text": "À propos +"
+      },
+      {
+        "tag": "A",
+        "id": "0_footer_link_a_2",
+        "classes": [
+          "link",
+          "external"
+        ],
+        "text": "Aide (ouvrir dans un nouvel onglet)"
+      },
+      {
+        "tag": "A",
+        "id": "1_footer_link_a_2",
+        "classes": [
+          "link",
+          "external"
+        ],
+        "text": "À propos de BrainPOP (ouvrir dans un nou"
+      },
+      {
+        "tag": "A",
+        "id": "2_footer_link_a_2",
+        "classes": [
+          "link",
+          "external"
+        ],
+        "text": "Nous contacter (ouvrir dans un nouvel on"
+      },
+      {
+        "tag": "A",
+        "id": "0_footer_link_b_0",
+        "classes": [
+          "link"
+        ],
+        "text": "BrainPOP"
+      },
+      {
+        "tag": "A",
+        "id": "0_footer_link_b_1",
+        "classes": [
+          "link"
+        ],
+        "text": "BrainPOP Jr. (K-3)"
+      },
+      {
+        "tag": "A",
+        "id": "0_footer_link_b_2",
+        "classes": [
+          "link"
+        ],
+        "text": "BrainPOP Science"
+      },
+      {
+        "tag": "A",
+        "id": "0_footer_link_b_3",
+        "classes": [
+          "link"
+        ],
+        "text": "BrainPOP ELL"
+      },
+      {
+        "tag": "A",
+        "id": "0_footer_link_b_4",
+        "classes": [
+          "link"
+        ],
+        "text": "BrainPOP Español"
+      },
+      {
+        "tag": "A",
+        "id": "0_footer_link_b_5",
+        "classes": [
+          "link"
+        ],
+        "text": "BrainPOP Français"
+      },
+      {
+        "tag": "A",
+        "id": "1_footer_link_b_0",
+        "classes": [
+          "link"
+        ],
+        "text": "S’abonner"
+      },
+      {
+        "tag": "A",
+        "id": "1_footer_link_b_1",
+        "classes": [
+          "link"
+        ],
+        "text": "Contenu gratuit"
+      },
+      {
+        "tag": "A",
+        "id": "1_footer_link_b_2",
+        "classes": [
+          "link"
+        ],
+        "text": "Rappel du mot de passe"
+      },
+      {
+        "tag": "A",
+        "id": "2_footer_link_b_0",
+        "classes": [
+          "link",
+          "external"
+        ],
+        "text": "Aide (ouvrir dans un nouvel onglet)"
+      },
+      {
+        "tag": "A",
+        "id": "2_footer_link_b_1",
+        "classes": [
+          "link",
+          "external"
+        ],
+        "text": "À propos de BrainPOP (ouvrir dans un nou"
+      },
+      {
+        "tag": "A",
+        "id": "2_footer_link_b_2",
+        "classes": [
+          "link",
+          "external"
+        ],
+        "text": "Nous contacter (ouvrir dans un nouvel on"
+      },
+      {
+        "tag": "A",
+        "id": "0_footer_link_c_",
+        "classes": [
+          "link"
+        ],
+        "text": "Conditions d'utilisation"
+      },
+      {
+        "tag": "A",
+        "id": "1_footer_link_c_",
+        "classes": [
+          "link"
+        ],
+        "text": "Confidentialité"
+      },
+      {
+        "tag": "A",
+        "id": "2_footer_link_c_",
+        "classes": [
+          "link"
+        ],
+        "text": "Marques déposées"
+      },
+      {
+        "tag": "A",
+        "id": "3_footer_link_c_",
+        "classes": [
+          "link"
+        ],
+        "text": "Plan du site"
+      }
+    ],
+    "domStructureHash": "SEVBREVSTkFWbmF2YmFydXRpbGl0eWJh"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(151,120,35)",
+      "rgb(244,249,245)",
+      "rgb(6,109,111)",
+      "rgb(182,184,152)"
+    ],
+    "whitespace_ratio": 0.9646813911309746
+  },
+  "ui_events": []
+}

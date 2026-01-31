@@ -1,0 +1,2668 @@
+{
+  "session_id": "session_20260131_181214",
+  "capture_id": "20260131-181219_000_initial",
+  "timestamp": "2026-01-31T18:12:21.702124",
+  "label": "initial",
+  "manual": true,
+  "reason": "DOM changed, Visual changed (sim=1.000)",
+  "sequence": 0,
+  "page": {
+    "url": "https://kahoot.com/",
+    "title": "Kahoot! | Learning games | Make learning awesome!",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVScGFnZS1oZWFkZXJwYWdlLWhl",
+  "dom": {
+    "timestamp": "2026-01-31T12:42:19.602Z",
+    "url": "https://kahoot.com/",
+    "title": "Kahoot! | Learning games | Make learning awesome!",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Make learning awesome!",
+        "fontSize": "40.992px"
+      },
+      {
+        "tag": "H2",
+        "text": "Trusted by leading companies and universities worldwide",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Kahoot! for every occasion",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Choose the best Kahoot! solution tailored to your needs",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": null,
+        "fontSize": "12px"
+      },
+      {
+        "tag": "H2",
+        "text": null,
+        "fontSize": "12px"
+      },
+      {
+        "tag": "H2",
+        "text": null,
+        "fontSize": "12px"
+      },
+      {
+        "tag": "H2",
+        "text": null,
+        "fontSize": "12px"
+      },
+      {
+        "tag": "H2",
+        "text": "Why millions choose Kahoot! for engagement",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Interactive Learning",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H2",
+        "text": "Real-Time Engagement",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H2",
+        "text": "Collaboration & Connection",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H2",
+        "text": "Ready to make learning awesome?",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Try now! The NEW and easy way to engage and learn for FREE!",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H2",
+        "text": "Update your settings.",
+        "fontSize": "22px"
+      }
+    ],
+    "interactive_count": 36,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "apple-store"
+        ],
+        "role": null,
+        "aria": {
+          "label": "apple store",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://apps.apple.com/app/apple-store/id1131203560",
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "play-store"
+        ],
+        "role": null,
+        "aria": {
+          "label": "play store",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://play.google.com/store/apps/details?id=no.mobitroll.kahoot.android&referrer=utm_source%3Dkahoot%26utm_campaign%3Dmobileapp",
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "skip-to-content",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#main",
+        "text": "Skip to Page content",
+        "placeholder": null,
+        "visible": true,
+        "x": 7,
+        "y": 7,
+        "width": 1,
+        "height": 1,
+        "zIndex": "9999",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Link to kahoot.com homepage",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": "K! Kahoot!",
+        "placeholder": null,
+        "visible": true,
+        "x": 16,
+        "y": 10,
+        "width": 64,
+        "height": 34,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://kahoot.com/contact-sales/",
+        "text": "Contact sales",
+        "placeholder": null,
+        "visible": true,
+        "x": 922,
+        "y": 13,
+        "width": 98,
+        "height": 29,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(0, 87, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/news/",
+        "text": "News",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(0, 87, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://kahoot.it",
+        "text": "Play",
+        "placeholder": null,
+        "visible": true,
+        "x": 1034,
+        "y": 13,
+        "width": 39,
+        "height": 27,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://create.kahoot.it/auth/register",
+        "text": "Start for FREE",
+        "placeholder": null,
+        "visible": true,
+        "x": 1087,
+        "y": 13,
+        "width": 116,
+        "height": 27,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(64, 26, 137)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://create.kahoot.it/after/login",
+        "text": "Log in",
+        "placeholder": null,
+        "visible": true,
+        "x": 1217,
+        "y": 13,
+        "width": 51,
+        "height": 27,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://create.kahoot.it/",
+        "text": "Log in",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "lang-link",
+          "active-lang"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Switch language to English",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://kahoot.com/",
+        "text": "EnglishEnglish",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "lang-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Switch language to Français",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://kahoot.com/fr/",
+        "text": "FrançaisFrench",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "lang-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Switch language to Español",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://kahoot.com/es/",
+        "text": "EspañolSpanish",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "lang-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Switch language to Deutsch",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://kahoot.com/de/",
+        "text": "DeutschGerman",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "lang-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Switch language to italiano",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://kahoot.com/it/",
+        "text": "italianoItalian",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "lang-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Switch language to 日本語",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://kahoot.com/ja/",
+        "text": "日本語Japanese",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "lang-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Switch language to 한국어",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://kahoot.com/ko/",
+        "text": "한국어Korean",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "lang-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Switch language to Nederlands",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://kahoot.com/nl/",
+        "text": "NederlandsDutch",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "lang-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Switch language to Polski",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://kahoot.com/pl/",
+        "text": "PolskiPolish",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "lang-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Switch language to 简体中文",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://kahoot.com/zh-CN/",
+        "text": "简体中文Chinese Simplified",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "app-banner-close"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Close",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "language-selector-toggle"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Open language dropdown, current: EN",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "EN",
+        "placeholder": null,
+        "visible": true,
+        "x": 1278,
+        "y": 15,
+        "width": 55,
+        "height": 25,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "navigation-toggle",
+          "desktop-hidden",
+          "first-in-focus"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Open navigation",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "carousel-nav",
+          "carousel-nav--prev"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Go to previous slide",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 30,
+        "y": 1917,
+        "width": 40,
+        "height": 40,
+        "zIndex": "10",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(255, 255, 255, 0.9)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "carousel-nav",
+          "carousel-nav--next"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Go to next slide",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 1281,
+        "y": 1917,
+        "width": 40,
+        "height": 40,
+        "zIndex": "10",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(255, 255, 255, 0.9)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "carousel-nav",
+          "carousel-nav--prev"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Go to previous slide",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 30,
+        "y": 2325,
+        "width": 40,
+        "height": 40,
+        "zIndex": "10",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(255, 255, 255, 0.9)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "carousel-nav",
+          "carousel-nav--next"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Go to next slide",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 1281,
+        "y": 2325,
+        "width": 40,
+        "height": 40,
+        "zIndex": "10",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(255, 255, 255, 0.9)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn--outline"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Cancel",
+        "placeholder": null,
+        "visible": true,
+        "x": 237,
+        "y": 630,
+        "width": 89,
+        "height": 38,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "save-global-settings",
+        "classes": [
+          "btn"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Save Settings",
+        "placeholder": null,
+        "visible": true,
+        "x": 339,
+        "y": 630,
+        "width": 131,
+        "height": 38,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(38, 137, 12)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "region-select",
+        "classes": [
+          "form-control"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Select a countryNorwayUnited KingdomUnited StatesAlbaniaAlgeriaAndorraAngolaAngu",
+        "placeholder": null,
+        "visible": true,
+        "x": 30,
+        "y": 335,
+        "width": 440,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "language-select",
+        "classes": [
+          "form-control"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "English French Spanish German Italian Japanese Korean Dutch Polish Chinese Simpl",
+        "placeholder": null,
+        "visible": true,
+        "x": 30,
+        "y": 442,
+        "width": 440,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "currency-select",
+        "classes": [
+          "form-control"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "US Dollars Euros British Pounds Norwegian Kroner New Zealand Dollars Australian ",
+        "placeholder": null,
+        "visible": true,
+        "x": 30,
+        "y": 548,
+        "width": 440,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "trending-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Trending collections",
+        "placeholder": null,
+        "visible": true,
+        "x": 30,
+        "y": 838,
+        "width": 162,
+        "height": 40,
+        "zIndex": "2",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(71, 50, 126)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Region",
+        "placeholder": null,
+        "visible": true,
+        "x": 30,
+        "y": 311,
+        "width": 440,
+        "height": 17,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Language",
+        "placeholder": null,
+        "visible": true,
+        "x": 30,
+        "y": 417,
+        "width": 440,
+        "height": 17,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Currency",
+        "placeholder": null,
+        "visible": true,
+        "x": 30,
+        "y": 523,
+        "width": 440,
+        "height": 17,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 95,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 1297,
+      "flexContainers": 6,
+      "gridContainers": 1,
+      "fixedElements": 2
+    },
+    "accessibility": {
+      "linksWithoutText": 8
+    },
+    "textDensity": {
+      "totalTextLength": 8320,
+      "wordCount": 1185
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "apple-store"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "play-store"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "app-banner-close"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": "skip-to-content",
+        "classes": [],
+        "text": "Skip to Page content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-link"
+        ],
+        "text": "K! Kahoot!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Contact sales"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "News"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Play"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Start for FREE"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Log in"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Log in"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "language-selector-toggle"
+        ],
+        "text": "EN"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "lang-link",
+          "active-lang"
+        ],
+        "text": "EnglishEnglish"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "lang-link"
+        ],
+        "text": "FrançaisFrench"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "lang-link"
+        ],
+        "text": "EspañolSpanish"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "lang-link"
+        ],
+        "text": "DeutschGerman"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "lang-link"
+        ],
+        "text": "italianoItalian"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "lang-link"
+        ],
+        "text": "日本語Japanese"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "lang-link"
+        ],
+        "text": "한국어Korean"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "lang-link"
+        ],
+        "text": "NederlandsDutch"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "lang-link"
+        ],
+        "text": "PolskiPolish"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "lang-link"
+        ],
+        "text": "简体中文Chinese Simplified"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "lang-link"
+        ],
+        "text": "繁體中文Chinese Traditional"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "lang-link"
+        ],
+        "text": "Tiếng ViệtVietnamese"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "lang-link"
+        ],
+        "text": "Português (Brasil)Portuguese, Brazilian"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "navigation-toggle",
+          "desktop-hidden",
+          "first-in-focus"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "News3"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Kahoot! at Work"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Work Summit 2026"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Use cases"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Solutions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Plans & pricing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Enterprise"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Resources"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Customer stories"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Kahoot! at School"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Back to school"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Use cases"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Solutions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Plans & pricing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Resources"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Customer stories"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Community"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Accessibility"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Kahoot! for Higher Education"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Use cases"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Solutions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Plans & pricing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Resources"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Customer stories"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Community"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Kahoot! at Home"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Family & Friends"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Kids & Parents"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Kahoot! app"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Language Drops"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Available plans"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Kahoot! One"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Study"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Flashcards"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Studying with AI"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Study Groups"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Plans & Pricing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "More"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "News"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Kahoot! Certified"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Help"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Contact Sales"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Library"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Shop"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Discover"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-link"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn--small"
+        ],
+        "text": "Get started"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn--trans",
+          "btn--small"
+        ],
+        "text": "Read more"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-link"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn--small"
+        ],
+        "text": "Get started"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn--trans",
+          "btn--small"
+        ],
+        "text": "Read more"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-link"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn--small"
+        ],
+        "text": "Get started"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn--trans",
+          "btn--small"
+        ],
+        "text": "Read more"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "logo-wall-images",
+          "logo-wall-images--borderless",
+          "logo-wall-images--slider"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "carousel-container",
+          "carousel-container--constrained"
+        ],
+        "text": "Meetings & Presentations Conferences & E"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "carousel-card"
+        ],
+        "text": "Meetings & Presentations"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "carousel-card"
+        ],
+        "text": "Conferences & Events"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "carousel-card"
+        ],
+        "text": "Polls & surveys"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Polls & surveys"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "carousel-card"
+        ],
+        "text": "Employee Training"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "carousel-card"
+        ],
+        "text": "Workshops & Brainstorms"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "carousel-card"
+        ],
+        "text": "Onboarding"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "carousel-card"
+        ],
+        "text": "Townhalls"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "carousel-nav",
+          "carousel-nav--prev"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "carousel-nav",
+          "carousel-nav--next"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "carousel-container",
+          "carousel-container--constrained"
+        ],
+        "text": "Classroom Learning Review & Assessment L"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "carousel-card"
+        ],
+        "text": "Classroom Learning"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "carousel-card"
+        ],
+        "text": "Review & Assessment"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "carousel-card"
+        ],
+        "text": "Lectures & Instruction"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "carousel-card"
+        ],
+        "text": "Study Preparation"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "carousel-card"
+        ],
+        "text": "Social Gatherings"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "carousel-card"
+        ],
+        "text": "Celebrations"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "carousel-card"
+        ],
+        "text": "Learning math"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "carousel-card"
+        ],
+        "text": "Special Ed"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "carousel-card"
+        ],
+        "text": "Learn how to read"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "carousel-card"
+        ],
+        "text": "Learning with kids"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "carousel-nav",
+          "carousel-nav--prev"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "carousel-nav",
+          "carousel-nav--next"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "For students, educators and personal use"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "The ultimate learning experience"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "For businesses and professionals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Site wide engagement for education"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn--small",
+          "btn--purple"
+        ],
+        "text": "Start for FREE"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn--white",
+          "btn--small"
+        ],
+        "text": "Start for FREE"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "go-btn",
+          "go-btn--green"
+        ],
+        "text": "Discover The best content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "go-btn",
+          "go-btn--yellow"
+        ],
+        "text": "Learn Self-study & solo play"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "go-btn",
+          "go-btn--blue"
+        ],
+        "text": "Present Engage your audience"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "go-btn",
+          "go-btn--red"
+        ],
+        "text": "Make Engaging content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "go-btn"
+        ],
+        "text": "Join Enter PIN"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "trending-list",
+          "slide-container",
+          "flickity-enabled"
+        ],
+        "text": "Celebrate friendship and kindness Go! Va"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-white",
+          "is-selected"
+        ],
+        "text": "Celebrate friendship and kindness Go!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-white"
+        ],
+        "text": "Valentine’s Day with Peanuts Go!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-black"
+        ],
+        "text": "Learn about the Nobel Peace Prize Go!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-white"
+        ],
+        "text": "Fun trivia kahoots for a family night Go"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-white"
+        ],
+        "text": "Celebrate Valentine’s Day with Disney Go"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-white"
+        ],
+        "text": "Share the love with Nickelodeon Go!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-white"
+        ],
+        "text": "Resources for professionals Go!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-black"
+        ],
+        "text": "General knowledge learning for all with "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-white"
+        ],
+        "text": "Trivia kahoot quizzes Go!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-black"
+        ],
+        "text": "History, science, and beyond for all Go!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-black"
+        ],
+        "text": "Science, math, and trivia for kids Go!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-black"
+        ],
+        "text": "Emotions and trivia for elementary stude"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-white"
+        ],
+        "text": "Science, math, and trivia for kids and t"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-white"
+        ],
+        "text": "STEM, language arts, and trivia for teen"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-black"
+        ],
+        "text": "Physics, robotics, ELA, and more for stu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-white"
+        ],
+        "text": "Language learning for all with Drops Go!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-white"
+        ],
+        "text": "Life skills, language arts, trivia, and "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-white"
+        ],
+        "text": "Learn about Artificial Intelligence Go!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-black"
+        ],
+        "text": "Professional growth and leadership Go!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-white"
+        ],
+        "text": "Celebrate friendship and kindness Go!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-white"
+        ],
+        "text": "Valentine’s Day with Peanuts Go!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-black"
+        ],
+        "text": "Learn about the Nobel Peace Prize Go!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-white"
+        ],
+        "text": "Fun trivia kahoots for a family night Go"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-white"
+        ],
+        "text": "Celebrate Valentine’s Day with Disney Go"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-white"
+        ],
+        "text": "Share the love with Nickelodeon Go!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-white"
+        ],
+        "text": "Resources for professionals Go!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-black"
+        ],
+        "text": "General knowledge learning for all with "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-white"
+        ],
+        "text": "Trivia kahoot quizzes Go!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-black"
+        ],
+        "text": "History, science, and beyond for all Go!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-black"
+        ],
+        "text": "Science, math, and trivia for kids Go!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-black"
+        ],
+        "text": "Emotions and trivia for elementary stude"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-white"
+        ],
+        "text": "Science, math, and trivia for kids and t"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-white"
+        ],
+        "text": "STEM, language arts, and trivia for teen"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-black"
+        ],
+        "text": "Physics, robotics, ELA, and more for stu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-white"
+        ],
+        "text": "Language learning for all with Drops Go!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-white"
+        ],
+        "text": "Life skills, language arts, trivia, and "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-white"
+        ],
+        "text": "Learn about Artificial Intelligence Go!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "trending-item",
+          "trending-item--txt-black"
+        ],
+        "text": "Professional growth and leadership Go!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Contact us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Company"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "News"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Press"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Events"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "For Businesses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Actimo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Motimate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "For Schools"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Whiteboard.fi"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Clever"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "For Higher Education"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "For Students"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "For Family and Friends"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Drops"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "For Kids and Parents"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "For Communities"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Buy Kahoot! gift card"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Redeem Kahoot! gift card"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Kahoot!+ AccessPass"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Help Center"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Webinars"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Safety center"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Guides and resources"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Kahoot! Certified"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Educator Community"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Student Ambassador Program"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Inclusivity and accessibility"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms and Conditions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy Notice"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Trust Center"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Acceptable Use Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Inclusion and Accessibility Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Cookie Notice"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Cookies preference center"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "X"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Facebook"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "LinkedIn"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Instagram"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "TikTok"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      }
+    ],
+    "domStructureHash": "SEVBREVScGFnZS1oZWFkZXJwYWdlLWhl"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(239,241,243)",
+      "rgb(52,56,62)",
+      "rgb(103,124,192)",
+      "rgb(245,173,77)"
+    ],
+    "whitespace_ratio": 0.9663014239900368
+  },
+  "ui_events": []
+}

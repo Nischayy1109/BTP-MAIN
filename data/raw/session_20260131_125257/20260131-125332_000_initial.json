@@ -1,0 +1,2574 @@
+{
+  "session_id": "session_20260131_125257",
+  "capture_id": "20260131-125332_000_initial",
+  "timestamp": "2026-01-31T12:53:34.751602",
+  "label": "initial",
+  "manual": true,
+  "reason": "DOM changed, Visual changed (sim=1.000)",
+  "sequence": 0,
+  "page": {
+    "url": "https://replit.com/",
+    "title": "Replit – Build apps and sites with AI - Replit",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSdXNlVmlldy1tb2R1bGVfX2V0",
+  "dom": {
+    "timestamp": "2026-01-31T07:23:32.942Z",
+    "url": "https://replit.com/",
+    "title": "Replit – Build apps and sites with AI - Replit",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "What will you build?",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H1",
+        "text": "Start with an idea",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "Build smarter, ship faster",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Learn how to get the most out of Replit",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "Our collaboration with Replit democratizes application development",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Replit gets you from 0→1 in breakneck speed",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "I asked Replit to \"clone LinkedIn\"",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "I can honestly say that if it weren't for Replit",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Ok, I'm addicted to Replit",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "The ability to go from idea to working application in minutes",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Our collaboration with Replit democratizes application development",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "I asked Replit to \"clone LinkedIn\"",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "I can honestly say that if it weren't for Replit",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Replit gets you from 0→1 in breakneck speed",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Ok, I'm addicted to Replit",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "The ability to go from idea to working application in minutes",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Handy Links",
+        "fontSize": "10px"
+      },
+      {
+        "tag": "H3",
+        "text": "Legal",
+        "fontSize": "10px"
+      },
+      {
+        "tag": "H3",
+        "text": "Connect",
+        "fontSize": "10px"
+      }
+    ],
+    "interactive_count": 43,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_sdz_text"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Replit",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 97,
+        "y": 22,
+        "width": 112,
+        "height": 26,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(54, 55, 59)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeader-module__fvclca__dropdownLink",
+          "_sdz_text"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://replit.com/products/agent",
+        "text": "Agent",
+        "placeholder": null,
+        "visible": true,
+        "x": 241,
+        "y": 78,
+        "width": 132,
+        "height": 30,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"ABC Diatype Variable\"",
+          "color": "rgb(47, 48, 52)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeader-module__fvclca__dropdownLink",
+          "_sdz_text"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://replit.com/products/design",
+        "text": "Design",
+        "placeholder": null,
+        "visible": true,
+        "x": 241,
+        "y": 108,
+        "width": 132,
+        "height": 30,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"ABC Diatype Variable\"",
+          "color": "rgb(47, 48, 52)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeader-module__fvclca__dropdownLink",
+          "_sdz_text"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://replit.com/products/database",
+        "text": "Databases",
+        "placeholder": null,
+        "visible": true,
+        "x": 241,
+        "y": 139,
+        "width": 132,
+        "height": 30,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"ABC Diatype Variable\"",
+          "color": "rgb(47, 48, 52)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeader-module__fvclca__dropdownLink",
+          "_sdz_text"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://replit.com/products/deployments",
+        "text": "Publish Apps",
+        "placeholder": null,
+        "visible": true,
+        "x": 241,
+        "y": 169,
+        "width": 132,
+        "height": 30,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"ABC Diatype Variable\"",
+          "color": "rgb(47, 48, 52)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeader-module__fvclca__dropdownLink",
+          "_sdz_text"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://replit.com/products/security",
+        "text": "Security",
+        "placeholder": null,
+        "visible": true,
+        "x": 241,
+        "y": 199,
+        "width": 132,
+        "height": 30,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"ABC Diatype Variable\"",
+          "color": "rgb(47, 48, 52)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeader-module__fvclca__dropdownLink",
+          "_sdz_text"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://replit.com/products/integrations",
+        "text": "Integrations",
+        "placeholder": null,
+        "visible": true,
+        "x": 241,
+        "y": 230,
+        "width": 132,
+        "height": 30,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"ABC Diatype Variable\"",
+          "color": "rgb(47, 48, 52)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeader-module__fvclca__dropdownLink",
+          "_sdz_text"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://replit.com/products/mobile",
+        "text": "Mobile",
+        "placeholder": null,
+        "visible": true,
+        "x": 241,
+        "y": 260,
+        "width": 132,
+        "height": 30,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"ABC Diatype Variable\"",
+          "color": "rgb(47, 48, 52)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://replit.com/teams",
+        "text": "TeamsReplit for teams to build together",
+        "placeholder": null,
+        "visible": true,
+        "x": 231,
+        "y": 87,
+        "width": 220,
+        "height": 80,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(36, 146, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://replit.com/enterprise",
+        "text": "EnterpriseReplit with Enterprise-grade security & controls",
+        "placeholder": null,
+        "visible": true,
+        "x": 231,
+        "y": 166,
+        "width": 220,
+        "height": 80,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(36, 146, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_sdz_text"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://replit.com/usecases/business-apps",
+        "text": "Business Apps",
+        "placeholder": null,
+        "visible": true,
+        "x": 516,
+        "y": 125,
+        "width": 180,
+        "height": 34,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(47, 48, 52)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_sdz_text"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/mobile-apps",
+        "text": "Mobile Apps",
+        "placeholder": null,
+        "visible": true,
+        "x": 516,
+        "y": 164,
+        "width": 180,
+        "height": 34,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(47, 48, 52)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_sdz_text"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://replit.com/usecases/rapid-prototyping",
+        "text": "Rapid Prototyping",
+        "placeholder": null,
+        "visible": true,
+        "x": 516,
+        "y": 202,
+        "width": 180,
+        "height": 34,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(47, 48, 52)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_sdz_text"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://replit.com/enterprise",
+        "text": "Enterprise",
+        "placeholder": null,
+        "visible": true,
+        "x": 728,
+        "y": 125,
+        "width": 180,
+        "height": 34,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(47, 48, 52)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_sdz_text"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://replit.com/usecases/product-managers",
+        "text": "PM",
+        "placeholder": null,
+        "visible": true,
+        "x": 728,
+        "y": 164,
+        "width": 180,
+        "height": 34,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(47, 48, 52)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_sdz_text"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://replit.com/usecases/designers",
+        "text": "Designers",
+        "placeholder": null,
+        "visible": true,
+        "x": 728,
+        "y": 202,
+        "width": 180,
+        "height": 34,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(47, 48, 52)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_sdz_text"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://replit.com/usecases/operations",
+        "text": "Operations",
+        "placeholder": null,
+        "visible": true,
+        "x": 728,
+        "y": 240,
+        "width": 180,
+        "height": 34,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(47, 48, 52)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_sdz_text"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://replit.com/usecases/software-engineers",
+        "text": "Software Developers",
+        "placeholder": null,
+        "visible": true,
+        "x": 728,
+        "y": 279,
+        "width": 180,
+        "height": 34,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(47, 48, 52)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_sdz_text"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://replit.com/usecases/smb",
+        "text": "SMB Owners",
+        "placeholder": null,
+        "visible": true,
+        "x": 940,
+        "y": 125,
+        "width": 180,
+        "height": 34,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(47, 48, 52)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_sdz_text"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://replit.com/usecases/founders",
+        "text": "Founders",
+        "placeholder": null,
+        "visible": true,
+        "x": 940,
+        "y": 164,
+        "width": 180,
+        "height": 34,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(47, 48, 52)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "react-aria-:R9ijb4j6:",
+        "classes": [
+          "Button-module__dZsqfa__button",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root",
+          "Interactive2-module__IAGpQq__transition",
+          "Interactive2-module__IAGpQq__focus"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Products",
+        "placeholder": null,
+        "visible": true,
+        "x": 233,
+        "y": 19,
+        "width": 96,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(54, 55, 59)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "react-aria-:Raijb4j6:",
+        "classes": [
+          "Button-module__dZsqfa__button",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root",
+          "Interactive2-module__IAGpQq__transition",
+          "Interactive2-module__IAGpQq__focus"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "For Work",
+        "placeholder": null,
+        "visible": true,
+        "x": 341,
+        "y": 19,
+        "width": 96,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(54, 55, 59)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "react-aria-:Rbijb4j6:",
+        "classes": [
+          "Button-module__dZsqfa__button",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root",
+          "Interactive2-module__IAGpQq__transition",
+          "Interactive2-module__IAGpQq__focus"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Resources",
+        "placeholder": null,
+        "visible": true,
+        "x": 449,
+        "y": 19,
+        "width": 106,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(54, 55, 59)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view",
+          "IconButton-module__B3jpBG__root",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root",
+          "Interactive2-module__IAGpQq__transition"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Toggle mobile menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(40, 41, 44)",
+          "backgroundColor": "rgb(241, 242, 242)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "react-aria-:Rmjb4j6:",
+        "classes": [
+          "Button-module__dZsqfa__button",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root",
+          "Interactive2-module__IAGpQq__transition",
+          "Interactive2-module__IAGpQq__focus"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Log in",
+        "placeholder": null,
+        "visible": true,
+        "x": 1079,
+        "y": 19,
+        "width": 53,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(54, 55, 59)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "react-aria-:Rujb4j6:",
+        "classes": [
+          "Button-module__dZsqfa__button",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root",
+          "Interactive2-module__IAGpQq__transition",
+          "Interactive2-module__IAGpQq__focus"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Create account",
+        "placeholder": null,
+        "visible": true,
+        "x": 1144,
+        "y": 19,
+        "width": 111,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(254, 238, 228)",
+          "backgroundColor": "rgb(228, 91, 6)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view",
+          "IconButton-module__B3jpBG__root",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root",
+          "Interactive2-module__IAGpQq__transition"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Toggle mobile nested nav",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(21, 22, 24)",
+          "backgroundColor": "rgb(228, 229, 230)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view",
+          "IconButton-module__B3jpBG__root",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root",
+          "Interactive2-module__IAGpQq__transition"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Toggle mobile nested nav",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(21, 22, 24)",
+          "backgroundColor": "rgb(228, 229, 230)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view",
+          "IconButton-module__B3jpBG__root",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root",
+          "Interactive2-module__IAGpQq__transition"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Toggle mobile nested nav",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(21, 22, 24)",
+          "backgroundColor": "rgb(228, 229, 230)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "react-aria-:Rl3b4j6:",
+        "classes": [
+          "Button-module__dZsqfa__button",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root",
+          "Interactive2-module__IAGpQq__transition",
+          "Interactive2-module__IAGpQq__focus"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Log in",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(33, 34, 37)",
+          "backgroundColor": "rgb(237, 237, 238)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "react-aria-:Rt3b4j6:",
+        "classes": [
+          "Button-module__dZsqfa__button",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root",
+          "Interactive2-module__IAGpQq__transition",
+          "Interactive2-module__IAGpQq__focus"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Create account",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(254, 233, 219)",
+          "backgroundColor": "rgb(221, 88, 6)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view",
+          "useView-module__etopAW__isHorizontal",
+          "AgentInputTabs-module__wnhPIW__tab",
+          "AgentInputTabs-module__wnhPIW__active",
+          "_sdz_secondary-text"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "App",
+        "placeholder": null,
+        "visible": true,
+        "x": 388,
+        "y": 286,
+        "width": 289,
+        "height": 37,
+        "zIndex": "2",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(82, 84, 90)",
+          "backgroundColor": "rgb(252, 252, 252)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view",
+          "useView-module__etopAW__isHorizontal",
+          "AgentInputTabs-module__wnhPIW__tab",
+          "_sdz_tertiary-text",
+          "_sdz_hoverable-1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Design",
+        "placeholder": null,
+        "visible": true,
+        "x": 676,
+        "y": 288,
+        "width": 289,
+        "height": 37,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(105, 108, 116)",
+          "backgroundColor": "rgb(247, 248, 248)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "react-aria-:R6b6ckb4j6:",
+        "classes": [
+          "useView-module__etopAW__view",
+          "AttachmentButton-module__Ewwhga__button",
+          "IconButton-module__B3jpBG__root",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Attach file",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 363,
+        "y": 455,
+        "width": 32,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(54, 55, 59)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "react-aria-:Rfj6ckb4j6:",
+        "classes": [
+          "Button-module__dZsqfa__button",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root",
+          "Interactive2-module__IAGpQq__transition",
+          "Interactive2-module__IAGpQq__focus"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Submit disabled",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Start",
+        "placeholder": null,
+        "visible": true,
+        "x": 917,
+        "y": 455,
+        "width": 71,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(40, 41, 44)",
+          "backgroundColor": "rgb(243, 243, 244)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "react-aria-:R6ob4j6:",
+        "classes": [
+          "Button-module__dZsqfa__button",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root",
+          "Interactive2-module__IAGpQq__transition",
+          "Interactive2-module__IAGpQq__focus"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Scroll to top",
+        "placeholder": null,
+        "visible": true,
+        "x": 117,
+        "y": 4274,
+        "width": 92,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(40, 41, 44)",
+          "backgroundColor": "rgb(241, 242, 242)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "file",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(14, 14, 15)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "file",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(14, 14, 15)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "monthly",
+        "classes": [
+          "useView-module__etopAW__view"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "plan-period",
+        "type": "radio",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1150,
+        "y": 3163,
+        "width": 13,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(47, 48, 52)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "yearly",
+        "classes": [
+          "useView-module__etopAW__view"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "plan-period",
+        "type": "radio",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1259,
+        "y": 3163,
+        "width": 13,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(40, 41, 44)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "g-recaptcha-response-100000",
+        "classes": [
+          "g-recaptcha-response"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "g-recaptcha-response",
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(14, 14, 15)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view",
+          "useView-module__etopAW__isHorizontal",
+          "monthly-toggle",
+          "css-ltm8sj",
+          "Interactive2-module__IAGpQq__shades"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Monthly",
+        "placeholder": null,
+        "visible": true,
+        "x": 1116,
+        "y": 3148,
+        "width": 68,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(47, 48, 52)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view",
+          "useView-module__etopAW__isHorizontal",
+          "yearly-toggle",
+          "checked",
+          "css-ltm8sj"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "YearlySave $60",
+        "placeholder": null,
+        "visible": true,
+        "x": 1189,
+        "y": 3148,
+        "width": 143,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"IBM Plex Sans\"",
+          "color": "rgb(40, 41, 44)",
+          "backgroundColor": "rgb(250, 250, 250)",
+          "display": "flex"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 36,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 2132,
+      "flexContainers": 2,
+      "gridContainers": 0,
+      "fixedElements": 13
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 5631,
+      "wordCount": 875
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_sdz_text"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "react-aria-:R9ijb4j6:",
+        "classes": [
+          "Button-module__dZsqfa__button",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root"
+        ],
+        "text": "Products"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeader-module__fvclca__dropdownLink",
+          "_sdz_text"
+        ],
+        "text": "Agent"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeader-module__fvclca__dropdownLink",
+          "_sdz_text"
+        ],
+        "text": "Design"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeader-module__fvclca__dropdownLink",
+          "_sdz_text"
+        ],
+        "text": "Databases"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeader-module__fvclca__dropdownLink",
+          "_sdz_text"
+        ],
+        "text": "Publish Apps"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeader-module__fvclca__dropdownLink",
+          "_sdz_text"
+        ],
+        "text": "Security"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeader-module__fvclca__dropdownLink",
+          "_sdz_text"
+        ],
+        "text": "Integrations"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeader-module__fvclca__dropdownLink",
+          "_sdz_text"
+        ],
+        "text": "Mobile"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "react-aria-:Raijb4j6:",
+        "classes": [
+          "Button-module__dZsqfa__button",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root"
+        ],
+        "text": "For Work"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "TeamsReplit for teams to build together"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "EnterpriseReplit with Enterprise-grade s"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_sdz_text"
+        ],
+        "text": "Business Apps"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_sdz_text"
+        ],
+        "text": "Mobile Apps"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_sdz_text"
+        ],
+        "text": "Rapid Prototyping"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_sdz_text"
+        ],
+        "text": "Enterprise"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_sdz_text"
+        ],
+        "text": "PM"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_sdz_text"
+        ],
+        "text": "Designers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_sdz_text"
+        ],
+        "text": "Operations"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_sdz_text"
+        ],
+        "text": "Software Developers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_sdz_text"
+        ],
+        "text": "SMB Owners"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "_sdz_text"
+        ],
+        "text": "Founders"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "react-aria-:Rbijb4j6:",
+        "classes": [
+          "Button-module__dZsqfa__button",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root"
+        ],
+        "text": "Resources"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeader-module__fvclca__dropdownLink",
+          "_sdz_text"
+        ],
+        "text": "Documentation"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeader-module__fvclca__dropdownLink",
+          "_sdz_text"
+        ],
+        "text": "Community"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeader-module__fvclca__dropdownLink",
+          "_sdz_text"
+        ],
+        "text": "Expert Network"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeader-module__fvclca__dropdownLink",
+          "_sdz_text"
+        ],
+        "text": "Customer Stories"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeader-module__fvclca__dropdownLink",
+          "_sdz_text"
+        ],
+        "text": "Gallery"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeader-module__fvclca__dropdownLink",
+          "_sdz_text"
+        ],
+        "text": "Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeader-module__fvclca__dropdownLink",
+          "_sdz_text"
+        ],
+        "text": "News"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button-module__dZsqfa__button",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root"
+        ],
+        "text": "Pricing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button-module__dZsqfa__button",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root"
+        ],
+        "text": "Careers"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view",
+          "IconButton-module__B3jpBG__root",
+          "Interactive2-module__IAGpQq__shades"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button-module__dZsqfa__button",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root"
+        ],
+        "text": "Contact sales"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "react-aria-:Rmjb4j6:",
+        "classes": [
+          "Button-module__dZsqfa__button",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root"
+        ],
+        "text": "Log in"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "react-aria-:Rujb4j6:",
+        "classes": [
+          "Button-module__dZsqfa__button",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root"
+        ],
+        "text": "Create account"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view",
+          "IconButton-module__B3jpBG__root",
+          "Interactive2-module__IAGpQq__shades"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Agent"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Design"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Databases"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Publish Apps"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Security"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Integrations"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Mobile"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view",
+          "IconButton-module__B3jpBG__root",
+          "Interactive2-module__IAGpQq__shades"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeaderDropdownWithContent-module__MrgJCa__mobileSidebarLink"
+        ],
+        "text": "TeamsReplit for teams to build together"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeaderDropdownWithContent-module__MrgJCa__mobileSidebarLink"
+        ],
+        "text": "EnterpriseReplit with Enterprise-grade s"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeaderDropdownWithContent-module__MrgJCa__mobileNestedNavLink"
+        ],
+        "text": "Business Apps"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeaderDropdownWithContent-module__MrgJCa__mobileNestedNavLink"
+        ],
+        "text": "Mobile Apps"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeaderDropdownWithContent-module__MrgJCa__mobileNestedNavLink"
+        ],
+        "text": "Rapid Prototyping"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeaderDropdownWithContent-module__MrgJCa__mobileNestedNavLink"
+        ],
+        "text": "Enterprise"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeaderDropdownWithContent-module__MrgJCa__mobileNestedNavLink"
+        ],
+        "text": "PM"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeaderDropdownWithContent-module__MrgJCa__mobileNestedNavLink"
+        ],
+        "text": "Designers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeaderDropdownWithContent-module__MrgJCa__mobileNestedNavLink"
+        ],
+        "text": "Operations"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeaderDropdownWithContent-module__MrgJCa__mobileNestedNavLink"
+        ],
+        "text": "Software Developers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeaderDropdownWithContent-module__MrgJCa__mobileNestedNavLink"
+        ],
+        "text": "SMB Owners"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MarketingHeaderDropdownWithContent-module__MrgJCa__mobileNestedNavLink"
+        ],
+        "text": "Founders"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view",
+          "IconButton-module__B3jpBG__root",
+          "Interactive2-module__IAGpQq__shades"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Documentation"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Community"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Expert Network"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Customer Stories"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Gallery"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "News"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Pricing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button-module__dZsqfa__button",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root"
+        ],
+        "text": "Contact sales"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "react-aria-:Rl3b4j6:",
+        "classes": [
+          "Button-module__dZsqfa__button",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root"
+        ],
+        "text": "Log in"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "react-aria-:Rt3b4j6:",
+        "classes": [
+          "Button-module__dZsqfa__button",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root"
+        ],
+        "text": "Create account"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view",
+          "useView-module__etopAW__isHorizontal",
+          "AgentInputTabs-module__wnhPIW__tab"
+        ],
+        "text": "App"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view",
+          "useView-module__etopAW__isHorizontal",
+          "AgentInputTabs-module__wnhPIW__tab"
+        ],
+        "text": "Design"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "cm-scroller"
+        ],
+        "text": "Make a software application that…"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "react-aria-:R6b6ckb4j6:",
+        "classes": [
+          "useView-module__etopAW__view",
+          "AttachmentButton-module__Ewwhga__button",
+          "IconButton-module__B3jpBG__root"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "react-aria-:Rfj6ckb4j6:",
+        "classes": [
+          "Button-module__dZsqfa__button",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root"
+        ],
+        "text": "Start"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view",
+          "Button-module__dZsqfa__button",
+          "Interactive2-module__IAGpQq__shades"
+        ],
+        "text": "Explore our Docs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view",
+          "TestimonialsSection-module__-IyJDq__viewPostLink",
+          "Button-module__dZsqfa__button"
+        ],
+        "text": "replit.com"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view",
+          "TestimonialsSection-module__-IyJDq__viewPostLink",
+          "Button-module__dZsqfa__button"
+        ],
+        "text": "replit.com"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view",
+          "TestimonialsSection-module__-IyJDq__viewPostLink",
+          "Button-module__dZsqfa__button"
+        ],
+        "text": "www.linkedin.com"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view",
+          "TestimonialsSection-module__-IyJDq__viewPostLink",
+          "Button-module__dZsqfa__button"
+        ],
+        "text": "replit.com"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view",
+          "TestimonialsSection-module__-IyJDq__viewPostLink",
+          "Button-module__dZsqfa__button"
+        ],
+        "text": "x.com"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view",
+          "TestimonialsSection-module__-IyJDq__viewPostLink",
+          "Button-module__dZsqfa__button"
+        ],
+        "text": "replit.com"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view",
+          "TestimonialsSection-module__-IyJDq__viewPostLink",
+          "Button-module__dZsqfa__button"
+        ],
+        "text": "replit.com"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view",
+          "TestimonialsSection-module__-IyJDq__viewPostLink",
+          "Button-module__dZsqfa__button"
+        ],
+        "text": "www.linkedin.com"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view",
+          "TestimonialsSection-module__-IyJDq__viewPostLink",
+          "Button-module__dZsqfa__button"
+        ],
+        "text": "replit.com"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view",
+          "TestimonialsSection-module__-IyJDq__viewPostLink",
+          "Button-module__dZsqfa__button"
+        ],
+        "text": "replit.com"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view",
+          "TestimonialsSection-module__-IyJDq__viewPostLink",
+          "Button-module__dZsqfa__button"
+        ],
+        "text": "x.com"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view",
+          "TestimonialsSection-module__-IyJDq__viewPostLink",
+          "Button-module__dZsqfa__button"
+        ],
+        "text": "replit.com"
+      },
+      {
+        "tag": "INPUT",
+        "id": "monthly",
+        "classes": [
+          "useView-module__etopAW__view"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "yearly",
+        "classes": [
+          "useView-module__etopAW__view"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button-module__dZsqfa__button",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root"
+        ],
+        "text": "Sign up"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button-module__dZsqfa__button",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root"
+        ],
+        "text": "Join Replit Core"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button-module__dZsqfa__button",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root"
+        ],
+        "text": "Join Replit Teams"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button-module__dZsqfa__button",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root"
+        ],
+        "text": "Contact us"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Footer-module__nuuHnq__sectionLink",
+          "_sdz_text"
+        ],
+        "text": "About us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Footer-module__nuuHnq__sectionLink",
+          "_sdz_text"
+        ],
+        "text": "Vibe Coding 101"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Footer-module__nuuHnq__sectionLink",
+          "_sdz_text"
+        ],
+        "text": "Help"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Footer-module__nuuHnq__sectionLink",
+          "_sdz_text"
+        ],
+        "text": "How to guides"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Footer-module__nuuHnq__sectionLink",
+          "_sdz_text"
+        ],
+        "text": "Import from GitHub"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Footer-module__nuuHnq__sectionLink",
+          "_sdz_text"
+        ],
+        "text": "Status"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Footer-module__nuuHnq__sectionLink",
+          "_sdz_text"
+        ],
+        "text": "Additional resources"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Footer-module__nuuHnq__sectionLink",
+          "_sdz_text"
+        ],
+        "text": "Brand kit"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Footer-module__nuuHnq__sectionLink",
+          "_sdz_text"
+        ],
+        "text": "Certifications"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Footer-module__nuuHnq__sectionLink",
+          "_sdz_text"
+        ],
+        "text": "Partnerships"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Footer-module__nuuHnq__sectionLink",
+          "_sdz_text"
+        ],
+        "text": "Terms of service"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Footer-module__nuuHnq__sectionLink",
+          "_sdz_text"
+        ],
+        "text": "Commercial agreement"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Footer-module__nuuHnq__sectionLink",
+          "_sdz_text"
+        ],
+        "text": "Privacy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Footer-module__nuuHnq__sectionLink",
+          "_sdz_text"
+        ],
+        "text": "Subprocessors"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Footer-module__nuuHnq__sectionLink",
+          "_sdz_text"
+        ],
+        "text": "DPA"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Footer-module__nuuHnq__sectionLink",
+          "_sdz_text"
+        ],
+        "text": "Report abuse"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Footer-module__nuuHnq__sectionLink",
+          "_sdz_text"
+        ],
+        "text": "X / Twitter"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Footer-module__nuuHnq__sectionLink",
+          "_sdz_text"
+        ],
+        "text": "Tiktok"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Footer-module__nuuHnq__sectionLink",
+          "_sdz_text"
+        ],
+        "text": "Facebook"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Footer-module__nuuHnq__sectionLink",
+          "_sdz_text"
+        ],
+        "text": "Instagram"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Footer-module__nuuHnq__sectionLink",
+          "_sdz_text"
+        ],
+        "text": "Linkedin"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "react-aria-:R6ob4j6:",
+        "classes": [
+          "Button-module__dZsqfa__button",
+          "Interactive2-module__IAGpQq__shades",
+          "Interactive2-module__IAGpQq__root"
+        ],
+        "text": "Scroll to top"
+      },
+      {
+        "tag": "SECTION",
+        "id": null,
+        "classes": [
+          "useView-module__etopAW__view",
+          "css-v7zd9q"
+        ],
+        "text": null
+      },
+      {
+        "tag": "IFRAME",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "g-recaptcha-response-100000",
+        "classes": [
+          "g-recaptcha-response"
+        ],
+        "text": null
+      },
+      {
+        "tag": "IFRAME",
+        "id": null,
+        "classes": [],
+        "text": null
+      }
+    ],
+    "domStructureHash": "SEVBREVSdXNlVmlldy1tb2R1bGVfX2V0"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(247,248,248)",
+      "rgb(183,189,187)",
+      "rgb(57,154,250)",
+      "rgb(225,226,226)"
+    ],
+    "whitespace_ratio": 0.9776354670354042
+  },
+  "ui_events": []
+}

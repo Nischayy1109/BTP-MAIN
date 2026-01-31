@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_181214",
+  "capture_id": "20260131-182347_035_auto",
+  "timestamp": "2026-01-31T18:23:53.226324",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.621)",
+  "sequence": 35,
+  "page": {
+    "url": "https://kahoot.com/blog/2024/06/26/edtech-top-40/",
+    "title": "Kahoot! ranked as top classroom tool by EdTech Top 40",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2026-01-31T12:53:48.686Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(247,247,248)",
+      "rgb(14,96,254)",
+      "rgb(54,58,56)",
+      "rgb(177,92,121)"
+    ],
+    "whitespace_ratio": 0.9582789051840047
+  },
+  "ui_events": []
+}

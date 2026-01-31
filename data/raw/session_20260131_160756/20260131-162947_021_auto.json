@@ -1,0 +1,3353 @@
+{
+  "session_id": "session_20260131_160756",
+  "capture_id": "20260131-162947_021_auto",
+  "timestamp": "2026-01-31T16:29:50.350969",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.667)",
+  "sequence": 21,
+  "page": {
+    "url": "https://www.kaggle.com/discussions?sort=hotness",
+    "title": "Machine Learning & Data Science Forum Discussions | Kaggle",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "TkFWc2MtYmp6TVBTVUlVQ1ZOQVZzYy1m",
+  "dom": {
+    "timestamp": "2026-01-31T10:59:49.605Z",
+    "url": "https://www.kaggle.com/discussions?sort=hotness",
+    "title": "Machine Learning & Data Science Forum Discussions | Kaggle",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Discussions",
+        "fontSize": "36px"
+      },
+      {
+        "tag": "H2",
+        "text": "Forums",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H2",
+        "text": "Discussion from across Kaggle",
+        "fontSize": "20px"
+      }
+    ],
+    "interactive_count": 44,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-JQDoe",
+          "iXfHEZ"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#site-content",
+        "text": "Skip tocontent",
+        "placeholder": null,
+        "visible": true,
+        "x": -9999,
+        "y": 12,
+        "width": 57,
+        "height": 39,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Return to Kaggle home page",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 68,
+        "y": 35,
+        "width": 82,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Home",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": "exploreHome",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 134,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Competitions",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/competitions",
+        "text": "emoji_eventsCompetitions",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 178,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Datasets",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/datasets",
+        "text": "table_chartDatasets",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 222,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Models",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/models",
+        "text": "tenancyModels",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 266,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Benchmarks",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/benchmarks",
+        "text": "leaderboardBenchmarks",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 310,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Game Arena",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/game-arena",
+        "text": "smart_toyGame Arena",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 354,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Code",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/code",
+        "text": "codeCode",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 398,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Discussions",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/discussions",
+        "text": "commentDiscussions",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 442,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Kaggle Learn",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/learn",
+        "text": "schoolLearn",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 486,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "More on Kaggle",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": "expand_moreMore",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 530,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-JQDoe",
+          "iXfHEZ"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#site-content",
+        "text": "Skip tocontent",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Return to Kaggle home page",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/account/login?phase=startSignInTab&returnUrl=%2Fdiscussions%3Fsort%3Dhotness",
+        "text": "Sign In",
+        "placeholder": null,
+        "visible": true,
+        "x": 1079,
+        "y": 22,
+        "width": 94,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/account/login?phase=startRegisterTab&returnUrl=%2Fdiscussions%3Fsort%3Dhotness",
+        "text": "Register",
+        "placeholder": null,
+        "visible": true,
+        "x": 1190,
+        "y": 22,
+        "width": 105,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-dTvVRJ",
+          "gSHFhQ"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/cookies",
+        "text": "Learn more",
+        "placeholder": null,
+        "visible": true,
+        "x": 1176,
+        "y": 865,
+        "width": 97,
+        "height": 23,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "General",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/discussions/general",
+        "text": "GeneralAnnouncements, resources, and interesting discussions last post an hour a",
+        "placeholder": null,
+        "visible": true,
+        "x": 116,
+        "y": 376,
+        "width": 803,
+        "height": 96,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/discussions/general/671145",
+        "text": "post",
+        "placeholder": null,
+        "visible": true,
+        "x": 236,
+        "y": 438,
+        "width": 26,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Getting Started",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/discussions/getting-started",
+        "text": "Getting StartedThe first stop for new Kagglers last post 41 minutes ago by Pedro",
+        "placeholder": null,
+        "visible": true,
+        "x": 116,
+        "y": 473,
+        "width": 781,
+        "height": 96,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols",
+          "notranslate"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Navigation menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "menu",
+        "placeholder": null,
+        "visible": true,
+        "x": 12,
+        "y": 8,
+        "width": 48,
+        "height": 48,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "\"Google Symbols\"",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-fgnnHK",
+          "PKjEX"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Create",
+        "placeholder": null,
+        "visible": true,
+        "x": 6,
+        "y": 75,
+        "width": 135,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-iuhxMu",
+          "exJUtP"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "auto_awesome_motionView Active Events",
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": 848,
+        "width": 256,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols",
+          "notranslate"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Navigation menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "menu",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "\"Google Symbols\"",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "druOFB"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Sign In",
+        "placeholder": null,
+        "visible": true,
+        "x": 1079,
+        "y": 14,
+        "width": 94,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dWiDzy"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Register",
+        "placeholder": null,
+        "visible": true,
+        "x": 1190,
+        "y": 14,
+        "width": 105,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(32, 33, 36)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dUDCus"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "Filters",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "filter_listFilters",
+        "placeholder": null,
+        "visible": true,
+        "x": 1208,
+        "y": 1148,
+        "width": 97,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau",
+          "sc-kRcDHC",
+          "GhAjB"
+        ],
+        "role": "checkbox",
+        "aria": {
+          "label": "Beginner",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Beginner",
+        "placeholder": null,
+        "visible": true,
+        "x": 116,
+        "y": 1216,
+        "width": 85,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau",
+          "sc-kRcDHC",
+          "GhAjB"
+        ],
+        "role": "checkbox",
+        "aria": {
+          "label": "Data Visualization",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Data Visualization",
+        "placeholder": null,
+        "visible": true,
+        "x": 209,
+        "y": 1216,
+        "width": 144,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau",
+          "sc-kRcDHC",
+          "GhAjB"
+        ],
+        "role": "checkbox",
+        "aria": {
+          "label": "Computer Vision",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Computer Vision",
+        "placeholder": null,
+        "visible": true,
+        "x": 360,
+        "y": 1216,
+        "width": 136,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau",
+          "sc-kRcDHC",
+          "GhAjB"
+        ],
+        "role": "checkbox",
+        "aria": {
+          "label": "NLP",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "NLP",
+        "placeholder": null,
+        "visible": true,
+        "x": 504,
+        "y": 1216,
+        "width": 53,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau",
+          "sc-kRcDHC",
+          "GhAjB"
+        ],
+        "role": "checkbox",
+        "aria": {
+          "label": "Neural Networks",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Neural Networks",
+        "placeholder": null,
+        "visible": true,
+        "x": 565,
+        "y": 1216,
+        "width": 137,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "druOFB",
+          "sc-eDHpFk",
+          "ebnVfs"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "More Filters",
+        "placeholder": null,
+        "visible": true,
+        "x": 710,
+        "y": 1214,
+        "width": 127,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "dLKwpj",
+          "jmpBAf"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Upvote",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "arrow_drop_up",
+        "placeholder": null,
+        "visible": true,
+        "x": 1198,
+        "y": 1298,
+        "width": 30,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-jMEOvJ",
+          "dLKwpj",
+          "ljxwso"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Downvote",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "arrow_drop_down",
+        "placeholder": null,
+        "visible": true,
+        "x": 1264,
+        "y": 1298,
+        "width": 30,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kQNjxk",
+          "google-symbols",
+          "notranslate",
+          "sc-giBncV"
+        ],
+        "role": null,
+        "aria": {
+          "label": "More options for this topic",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "more_horiz",
+        "placeholder": null,
+        "visible": true,
+        "x": 1270,
+        "y": 1326,
+        "width": 24,
+        "height": 24,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"Google Symbols\"",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "dLKwpj",
+          "jmpBAf"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Upvote",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "arrow_drop_up",
+        "placeholder": null,
+        "visible": true,
+        "x": 1192,
+        "y": 1378,
+        "width": 30,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-jMEOvJ",
+          "dLKwpj",
+          "ljxwso"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Downvote",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "arrow_drop_down",
+        "placeholder": null,
+        "visible": true,
+        "x": 1264,
+        "y": 1378,
+        "width": 30,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kQNjxk",
+          "google-symbols",
+          "notranslate",
+          "sc-giBncV"
+        ],
+        "role": null,
+        "aria": {
+          "label": "More options for this topic",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "more_horiz",
+        "placeholder": null,
+        "visible": true,
+        "x": 1270,
+        "y": 1406,
+        "width": 24,
+        "height": 24,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"Google Symbols\"",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "dLKwpj",
+          "jmpBAf"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Upvote",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "arrow_drop_up",
+        "placeholder": null,
+        "visible": true,
+        "x": 1199,
+        "y": 1459,
+        "width": 30,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r4:",
+        "classes": [
+          "MuiInputBase-input",
+          "MuiOutlinedInput-input",
+          "MuiInputBase-inputAdornedStart",
+          "css-r1vfnz"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search",
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r5:",
+        "classes": [
+          "MuiInputBase-input",
+          "MuiOutlinedInput-input",
+          "MuiInputBase-inputAdornedStart",
+          "css-r1vfnz"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search",
+        "visible": true,
+        "x": 168,
+        "y": 5,
+        "width": 881,
+        "height": 53,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r1k:",
+        "classes": [
+          "MuiInputBase-input",
+          "MuiOutlinedInput-input",
+          "MuiInputBase-inputAdornedStart",
+          "MuiInputBase-inputAdornedEnd",
+          "css-1goolue"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search discussions",
+        "visible": true,
+        "x": 172,
+        "y": 1139,
+        "width": 1036,
+        "height": 53,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "MuiSelect-nativeInput",
+          "css-1k3x8v3"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1219,
+        "y": 1228,
+        "width": 91,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 31,
+    "imagesWithoutAlt": 8,
+    "layout": {
+      "totalElements": 1185,
+      "flexContainers": 20,
+      "gridContainers": 0,
+      "fixedElements": 3
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 5705,
+      "wordCount": 861
+    },
+    "focusable": [
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols"
+        ],
+        "text": "menu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-JQDoe",
+          "iXfHEZ"
+        ],
+        "text": "Skip tocontent"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-fgnnHK",
+          "PKjEX"
+        ],
+        "text": "Create"
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r4:",
+        "classes": [
+          "MuiInputBase-input",
+          "MuiOutlinedInput-input",
+          "MuiInputBase-inputAdornedStart"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "exploreHome"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "emoji_eventsCompetitions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "table_chartDatasets"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "tenancyModels"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "leaderboardBenchmarks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "smart_toyGame Arena"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "codeCode"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "commentDiscussions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "schoolLearn"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "expand_moreMore"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-iuhxMu",
+          "exJUtP"
+        ],
+        "text": "auto_awesome_motionView Active Events"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols"
+        ],
+        "text": "menu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-JQDoe",
+          "iXfHEZ"
+        ],
+        "text": "Skip tocontent"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r5:",
+        "classes": [
+          "MuiInputBase-input",
+          "MuiOutlinedInput-input",
+          "MuiInputBase-inputAdornedStart"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "Sign In"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "druOFB"
+        ],
+        "text": "Sign In"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "Register"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dWiDzy"
+        ],
+        "text": "Register"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-dTvVRJ",
+          "gSHFhQ"
+        ],
+        "text": "Learn more"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "GeneralAnnouncements, resources, and int"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "post"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "Getting StartedThe first stop for new Ka"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "post"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "Product FeedbackTell us what you love, h"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "post"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "Product AnnouncementsNew product feature"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "post"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "Questions & AnswersTechnical advice from"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "post"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "Competition HostingAdvice and support on"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "post"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "AccomplishmentsCelebrate success, share "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "post"
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r1k:",
+        "classes": [
+          "MuiInputBase-input",
+          "MuiOutlinedInput-input",
+          "MuiInputBase-inputAdornedStart"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dUDCus"
+        ],
+        "text": "filter_listFilters"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau",
+          "sc-kRcDHC"
+        ],
+        "text": "Beginner"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau",
+          "sc-kRcDHC"
+        ],
+        "text": "Data Visualization"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau",
+          "sc-kRcDHC"
+        ],
+        "text": "Computer Vision"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau",
+          "sc-kRcDHC"
+        ],
+        "text": "NLP"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau",
+          "sc-kRcDHC"
+        ],
+        "text": "Neural Networks"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "druOFB",
+          "sc-eDHpFk"
+        ],
+        "text": "More Filters"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "MuiSelect-select",
+          "MuiSelect-standard",
+          "MuiInputBase-input"
+        ],
+        "text": "Hotness"
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "MuiSelect-nativeInput",
+          "css-1k3x8v3"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "1st place solution previewJeroen Cottaar"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ",
+          "discussions-item-avatar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Jeroen Cottaar"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Santa 2025 - Christmas Tree Packing Chal"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "comment"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_up"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-jMEOvJ",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_down"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kQNjxk",
+          "google-symbols"
+        ],
+        "text": "more_horiz"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "1st Place SolutionTheoQiu · in CSIRO - I"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ",
+          "discussions-item-avatar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "TheoQiu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "CSIRO - Image2Biomass Prediction"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "comment"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_up"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-jMEOvJ",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_down"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kQNjxk",
+          "google-symbols"
+        ],
+        "text": "more_horiz"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "Santa25 12th placeEgor Trushin · in Sant"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ",
+          "discussions-item-avatar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Egor Trushin"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Santa 2025 - Christmas Tree Packing Chal"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "comment"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_up"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-jMEOvJ",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_down"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kQNjxk",
+          "google-symbols"
+        ],
+        "text": "more_horiz"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "There was still room!inversion · in Sant"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ",
+          "discussions-item-avatar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "inversion"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Santa 2025 - Christmas Tree Packing Chal"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "comment"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_up"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-jMEOvJ",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_down"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kQNjxk",
+          "google-symbols"
+        ],
+        "text": "more_horiz"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "Please stop sharing public solutions（Som"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ",
+          "discussions-item-avatar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "jia169"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Santa 2025 - Christmas Tree Packing Chal"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "comment"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_up"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-jMEOvJ",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_down"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kQNjxk",
+          "google-symbols"
+        ],
+        "text": "more_horiz"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "Rank 5th Solutionyanqiangmiffy · in CSIR"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ",
+          "discussions-item-avatar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "yanqiangmiffy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "CSIRO - Image2Biomass Prediction"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "comment"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_up"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-jMEOvJ",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_down"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kQNjxk",
+          "google-symbols"
+        ],
+        "text": "more_horiz"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "4th Place Solution: ViT-Huge DINOv3 & Mu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ",
+          "discussions-item-avatar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Jatin Mehra_666"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "CSIRO - Image2Biomass Prediction"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "comment"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_up"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-jMEOvJ",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_down"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kQNjxk",
+          "google-symbols"
+        ],
+        "text": "more_horiz"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "Please stop sharing public solutions Sni"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ",
+          "discussions-item-avatar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Snigdha Chandan"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Santa 2025 - Christmas Tree Packing Chal"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "comment"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_up"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-jMEOvJ",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_down"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kQNjxk",
+          "google-symbols"
+        ],
+        "text": "more_horiz"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "(2nd) Weakly supervised semantic segment"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ",
+          "discussions-item-avatar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Quan Vu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "CSIRO - Image2Biomass Prediction"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "comment"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_up"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-jMEOvJ",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_down"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kQNjxk",
+          "google-symbols"
+        ],
+        "text": "more_horiz"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "7th Place Solution - single/dual+TTTOne "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ",
+          "discussions-item-avatar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "One piece"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "CSIRO - Image2Biomass Prediction"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "comment"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_up"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-jMEOvJ",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_down"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kQNjxk",
+          "google-symbols"
+        ],
+        "text": "more_horiz"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "This competition is insaneJiwei Liu · in"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ",
+          "discussions-item-avatar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Jiwei Liu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Santa 2025 - Christmas Tree Packing Chal"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "comment"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_up"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-jMEOvJ",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_down"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kQNjxk",
+          "google-symbols"
+        ],
+        "text": "more_horiz"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "Synthetic datasetQuan Vu · in CSIRO - Im"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ",
+          "discussions-item-avatar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Quan Vu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "CSIRO - Image2Biomass Prediction"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "comment"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_up"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-jMEOvJ",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_down"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kQNjxk",
+          "google-symbols"
+        ],
+        "text": "more_horiz"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "🏅 37st Place Solution: Self Prompt Tuni"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ",
+          "discussions-item-avatar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Komil Parmar"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "CSIRO - Image2Biomass Prediction"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "comment"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_up"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-jMEOvJ",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_down"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kQNjxk",
+          "google-symbols"
+        ],
+        "text": "more_horiz"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "3rd Place SolutionMayukh Bhattacharyya ·"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ",
+          "discussions-item-avatar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Mayukh Bhattacharyya"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "CSIRO - Image2Biomass Prediction"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "comment"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_up"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-jMEOvJ",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_down"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kQNjxk",
+          "google-symbols"
+        ],
+        "text": "more_horiz"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "33rd Place Silver Medal SolutionMuhammad"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ",
+          "discussions-item-avatar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Muhammad Ibrahim Qasmi"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "CSIRO - Image2Biomass Prediction"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "comment"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_up"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-jMEOvJ",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_down"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kQNjxk",
+          "google-symbols"
+        ],
+        "text": "more_horiz"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "123rd (public 6th) Solution - Tile-based"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ",
+          "discussions-item-avatar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Ayaan Jang"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "CSIRO - Image2Biomass Prediction"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "comment"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_up"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-jMEOvJ",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_down"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kQNjxk",
+          "google-symbols"
+        ],
+        "text": "more_horiz"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "Thank you!SQLRockstar · in Santa 2025 - "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ",
+          "discussions-item-avatar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "SQLRockstar"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Santa 2025 - Christmas Tree Packing Chal"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "comment"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_up"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-jMEOvJ",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_down"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kQNjxk",
+          "google-symbols"
+        ],
+        "text": "more_horiz"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "Post your compute here!kenyeung.tech · i"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ",
+          "discussions-item-avatar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "kenyeung.tech"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Santa 2025 - Christmas Tree Packing Chal"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "comment"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_up"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-jMEOvJ",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_down"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kQNjxk",
+          "google-symbols"
+        ],
+        "text": "more_horiz"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "What's different this year?Taffey Lewis "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ",
+          "discussions-item-avatar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Taffey Lewis"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Santa 2025 - Christmas Tree Packing Chal"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "comment"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_up"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-jMEOvJ",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_down"
+      }
+    ],
+    "domStructureHash": "TkFWc2MtYmp6TVBTVUlVQ1ZOQVZzYy1m"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,254)",
+      "rgb(198,197,192)",
+      "rgb(96,100,100)",
+      "rgb(42,179,237)"
+    ],
+    "whitespace_ratio": 0.9701350252155523
+  },
+  "ui_events": []
+}

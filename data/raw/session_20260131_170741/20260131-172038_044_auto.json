@@ -1,0 +1,3987 @@
+{
+  "session_id": "session_20260131_170741",
+  "capture_id": "20260131-172038_044_auto",
+  "timestamp": "2026-01-31T17:21:11.088750",
+  "label": "auto",
+  "manual": false,
+  "reason": "Visual changed (sim=0.531)",
+  "sequence": 44,
+  "page": {
+    "url": "https://www.classy.org/give/313412/#!/donation/checkout?c_src=website&c_src2=top-of-page-banner",
+    "title": "Donate to Creative Commons Donation",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "TkFWaGVhZGVyLWJsb2NrX2xvZ29fbmF2",
+  "dom": {
+    "timestamp": "2026-01-31T11:50:42.021Z",
+    "url": "https://www.classy.org/give/313412/#!/donation/checkout?c_src=website&c_src2=top-of-page-banner",
+    "title": "Donate to Creative Commons Donation",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 1209.5999755859375
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Thank you for supporting us.",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Your Information",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "Questions",
+        "fontSize": "18.72px"
+      }
+    ],
+    "interactive_count": 67,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-block_logo-link",
+          "clickable-element"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Go to the Creative Commons Donation donation page",
+          "hidden": "false"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 38,
+        "y": -1180,
+        "width": 230,
+        "height": 55,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgb(87, 104, 125)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://creativecommons.org",
+        "text": "Privacy Policy",
+        "placeholder": null,
+        "visible": true,
+        "x": 687,
+        "y": 363,
+        "width": 78,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Mulish",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://pro.gofundme.com/c/legal/terms",
+        "text": "GoFundMe Terms",
+        "placeholder": null,
+        "visible": true,
+        "x": 558,
+        "y": 379,
+        "width": 98,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Mulish",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://pro.gofundme.com/c/legal/privacy-notice",
+        "text": "GoFundMe Privacy Notice",
+        "placeholder": null,
+        "visible": true,
+        "x": 684,
+        "y": 379,
+        "width": 144,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Mulish",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "checkout-flow_right_list-question",
+          "ng-binding"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Is this donation tax deductible? press enter then tab for answer",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "javascript:;",
+        "text": "Is this donation tax deductible?",
+        "placeholder": null,
+        "visible": true,
+        "x": 948,
+        "y": -1015,
+        "width": 171,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Mulish",
+          "color": "rgb(16, 32, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "checkout-flow_right_list-question",
+          "ng-binding"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Can I donate via Paypal? press enter then tab for answer",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "javascript:;",
+        "text": "Can I donate via Paypal?",
+        "placeholder": null,
+        "visible": true,
+        "x": 948,
+        "y": -977,
+        "width": 137,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Mulish",
+          "color": "rgb(16, 32, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "checkout-flow_right_list-question",
+          "ng-binding"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Can I donate crypto? press enter then tab for answer",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "javascript:;",
+        "text": "Can I donate crypto?",
+        "placeholder": null,
+        "visible": true,
+        "x": 948,
+        "y": -939,
+        "width": 114,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Mulish",
+          "color": "rgb(16, 32, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Sign in",
+        "placeholder": null,
+        "visible": true,
+        "x": 1043,
+        "y": -882,
+        "width": 38,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Mulish",
+          "color": "rgb(66, 92, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://creativecommons.org/donate/other-ways-to-give/",
+        "text": "please see our Donor FAQ",
+        "placeholder": null,
+        "visible": true,
+        "x": 667,
+        "y": 784,
+        "width": 369,
+        "height": 38,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "30px",
+          "fontFamily": "Mulish",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "status-banner_close"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Close",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "ProximaNovaBold",
+          "color": "rgb(128, 37, 21)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-checkbox"
+        ],
+        "role": "checkbox",
+        "aria": {
+          "label": "Dedicate my donation in honor or in memory of someone",
+          "hidden": null
+        },
+        "name": "dedicate",
+        "type": "button",
+        "href": null,
+        "text": "Dedicate my donation in honor or in memory of someone",
+        "placeholder": null,
+        "visible": true,
+        "x": 63,
+        "y": -672,
+        "width": 448,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgb(87, 104, 125)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "form__radio-control",
+          "checked"
+        ],
+        "role": "radio",
+        "aria": {
+          "label": "select to donate in honor of someone",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "In honor of …",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "form__radio-control"
+        ],
+        "role": "radio",
+        "aria": {
+          "label": "select to donate in memory of someone",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "In memory of …",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "inline",
+          "sc-checkbox"
+        ],
+        "role": "checkbox",
+        "aria": {
+          "label": "Make donation anonymous",
+          "hidden": null
+        },
+        "name": "is_anonymous",
+        "type": "button",
+        "href": null,
+        "text": "Hide my name from the public.",
+        "placeholder": null,
+        "visible": true,
+        "x": 63,
+        "y": -442,
+        "width": 249,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgb(87, 104, 125)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-checkbox_top",
+          "sc-checkbox",
+          "checked"
+        ],
+        "role": "checkbox",
+        "aria": {
+          "label": "It's okay to contact me in the future.",
+          "hidden": null
+        },
+        "name": "opt_in",
+        "type": "button",
+        "href": null,
+        "text": "It's okay to contact me in the future.",
+        "placeholder": null,
+        "visible": true,
+        "x": 63,
+        "y": -291,
+        "width": 287,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgb(87, 104, 125)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "iti__selected-country"
+        ],
+        "role": "combobox",
+        "aria": {
+          "label": "Selected country",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "United States +1",
+        "placeholder": null,
+        "visible": true,
+        "x": 64,
+        "y": 79,
+        "width": 45,
+        "height": 40,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "fot-checkbox",
+          "sc-checkbox",
+          "checked"
+        ],
+        "role": "checkbox",
+        "aria": {
+          "label": "I'll cover the donation fees so more of my gift goes directly to Creative Commons.",
+          "hidden": null
+        },
+        "name": "donation_fot",
+        "type": "button",
+        "href": null,
+        "text": "I'll cover the donation fees so more of my gift goes directly to Creative Common",
+        "placeholder": null,
+        "visible": true,
+        "x": 63,
+        "y": 412,
+        "width": 455,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgb(87, 104, 125)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "payment-method-select-btn__cc"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Debit or Credit",
+        "placeholder": null,
+        "visible": true,
+        "x": 534,
+        "y": 448,
+        "width": 320,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Mulish",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(209, 69, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "payment-method-select-btn__ach"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Bank Transfer",
+        "placeholder": null,
+        "visible": true,
+        "x": 534,
+        "y": 496,
+        "width": 320,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Mulish",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(209, 69, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "payment-method-select-btn__crypto",
+          "ng-scope"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "submit",
+        "href": null,
+        "text": "Cryptocurrency",
+        "placeholder": null,
+        "visible": true,
+        "x": 534,
+        "y": 544,
+        "width": 320,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Mulish",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(209, 69, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "donate-cta-main",
+        "classes": [
+          "donation-footer_submit",
+          "ng-binding",
+          "ng-scope"
+        ],
+        "role": null,
+        "aria": {
+          "label": "click give now to donate $0.00",
+          "hidden": null
+        },
+        "name": null,
+        "type": "submit",
+        "href": null,
+        "text": "Donate",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "19px",
+          "fontFamily": "Mulish",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(209, 69, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "eg-btn",
+          "exit-intent-modal-btn"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Return to donate",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Mulish",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(209, 69, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mobile-menu_close"
+        ],
+        "role": null,
+        "aria": {
+          "label": "close navigation menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Mulish",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-flow-modal_close"
+        ],
+        "role": null,
+        "aria": {
+          "label": "close dialog",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Mulish",
+          "color": "rgb(35, 42, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "ng-pristine",
+          "ng-untouched",
+          "ng-valid",
+          "ng-empty",
+          "ng-not-modified"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "donation-grid__radio-input",
+        "classes": [
+          "donation-grid__btn__frequency-input"
+        ],
+        "role": "radio",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "donation-frequency",
+        "type": "radio",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 333,
+        "y": -836,
+        "width": 72,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "donationGrid-donation-amount-monthly__radio-input",
+        "classes": [
+          "donation-grid__btn__frequency-input"
+        ],
+        "role": "radio",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "donation-frequency",
+        "type": "radio",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 528,
+        "y": -836,
+        "width": 62,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "{{'D-A'+level.amount}}",
+        "classes": [
+          "donation-grid__level-item__amount-input"
+        ],
+        "role": "radio",
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": "donationGrid-donation-amount",
+        "type": "radio",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 65,
+        "y": -762,
+        "width": 99,
+        "height": 58,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "{{'D-A'+level.amount}}",
+        "classes": [
+          "donation-grid__level-item__amount-input"
+        ],
+        "role": "radio",
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": "donationGrid-donation-amount",
+        "type": "radio",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 168,
+        "y": -762,
+        "width": 99,
+        "height": 58,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "{{'D-A'+level.amount}}",
+        "classes": [
+          "donation-grid__level-item__amount-input"
+        ],
+        "role": "radio",
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": "donationGrid-donation-amount",
+        "type": "radio",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 271,
+        "y": -762,
+        "width": 109,
+        "height": 58,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "{{'D-A'+level.amount}}",
+        "classes": [
+          "donation-grid__level-item__amount-input"
+        ],
+        "role": "radio",
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": "donationGrid-donation-amount",
+        "type": "radio",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 384,
+        "y": -762,
+        "width": 109,
+        "height": 58,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "form__text-input--dark",
+          "eg-ff",
+          "eg-bold6",
+          "ng-pristine",
+          "ng-untouched"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Enter an other amount to donate",
+          "hidden": null
+        },
+        "name": "amount",
+        "type": "string",
+        "href": null,
+        "text": null,
+        "placeholder": "Other",
+        "visible": true,
+        "x": 593,
+        "y": -762,
+        "width": 260,
+        "height": 56,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "system-ui",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgb(249, 233, 224)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "donation-text_input",
+          "ng-pristine",
+          "ng-untouched",
+          "ng-empty",
+          "ng-invalid"
+        ],
+        "role": null,
+        "aria": {
+          "label": "honoree's first name",
+          "hidden": null
+        },
+        "name": "honoree_first_name",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgb(249, 249, 249)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "donation-text_input",
+          "ng-pristine",
+          "ng-untouched",
+          "ng-empty",
+          "ng-invalid"
+        ],
+        "role": null,
+        "aria": {
+          "label": "honoree's last name",
+          "hidden": null
+        },
+        "name": "honoree_last_name",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgb(249, 249, 249)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "donation-text_input",
+          "ng-pristine",
+          "ng-untouched",
+          "ng-valid",
+          "ng-empty"
+        ],
+        "role": null,
+        "aria": {
+          "label": "recipient's email address, not required, use to optionally send a notification email",
+          "hidden": null
+        },
+        "name": "email_address",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Email Address",
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgb(249, 249, 249)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "donation-text_input",
+          "ng-pristine",
+          "ng-untouched",
+          "ng-valid",
+          "ng-empty"
+        ],
+        "role": null,
+        "aria": {
+          "label": "recipient's first name",
+          "hidden": null
+        },
+        "name": "first_name",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgb(249, 249, 249)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "donation-text_input",
+          "ng-pristine",
+          "ng-untouched",
+          "ng-valid",
+          "ng-empty"
+        ],
+        "role": null,
+        "aria": {
+          "label": "recipient's last name",
+          "hidden": null
+        },
+        "name": "last_name",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgb(249, 249, 249)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "donation-text_input",
+          "ng-pristine",
+          "ng-untouched",
+          "ng-empty",
+          "ng-invalid"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Please enter your first name",
+          "hidden": null
+        },
+        "name": "member_first_name",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 63,
+        "y": -489,
+        "width": 388,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgb(249, 249, 249)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "donation-text_input",
+          "ng-pristine",
+          "ng-untouched",
+          "ng-empty",
+          "ng-invalid"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Please enter your last name",
+          "hidden": null
+        },
+        "name": "member_last_name",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 467,
+        "y": -489,
+        "width": 388,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgb(249, 249, 249)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "donation-text_input",
+          "ng-pristine",
+          "ng-untouched",
+          "ng-empty",
+          "ng-valid-email-address"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Email address. Your receipt will be emailed here.",
+          "hidden": null
+        },
+        "name": "member_email_address",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 63,
+        "y": -361,
+        "width": 791,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgb(249, 249, 249)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "donation-text_input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "billing_address1",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Enter your address",
+        "visible": true,
+        "x": 63,
+        "y": -203,
+        "width": 791,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgb(249, 249, 249)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "donation-text_input",
+          "ng-pristine",
+          "ng-untouched",
+          "ng-empty",
+          "ng-invalid"
+        ],
+        "role": null,
+        "aria": {
+          "label": "ZIP",
+          "hidden": null
+        },
+        "name": "billing_postal_code",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 63,
+        "y": -95,
+        "width": 388,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgb(249, 249, 249)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "donation-text_input",
+          "ng-pristine",
+          "ng-untouched",
+          "ng-empty",
+          "ng-invalid"
+        ],
+        "role": null,
+        "aria": {
+          "label": "billing city",
+          "hidden": null
+        },
+        "name": "billing_city",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 467,
+        "y": -95,
+        "width": 388,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgb(249, 249, 249)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "billing_region",
+        "classes": [
+          "donation-text_input",
+          "ng-pristine",
+          "ng-untouched",
+          "ng-empty",
+          "ng-invalid"
+        ],
+        "role": null,
+        "aria": {
+          "label": "billing region",
+          "hidden": null
+        },
+        "name": "billing_state",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgb(249, 249, 249)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [
+          "donation-dedication_message-input",
+          "ng-pristine",
+          "ng-untouched",
+          "ng-valid",
+          "ng-empty"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Your Message to the Recipient.",
+          "hidden": null
+        },
+        "name": "ecard_message",
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgb(249, 249, 249)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "froala-0",
+        "classes": [
+          "ng-pristine",
+          "ng-untouched",
+          "ng-valid",
+          "ng-isolate-scope",
+          "ng-empty"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "monospace",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "g-recaptcha-response-100000",
+        "classes": [
+          "g-recaptcha-response"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "g-recaptcha-response",
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "monospace",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "dropdown",
+        "classes": [
+          "currency-picker__select",
+          "eg-interact",
+          "eg-ff",
+          "ng-pristine",
+          "ng-untouched"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Select a currency",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "AED | United Arab Emirates DirhamAFN | Afghan AfghaniALL | Albanian LekAMD | Arm",
+        "placeholder": null,
+        "visible": true,
+        "x": 499,
+        "y": -760,
+        "width": 66,
+        "height": 52,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "system-ui",
+          "color": "rgba(0, 0, 0, 0.9)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "billing_state",
+        "classes": [
+          "donation-select",
+          "ng-empty",
+          "ng-invalid",
+          "ng-invalid-required",
+          "ng-not-modified"
+        ],
+        "role": null,
+        "aria": {
+          "label": "billing state",
+          "hidden": null
+        },
+        "name": "billing_state",
+        "type": null,
+        "href": null,
+        "text": "Please SelectAlabamaAlaskaArizonaArkansasCaliforniaColoradoConnecticutDelawareDi",
+        "placeholder": null,
+        "visible": true,
+        "x": 63,
+        "y": -8,
+        "width": 388,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "billing_province",
+        "classes": [
+          "donation-select",
+          "ng-empty",
+          "ng-invalid",
+          "ng-invalid-required",
+          "ng-not-modified"
+        ],
+        "role": null,
+        "aria": {
+          "label": "billing province",
+          "hidden": null
+        },
+        "name": "billing_state",
+        "type": null,
+        "href": null,
+        "text": "Please SelectAlberta (AB)British Columbia (BC)Manitoba (MB)New Brunswick (NB)New",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": null,
+        "classes": [
+          "donation-select",
+          "ng-not-empty",
+          "ng-valid",
+          "ng-valid-required",
+          "ng-not-modified"
+        ],
+        "role": null,
+        "aria": {
+          "label": "billing country",
+          "hidden": null
+        },
+        "name": "billing_country",
+        "type": null,
+        "href": null,
+        "text": "Please SelectAfghanistanAland IslandsAlbaniaAlgeriaAmerican SamoaAndorraAngolaAn",
+        "placeholder": null,
+        "visible": true,
+        "x": 467,
+        "y": -8,
+        "width": 388,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "donation-grid__btn__frequency-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "One-time",
+        "placeholder": null,
+        "visible": true,
+        "x": 333,
+        "y": -836,
+        "width": 72,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "donation-grid__btn__frequency-label",
+          "ng-binding"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "monthly",
+        "placeholder": null,
+        "visible": true,
+        "x": 528,
+        "y": -836,
+        "width": 62,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.9)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "donation-grid__level-item__amount-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "$25",
+        "placeholder": null,
+        "visible": true,
+        "x": 65,
+        "y": -762,
+        "width": 99,
+        "height": 56,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "donation-grid__level-item__amount-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "$50",
+        "placeholder": null,
+        "visible": true,
+        "x": 168,
+        "y": -762,
+        "width": 99,
+        "height": 56,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "donation-grid__level-item__amount-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "$100",
+        "placeholder": null,
+        "visible": true,
+        "x": 271,
+        "y": -762,
+        "width": 109,
+        "height": 56,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "donation-grid__level-item__amount-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "$200",
+        "placeholder": null,
+        "visible": true,
+        "x": 384,
+        "y": -762,
+        "width": 109,
+        "height": 56,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "donation-grid__level-item__amount-label",
+          "other-rf"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "AED | United Arab Emirates DirhamAFN | Afghan AfghaniALL | Albanian LekAMD | Arm",
+        "placeholder": null,
+        "visible": true,
+        "x": 498,
+        "y": -762,
+        "width": 355,
+        "height": 56,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "donation-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Type",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.9)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "donation-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Recipient's email",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.9)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "donation-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Your Message to the Recipient",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.9)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "donation-label",
+          "required"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Email",
+        "placeholder": null,
+        "visible": true,
+        "x": 63,
+        "y": -385,
+        "width": 791,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.9)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "donation-label",
+          "required"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Address",
+        "placeholder": null,
+        "visible": true,
+        "x": 63,
+        "y": -227,
+        "width": 791,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.9)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "donation-label",
+          "required"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "City",
+        "placeholder": null,
+        "visible": true,
+        "x": 467,
+        "y": -119,
+        "width": 388,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.9)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "donation-label",
+          "required"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Country",
+        "placeholder": null,
+        "visible": true,
+        "x": 467,
+        "y": -32,
+        "width": 388,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.9)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "donation-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Phone Number",
+        "placeholder": null,
+        "visible": true,
+        "x": 63,
+        "y": 54,
+        "width": 791,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.9)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "donation-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Leave a comment",
+        "placeholder": null,
+        "visible": true,
+        "x": 63,
+        "y": 140,
+        "width": 791,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mulish",
+          "color": "rgba(0, 0, 0, 0.9)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": null,
+        "method": "get",
+        "input_count": 28
+      }
+    ],
+    "images_count": 3,
+    "imagesWithoutAlt": 2,
+    "layout": {
+      "totalElements": 2255,
+      "flexContainers": 4,
+      "gridContainers": 30,
+      "fixedElements": 13
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 7983,
+      "wordCount": 1296
+    },
+    "focusable": [
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "status-banner_close"
+        ],
+        "text": "Close"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-block_logo-link",
+          "clickable-element"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "NAV",
+        "id": "header-block_navigation",
+        "classes": [
+          "header-block_navigation"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "ng-pristine",
+          "ng-untouched",
+          "ng-valid"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "donation-grid__btn",
+          "once",
+          "hover-state_one-time"
+        ],
+        "text": "One-time"
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "donation-grid__btn__frequency-label"
+        ],
+        "text": "One-time"
+      },
+      {
+        "tag": "INPUT",
+        "id": "donation-grid__radio-input",
+        "classes": [
+          "donation-grid__btn__frequency-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "donation-grid__btn",
+          "monthly",
+          "hover-state_recurring"
+        ],
+        "text": "monthly"
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "donation-grid__btn__frequency-label",
+          "ng-binding"
+        ],
+        "text": "monthly"
+      },
+      {
+        "tag": "INPUT",
+        "id": "donationGrid-donation-amount-monthly__radio-input",
+        "classes": [
+          "donation-grid__btn__frequency-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "donation-grid__level-item",
+          "hover-state_0"
+        ],
+        "text": "$25"
+      },
+      {
+        "tag": "INPUT",
+        "id": "{{'D-A'+level.amount}}",
+        "classes": [
+          "donation-grid__level-item__amount-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "donation-grid__level-item",
+          "hover-state_1"
+        ],
+        "text": "$50"
+      },
+      {
+        "tag": "INPUT",
+        "id": "{{'D-A'+level.amount}}",
+        "classes": [
+          "donation-grid__level-item__amount-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "donation-grid__level-item",
+          "hover-state_2"
+        ],
+        "text": "$100"
+      },
+      {
+        "tag": "INPUT",
+        "id": "{{'D-A'+level.amount}}",
+        "classes": [
+          "donation-grid__level-item__amount-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "donation-grid__level-item",
+          "hover-state_3"
+        ],
+        "text": "$200"
+      },
+      {
+        "tag": "INPUT",
+        "id": "{{'D-A'+level.amount}}",
+        "classes": [
+          "donation-grid__level-item__amount-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "SELECT",
+        "id": "dropdown",
+        "classes": [
+          "currency-picker__select",
+          "eg-interact",
+          "eg-ff"
+        ],
+        "text": "AED | United Arab Emirates DirhamAFN | A"
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "form__text-input--dark",
+          "eg-ff",
+          "eg-bold6"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-checkbox"
+        ],
+        "text": "Dedicate my donation in honor or in memo"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "form__radio-control",
+          "checked"
+        ],
+        "text": "In honor of …"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "form__radio-control"
+        ],
+        "text": "In memory of …"
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "donation-text_input",
+          "ng-pristine",
+          "ng-untouched"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "donation-text_input",
+          "ng-pristine",
+          "ng-untouched"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "donation-text_input",
+          "ng-pristine",
+          "ng-untouched"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "donation-text_input",
+          "ng-pristine",
+          "ng-untouched"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "donation-text_input",
+          "ng-pristine",
+          "ng-untouched"
+        ],
+        "text": null
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [
+          "donation-dedication_message-input",
+          "ng-pristine",
+          "ng-untouched"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "donation-text_input",
+          "ng-pristine",
+          "ng-untouched"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "donation-text_input",
+          "ng-pristine",
+          "ng-untouched"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "inline",
+          "sc-checkbox"
+        ],
+        "text": "Hide my name from the public."
+      },
+      {
+        "tag": "I",
+        "id": null,
+        "classes": [
+          "fa",
+          "fa-question-circle",
+          "donation-tooltip"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "donation-text_input",
+          "ng-pristine",
+          "ng-untouched"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-checkbox_top",
+          "sc-checkbox",
+          "checked"
+        ],
+        "text": "It's okay to contact me in the future."
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "donation-text_input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "donation-text_input",
+          "ng-pristine",
+          "ng-untouched"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "donation-text_input",
+          "ng-pristine",
+          "ng-untouched"
+        ],
+        "text": null
+      },
+      {
+        "tag": "SELECT",
+        "id": "billing_state",
+        "classes": [
+          "donation-select",
+          "ng-empty",
+          "ng-invalid"
+        ],
+        "text": "Please SelectAlabamaAlaskaArizonaArkansa"
+      },
+      {
+        "tag": "SELECT",
+        "id": "billing_province",
+        "classes": [
+          "donation-select",
+          "ng-empty",
+          "ng-invalid"
+        ],
+        "text": "Please SelectAlberta (AB)British Columbi"
+      },
+      {
+        "tag": "INPUT",
+        "id": "billing_region",
+        "classes": [
+          "donation-text_input",
+          "ng-pristine",
+          "ng-untouched"
+        ],
+        "text": null
+      },
+      {
+        "tag": "SELECT",
+        "id": null,
+        "classes": [
+          "donation-select",
+          "ng-not-empty",
+          "ng-valid"
+        ],
+        "text": "Please SelectAfghanistanAland IslandsAlb"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "iti__selected-country"
+        ],
+        "text": "United States +1"
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "iti__search-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-af",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Afghanistan+93"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-al",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Albania+355"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-dz",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Algeria+213"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-as",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "American Samoa+1"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-ad",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Andorra+376"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-ao",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Angola+244"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-ai",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Anguilla+1"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-ag",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Antigua & Barbuda+1"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-ar",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Argentina+54"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-am",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Armenia+374"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-aw",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Aruba+297"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-ac",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Ascension Island+247"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-au",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Australia+61"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-at",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Austria+43"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-az",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Azerbaijan+994"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-bs",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Bahamas+1"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-bh",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Bahrain+973"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-bd",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Bangladesh+880"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-bb",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Barbados+1"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-by",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Belarus+375"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-be",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Belgium+32"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-bz",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Belize+501"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-bj",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Benin+229"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-bm",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Bermuda+1"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-bt",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Bhutan+975"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-bo",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Bolivia+591"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-ba",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Bosnia & Herzegovina+387"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-bw",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Botswana+267"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-br",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Brazil+55"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-io",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "British Indian Ocean Territory+246"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-vg",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "British Virgin Islands+1"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-bn",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Brunei+673"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-bg",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Bulgaria+359"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-bf",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Burkina Faso+226"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-bi",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Burundi+257"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-kh",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Cambodia+855"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-cm",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Cameroon+237"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-ca",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Canada+1"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-cv",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Cape Verde+238"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-bq",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Caribbean Netherlands+599"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-ky",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Cayman Islands+1"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-cf",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Central African Republic+236"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-td",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Chad+235"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-cl",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Chile+56"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-cn",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "China+86"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-cx",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Christmas Island+61"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-cc",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Cocos (Keeling) Islands+61"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-co",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Colombia+57"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-km",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Comoros+269"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-cg",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Congo - Brazzaville+242"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-cd",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Congo - Kinshasa+243"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-ck",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Cook Islands+682"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-cr",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Costa Rica+506"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-hr",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Croatia+385"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-cu",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Cuba+53"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-cw",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Curaçao+599"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-cy",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Cyprus+357"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-cz",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Czechia+420"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-ci",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Côte d’Ivoire+225"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-dk",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Denmark+45"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-dj",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Djibouti+253"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-dm",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Dominica+1"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-do",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Dominican Republic+1"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-ec",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Ecuador+593"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-eg",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Egypt+20"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-sv",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "El Salvador+503"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-gq",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Equatorial Guinea+240"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-er",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Eritrea+291"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-ee",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Estonia+372"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-sz",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Eswatini+268"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-et",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Ethiopia+251"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-fk",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Falkland Islands+500"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-fo",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Faroe Islands+298"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-fj",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Fiji+679"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-fi",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Finland+358"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-fr",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "France+33"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-gf",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "French Guiana+594"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-pf",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "French Polynesia+689"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-ga",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Gabon+241"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-gm",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Gambia+220"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-ge",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Georgia+995"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-de",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Germany+49"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-gh",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Ghana+233"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-gi",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Gibraltar+350"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-gr",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Greece+30"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-gl",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Greenland+299"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-gd",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Grenada+1"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-gp",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Guadeloupe+590"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-gu",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Guam+1"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-gt",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Guatemala+502"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-gg",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Guernsey+44"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-gn",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Guinea+224"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-gw",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Guinea-Bissau+245"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-gy",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Guyana+592"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-ht",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Haiti+509"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-hn",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Honduras+504"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-hk",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Hong Kong SAR China+852"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-hu",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Hungary+36"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-is",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Iceland+354"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-in",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "India+91"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-id",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Indonesia+62"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-ir",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Iran+98"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-iq",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Iraq+964"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-ie",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Ireland+353"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-im",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Isle of Man+44"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-il",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Israel+972"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-it",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Italy+39"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-jm",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Jamaica+1"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-jp",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Japan+81"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-je",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Jersey+44"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-jo",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Jordan+962"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-kz",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Kazakhstan+7"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-ke",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Kenya+254"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-ki",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Kiribati+686"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-xk",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Kosovo+383"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-kw",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Kuwait+965"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-kg",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Kyrgyzstan+996"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-la",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Laos+856"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-lv",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Latvia+371"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-lb",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Lebanon+961"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-ls",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Lesotho+266"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-lr",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Liberia+231"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-ly",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Libya+218"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-li",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Liechtenstein+423"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-lt",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Lithuania+370"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-lu",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Luxembourg+352"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-mo",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Macao SAR China+853"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-mg",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Madagascar+261"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-mw",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Malawi+265"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-my",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Malaysia+60"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-mv",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Maldives+960"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-ml",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Mali+223"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-mt",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Malta+356"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-mh",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Marshall Islands+692"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-mq",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Martinique+596"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-mr",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Mauritania+222"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-mu",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Mauritius+230"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-yt",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Mayotte+262"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-mx",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Mexico+52"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-fm",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Micronesia+691"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-md",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Moldova+373"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-mc",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Monaco+377"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-mn",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Mongolia+976"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-me",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Montenegro+382"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-ms",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Montserrat+1"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-ma",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Morocco+212"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-mz",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Mozambique+258"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-mm",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Myanmar (Burma)+95"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-na",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Namibia+264"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-nr",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Nauru+674"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-np",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Nepal+977"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-nl",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Netherlands+31"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-nc",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "New Caledonia+687"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-nz",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "New Zealand+64"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-ni",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Nicaragua+505"
+      },
+      {
+        "tag": "LI",
+        "id": "iti-0__item-ne",
+        "classes": [
+          "iti__country",
+          "iti__standard"
+        ],
+        "text": "Niger+227"
+      }
+    ],
+    "domStructureHash": "TkFWaGVhZGVyLWJsb2NrX2xvZ29fbmF2"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(251,251,251)",
+      "rgb(2,2,2)",
+      "rgb(203,175,135)",
+      "rgb(166,80,37)"
+    ],
+    "whitespace_ratio": 0.971769028470714
+  },
+  "ui_events": []
+}

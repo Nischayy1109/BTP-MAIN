@@ -1,0 +1,1267 @@
+{
+  "session_id": "session_20260131_131715",
+  "capture_id": "20260131-131953_006_auto",
+  "timestamp": "2026-01-31T13:19:59.029514",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.743)",
+  "sequence": 6,
+  "page": {
+    "url": "https://brilliant.org/welcome/",
+    "title": "Brilliant | Learn by doing",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SDJvdC1wYy10aXRsZVNFQ1RJT05vdC1z",
+  "dom": {
+    "timestamp": "2026-01-31T07:49:55.750Z",
+    "url": "https://brilliant.org/welcome/",
+    "title": "Brilliant | Learn by doing",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H2",
+        "text": "Privacy Preference Center",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H3",
+        "text": null,
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H4",
+        "text": "Strictly Necessary Cookies",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H4",
+        "text": "Targeting Cookies",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H4",
+        "text": "Functional Cookies",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H4",
+        "text": "Performance Cookies",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H3",
+        "text": "Cookie List",
+        "fontSize": "16px"
+      }
+    ],
+    "interactive_count": 34,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "privacy-notice-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": "More information about how we use cookies., opens in a new tab",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://brilliant.org/cookie-policy/",
+        "text": "Cookie Policy",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(69, 109, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ot-link-btn",
+          "ot-imprint-handler"
+        ],
+        "role": null,
+        "aria": {
+          "label": "For more information about your privacy., opens in a new tab",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://brilliant.org/privacy/",
+        "text": "Privacy Policy",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(69, 109, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Powered by OneTrust Opens in a new Tab",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.onetrust.com/products/cookie-consent/",
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(101, 101, 101)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "chakra-button",
+          "css-vvjih4"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Continue",
+        "placeholder": null,
+        "visible": true,
+        "x": 543,
+        "y": 784,
+        "width": 280,
+        "height": 48,
+        "zIndex": "1100",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "onetrust-accept-btn-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Accept All",
+        "placeholder": null,
+        "visible": true,
+        "x": 874,
+        "y": 805,
+        "width": 131,
+        "height": 46,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.01)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "onetrust-reject-all-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Reject All",
+        "placeholder": null,
+        "visible": true,
+        "x": 1012,
+        "y": 805,
+        "width": 124,
+        "height": 46,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.01)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "onetrust-pc-btn-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Cookies Settings",
+        "placeholder": null,
+        "visible": true,
+        "x": 1144,
+        "y": 805,
+        "width": 182,
+        "height": 46,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.01)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "close-pc-btn-handler",
+        "classes": [
+          "ot-close-icon"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Close preference center",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ot-link-btn",
+          "back-btn-handler"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Back",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Back Button",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-btn-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Filter",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Filter Icon",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgb(56, 96, 190)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "clear-filters-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Clear",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-apply-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Apply",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-cancel-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Cancel",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "save-preference-btn-handler",
+          "onetrust-close-btn-handler"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Save Preferences",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.01)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0004",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "role": "switch",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "ot-group-id-C0004",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0003",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "role": "switch",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "ot-group-id-C0003",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0002",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "role": "switch",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "ot-group-id-C0002",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "vendor-search-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Cookie list search",
+          "hidden": null
+        },
+        "name": "vendor-search-handler",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search…",
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12.8px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "chkbox-id",
+        "classes": [
+          "category-filter-handler"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-hosts-groups-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-vendor-groups-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-vendor-leg-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "g-recaptcha-response-100000",
+        "classes": [
+          "g-recaptcha-response"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "g-recaptcha-response",
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "ot-switch"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Targeting Cookies",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "ot-switch"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Functional Cookies",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "ot-switch"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Performance Cookies",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "checkbox label",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "checkbox label",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "checkbox label",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "checkbox label",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 2,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 447,
+      "flexContainers": 6,
+      "gridContainers": 0,
+      "fixedElements": 11
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 299,
+      "wordCount": 47
+    },
+    "focusable": [
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "chakra-button",
+          "css-vvjih4"
+        ],
+        "text": "Continue"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "onetrust-accept-btn-handler",
+        "classes": [],
+        "text": "Accept All"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "onetrust-reject-all-handler",
+        "classes": [],
+        "text": "Reject All"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "onetrust-pc-btn-handler",
+        "classes": [],
+        "text": "Cookies Settings"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "close-pc-btn-handler",
+        "classes": [
+          "ot-close-icon"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "privacy-notice-link"
+        ],
+        "text": "Cookie Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ot-link-btn",
+          "ot-imprint-handler"
+        ],
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0004",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0003",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0002",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ot-link-btn",
+          "back-btn-handler"
+        ],
+        "text": "Back Button"
+      },
+      {
+        "tag": "INPUT",
+        "id": "vendor-search-handler",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-btn-handler",
+        "classes": [],
+        "text": "Filter Icon"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "clear-filters-handler",
+        "classes": [],
+        "text": "Clear"
+      },
+      {
+        "tag": "INPUT",
+        "id": "chkbox-id",
+        "classes": [
+          "category-filter-handler"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-apply-handler",
+        "classes": [],
+        "text": "Apply"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-cancel-handler",
+        "classes": [],
+        "text": "Cancel"
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-hosts-groups-handler",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-vendor-groups-handler",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-vendor-leg-handler",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "save-preference-btn-handler",
+          "onetrust-close-btn-handler"
+        ],
+        "text": "Save Preferences"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "g-recaptcha-response-100000",
+        "classes": [
+          "g-recaptcha-response"
+        ],
+        "text": null
+      }
+    ],
+    "domStructureHash": "SDJvdC1wYy10aXRsZVNFQ1RJT05vdC1z"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,254)",
+      "rgb(206,208,206)",
+      "rgb(108,215,82)",
+      "rgb(123,123,124)"
+    ],
+    "whitespace_ratio": 0.9915113063282902
+  },
+  "ui_events": []
+}

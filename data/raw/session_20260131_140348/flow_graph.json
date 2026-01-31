@@ -1,0 +1,43 @@
+{
+  "nodes": {
+    "https://www.brainscape.com/": {
+      "first_seen": "2026-01-31T14:03:58.103763",
+      "title": "Brainscape: The Best Flashcards App | Make Flashcards Online"
+    },
+    "https://www.brainscape.com/subjects/science": {
+      "first_seen": "2026-01-31T14:04:42.730156",
+      "title": "Science Study Materials | Genetics, Geology & More"
+    },
+    "https://www.brainscape.com/learn/chemistry-101": {
+      "first_seen": "2026-01-31T14:04:59.280718",
+      "title": "Chemistry 101 Exam Study Guide - Chem Flashcards"
+    },
+    "https://www.brainscape.com/l/dashboard/chemistry-101-149589": {
+      "first_seen": "2026-01-31T14:06:07.232072",
+      "title": "Brainscape"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://www.brainscape.com/",
+      "to": "https://www.brainscape.com/subjects/science",
+      "action": "auto",
+      "capture_id": "20260131-140436_001_auto",
+      "ts": "2026-01-31T14:04:42.730156"
+    },
+    {
+      "from": "https://www.brainscape.com/subjects/science",
+      "to": "https://www.brainscape.com/learn/chemistry-101",
+      "action": "auto",
+      "capture_id": "20260131-140455_002_auto",
+      "ts": "2026-01-31T14:04:59.280718"
+    },
+    {
+      "from": "https://www.brainscape.com/learn/chemistry-101",
+      "to": "https://www.brainscape.com/l/dashboard/chemistry-101-149589",
+      "action": "auto",
+      "capture_id": "20260131-140557_003_auto",
+      "ts": "2026-01-31T14:06:07.232072"
+    }
+  ]
+}

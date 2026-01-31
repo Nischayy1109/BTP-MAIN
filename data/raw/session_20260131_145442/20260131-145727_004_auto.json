@@ -1,0 +1,1332 @@
+{
+  "session_id": "session_20260131_145442",
+  "capture_id": "20260131-145727_004_auto",
+  "timestamp": "2026-01-31T14:57:37.908644",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.543)",
+  "sequence": 4,
+  "page": {
+    "url": "https://www.getepic.com/privacy",
+    "title": "Privacy",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SDFIM0gzSDNIM3RoaXJkLXBhcnR5LXRy",
+  "dom": {
+    "timestamp": "2026-01-31T09:27:29.677Z",
+    "url": "https://www.getepic.com/privacy",
+    "title": "Privacy",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Epic Privacy Policy",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H3",
+        "text": "1. INFORMATION WE COLLECT",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "2. HOW WE USE PERSONAL INFORMATION",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "3. HOW WE DISCLOSE OR SHARE INFORMATION",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "4. THIRD-PARTY TRACKING AND ONLINE ADVERTISING",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "5. TRANSPARENCY AND CONTROLS",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "6. CHILDREN’S PRIVACY",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "7. THIRD-PARTY SERVICES",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "8. HOW WE STORE AND PROTECT YOUR INFORMATION",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "9. YOUR CALIFORNIA CONSUMER PRIVACY RIGHTS",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "10. CHANGES TO THIS PRIVACY POLICY",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "11. CONTACT US",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "CHILDREN’S PRIVACY POLICY",
+        "fontSize": "36px"
+      },
+      {
+        "tag": "H3",
+        "text": "Creating a child profile",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "How We Collect and Use Personal Information of a Child",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "How We Share or Disclose a Child’s Personal Information",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "Third-party tracking and online advertising",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "How to access and delete your child’s personal information",
+        "fontSize": "24px"
+      }
+    ],
+    "interactive_count": 23,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": 62,
+        "width": 160,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "link-text-plans"
+        ],
+        "role": null,
+        "aria": {
+          "label": "PLANS",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/plans",
+        "text": "PLANS",
+        "placeholder": null,
+        "visible": true,
+        "x": 639,
+        "y": 32,
+        "width": 52,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mikado",
+          "color": "rgb(233, 85, 155)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "link-text-parents"
+        ],
+        "role": null,
+        "aria": {
+          "label": "PARENTS",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/parents",
+        "text": "PARENTS",
+        "placeholder": null,
+        "visible": true,
+        "x": 731,
+        "y": 32,
+        "width": 72,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mikado",
+          "color": "rgb(60, 75, 98)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "link-text-educators"
+        ],
+        "role": null,
+        "aria": {
+          "label": "EDUCATORS",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/educators",
+        "text": "EDUCATORS",
+        "placeholder": null,
+        "visible": true,
+        "x": 843,
+        "y": 32,
+        "width": 95,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mikado",
+          "color": "rgb(60, 75, 98)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "code",
+          "header-links",
+          "link-text-class"
+        ],
+        "role": null,
+        "aria": {
+          "label": "CLASS CODE",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/students",
+        "text": "CLASS CODE",
+        "placeholder": null,
+        "visible": true,
+        "x": 978,
+        "y": 32,
+        "width": 98,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mikado",
+          "color": "rgb(60, 75, 98)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "in",
+          "link-text-log"
+        ],
+        "role": null,
+        "aria": {
+          "label": "LOG IN",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/sign-in",
+        "text": "LOG IN",
+        "placeholder": null,
+        "visible": true,
+        "x": 1116,
+        "y": 32,
+        "width": 54,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mikado",
+          "color": "rgb(60, 75, 98)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/tos",
+        "text": "Terms of Service",
+        "placeholder": null,
+        "visible": true,
+        "x": 431,
+        "y": 449,
+        "width": 140,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "“Children’s Privacy Policy” section below",
+        "placeholder": null,
+        "visible": true,
+        "x": 677,
+        "y": 561,
+        "width": 336,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/privacy-educators",
+        "text": "Epic School Privacy Policy",
+        "placeholder": null,
+        "visible": true,
+        "x": 748,
+        "y": 607,
+        "width": 218,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/privacy-educators",
+        "text": "Epic School Privacy Policy",
+        "placeholder": null,
+        "visible": true,
+        "x": 252,
+        "y": 663,
+        "width": 818,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "\"Third-party tracking and online advertising\" section below",
+        "placeholder": null,
+        "visible": true,
+        "x": 292,
+        "y": 1837,
+        "width": 782,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "mailTo:privacy@getepic.com",
+        "text": "privacy@getepic.com",
+        "placeholder": null,
+        "visible": true,
+        "x": 849,
+        "y": 5031,
+        "width": 179,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://getepic.zendesk.com/hc/en-us/requests/new",
+        "text": "Epic Help Center",
+        "placeholder": null,
+        "visible": true,
+        "x": 810,
+        "y": 5059,
+        "width": 138,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "mailto:support@getepic.com",
+        "text": "support@getepic.com",
+        "placeholder": null,
+        "visible": true,
+        "x": 292,
+        "y": 5133,
+        "width": 183,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://getepic.zendesk.com/hc/en-us/requests/new",
+        "text": "contact us here",
+        "placeholder": null,
+        "visible": true,
+        "x": 783,
+        "y": 5161,
+        "width": 128,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "“Children’s Privacy Policy” section below",
+        "placeholder": null,
+        "visible": true,
+        "x": 576,
+        "y": 5451,
+        "width": 336,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/privacy-educators",
+        "text": "Epic School Privacy Policy",
+        "placeholder": null,
+        "visible": true,
+        "x": 252,
+        "y": 5553,
+        "width": 800,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "“Contact Us” section below",
+        "placeholder": null,
+        "visible": true,
+        "x": 423,
+        "y": 6013,
+        "width": 224,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "mailTo:privacy@getepic.com",
+        "text": "privacy@getepic.com",
+        "placeholder": null,
+        "visible": true,
+        "x": 752,
+        "y": 7027,
+        "width": 179,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://getepic.zendesk.com/hc/en-us/requests/new",
+        "text": "Epic Help Center",
+        "placeholder": null,
+        "visible": true,
+        "x": 782,
+        "y": 7055,
+        "width": 138,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "skip-to-content"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Skip to main content",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Skip to content",
+        "placeholder": null,
+        "visible": true,
+        "x": 12,
+        "y": -62,
+        "width": 118,
+        "height": 35,
+        "zIndex": "101",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "epic-btn-header",
+          "ng-star-inserted"
+        ],
+        "role": null,
+        "aria": {
+          "label": "get started",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Get Started",
+        "placeholder": null,
+        "visible": true,
+        "x": 1190,
+        "y": 24,
+        "width": 148,
+        "height": 38,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mikado",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(10, 150, 230)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mat-menu-trigger",
+          "backgroundColor-white",
+          "show-hamburger-menu",
+          "ng-star-inserted"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Open menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Roboto",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "none"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 7,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 461,
+      "flexContainers": 16,
+      "gridContainers": 0,
+      "fixedElements": 3
+    },
+    "accessibility": {
+      "linksWithoutText": 3
+    },
+    "textDensity": {
+      "totalTextLength": 29265,
+      "wordCount": 4620
+    },
+    "focusable": [
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "skip-to-content"
+        ],
+        "text": "Skip to content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "link-text-plans"
+        ],
+        "text": "PLANS"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "link-text-parents"
+        ],
+        "text": "PARENTS"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "link-text-educators"
+        ],
+        "text": "EDUCATORS"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "code",
+          "header-links",
+          "link-text-class"
+        ],
+        "text": "CLASS CODE"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "in",
+          "link-text-log"
+        ],
+        "text": "LOG IN"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "epic-btn-header",
+          "ng-star-inserted"
+        ],
+        "text": "Get Started"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mat-menu-trigger",
+          "backgroundColor-white",
+          "show-hamburger-menu"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": "epic-main-content",
+        "classes": [
+          "epic-website-main"
+        ],
+        "text": "Epic Privacy PolicyLast Updated: June 11"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms of Service"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Epic School Privacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Epic School Privacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "privacy@getepic.com"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Epic Help Center"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "support@getepic.com"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "contact us here"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Epic School Privacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "privacy@getepic.com"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Epic Help Center"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "privacyrights.info"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "optout.privacyrights.info"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "www.youradchoices.com/appchoices"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "privacy@getepic.com"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "contact us here"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Epic School Privacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "privacy@getepic.com"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Epic Originals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Books"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Gifts"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Redeem Gift"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Epic School"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Educator Resources"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "School Privacy Promise"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "About Epic"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Press"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Testimonials"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Blogs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Help & Support"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Press Inquiries"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Publisher Inquiries"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Epic Originals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Books"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Gifts"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Redeem Gift"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Epic School"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Educator Resources"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "School Privacy Promise"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "About Epic"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Press"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Testimonials"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Blogs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile"
+        ],
+        "text": "Help & Support"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile"
+        ],
+        "text": "Press Inquiries"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile"
+        ],
+        "text": "Publisher Inquiries"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms & Conditions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy Policy"
+      }
+    ],
+    "domStructureHash": "SDFIM0gzSDNIM3RoaXJkLXBhcnR5LXRy"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,254)",
+      "rgb(225,227,230)",
+      "rgb(242,243,244)",
+      "rgb(233,235,237)"
+    ],
+    "whitespace_ratio": 0.9435119919124312
+  },
+  "ui_events": []
+}

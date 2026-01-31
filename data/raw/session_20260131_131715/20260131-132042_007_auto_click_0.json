@@ -1,0 +1,1585 @@
+{
+  "session_id": "session_20260131_131715",
+  "capture_id": "20260131-132042_007_auto_click_0",
+  "timestamp": "2026-01-31T13:20:43.217679",
+  "label": "auto_click_0",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.775)",
+  "sequence": 7,
+  "page": {
+    "url": "https://blog.brilliant.org/thinking-in-code/",
+    "title": "Coding rebooted: Computer Science on Brilliant",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSZ2gtaGVhZGdoLW91dGVyTUFJ",
+  "dom": {
+    "timestamp": "2026-01-31T07:50:42.052Z",
+    "url": "https://blog.brilliant.org/thinking-in-code/",
+    "title": "Coding rebooted: Computer Science on Brilliant",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Coding rebooted: Computer Science on Brilliant",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H3",
+        "text": "Load new coding language: English",
+        "fontSize": "23.8px"
+      },
+      {
+        "tag": "H3",
+        "text": "Execute new learning program: interactive puzzles",
+        "fontSize": "23.8px"
+      },
+      {
+        "tag": "H3",
+        "text": "Migrate new skills to: Python",
+        "fontSize": "23.8px"
+      },
+      {
+        "tag": "H3",
+        "text": "Source code for success",
+        "fontSize": "23.8px"
+      }
+    ],
+    "interactive_count": 40,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "gh-logo"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://blog.brilliant.org",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 147,
+        "y": 25,
+        "width": 228,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(26, 26, 26)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://brilliant.org/careers",
+        "text": "Careers",
+        "placeholder": null,
+        "visible": true,
+        "x": 1047,
+        "y": 34,
+        "width": 60,
+        "height": 26,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://brilliant.org/",
+        "text": "Try Brilliant",
+        "placeholder": null,
+        "visible": true,
+        "x": 1131,
+        "y": 34,
+        "width": 89,
+        "height": 26,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://brilliant.org/courses/thinking-in-code/?ref=blog.brilliant.org",
+        "text": "Thinking in Code",
+        "placeholder": null,
+        "visible": true,
+        "x": 323,
+        "y": 2935,
+        "width": 134,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "17px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(21, 180, 65)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.linkedin.com/company/brilliant-org/?ref=blog.brilliant.org",
+        "text": "LinkedIn",
+        "placeholder": null,
+        "visible": true,
+        "x": 347,
+        "y": 3017,
+        "width": 68,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "17px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(21, 180, 65)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://x.com/brilliantorg?ref=blog.brilliant.org",
+        "text": "@brilliantorg",
+        "placeholder": null,
+        "visible": true,
+        "x": 512,
+        "y": 3017,
+        "width": 102,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "17px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(21, 180, 65)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://x.com/suekhim?ref=blog.brilliant.org",
+        "text": "@suekhim",
+        "placeholder": null,
+        "visible": true,
+        "x": 651,
+        "y": 3017,
+        "width": 83,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "17px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(21, 180, 65)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "gh-foot-logo"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://brilliant.org/",
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(153, 153, 153)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://brilliant.org/",
+        "text": "Try Brilliant",
+        "placeholder": null,
+        "visible": true,
+        "x": 147,
+        "y": 3406,
+        "width": 75,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://brilliant.org/about/",
+        "text": "About Us",
+        "placeholder": null,
+        "visible": true,
+        "x": 246,
+        "y": 3406,
+        "width": 62,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://brilliant.org/careers",
+        "text": "Careers",
+        "placeholder": null,
+        "visible": true,
+        "x": 332,
+        "y": 3406,
+        "width": 51,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://brilliant.org/educators/#educators",
+        "text": "Educators",
+        "placeholder": null,
+        "visible": true,
+        "x": 407,
+        "y": 3406,
+        "width": 67,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://brilliant.org/help",
+        "text": "Help",
+        "placeholder": null,
+        "visible": true,
+        "x": 498,
+        "y": 3406,
+        "width": 31,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://brilliant.org/terms-of-use/",
+        "text": "Terms of Service",
+        "placeholder": null,
+        "visible": true,
+        "x": 147,
+        "y": 3444,
+        "width": 94,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(153, 153, 153)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://brilliant.org/privacy/",
+        "text": "Privacy policy",
+        "placeholder": null,
+        "visible": true,
+        "x": 265,
+        "y": 3444,
+        "width": 77,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(153, 153, 153)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://brilliant.org/ccpa-policy/",
+        "text": "California privacy policy",
+        "placeholder": null,
+        "visible": true,
+        "x": 366,
+        "y": 3444,
+        "width": 133,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(153, 153, 153)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "kg-video-large-play-icon",
+          "kg-video-hide-animated"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Play video",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 647,
+        "y": 1228,
+        "width": 72,
+        "height": 72,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "17px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0.5)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "kg-video-play-icon"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Play video",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "0px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "kg-video-pause-icon",
+          "kg-video-hide"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Pause video",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "0px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "kg-video-playback-rate"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Adjust playback speed",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "1×",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12.5px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "kg-video-unmute-icon"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Unmute",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "0px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "kg-video-mute-icon",
+          "kg-video-hide"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Mute",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "0px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "kg-video-large-play-icon"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Play video",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 647,
+        "y": 1927,
+        "width": 72,
+        "height": 72,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "17px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0.5)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "kg-video-play-icon"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Play video",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 499,
+        "y": 2167,
+        "width": 18,
+        "height": 14,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "0px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "kg-video-pause-icon",
+          "kg-video-hide"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Pause video",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "0px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "kg-video-playback-rate"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Adjust playback speed",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "1×",
+        "placeholder": null,
+        "visible": true,
+        "x": 722,
+        "y": 2165,
+        "width": 37,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12.5px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "kg-video-unmute-icon"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Unmute",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 759,
+        "y": 2167,
+        "width": 24,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "0px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "kg-video-mute-icon",
+          "kg-video-hide"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Mute",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "0px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "gh-subscribe-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "submit",
+        "href": null,
+        "text": "Subscribe",
+        "placeholder": null,
+        "visible": true,
+        "x": 845,
+        "y": 3202,
+        "width": 128,
+        "height": 52,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "17px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0.8)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "pswp__button",
+          "pswp__button--close"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "pswp__button",
+          "pswp__button--share"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "pswp__button",
+          "pswp__button--fs"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "pswp__button",
+          "pswp__button--zoom"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "pswp__button",
+          "pswp__button--arrow--left"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "pswp__button",
+          "pswp__button--arrow--right"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "kg-video-seek-slider"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "range",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(26, 26, 26)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "kg-video-volume-slider"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "range",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(26, 26, 26)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "kg-video-seek-slider"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "range",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 596,
+        "y": 2172,
+        "width": 122,
+        "height": 4,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(26, 26, 26)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "kg-video-volume-slider"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "range",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 785,
+        "y": 2172,
+        "width": 80,
+        "height": 4,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(26, 26, 26)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "gh-subscribe-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "email",
+        "href": null,
+        "text": null,
+        "placeholder": "Your email",
+        "visible": true,
+        "x": 393,
+        "y": 3202,
+        "width": 428,
+        "height": 56,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(26, 26, 26)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": null,
+        "method": "get",
+        "input_count": 1
+      }
+    ],
+    "images_count": 5,
+    "imagesWithoutAlt": 1,
+    "layout": {
+      "totalElements": 206,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 0
+    },
+    "accessibility": {
+      "linksWithoutText": 2
+    },
+    "textDensity": {
+      "totalTextLength": 2548,
+      "wordCount": 394
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "gh-logo"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Try Brilliant"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "kg-video-large-play-icon",
+          "kg-video-hide-animated"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "kg-video-play-icon"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "kg-video-pause-icon",
+          "kg-video-hide"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "kg-video-seek-slider"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "kg-video-playback-rate"
+        ],
+        "text": "1×"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "kg-video-unmute-icon"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "kg-video-mute-icon",
+          "kg-video-hide"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "kg-video-volume-slider"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "kg-video-large-play-icon"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "kg-video-play-icon"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "kg-video-pause-icon",
+          "kg-video-hide"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "kg-video-seek-slider"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "kg-video-playback-rate"
+        ],
+        "text": "1×"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "kg-video-unmute-icon"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "kg-video-mute-icon",
+          "kg-video-hide"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "kg-video-volume-slider"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Thinking in Code"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "LinkedIn"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "@brilliantorg"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "@suekhim"
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "gh-subscribe-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "gh-subscribe-button"
+        ],
+        "text": "Subscribe"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "gh-foot-logo"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Try Brilliant"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "About Us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Educators"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Help"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms of Service"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "California privacy policy"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "pswp"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "pswp__button",
+          "pswp__button--close"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "pswp__button",
+          "pswp__button--share"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "pswp__button",
+          "pswp__button--fs"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "pswp__button",
+          "pswp__button--zoom"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "pswp__button",
+          "pswp__button--arrow--left"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "pswp__button",
+          "pswp__button--arrow--right"
+        ],
+        "text": null
+      }
+    ],
+    "domStructureHash": "SEVBREVSZ2gtaGVhZGdoLW91dGVyTUFJ"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(253,253,254)",
+      "rgb(51,59,61)",
+      "rgb(165,170,168)",
+      "rgb(219,221,221)"
+    ],
+    "whitespace_ratio": 0.9736242047061463
+  },
+  "ui_events": []
+}

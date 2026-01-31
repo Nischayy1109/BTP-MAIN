@@ -1,0 +1,1177 @@
+{
+  "session_id": "session_20260131_170741",
+  "capture_id": "20260131-171925_041_auto_click_2",
+  "timestamp": "2026-01-31T17:19:26.969699",
+  "label": "auto_click_2",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.614)",
+  "sequence": 41,
+  "page": {
+    "url": "https://www.saylor.org/open/licensing-information/",
+    "title": "Licensing Information | Saylor Academy",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "TkFWZml4ZWQtdG9wbmF2YmFybmF2YmFy",
+  "dom": {
+    "timestamp": "2026-01-31T11:49:25.603Z",
+    "url": "https://www.saylor.org/open/licensing-information/",
+    "title": "Licensing Information | Saylor Academy",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H2",
+        "text": "Overview",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Saylor Academy Original Content",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Creative Commons License Suite",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "GNU License Suite",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Design Science License (DSL)",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Academic Permission",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Non-Commercial Permission",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Standard Permission",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H4",
+        "text": "About",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H4",
+        "text": "Partners",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H4",
+        "text": "Blog",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H4",
+        "text": "Contact",
+        "fontSize": "24px"
+      }
+    ],
+    "interactive_count": 21,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/?utm_source=nb&utm_medium=p&utm_campaign=Courses&redirect=0",
+        "text": "Course Catalog",
+        "placeholder": null,
+        "visible": true,
+        "x": 70,
+        "y": 5,
+        "width": 129,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgba(0, 0, 0, 0.5)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "menu-item-dropdown-102173",
+        "classes": [
+          "dropdown-toggle",
+          "nav-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": "Help",
+        "placeholder": null,
+        "visible": true,
+        "x": 199,
+        "y": 5,
+        "width": 64,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgba(0, 0, 0, 0.5)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/getting-started/?utm_source=nb&utm_medium=dd&utm_campaign=Getting%started",
+        "text": "Getting Started",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(33, 37, 41)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://support.saylor.org/hc/",
+        "text": "Help Center & FAQ",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(33, 37, 41)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/local/edwiserpagebuilder/page.php?id=8",
+        "text": "Translation",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(33, 37, 41)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/local/edwiserpagebuilder/page.php?id=9",
+        "text": "Verify Certificate",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(33, 37, 41)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "navbar-brand",
+        "classes": [
+          "navbar-brand",
+          "has-logo",
+          "mx-auto"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.saylor.org/",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 625,
+        "y": 0,
+        "width": 206,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "20px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgba(0, 0, 0, 0.9)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/login/index.php?utm_source=nb&utm_medium=p&utm_campaign=Log%in",
+        "text": "Log in or Sign up",
+        "placeholder": null,
+        "visible": true,
+        "x": 1194,
+        "y": 11,
+        "width": 149,
+        "height": 26,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "19.2px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(70, 157, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.saylor.org/",
+        "text": "Home",
+        "placeholder": null,
+        "visible": true,
+        "x": 141,
+        "y": 148,
+        "width": 45,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(70, 157, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.saylor.org/open/",
+        "text": "Open Course Resource Center",
+        "placeholder": null,
+        "visible": true,
+        "x": 201,
+        "y": 148,
+        "width": 225,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(70, 157, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://opencontent.org/definition/",
+        "text": "5R activities",
+        "placeholder": null,
+        "visible": true,
+        "x": 456,
+        "y": 316,
+        "width": 88,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(70, 157, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://creativecommons.org/",
+        "text": "www.creativecommons.org",
+        "placeholder": null,
+        "visible": true,
+        "x": 355,
+        "y": 712,
+        "width": 203,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(70, 157, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://creativecommons.org/licenses/by/3.0/",
+        "text": "BY",
+        "placeholder": null,
+        "visible": true,
+        "x": 157,
+        "y": 776,
+        "width": 19,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(70, 157, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "text": "BY-SA",
+        "placeholder": null,
+        "visible": true,
+        "x": 157,
+        "y": 824,
+        "width": 43,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(70, 157, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://creativecommons.org/licenses/by-nc/3.0/",
+        "text": "BY-NC",
+        "placeholder": null,
+        "visible": true,
+        "x": 157,
+        "y": 872,
+        "width": 46,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(70, 157, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://creativecommons.org/licenses/by-nd/3.0/",
+        "text": "BY-ND",
+        "placeholder": null,
+        "visible": true,
+        "x": 157,
+        "y": 920,
+        "width": 48,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(70, 157, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "text": "BY-NC-SA",
+        "placeholder": null,
+        "visible": true,
+        "x": 157,
+        "y": 968,
+        "width": 71,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(70, 157, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+        "text": "BY-NC-ND",
+        "placeholder": null,
+        "visible": true,
+        "x": 157,
+        "y": 1016,
+        "width": 75,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(70, 157, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://creativecommons.org/choose/",
+        "text": "Choose A License",
+        "placeholder": null,
+        "visible": true,
+        "x": 306,
+        "y": 1144,
+        "width": 130,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(70, 157, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://www.openwa.org/open-attrib-builder/",
+        "text": "Attribution Builder",
+        "placeholder": null,
+        "visible": true,
+        "x": 305,
+        "y": 1168,
+        "width": 139,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(70, 157, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "budrawer",
+        "classes": [
+          "btn",
+          "nav-link",
+          "float-sm-left",
+          "mr-1",
+          "btn-secondary"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 16,
+        "y": 4,
+        "width": 50,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Comfortaa",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(238, 238, 238)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 4,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 304,
+      "flexContainers": 18,
+      "gridContainers": 0,
+      "fixedElements": 3
+    },
+    "accessibility": {
+      "linksWithoutText": 13
+    },
+    "textDensity": {
+      "totalTextLength": 5691,
+      "wordCount": 866
+    },
+    "focusable": [
+      {
+        "tag": "BUTTON",
+        "id": "budrawer",
+        "classes": [
+          "btn",
+          "nav-link",
+          "float-sm-left"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "Course Catalog"
+      },
+      {
+        "tag": "A",
+        "id": "menu-item-dropdown-102173",
+        "classes": [
+          "dropdown-toggle",
+          "nav-link"
+        ],
+        "text": "Help"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "text": "Getting Started"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "text": "Help Center & FAQ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "text": "Translation"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "text": "Verify Certificate"
+      },
+      {
+        "tag": "A",
+        "id": "navbar-brand",
+        "classes": [
+          "navbar-brand",
+          "has-logo",
+          "mx-auto"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Log in or Sign up"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Home"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Open Course Resource Center"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "5R activities"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "www.creativecommons.org"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "BY"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "BY-SA"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "BY-NC"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "BY-ND"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "BY-NC-SA"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "BY-NC-ND"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Choose A License"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Attribution Builder"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "GPL –"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "GFDL"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "copyleft"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Design Science License"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "copyleft"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-logo"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "fa",
+          "fa-facebook",
+          "fa-2x"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "fa",
+          "fa-twitter",
+          "fa-2x"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "fa",
+          "fa-instagram",
+          "fa-2x"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "fa",
+          "fa-github",
+          "fa-2x"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "fa",
+          "fa-linkedin",
+          "fa-2x"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "About"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "Partners"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "Contact"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-logo"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "fa",
+          "fa-facebook",
+          "fa-3x"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "fa",
+          "fa-twitter",
+          "fa-3x"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "fa",
+          "fa-instagram",
+          "fa-3x"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "fa",
+          "fa-github",
+          "fa-3x"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "fa",
+          "fa-linkedin",
+          "fa-3x"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "text-secondary"
+        ],
+        "text": "Creative Commons Attribution 3.0 Unporte"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "text-secondary"
+        ],
+        "text": "detailed licensing information"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Sitemap"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms of Use"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "DIV",
+        "id": "nav-drawer",
+        "classes": [
+          "d-print-none",
+          "moodle-has-zindex",
+          "closed"
+        ],
+        "text": "About Saylor Academy Blog Course Catalog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "About Saylor Academy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "Course Catalog"
+      },
+      {
+        "tag": "A",
+        "id": "menu-item-dropdown-102173",
+        "classes": [
+          "dropdown-toggle",
+          "nav-link"
+        ],
+        "text": "Help"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "text": "Getting Started"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "text": "Help Center & FAQ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "text": "Translation"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "text": "Verify Certificate"
+      },
+      {
+        "tag": "IFRAME",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "IFRAME",
+        "id": "launcher",
+        "classes": [],
+        "text": null
+      }
+    ],
+    "domStructureHash": "TkFWZml4ZWQtdG9wbmF2YmFybmF2YmFy"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(250,250,250)",
+      "rgb(78,77,76)",
+      "rgb(98,158,191)",
+      "rgb(206,207,207)"
+    ],
+    "whitespace_ratio": 0.9319760315947161
+  },
+  "ui_events": []
+}

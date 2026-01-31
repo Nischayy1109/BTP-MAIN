@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_165814",
+  "capture_id": "20260131-165920_006_auto",
+  "timestamp": "2026-01-31T16:59:26.489370",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.655)",
+  "sequence": 6,
+  "page": {
+    "url": "https://www.merlot.org/merlot/login.htm",
+    "title": "Log in",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2026-01-31T11:29:23.386Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(244,246,248)",
+      "rgb(32,44,51)",
+      "rgb(172,177,182)",
+      "rgb(128,27,28)"
+    ],
+    "whitespace_ratio": 0.9625331354625108
+  },
+  "ui_events": []
+}

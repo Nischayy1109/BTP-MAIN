@@ -1,0 +1,147 @@
+{
+  "nodes": {
+    "https://www.getepic.com/": {
+      "first_seen": "2026-01-31T14:54:52.975397",
+      "title": "Instantly Access 40K+ Kids' Books & More | Epic"
+    },
+    "https://www.getepic.com/testimonials": {
+      "first_seen": "2026-01-31T14:56:49.069032",
+      "title": "Epic Testimonials - See Why Parents & Educators Love Epic | Epic"
+    },
+    "https://www.getepic.com/students": {
+      "first_seen": "2026-01-31T14:57:14.362248",
+      "title": "Epic Student Login"
+    },
+    "https://www.getepic.com/gift": {
+      "first_seen": "2026-01-31T14:57:25.106387",
+      "title": "Gift"
+    },
+    "https://www.getepic.com/privacy": {
+      "first_seen": "2026-01-31T14:57:37.914574",
+      "title": "Privacy"
+    },
+    "https://www.getepic.com/school-privacy-promise": {
+      "first_seen": "2026-01-31T14:58:10.456724",
+      "title": "Epic School - Our Privacy Promise | Epic"
+    },
+    "https://www.getepic.com/redeem": {
+      "first_seen": "2026-01-31T14:59:32.063480",
+      "title": "Redeem"
+    },
+    "https://www.getepic.com/press": {
+      "first_seen": "2026-01-31T14:59:41.149239",
+      "title": "Press"
+    },
+    "https://www.getepic.com/educator-resources": {
+      "first_seen": "2026-01-31T14:59:48.472481",
+      "title": "Get your Class on Epic - Educators Resources | Epic"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://www.getepic.com/",
+      "to": "https://www.getepic.com/testimonials",
+      "action": "auto",
+      "capture_id": "20260131-145642_001_auto",
+      "ts": "2026-01-31T14:56:49.069032"
+    },
+    {
+      "from": "https://www.getepic.com/testimonials",
+      "to": "https://www.getepic.com/students",
+      "action": "auto",
+      "capture_id": "20260131-145710_002_auto",
+      "ts": "2026-01-31T14:57:14.362248"
+    },
+    {
+      "from": "https://www.getepic.com/students",
+      "to": "https://www.getepic.com/gift",
+      "action": "auto",
+      "capture_id": "20260131-145721_003_auto",
+      "ts": "2026-01-31T14:57:25.106387"
+    },
+    {
+      "from": "https://www.getepic.com/gift",
+      "to": "https://www.getepic.com/privacy",
+      "action": "auto",
+      "capture_id": "20260131-145727_004_auto",
+      "ts": "2026-01-31T14:57:37.914574"
+    },
+    {
+      "from": "https://www.getepic.com/privacy",
+      "to": "https://www.getepic.com/privacy",
+      "action": "auto",
+      "capture_id": "20260131-145740_005_auto",
+      "ts": "2026-01-31T14:57:53.922841"
+    },
+    {
+      "from": "https://www.getepic.com/privacy",
+      "to": "https://www.getepic.com/gift",
+      "action": "auto",
+      "capture_id": "20260131-145756_006_auto",
+      "ts": "2026-01-31T14:58:04.190617"
+    },
+    {
+      "from": "https://www.getepic.com/gift",
+      "to": "https://www.getepic.com/school-privacy-promise",
+      "action": "auto",
+      "capture_id": "20260131-145806_007_auto",
+      "ts": "2026-01-31T14:58:10.456724"
+    },
+    {
+      "from": "https://www.getepic.com/school-privacy-promise",
+      "to": "https://www.getepic.com/gift",
+      "action": "auto",
+      "capture_id": "20260131-145812_008_auto",
+      "ts": "2026-01-31T14:58:16.529390"
+    },
+    {
+      "from": "https://www.getepic.com/gift",
+      "to": "https://www.getepic.com/testimonials",
+      "action": "auto_click_2",
+      "capture_id": "20260131-145822_009_auto_click_2",
+      "ts": "2026-01-31T14:58:24.643802"
+    },
+    {
+      "from": "https://www.getepic.com/testimonials",
+      "to": "https://www.getepic.com/students",
+      "action": "auto",
+      "capture_id": "20260131-145824_010_auto",
+      "ts": "2026-01-31T14:58:28.724116"
+    },
+    {
+      "from": "https://www.getepic.com/students",
+      "to": "https://www.getepic.com/",
+      "action": "auto",
+      "capture_id": "20260131-145838_011_auto",
+      "ts": "2026-01-31T14:58:45.575991"
+    },
+    {
+      "from": "https://www.getepic.com/",
+      "to": "https://www.getepic.com/gift",
+      "action": "auto",
+      "capture_id": "20260131-145904_012_auto",
+      "ts": "2026-01-31T14:59:11.849389"
+    },
+    {
+      "from": "https://www.getepic.com/gift",
+      "to": "https://www.getepic.com/redeem",
+      "action": "auto_click_0",
+      "capture_id": "20260131-145930_013_auto_click_0",
+      "ts": "2026-01-31T14:59:32.063480"
+    },
+    {
+      "from": "https://www.getepic.com/redeem",
+      "to": "https://www.getepic.com/press",
+      "action": "auto",
+      "capture_id": "20260131-145937_014_auto",
+      "ts": "2026-01-31T14:59:41.149239"
+    },
+    {
+      "from": "https://www.getepic.com/press",
+      "to": "https://www.getepic.com/educator-resources",
+      "action": "auto",
+      "capture_id": "20260131-145943_015_auto",
+      "ts": "2026-01-31T14:59:48.472481"
+    }
+  ]
+}

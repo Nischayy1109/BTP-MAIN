@@ -1,0 +1,1947 @@
+{
+  "session_id": "session_20260131_160756",
+  "capture_id": "20260131-161808_011_auto",
+  "timestamp": "2026-01-31T16:18:11.576052",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.720)",
+  "sequence": 11,
+  "page": {
+    "url": "https://www.kaggle.com/game-arena",
+    "title": "Game Arena | Kaggle",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "TkFWc2MtYmp6TVBTVUlVQ1ZOQVZzYy1m",
+  "dom": {
+    "timestamp": "2026-01-31T10:48:10.786Z",
+    "url": "https://www.kaggle.com/game-arena",
+    "title": "Game Arena | Kaggle",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Game Arena",
+        "fontSize": "36px"
+      },
+      {
+        "tag": "H2",
+        "text": "Featured Stream",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "Top Game Arena Models",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "Game Benchmarks",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "What is Game Arena?",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "Environment",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Harness",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Visualizers",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Leaderboards",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H2",
+        "text": "Didn't find what you were looking for?",
+        "fontSize": "32px"
+      }
+    ],
+    "interactive_count": 39,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-JQDoe",
+          "iXfHEZ"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#site-content",
+        "text": "Skip tocontent",
+        "placeholder": null,
+        "visible": true,
+        "x": -9999,
+        "y": 12,
+        "width": 57,
+        "height": 39,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Return to Kaggle home page",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 68,
+        "y": 35,
+        "width": 82,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Home",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": "exploreHome",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 134,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Competitions",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/competitions",
+        "text": "emoji_eventsCompetitions",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 178,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Datasets",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/datasets",
+        "text": "table_chartDatasets",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 222,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Models",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/models",
+        "text": "tenancyModels",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 266,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Benchmarks",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/benchmarks",
+        "text": "leaderboardBenchmarks",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 310,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Game Arena",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/game-arena",
+        "text": "smart_toyGame Arena",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 354,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Code",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/code",
+        "text": "codeCode",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 398,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Discussions",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/discussions",
+        "text": "commentDiscussions",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 442,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Kaggle Learn",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/learn",
+        "text": "schoolLearn",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 486,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "More on Kaggle",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": "expand_moreMore",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 530,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-JQDoe",
+          "iXfHEZ"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#site-content",
+        "text": "Skip tocontent",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Return to Kaggle home page",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/account/login?phase=startSignInTab&returnUrl=%2Fgame-arena",
+        "text": "Sign In",
+        "placeholder": null,
+        "visible": true,
+        "x": 1079,
+        "y": 22,
+        "width": 94,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/account/login?phase=startRegisterTab&returnUrl=%2Fgame-arena",
+        "text": "Register",
+        "placeholder": null,
+        "visible": true,
+        "x": 1190,
+        "y": 22,
+        "width": 105,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-dTvVRJ",
+          "gSHFhQ"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/cookies",
+        "text": "Learn more",
+        "placeholder": null,
+        "visible": true,
+        "x": 1176,
+        "y": 865,
+        "width": 97,
+        "height": 23,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "o3's profile (opens in a new tab)",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/organizations/openai",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 189,
+        "y": 1383,
+        "width": 24,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "Grok 4's profile (opens in a new tab)",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/organizations/xai",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 189,
+        "y": 1459,
+        "width": 24,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "Gemini 2.5 Pro's profile (opens in a new tab)",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/organizations/google",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 189,
+        "y": 1535,
+        "width": 24,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols",
+          "notranslate"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Navigation menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "menu",
+        "placeholder": null,
+        "visible": true,
+        "x": 12,
+        "y": 8,
+        "width": 48,
+        "height": 48,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "\"Google Symbols\"",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-fgnnHK",
+          "PKjEX"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Create",
+        "placeholder": null,
+        "visible": true,
+        "x": 6,
+        "y": 75,
+        "width": 135,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-gNmOuq",
+          "fWLfxc"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "auto_awesome_motionView Active Events",
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": 848,
+        "width": 256,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols",
+          "notranslate"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Navigation menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "menu",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "\"Google Symbols\"",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "druOFB"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Sign In",
+        "placeholder": null,
+        "visible": true,
+        "x": 1079,
+        "y": 14,
+        "width": 94,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dWiDzy"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Register",
+        "placeholder": null,
+        "visible": true,
+        "x": 1190,
+        "y": 14,
+        "width": 105,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(32, 33, 36)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dWiDzy"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Leaderboard",
+        "placeholder": null,
+        "visible": true,
+        "x": 116,
+        "y": 238,
+        "width": 135,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(32, 33, 36)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiIconButton-root",
+          "MuiIconButton-sizeSmall",
+          "css-1j7qk7u"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Sort",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 890,
+        "y": 1310,
+        "width": 28,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Inter",
+          "color": "rgba(0, 0, 0, 0.54)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiIconButton-root",
+          "MuiIconButton-sizeSmall",
+          "css-1j7qk7u"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Sort",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1090,
+        "y": 1310,
+        "width": 28,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Inter",
+          "color": "rgba(0, 0, 0, 0.54)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dUDCus"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "arrow_right_altView More",
+        "placeholder": null,
+        "visible": true,
+        "x": 116,
+        "y": 1614,
+        "width": 127,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols",
+          "notranslate"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Collapse undefined",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "keyboard_arrow_up",
+        "placeholder": null,
+        "visible": true,
+        "x": 1262,
+        "y": 1747,
+        "width": 48,
+        "height": 48,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "\"Google Symbols\"",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "jwTgeH"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "articleRead Our Blog",
+        "placeholder": null,
+        "visible": true,
+        "x": 480,
+        "y": 2478,
+        "width": 152,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "jwTgeH"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Join Game Arena Discord",
+        "placeholder": null,
+        "visible": true,
+        "x": 648,
+        "y": 2478,
+        "width": 228,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "jwTgeH"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "question_markQ&A",
+        "placeholder": null,
+        "visible": true,
+        "x": 893,
+        "y": 2478,
+        "width": 86,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "jwTgeH"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "contactsHost a Game",
+        "placeholder": null,
+        "visible": true,
+        "x": 995,
+        "y": 2478,
+        "width": 142,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "jwTgeH"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "expand_lessSee Less",
+        "placeholder": null,
+        "visible": true,
+        "x": 116,
+        "y": 3179,
+        "width": 117,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "jwTgeH"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "contactsHost a Game",
+        "placeholder": null,
+        "visible": true,
+        "x": 642,
+        "y": 3444,
+        "width": 142,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r2:",
+        "classes": [
+          "MuiInputBase-input",
+          "MuiOutlinedInput-input",
+          "MuiInputBase-inputAdornedStart",
+          "css-r1vfnz"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search",
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r3:",
+        "classes": [
+          "MuiInputBase-input",
+          "MuiOutlinedInput-input",
+          "MuiInputBase-inputAdornedStart",
+          "css-r1vfnz"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search",
+        "visible": true,
+        "x": 168,
+        "y": 5,
+        "width": 881,
+        "height": 53,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 15,
+    "imagesWithoutAlt": 12,
+    "layout": {
+      "totalElements": 541,
+      "flexContainers": 32,
+      "gridContainers": 4,
+      "fixedElements": 3
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 3224,
+      "wordCount": 484
+    },
+    "focusable": [
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols"
+        ],
+        "text": "menu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-JQDoe",
+          "iXfHEZ"
+        ],
+        "text": "Skip tocontent"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-fgnnHK",
+          "PKjEX"
+        ],
+        "text": "Create"
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r2:",
+        "classes": [
+          "MuiInputBase-input",
+          "MuiOutlinedInput-input",
+          "MuiInputBase-inputAdornedStart"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "exploreHome"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "emoji_eventsCompetitions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "table_chartDatasets"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "tenancyModels"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "leaderboardBenchmarks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "smart_toyGame Arena"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "codeCode"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "commentDiscussions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "schoolLearn"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "expand_moreMore"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-gNmOuq",
+          "fWLfxc"
+        ],
+        "text": "auto_awesome_motionView Active Events"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols"
+        ],
+        "text": "menu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-JQDoe",
+          "iXfHEZ"
+        ],
+        "text": "Skip tocontent"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r3:",
+        "classes": [
+          "MuiInputBase-input",
+          "MuiOutlinedInput-input",
+          "MuiInputBase-inputAdornedStart"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "Sign In"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "druOFB"
+        ],
+        "text": "Sign In"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "Register"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dWiDzy"
+        ],
+        "text": "Register"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-dTvVRJ",
+          "gSHFhQ"
+        ],
+        "text": "Learn more"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dWiDzy"
+        ],
+        "text": "Leaderboard"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "MuiDataGrid-columnHeader",
+          "MuiDataGrid-columnHeader--alignCenter",
+          "MuiDataGrid-withBorderColor"
+        ],
+        "text": "#"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "MuiDataGrid-columnHeader",
+          "MuiDataGrid-withBorderColor",
+          "kaggle-data-grid--header"
+        ],
+        "text": "Model"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "MuiDataGrid-columnHeader",
+          "MuiDataGrid-columnHeader--alignRight",
+          "MuiDataGrid-columnHeader--sortable"
+        ],
+        "text": "Text Inputinfo"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiIconButton-root",
+          "MuiIconButton-sizeSmall"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "MuiDataGrid-columnHeader",
+          "MuiDataGrid-columnHeader--alignRight",
+          "MuiDataGrid-columnHeader--sortable"
+        ],
+        "text": "Text Input With Openingsinfo"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiIconButton-root",
+          "MuiIconButton-sizeSmall"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "MuiDataGrid-cell--withRenderer",
+          "MuiDataGrid-cell",
+          "MuiDataGrid-cell--textCenter"
+        ],
+        "text": "1"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "MuiDataGrid-cell--withRenderer",
+          "MuiDataGrid-cell",
+          "MuiDataGrid-cell--textLeft"
+        ],
+        "text": "o3"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "MuiDataGrid-cell--withRenderer",
+          "MuiDataGrid-cell",
+          "MuiDataGrid-cell--textCenter"
+        ],
+        "text": "2"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "MuiDataGrid-cell--withRenderer",
+          "MuiDataGrid-cell",
+          "MuiDataGrid-cell--textLeft"
+        ],
+        "text": "Grok 4"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "MuiDataGrid-cell--withRenderer",
+          "MuiDataGrid-cell",
+          "MuiDataGrid-cell--textCenter"
+        ],
+        "text": "2"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "MuiDataGrid-cell--withRenderer",
+          "MuiDataGrid-cell",
+          "MuiDataGrid-cell--textLeft"
+        ],
+        "text": "Gemini 2.5 Pro"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "is-emphasized",
+          "is-emphasized-cell",
+          "show-right-border"
+        ],
+        "text": "1397-73/+99"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": "1397-73/+99"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "MuiDataGrid-cell--withRenderer",
+          "MuiDataGrid-cell",
+          "MuiDataGrid-cell--textRight"
+        ],
+        "text": "1318-83/+89"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": "1318-83/+89"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "is-emphasized",
+          "is-emphasized-cell",
+          "show-right-border"
+        ],
+        "text": "1112-71/+90"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": "1112-71/+90"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "MuiDataGrid-cell--withRenderer",
+          "MuiDataGrid-cell",
+          "MuiDataGrid-cell--textRight"
+        ],
+        "text": "1046-82/+96"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": "1046-82/+96"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "is-emphasized",
+          "is-emphasized-cell",
+          "show-right-border"
+        ],
+        "text": "1061-67/+87"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": "1061-67/+87"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "MuiDataGrid-cell--withRenderer",
+          "MuiDataGrid-cell",
+          "MuiDataGrid-cell--textRight"
+        ],
+        "text": "1004-76/+88"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": "1004-76/+88"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dUDCus"
+        ],
+        "text": "arrow_right_altView More"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols"
+        ],
+        "text": "keyboard_arrow_up"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty"
+        ],
+        "text": "leaderboardChessKaggle · Last update 2 d"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty"
+        ],
+        "text": "leaderboardChess Text OpeningsKaggle · L"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty"
+        ],
+        "text": "leaderboardChess Text InputKaggle · Last"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "articleRead Our Blog"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "jwTgeH"
+        ],
+        "text": "articleRead Our Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "Join Game Arena Discord"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "jwTgeH"
+        ],
+        "text": "Join Game Arena Discord"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "question_markQ&A"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "jwTgeH"
+        ],
+        "text": "question_markQ&A"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "contactsHost a Game"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "jwTgeH"
+        ],
+        "text": "contactsHost a Game"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "jwTgeH"
+        ],
+        "text": "expand_lessSee Less"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "contactsHost a Game"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "jwTgeH"
+        ],
+        "text": "contactsHost a Game"
+      }
+    ],
+    "domStructureHash": "TkFWc2MtYmp6TVBTVUlVQ1ZOQVZzYy1m"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(252,253,253)",
+      "rgb(71,76,75)",
+      "rgb(222,209,124)",
+      "rgb(58,194,250)"
+    ],
+    "whitespace_ratio": 0.9685553928745729
+  },
+  "ui_events": []
+}

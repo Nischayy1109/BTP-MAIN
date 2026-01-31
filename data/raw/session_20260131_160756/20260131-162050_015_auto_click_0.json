@@ -1,0 +1,3648 @@
+{
+  "session_id": "session_20260131_160756",
+  "capture_id": "20260131-162050_015_auto_click_0",
+  "timestamp": "2026-01-31T16:21:03.625669",
+  "label": "auto_click_0",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.749)",
+  "sequence": 16,
+  "page": {
+    "url": "https://github.com/Kaggle/kagglehub",
+    "title": "GitHub - Kaggle/kagglehub: Python library to access Kaggle resources",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSSGVhZGVyTWt0Z2hlYWRlci1s",
+  "dom": {
+    "timestamp": "2026-01-31T10:50:50.834Z",
+    "url": "https://github.com/Kaggle/kagglehub",
+    "title": "GitHub - Kaggle/kagglehub: Python library to access Kaggle resources",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H2",
+        "text": "Navigation Menu",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H1",
+        "text": "Search code, repositories, users, issues, pull requests...",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H1",
+        "text": "Provide feedback",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H1",
+        "text": "Saved searches",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H2",
+        "text": "Use saved searches to filter your results more quickly",
+        "fontSize": "12px"
+      },
+      {
+        "tag": "H3",
+        "text": "License",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H1",
+        "text": "Kaggle/kagglehub",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Folders and files",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Latest commit",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "History",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Repository files navigation",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H1",
+        "text": "kagglehub",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Installation",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "Usage",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "Authenticate",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H4",
+        "text": "Option 1: kagglehub.login()",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H4",
+        "text": "Option 2: Environment variable",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H4",
+        "text": "Option 3: API token file",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H4",
+        "text": "Option 4: Google Colab secret",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H4",
+        "text": "Option 5: Legacy API credentials file",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H3",
+        "text": "Download Model",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Upload Model",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Load Dataset",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H4",
+        "text": "KaggleDatasetAdapter.PANDAS",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H4",
+        "text": "KaggleDatasetAdapter.HUGGING_FACE",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H4",
+        "text": "KaggleDatasetAdapter.POLARS",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H3",
+        "text": "Download Dataset",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Upload Dataset",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Download Competition",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Download Notebook Outputs",
+        "fontSize": "20px"
+      }
+    ],
+    "interactive_count": 56,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "px-2",
+          "py-4",
+          "color-bg-accent-emphasis",
+          "color-fg-on-emphasis",
+          "show-on-focus"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#start-of-content",
+        "text": "Skip to content",
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": 0,
+        "width": 1,
+        "height": 1,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(9, 105, 218)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mr-lg-3",
+          "color-fg-inherit",
+          "flex-order-2",
+          "js-prevent-focus-on-mobile-nav"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Homepage",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 32,
+        "y": 19,
+        "width": 32,
+        "height": 34,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "HeaderMenu-link",
+          "HeaderMenu-button",
+          "d-inline-flex",
+          "f5",
+          "no-underline"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/login?return_to=https%3A%2F%2Fgithub.com%2FKaggle%2Fkagglehub",
+        "text": "Sign in",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://github.com/features/copilot",
+        "text": "GitHub CopilotWrite better code with AI",
+        "placeholder": null,
+        "visible": true,
+        "x": 117,
+        "y": 118,
+        "width": 241,
+        "height": 45,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(31, 35, 40)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://github.com/features/spark",
+        "text": "GitHub SparkBuild and deploy intelligent apps",
+        "placeholder": null,
+        "visible": true,
+        "x": 117,
+        "y": 183,
+        "width": 241,
+        "height": 45,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(31, 35, 40)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://github.com/features/models",
+        "text": "GitHub ModelsManage and compare prompts",
+        "placeholder": null,
+        "visible": true,
+        "x": 117,
+        "y": 247,
+        "width": 241,
+        "height": 45,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(31, 35, 40)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://github.com/mcp",
+        "text": "MCP RegistryNewIntegrate external tools",
+        "placeholder": null,
+        "visible": true,
+        "x": 117,
+        "y": 311,
+        "width": 241,
+        "height": 45,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(31, 35, 40)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://github.com/features/actions",
+        "text": "ActionsAutomate any workflow",
+        "placeholder": null,
+        "visible": true,
+        "x": 397,
+        "y": 118,
+        "width": 198,
+        "height": 45,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(31, 35, 40)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://github.com/features/codespaces",
+        "text": "CodespacesInstant dev environments",
+        "placeholder": null,
+        "visible": true,
+        "x": 397,
+        "y": 183,
+        "width": 198,
+        "height": 45,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(31, 35, 40)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://github.com/features/issues",
+        "text": "IssuesPlan and track work",
+        "placeholder": null,
+        "visible": true,
+        "x": 397,
+        "y": 247,
+        "width": 198,
+        "height": 45,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(31, 35, 40)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://github.com/features/code-review",
+        "text": "Code ReviewManage code changes",
+        "placeholder": null,
+        "visible": true,
+        "x": 397,
+        "y": 311,
+        "width": 198,
+        "height": 45,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(31, 35, 40)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://github.com/security/advanced-security",
+        "text": "GitHub Advanced SecurityFind and fix vulnerabilities",
+        "placeholder": null,
+        "visible": true,
+        "x": 635,
+        "y": 118,
+        "width": 228,
+        "height": 45,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(31, 35, 40)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://github.com/security/advanced-security/code-security",
+        "text": "Code securitySecure your code as you build",
+        "placeholder": null,
+        "visible": true,
+        "x": 635,
+        "y": 183,
+        "width": 228,
+        "height": 45,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(31, 35, 40)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://github.com/security/advanced-security/secret-protection",
+        "text": "Secret protectionStop leaks before they start",
+        "placeholder": null,
+        "visible": true,
+        "x": 635,
+        "y": 247,
+        "width": 228,
+        "height": 45,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(31, 35, 40)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://github.com/why-github",
+        "text": "Why GitHub",
+        "placeholder": null,
+        "visible": true,
+        "x": 943,
+        "y": 118,
+        "width": 158,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(31, 35, 40)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://docs.github.com",
+        "text": "Documentation",
+        "placeholder": null,
+        "visible": true,
+        "x": 943,
+        "y": 162,
+        "width": 158,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(31, 35, 40)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://github.blog",
+        "text": "Blog",
+        "placeholder": null,
+        "visible": true,
+        "x": 943,
+        "y": 205,
+        "width": 158,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(31, 35, 40)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://github.blog/changelog",
+        "text": "Changelog",
+        "placeholder": null,
+        "visible": true,
+        "x": 943,
+        "y": 249,
+        "width": 158,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(31, 35, 40)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://github.com/marketplace",
+        "text": "Marketplace",
+        "placeholder": null,
+        "visible": true,
+        "x": 943,
+        "y": 292,
+        "width": 158,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(31, 35, 40)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://github.com/features",
+        "text": "View all features",
+        "placeholder": null,
+        "visible": true,
+        "x": 117,
+        "y": 403,
+        "width": 983,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(31, 35, 40)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "HeaderMktg-backdrop",
+          "d-lg-none",
+          "border-0",
+          "position-fixed",
+          "top-0"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Toggle navigation",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Toggle navigation",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(240, 240, 240)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "js-details-target",
+          "js-nav-padding-recalculate",
+          "js-header-menu-toggle",
+          "Button--link",
+          "Button--medium"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Toggle navigation",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "icon-button-7a5dad43-5a8c-458d-ab77-c51597859d90",
+        "classes": [
+          "Button",
+          "Button--iconOnly",
+          "Button--invisible",
+          "Button--medium",
+          "AppHeader-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(89, 99, 110)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-grid"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "NavDropdown-module__button__vgiCKGy",
+          "js-details-target"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Platform",
+        "placeholder": null,
+        "visible": true,
+        "x": 80,
+        "y": 16,
+        "width": 96,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "NavDropdown-module__button__vgiCKGy",
+          "js-details-target"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Solutions",
+        "placeholder": null,
+        "visible": true,
+        "x": 176,
+        "y": 16,
+        "width": 101,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "NavDropdown-module__button__vgiCKGy",
+          "js-details-target"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Resources",
+        "placeholder": null,
+        "visible": true,
+        "x": 277,
+        "y": 16,
+        "width": 107,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "NavDropdown-module__button__vgiCKGy",
+          "js-details-target"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Open Source",
+        "placeholder": null,
+        "visible": true,
+        "x": 384,
+        "y": 16,
+        "width": 128,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "NavDropdown-module__button__vgiCKGy",
+          "js-details-target"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Enterprise",
+        "placeholder": null,
+        "visible": true,
+        "x": 512,
+        "y": 16,
+        "width": 107,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "header-search-button",
+          "placeholder",
+          "input-button",
+          "form-control",
+          "d-flex"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Search or jump to…",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Search or jump to...",
+        "placeholder": "Search or jump to...",
+        "visible": true,
+        "x": 793,
+        "y": 21,
+        "width": 318,
+        "height": 30,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "-apple-system",
+          "color": "rgba(255, 255, 255, 0.75)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "query-builder-test-clear-button",
+        "classes": [
+          "Button",
+          "Button--iconOnly",
+          "Button--invisible",
+          "Button--medium",
+          "mr-1"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(89, 99, 110)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "close-button",
+          "Overlay-closeButton"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Close",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(89, 99, 110)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "grid"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Cancel",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(37, 41, 46)",
+          "backgroundColor": "rgb(246, 248, 250)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn-primary",
+          "btn"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "submit",
+        "href": null,
+        "text": "Submit feedback",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(31, 136, 61)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "close-button",
+          "Overlay-closeButton"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Close",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(89, 99, 110)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "grid"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Cancel",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(37, 41, 46)",
+          "backgroundColor": "rgb(246, 248, 250)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn-primary",
+          "btn"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "submit",
+        "href": null,
+        "text": "Create saved search",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(31, 136, 61)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "icon-button-02b54b30-5ef1-4a3d-b574-02f9abd914ca",
+        "classes": [
+          "Button",
+          "Button--iconOnly",
+          "Button--invisible",
+          "Button--medium",
+          "AppHeader-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 1287,
+        "y": 20,
+        "width": 32,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(89, 99, 110)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-grid"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sr-only",
+          "js-header-menu-focus-trap",
+          "d-block",
+          "d-lg-none"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Resetting focus",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(240, 240, 240)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "icon-button-e0023f1a-ae9b-41cc-be87-4e8305062382",
+        "classes": [
+          "Button",
+          "Button--iconOnly",
+          "Button--invisible",
+          "Button--medium",
+          "flash-close"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(89, 99, 110)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "grid"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "action-menu-66d45393-7b72-4490-952e-6e53992f6fb9-button",
+        "classes": [
+          "Button",
+          "Button--iconOnly",
+          "Button--secondary",
+          "Button--medium",
+          "UnderlineNav-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 1287,
+        "y": 142,
+        "width": 32,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(89, 99, 110)",
+          "backgroundColor": "rgb(246, 248, 250)",
+          "display": "inline-grid"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "js-site-search-type-field"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "type",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "query-builder-test",
+        "classes": [
+          "FormControl-input",
+          "QueryBuilder-Input",
+          "FormControl-medium"
+        ],
+        "role": "combobox",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "query-builder-test",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "-apple-system",
+          "color": "rgba(0, 0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "authenticity_token",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "include_email",
+        "classes": [
+          "form-control",
+          "mr-2"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Include my email address so I can be contacted",
+          "hidden": null
+        },
+        "name": "include_email",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(31, 35, 40)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "authenticity_token",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "custom_scope_id",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "custom_scope_id",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "custom_scope_name",
+        "classes": [
+          "form-control"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "custom_scope_name",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "github-ruby",
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(31, 35, 40)",
+          "backgroundColor": "rgb(246, 248, 250)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "custom_scope_query",
+        "classes": [
+          "form-control"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "custom_scope_query",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "(repo:mona/a OR repo:mona/b) AND lang:python",
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(31, 35, 40)",
+          "backgroundColor": "rgb(246, 248, 250)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "prc-components-Input-IwWrt"
+        ],
+        "role": "combobox",
+        "aria": {
+          "label": "Go to file",
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Go to file",
+        "visible": true,
+        "x": 674,
+        "y": 207,
+        "width": 158,
+        "height": 30,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(31, 35, 40)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "feedback",
+        "classes": [
+          "form-control",
+          "width-full",
+          "mb-2"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "feedback",
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(31, 35, 40)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "query-builder-test-label",
+        "classes": [
+          "FormControl-label",
+          "sr-only"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Search",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(31, 35, 40)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Include my email address so I can be contacted",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(31, 35, 40)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Name",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(31, 35, 40)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Query",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(31, 35, 40)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": null,
+        "method": "get",
+        "input_count": 1
+      },
+      {
+        "action": "/search/feedback",
+        "method": "post",
+        "input_count": 3
+      },
+      {
+        "action": "/search/custom_scopes",
+        "method": "post",
+        "input_count": 5
+      }
+    ],
+    "images_count": 23,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 2935,
+      "flexContainers": 94,
+      "gridContainers": 0,
+      "fixedElements": 4
+    },
+    "accessibility": {
+      "linksWithoutText": 15
+    },
+    "textDensity": {
+      "totalTextLength": 21048,
+      "wordCount": 2513
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "px-2",
+          "py-4",
+          "color-bg-accent-emphasis"
+        ],
+        "text": "Skip to content"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "HeaderMktg-backdrop",
+          "d-lg-none",
+          "border-0"
+        ],
+        "text": "Toggle navigation"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "js-details-target",
+          "js-nav-padding-recalculate",
+          "js-header-menu-toggle"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mr-lg-3",
+          "color-fg-inherit",
+          "flex-order-2"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "HeaderMenu-link",
+          "HeaderMenu-button",
+          "d-inline-flex"
+        ],
+        "text": "Sign in"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "icon-button-7a5dad43-5a8c-458d-ab77-c51597859d90",
+        "classes": [
+          "Button",
+          "Button--iconOnly",
+          "Button--invisible"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "NavDropdown-module__button__vgiCKGy",
+          "js-details-target"
+        ],
+        "text": "Platform"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "GitHub CopilotWrite better code with AI"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "GitHub SparkBuild and deploy intelligent"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "GitHub ModelsManage and compare prompts"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "MCP RegistryNewIntegrate external tools"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "ActionsAutomate any workflow"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "CodespacesInstant dev environments"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "IssuesPlan and track work"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Code ReviewManage code changes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "GitHub Advanced SecurityFind and fix vul"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Code securitySecure your code as you bui"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Secret protectionStop leaks before they "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Why GitHub"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Documentation"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Changelog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Marketplace"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "View all features"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "NavDropdown-module__button__vgiCKGy",
+          "js-details-target"
+        ],
+        "text": "Solutions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Enterprises"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Small and medium teams"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Startups"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Nonprofits"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "App Modernization"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "DevSecOps"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "DevOps"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "CI/CD"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "View all use cases"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Healthcare"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Financial services"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Manufacturing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Government"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "View all industries"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "View all solutions"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "NavDropdown-module__button__vgiCKGy",
+          "js-details-target"
+        ],
+        "text": "Resources"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "AI"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Software Development"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "DevOps"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Security"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "View all topics"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Customer stories"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Events & webinars"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Ebooks & reports"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Business insights"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "GitHub Skills"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Documentation"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Customer support"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Community forum"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Trust center"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Partners"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "NavDropdown-module__button__vgiCKGy",
+          "js-details-target"
+        ],
+        "text": "Open Source"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "GitHub SponsorsFund open source develope"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Security Lab"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Maintainer Community"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Accelerator"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Archive Program"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Topics"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Trending"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Collections"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "NavDropdown-module__button__vgiCKGy",
+          "js-details-target"
+        ],
+        "text": "Enterprise"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Enterprise platformAI-powered developer "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "GitHub Advanced SecurityEnterprise-grade"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Copilot for BusinessEnterprise-grade AI "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD"
+        ],
+        "text": "Premium SupportEnterprise-grade 24/7 sup"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "NavLink-module__link__oSrJNoD",
+          "MarketingNavigation-module__navLink__YMEM0th"
+        ],
+        "text": "Pricing"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "header-search-button",
+          "placeholder",
+          "input-button"
+        ],
+        "text": "Search or jump to..."
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "js-site-search-type-field"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "query-builder-test",
+        "classes": [
+          "FormControl-input",
+          "QueryBuilder-Input",
+          "FormControl-medium"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "query-builder-test-clear-button",
+        "classes": [
+          "Button",
+          "Button--iconOnly",
+          "Button--invisible"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "UL",
+        "id": "query-builder-test-results",
+        "classes": [
+          "ActionListWrap",
+          "QueryBuilder-ListWrap"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link",
+          "color-fg-accent",
+          "text-normal"
+        ],
+        "text": "Search syntax tips"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "close-button",
+          "Overlay-closeButton"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "feedback",
+        "classes": [
+          "form-control",
+          "width-full",
+          "mb-2"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "include_email",
+        "classes": [
+          "form-control",
+          "mr-2"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn"
+        ],
+        "text": "Cancel"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn-primary",
+          "btn"
+        ],
+        "text": "Submit feedback"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "close-button",
+          "Overlay-closeButton"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "custom_scope_id",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "custom_scope_name",
+        "classes": [
+          "form-control"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "custom_scope_query",
+        "classes": [
+          "form-control"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--inTextBlock"
+        ],
+        "text": "documentation"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn"
+        ],
+        "text": "Cancel"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn-primary",
+          "btn"
+        ],
+        "text": "Create saved search"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "HeaderMenu-link",
+          "HeaderMenu-link--sign-in",
+          "HeaderMenu-button"
+        ],
+        "text": "Sign in"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "HeaderMenu-link",
+          "HeaderMenu-link--sign-up",
+          "HeaderMenu-button"
+        ],
+        "text": "Sign up"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "icon-button-02b54b30-5ef1-4a3d-b574-02f9abd914ca",
+        "classes": [
+          "Button",
+          "Button--iconOnly",
+          "Button--invisible"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sr-only",
+          "js-header-menu-focus-trap",
+          "d-block"
+        ],
+        "text": "Resetting focus"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--inTextBlock"
+        ],
+        "text": "Reload"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--inTextBlock"
+        ],
+        "text": "Reload"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--inTextBlock"
+        ],
+        "text": "Reload"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "icon-button-e0023f1a-ae9b-41cc-be87-4e8305062382",
+        "classes": [
+          "Button",
+          "Button--iconOnly",
+          "Button--invisible"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "url",
+          "fn"
+        ],
+        "text": "Kaggle"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "kagglehub"
+      },
+      {
+        "tag": "A",
+        "id": "repository-details-watch-button",
+        "classes": [
+          "btn-sm",
+          "btn"
+        ],
+        "text": "Notifications"
+      },
+      {
+        "tag": "A",
+        "id": "fork-button",
+        "classes": [
+          "btn-sm",
+          "btn"
+        ],
+        "text": "Fork 106"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "tooltipped",
+          "tooltipped-sw",
+          "btn-sm"
+        ],
+        "text": "Star 395"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--muted"
+        ],
+        "text": "Apache-2.0 license"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary",
+          "no-underline",
+          "mr-3"
+        ],
+        "text": "395 stars"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary",
+          "no-underline",
+          "mr-3"
+        ],
+        "text": "106 forks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary",
+          "no-underline",
+          "mr-3"
+        ],
+        "text": "Branches"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary",
+          "no-underline",
+          "d-inline-block"
+        ],
+        "text": "Tags"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary",
+          "no-underline",
+          "d-inline-block"
+        ],
+        "text": "Activity"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "tooltipped",
+          "tooltipped-sw",
+          "btn-sm"
+        ],
+        "text": "Star"
+      },
+      {
+        "tag": "A",
+        "id": "files-overview-watch-button",
+        "classes": [
+          "btn-sm",
+          "btn",
+          "btn-block"
+        ],
+        "text": "Notifications"
+      },
+      {
+        "tag": "A",
+        "id": "code-tab",
+        "classes": [
+          "UnderlineNav-item",
+          "no-wrap",
+          "js-responsive-underlinenav-item"
+        ],
+        "text": "Code"
+      },
+      {
+        "tag": "A",
+        "id": "issues-tab",
+        "classes": [
+          "UnderlineNav-item",
+          "no-wrap",
+          "js-responsive-underlinenav-item"
+        ],
+        "text": "Issues 17"
+      },
+      {
+        "tag": "A",
+        "id": "pull-requests-tab",
+        "classes": [
+          "UnderlineNav-item",
+          "no-wrap",
+          "js-responsive-underlinenav-item"
+        ],
+        "text": "Pull requests 4"
+      },
+      {
+        "tag": "A",
+        "id": "actions-tab",
+        "classes": [
+          "UnderlineNav-item",
+          "no-wrap",
+          "js-responsive-underlinenav-item"
+        ],
+        "text": "Actions"
+      },
+      {
+        "tag": "A",
+        "id": "security-tab",
+        "classes": [
+          "UnderlineNav-item",
+          "no-wrap",
+          "js-responsive-underlinenav-item"
+        ],
+        "text": "Security 0"
+      },
+      {
+        "tag": "A",
+        "id": "insights-tab",
+        "classes": [
+          "UnderlineNav-item",
+          "no-wrap",
+          "js-responsive-underlinenav-item"
+        ],
+        "text": "Insights"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "action-menu-66d45393-7b72-4490-952e-6e53992f6fb9-button",
+        "classes": [
+          "Button",
+          "Button--iconOnly",
+          "Button--secondary"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": "item-b3adcec7-30cc-4e42-9f10-5a736caed86e",
+        "classes": [
+          "ActionListContent",
+          "ActionListContent--visual16"
+        ],
+        "text": "Code"
+      },
+      {
+        "tag": "A",
+        "id": "item-370c122a-2cb3-473c-ae59-4c1904fe1486",
+        "classes": [
+          "ActionListContent",
+          "ActionListContent--visual16"
+        ],
+        "text": "Issues"
+      },
+      {
+        "tag": "A",
+        "id": "item-b0d577b0-d8f0-4a41-b80d-a70247aef3cf",
+        "classes": [
+          "ActionListContent",
+          "ActionListContent--visual16"
+        ],
+        "text": "Pull requests"
+      },
+      {
+        "tag": "A",
+        "id": "item-92c6d2aa-7ad1-4aaf-a18c-75b6ae4798b6",
+        "classes": [
+          "ActionListContent",
+          "ActionListContent--visual16"
+        ],
+        "text": "Actions"
+      },
+      {
+        "tag": "A",
+        "id": "item-9e8a6e59-c05e-4257-8d0e-0de7d02a460d",
+        "classes": [
+          "ActionListContent",
+          "ActionListContent--visual16"
+        ],
+        "text": "Security"
+      },
+      {
+        "tag": "A",
+        "id": "item-8da89461-faaf-4d37-9047-54e5f8aa64ff",
+        "classes": [
+          "ActionListContent",
+          "ActionListContent--visual16"
+        ],
+        "text": "Insights"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "ref-picker-repos-header-ref-selector",
+        "classes": [
+          "prc-Button-ButtonBase-9n-Xk",
+          "overview-ref-selector",
+          "width-full"
+        ],
+        "text": "main"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "prc-Button-ButtonBase-9n-Xk",
+          "OverviewContent-module__Button__utjNMco"
+        ],
+        "text": "36 Branches"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "prc-Button-ButtonBase-9n-Xk",
+          "OverviewContent-module__Button__utjNMco"
+        ],
+        "text": "39 Tags"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "prc-Button-ButtonBase-9n-Xk",
+          "OverviewContent-module__Button_1__dWIFM0U"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "prc-Button-ButtonBase-9n-Xk",
+          "OverviewContent-module__Button_1__dWIFM0U"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "prc-components-Input-IwWrt"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "prc-Button-ButtonBase-9n-Xk"
+        ],
+        "text": "Go to file"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "_R_75ab_",
+        "classes": [
+          "prc-Button-ButtonBase-9n-Xk"
+        ],
+        "text": "Code"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "_R_95ab_",
+        "classes": [
+          "prc-Button-ButtonBase-9n-Xk",
+          "prc-Button-IconButton-fyge7"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link__StyledLink-sc-1syctfj-0",
+          "prc-Link-Link-9ZwDx"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link__StyledLink-sc-1syctfj-0",
+          "iIGVMW",
+          "AuthorAvatar-module__authorHoverableLink__PQkaY2e"
+        ],
+        "text": "rosbo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary"
+        ],
+        "text": "Release 0.4.2 ("
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "issue-link",
+          "js-issue-link"
+        ],
+        "text": "#282"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary"
+        ],
+        "text": ")"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "prc-Button-ButtonBase-9n-Xk",
+          "LatestCommit-module__IconButton__bYWqUkN",
+          "prc-Button-IconButton-fyge7"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "prc-Button-ButtonBase-9n-Xk",
+          "IconButton__StyledIconButton-sc-i53dt6-0",
+          "kwwnfu"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary",
+          "prc-Link-Link-9ZwDx"
+        ],
+        "text": "bd2e2c4"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "prc-Button-ButtonBase-9n-Xk",
+          "d-none",
+          "d-lg-flex"
+        ],
+        "text": "211 Commits"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "prc-Button-ButtonBase-9n-Xk",
+          "LatestCommit-module__IconButton__bYWqUkN",
+          "prc-Button-IconButton-fyge7"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "prc-Button-ButtonBase-9n-Xk",
+          "LinkButton-module__linkButton__JN9f0Tw",
+          "flex-items-center"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--primary"
+        ],
+        "text": ".vscode"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--primary"
+        ],
+        "text": ".vscode"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary"
+        ],
+        "text": "Add"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary"
+        ],
+        "text": "load_dataset"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary"
+        ],
+        "text": "to"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary"
+        ],
+        "text": "kagglehub"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary"
+        ],
+        "text": "module ("
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "issue-link",
+          "js-issue-link"
+        ],
+        "text": "#197"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary"
+        ],
+        "text": ")"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--primary"
+        ],
+        "text": "integration_tests"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--primary"
+        ],
+        "text": "integration_tests"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary"
+        ],
+        "text": "Use kagglesdk ("
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "issue-link",
+          "js-issue-link"
+        ],
+        "text": "#268"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary"
+        ],
+        "text": ")"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--primary"
+        ],
+        "text": "src/kagglehub"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--primary"
+        ],
+        "text": "src/kagglehub"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary"
+        ],
+        "text": "Release 0.4.2 ("
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "issue-link",
+          "js-issue-link"
+        ],
+        "text": "#282"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary"
+        ],
+        "text": ")"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--primary"
+        ],
+        "text": "stubs/datasets"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--primary"
+        ],
+        "text": "stubs/datasets"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary"
+        ],
+        "text": "Add"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary"
+        ],
+        "text": "load_dataset"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary"
+        ],
+        "text": "implementation ("
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "issue-link",
+          "js-issue-link"
+        ],
+        "text": "#192"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary"
+        ],
+        "text": ")"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--primary"
+        ],
+        "text": "tests"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--primary"
+        ],
+        "text": "tests"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary"
+        ],
+        "text": "Add"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary"
+        ],
+        "text": "set_kaggle_credentials"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary"
+        ],
+        "text": "back ("
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "issue-link",
+          "js-issue-link"
+        ],
+        "text": "#281"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary"
+        ],
+        "text": ")"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--primary"
+        ],
+        "text": "tools"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--primary"
+        ],
+        "text": "tools"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary"
+        ],
+        "text": "[FIXIT]Fix version validation regex. ("
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "issue-link",
+          "js-issue-link"
+        ],
+        "text": "#269"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary"
+        ],
+        "text": ")"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--primary"
+        ],
+        "text": ".dockerignore"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--primary"
+        ],
+        "text": ".dockerignore"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary"
+        ],
+        "text": "Fix docker-hatch permission failure ("
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "issue-link",
+          "js-issue-link"
+        ],
+        "text": "#189"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary"
+        ],
+        "text": ")"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--primary"
+        ],
+        "text": ".gitignore"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--primary"
+        ],
+        "text": ".gitignore"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary"
+        ],
+        "text": "Add .idea to .gitignore ("
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "issue-link",
+          "js-issue-link"
+        ],
+        "text": "#234"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary"
+        ],
+        "text": ")"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--primary"
+        ],
+        "text": "CHANGELOG.md"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--primary"
+        ],
+        "text": "CHANGELOG.md"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Link--secondary"
+        ],
+        "text": "Release 0.4.2 ("
+      }
+    ],
+    "domStructureHash": "SEVBREVSSGVhZGVyTWt0Z2hlYWRlci1s"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(242,244,246)",
+      "rgb(43,47,52)",
+      "rgb(254,254,254)",
+      "rgb(227,230,233)"
+    ],
+    "whitespace_ratio": 0.9615343358548886
+  },
+  "ui_events": []
+}

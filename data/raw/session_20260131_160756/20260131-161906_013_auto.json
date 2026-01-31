@@ -1,0 +1,1776 @@
+{
+  "session_id": "session_20260131_160756",
+  "capture_id": "20260131-161906_013_auto",
+  "timestamp": "2026-01-31T16:19:09.181309",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.714)",
+  "sequence": 13,
+  "page": {
+    "url": "https://www.kaggle.com/code/laurentlanteigne/hull-starter-notebook#Prediction-Function-via-Kaggle-Server",
+    "title": "Hull Starter Notebook",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "TkFWc2MtYmp6TVBTZm10UkJKTkFWc2Mt",
+  "dom": {
+    "timestamp": "2026-01-31T10:49:08.458Z",
+    "url": "https://www.kaggle.com/code/laurentlanteigne/hull-starter-notebook#Prediction-Function-via-Kaggle-Server",
+    "title": "Hull Starter Notebook",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Hull Starter Notebook",
+        "fontSize": "36px"
+      },
+      {
+        "tag": "H2",
+        "text": "Hull Starter Notebook",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "Runtime",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H2",
+        "text": "Input",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H2",
+        "text": "Language",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H2",
+        "text": "Table of Contents",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H2",
+        "text": "License",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H2",
+        "text": "Continue exploring",
+        "fontSize": "24px"
+      }
+    ],
+    "interactive_count": 35,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-JQDoe",
+          "iXfHEZ"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#site-content",
+        "text": "Skip tocontent",
+        "placeholder": null,
+        "visible": true,
+        "x": -9999,
+        "y": 12,
+        "width": 57,
+        "height": 39,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Return to Kaggle home page",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 68,
+        "y": 35,
+        "width": 82,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Home",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": "exploreHome",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 134,
+        "width": 60,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Competitions",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/competitions",
+        "text": "emoji_eventsCompetitions",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 178,
+        "width": 60,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Datasets",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/datasets",
+        "text": "table_chartDatasets",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 222,
+        "width": 60,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Models",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/models",
+        "text": "tenancyModels",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 266,
+        "width": 60,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Benchmarks",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/benchmarks",
+        "text": "leaderboardBenchmarks",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 310,
+        "width": 60,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Game Arena",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/game-arena",
+        "text": "smart_toyGame Arena",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 354,
+        "width": 60,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Code",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/code",
+        "text": "codeCode",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 398,
+        "width": 60,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Discussions",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/discussions",
+        "text": "commentDiscussions",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 442,
+        "width": 60,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Kaggle Learn",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/learn",
+        "text": "schoolLearn",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 486,
+        "width": 60,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "More on Kaggle",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": "expand_moreMore",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 530,
+        "width": 60,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-JQDoe",
+          "iXfHEZ"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#site-content",
+        "text": "Skip tocontent",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Return to Kaggle home page",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/account/login?phase=startSignInTab&returnUrl=%2Fcode%2Flaurentlanteigne%2Fhull-starter-notebook",
+        "text": "Sign In",
+        "placeholder": null,
+        "visible": true,
+        "x": 1079,
+        "y": 22,
+        "width": 94,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/account/login?phase=startRegisterTab&returnUrl=%2Fcode%2Flaurentlanteigne%2Fhull-starter-notebook",
+        "text": "Register",
+        "placeholder": null,
+        "visible": true,
+        "x": 1190,
+        "y": 22,
+        "width": 105,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-dTvVRJ",
+          "gSHFhQ"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/cookies",
+        "text": "Learn more",
+        "placeholder": null,
+        "visible": true,
+        "x": 1176,
+        "y": 865,
+        "width": 97,
+        "height": 23,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Laurent Lanteigne's profile",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/laurentlanteigne",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 116,
+        "y": -8093,
+        "width": 32,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-cOpnSz",
+          "Ckeny",
+          "sc-cXNYkX",
+          "dTdWeE"
+        ],
+        "role": null,
+        "aria": {
+          "label": "[object Object] opens in new window",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Copied from private notebook (+192,-91)",
+        "placeholder": null,
+        "visible": true,
+        "x": 116,
+        "y": -7955,
+        "width": 894,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(95, 99, 104)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary",
+          "Mui-selected",
+          "sc-gzDksD"
+        ],
+        "role": "tab",
+        "aria": {
+          "label": "Notebook, 1 of 5",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/code/laurentlanteigne/hull-starter-notebook/notebook",
+        "text": "Notebook",
+        "placeholder": null,
+        "visible": true,
+        "x": 128,
+        "y": 112,
+        "width": 74,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 190, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols",
+          "notranslate"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Navigation menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "menu",
+        "placeholder": null,
+        "visible": true,
+        "x": 12,
+        "y": 8,
+        "width": 48,
+        "height": 48,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "\"Google Symbols\"",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-fgnnHK",
+          "bvKQJt"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Create",
+        "placeholder": null,
+        "visible": true,
+        "x": 12,
+        "y": 75,
+        "width": 48,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-gNmOuq",
+          "fWLfxc"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "auto_awesome_motionView Active Events",
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": 848,
+        "width": 68,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols",
+          "notranslate"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Navigation menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "menu",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "\"Google Symbols\"",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "druOFB"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Sign In",
+        "placeholder": null,
+        "visible": true,
+        "x": 1079,
+        "y": 14,
+        "width": 94,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dWiDzy"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Register",
+        "placeholder": null,
+        "visible": true,
+        "x": 1190,
+        "y": 14,
+        "width": 105,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(32, 33, 36)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "bqqXjS",
+          "eykFIL"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Upvote",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "arrow_drop_up",
+        "placeholder": null,
+        "visible": true,
+        "x": 936,
+        "y": 70,
+        "width": 36,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-fqMPVk",
+          "bqqXjS",
+          "caShFN"
+        ],
+        "role": null,
+        "aria": {
+          "label": "1703 votes",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "1703",
+        "placeholder": null,
+        "visible": true,
+        "x": 972,
+        "y": 70,
+        "width": 54,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "ffQPbd",
+          "sc-cJTrPv",
+          "sc-fsceyD",
+          "fgyoCS"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Copy & Edit",
+        "placeholder": null,
+        "visible": true,
+        "x": 1042,
+        "y": 70,
+        "width": 111,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(32, 33, 36)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dWiDzy",
+          "sc-bKHTDK",
+          "sc-esQGmS",
+          "hteqtq"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "1924",
+        "placeholder": null,
+        "visible": true,
+        "x": 1153,
+        "y": 70,
+        "width": 59,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(32, 33, 36)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols",
+          "notranslate"
+        ],
+        "role": null,
+        "aria": {
+          "label": "More options for this notebook",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "more_vert",
+        "placeholder": null,
+        "visible": true,
+        "x": 1262,
+        "y": 64,
+        "width": 48,
+        "height": 48,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "\"Google Symbols\"",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "jwTgeH"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "historyVersion 8 of 8",
+        "placeholder": null,
+        "visible": true,
+        "x": 1040,
+        "y": -7766,
+        "width": 151,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "notebook-side-bar-trigger",
+        "classes": [
+          "sc-koBvLg",
+          "kdyqor",
+          "google-symbols",
+          "notranslate"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Collapse Sidebar",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "chevron_right",
+        "placeholder": null,
+        "visible": true,
+        "x": 1211,
+        "y": -7770,
+        "width": 36,
+        "height": 36,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "\"Google Symbols\"",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r6v:",
+        "classes": [
+          "MuiInputBase-input",
+          "MuiOutlinedInput-input",
+          "MuiInputBase-inputAdornedStart",
+          "css-r1vfnz"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search",
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r70:",
+        "classes": [
+          "MuiInputBase-input",
+          "MuiOutlinedInput-input",
+          "MuiInputBase-inputAdornedStart",
+          "css-r1vfnz"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search",
+        "visible": true,
+        "x": 168,
+        "y": 5,
+        "width": 881,
+        "height": 53,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 9,
+    "imagesWithoutAlt": 5,
+    "layout": {
+      "totalElements": 518,
+      "flexContainers": 3,
+      "gridContainers": 0,
+      "fixedElements": 3
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 1501,
+      "wordCount": 206
+    },
+    "focusable": [
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols"
+        ],
+        "text": "menu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-JQDoe",
+          "iXfHEZ"
+        ],
+        "text": "Skip tocontent"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-fgnnHK",
+          "bvKQJt"
+        ],
+        "text": "Create"
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r6v:",
+        "classes": [
+          "MuiInputBase-input",
+          "MuiOutlinedInput-input",
+          "MuiInputBase-inputAdornedStart"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "exploreHome"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "emoji_eventsCompetitions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "table_chartDatasets"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "tenancyModels"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "leaderboardBenchmarks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "smart_toyGame Arena"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "codeCode"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "commentDiscussions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "schoolLearn"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "expand_moreMore"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-gNmOuq",
+          "fWLfxc"
+        ],
+        "text": "auto_awesome_motionView Active Events"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols"
+        ],
+        "text": "menu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-JQDoe",
+          "iXfHEZ"
+        ],
+        "text": "Skip tocontent"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r70:",
+        "classes": [
+          "MuiInputBase-input",
+          "MuiOutlinedInput-input",
+          "MuiInputBase-inputAdornedStart"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "Sign In"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "druOFB"
+        ],
+        "text": "Sign In"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "Register"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dWiDzy"
+        ],
+        "text": "Register"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-dTvVRJ",
+          "gSHFhQ"
+        ],
+        "text": "Learn more"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": "Laurent Lanteigne +1"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "bqqXjS"
+        ],
+        "text": "arrow_drop_up"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-fqMPVk",
+          "bqqXjS"
+        ],
+        "text": "1703"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": "Copy & Edit"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "ffQPbd",
+          "sc-cJTrPv"
+        ],
+        "text": "Copy & Edit"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dWiDzy",
+          "sc-bKHTDK"
+        ],
+        "text": "1924"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols"
+        ],
+        "text": "more_vert"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary"
+        ],
+        "text": "Notebook"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary"
+        ],
+        "text": "Input"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary"
+        ],
+        "text": "Output"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary"
+        ],
+        "text": "Logs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary"
+        ],
+        "text": "Comments (6)"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "jwTgeH"
+        ],
+        "text": "historyVersion 8 of 8"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "notebook-side-bar-trigger",
+        "classes": [
+          "sc-koBvLg",
+          "kdyqor",
+          "google-symbols"
+        ],
+        "text": "chevron_right"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": "Hull Tactical - Market Prediction"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary"
+        ],
+        "text": "Imports"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary"
+        ],
+        "text": "Project Directory Structure"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary"
+        ],
+        "text": "Configurations"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary"
+        ],
+        "text": "Dataclasses Helpers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary"
+        ],
+        "text": "Set the Parameters"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary"
+        ],
+        "text": "Dataset Loading/Creating Helper Function"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary"
+        ],
+        "text": "Converting Return Prediction to Signal"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary"
+        ],
+        "text": "Looking at the Data"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary"
+        ],
+        "text": "Generating the Train and Test"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary"
+        ],
+        "text": "Fitting the Model"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary"
+        ],
+        "text": "Prediction Function via Kaggle Server"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary"
+        ],
+        "text": "Launch Server"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Hull Tactical - Market Prediction"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "0.469 V7"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Apache 2.0"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "Input1 file"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "Output1 file"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "Logs27.9 second run - successful"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "Comments6 comments"
+      }
+    ],
+    "domStructureHash": "TkFWc2MtYmp6TVBTZm10UkJKTkFWc2Mt"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(186,187,188)",
+      "rgb(254,254,254)",
+      "rgb(61,61,63)",
+      "rgb(238,241,242)"
+    ],
+    "whitespace_ratio": 0.968103953147877
+  },
+  "ui_events": []
+}

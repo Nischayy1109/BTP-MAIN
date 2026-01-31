@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_141030",
+  "capture_id": "20260131-142520_037_auto",
+  "timestamp": "2026-01-31T14:25:26.327179",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.467)",
+  "sequence": 37,
+  "page": {
+    "url": "https://www.sparknotes.com/psychology/unit-2/section2/",
+    "title": "Cognition 2.2 Thinking, Problem-Solving, Judgments, and Decision-Making Summary & Analysis | SparkNotes",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2026-01-31T08:55:21.623Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(248,248,249)",
+      "rgb(9,77,150)",
+      "rgb(2,25,42)",
+      "rgb(156,178,189)"
+    ],
+    "whitespace_ratio": 0.9553131125444685
+  },
+  "ui_events": []
+}

@@ -1,0 +1,1017 @@
+{
+  "session_id": "session_20260131_132921",
+  "capture_id": "20260131-133719_024_auto",
+  "timestamp": "2026-01-31T13:37:22.161361",
+  "label": "auto",
+  "manual": false,
+  "reason": "Visual changed (sim=0.695)",
+  "sequence": 24,
+  "page": {
+    "url": "https://www.funbrain.com/videos",
+    "title": "Online Videos for Kids - Funbrain",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSU2l0ZUhlYWRlckgxU2l0ZUhl",
+  "dom": {
+    "timestamp": "2026-01-31T08:07:21.052Z",
+    "url": "https://www.funbrain.com/videos",
+    "title": "When Pigs Fly - a game on Funbrain",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "FunbrainFunbrain Logo",
+        "fontSize": "32px"
+      }
+    ],
+    "interactive_count": 27,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": "FunbrainFunbrain Logo",
+        "placeholder": null,
+        "visible": true,
+        "x": 18,
+        "y": 42,
+        "width": 300,
+        "height": 45,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "32px",
+          "fontFamily": "Poppins",
+          "color": "rgb(33, 119, 114)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "SiteNav__link",
+          "for-games"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/games",
+        "text": "Game Controller IconGames",
+        "placeholder": null,
+        "visible": true,
+        "x": 683,
+        "y": 21,
+        "width": 62,
+        "height": 46,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(151, 151, 151)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "SiteNav__link",
+          "for-books"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/books",
+        "text": "Book IconReading",
+        "placeholder": null,
+        "visible": true,
+        "x": 777,
+        "y": 21,
+        "width": 78,
+        "height": 46,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(151, 151, 151)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "SiteNav__link",
+          "for-videos"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/videos",
+        "text": "Video IconVideos",
+        "placeholder": null,
+        "visible": true,
+        "x": 888,
+        "y": 21,
+        "width": 65,
+        "height": 46,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(151, 151, 151)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "SiteNav__link",
+          "for-pre-k-and-k-playground"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/pre-k-and-k-playground",
+        "text": "Playground IconPlayground",
+        "placeholder": null,
+        "visible": true,
+        "x": 985,
+        "y": 21,
+        "width": 120,
+        "height": 46,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(151, 151, 151)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "SiteNav__link",
+          "for-math-zone"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/math-zone",
+        "text": "Math IconMath Zone",
+        "placeholder": null,
+        "visible": true,
+        "x": 1137,
+        "y": 21,
+        "width": 103,
+        "height": 46,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(151, 151, 151)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "SiteNav__link",
+          "for-search"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/search",
+        "text": "Search Icon .search-0{clip-path:url(#SVGID_2_);fill:#D0D2D3;} .search-1{clip-pat",
+        "placeholder": null,
+        "visible": true,
+        "x": 1272,
+        "y": 21,
+        "width": 71,
+        "height": 46,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(151, 151, 151)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/pre-k-and-k-playground",
+        "text": "Pre-K & Kindergarten",
+        "placeholder": null,
+        "visible": true,
+        "x": 56,
+        "y": 576,
+        "width": 168,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(240, 236, 231)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/grade/1",
+        "text": "1st Grade",
+        "placeholder": null,
+        "visible": true,
+        "x": 56,
+        "y": 602,
+        "width": 74,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(240, 236, 231)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/grade/2",
+        "text": "2nd Grade",
+        "placeholder": null,
+        "visible": true,
+        "x": 56,
+        "y": 628,
+        "width": 85,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(240, 236, 231)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/grade/3",
+        "text": "3rd Grade",
+        "placeholder": null,
+        "visible": true,
+        "x": 56,
+        "y": 654,
+        "width": 80,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(240, 236, 231)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/grade/4",
+        "text": "4th Grade",
+        "placeholder": null,
+        "visible": true,
+        "x": 56,
+        "y": 680,
+        "width": 80,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(240, 236, 231)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/grade/5",
+        "text": "5th Grade",
+        "placeholder": null,
+        "visible": true,
+        "x": 56,
+        "y": 706,
+        "width": 80,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(240, 236, 231)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/grade/6",
+        "text": "6th Grade",
+        "placeholder": null,
+        "visible": true,
+        "x": 56,
+        "y": 732,
+        "width": 80,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(240, 236, 231)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/grade/7",
+        "text": "7th Grade",
+        "placeholder": null,
+        "visible": true,
+        "x": 56,
+        "y": 758,
+        "width": 79,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(240, 236, 231)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/grade/8",
+        "text": "8th Grade",
+        "placeholder": null,
+        "visible": true,
+        "x": 56,
+        "y": 784,
+        "width": 80,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(240, 236, 231)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/games",
+        "text": "All Games",
+        "placeholder": null,
+        "visible": true,
+        "x": 312,
+        "y": 576,
+        "width": 81,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(240, 236, 231)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "active"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/videos",
+        "text": "All Videos",
+        "placeholder": null,
+        "visible": true,
+        "x": 312,
+        "y": 602,
+        "width": 77,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(240, 236, 231)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/books",
+        "text": "All Books",
+        "placeholder": null,
+        "visible": true,
+        "x": 312,
+        "y": 628,
+        "width": 70,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(240, 236, 231)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/teachers-and-parents",
+        "text": "Teachers & Parents",
+        "placeholder": null,
+        "visible": true,
+        "x": 1080,
+        "y": 576,
+        "width": 154,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(240, 236, 231)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button",
+          "Button--menu"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Menu",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(31, 28, 26)",
+          "backgroundColor": "rgb(70, 204, 197)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Games",
+        "placeholder": null,
+        "visible": true,
+        "x": 683,
+        "y": 49,
+        "width": 62,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(151, 151, 151)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Reading",
+        "placeholder": null,
+        "visible": true,
+        "x": 777,
+        "y": 49,
+        "width": 78,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(151, 151, 151)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Videos",
+        "placeholder": null,
+        "visible": true,
+        "x": 888,
+        "y": 49,
+        "width": 65,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(151, 151, 151)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Playground",
+        "placeholder": null,
+        "visible": true,
+        "x": 985,
+        "y": 49,
+        "width": 120,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(151, 151, 151)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Math Zone",
+        "placeholder": null,
+        "visible": true,
+        "x": 1137,
+        "y": 49,
+        "width": 103,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(151, 151, 151)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Search",
+        "placeholder": null,
+        "visible": true,
+        "x": 1272,
+        "y": 49,
+        "width": 71,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(151, 151, 151)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 1,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 246,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 2
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 287,
+      "wordCount": 50
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "FunbrainFunbrain Logo"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button",
+          "Button--menu"
+        ],
+        "text": "Menu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "SiteNav__link",
+          "for-games"
+        ],
+        "text": "Game Controller IconGames"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "SiteNav__link",
+          "for-books"
+        ],
+        "text": "Book IconReading"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "SiteNav__link",
+          "for-videos"
+        ],
+        "text": "Video IconVideos"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "SiteNav__link",
+          "for-pre-k-and-k-playground"
+        ],
+        "text": "Playground IconPlayground"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "SiteNav__link",
+          "for-math-zone"
+        ],
+        "text": "Math IconMath Zone"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "SiteNav__link",
+          "for-search"
+        ],
+        "text": "Search Icon .search-0{clip-path:url(#SVG"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Pre-K & Kindergarten"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "1st Grade"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "2nd Grade"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "3rd Grade"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "4th Grade"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "5th Grade"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "6th Grade"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "7th Grade"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "8th Grade"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "All Games"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "active"
+        ],
+        "text": "All Videos"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "All Books"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Teachers & Parents"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Advertise With Us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "About"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms of Use"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy Policy"
+      }
+    ],
+    "domStructureHash": "SEVBREVSU2l0ZUhlYWRlckgxU2l0ZUhl"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(41,40,39)",
+      "rgb(138,113,157)",
+      "rgb(190,185,180)",
+      "rgb(85,85,89)"
+    ],
+    "whitespace_ratio": 0.9881642737045406
+  },
+  "ui_events": []
+}

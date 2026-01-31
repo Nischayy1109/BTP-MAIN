@@ -1,0 +1,87 @@
+{
+  "nodes": {
+    "https://www.brainscape.com/": {
+      "first_seen": "2026-01-31T13:43:33.631480",
+      "title": "Brainscape: The Best Flashcards App | Make Flashcards Online"
+    },
+    "https://www.brainscape.com/subjects/entrance-exams": {
+      "first_seen": "2026-01-31T13:45:16.454133",
+      "title": "Study Flashcards for Entrance Exam Prep"
+    },
+    "https://www.brainscape.com/packs/social-studies-8370541?origin=genome": {
+      "first_seen": "2026-01-31T13:46:33.015153",
+      "title": "Social Studies - Online Flashcards by Natalie Boleky"
+    },
+    "https://www.brainscape.com/subjects": {
+      "first_seen": "2026-01-31T13:47:28.534520",
+      "title": "Find Flashcards"
+    },
+    "https://www.brainscape.com/subjects/colregs": {
+      "first_seen": "2026-01-31T13:47:52.244429",
+      "title": "COLREG Flashcards | Study COLREG Rules Online"
+    },
+    "https://www.brainscape.com/packs/colregs-1972-sdb-19871803?origin=genome": {
+      "first_seen": "2026-01-31T13:48:24.680007",
+      "title": "Colregs 1972 SDB - Online Flashcards by Sean De Beer"
+    },
+    "https://www.brainscape.com/subjects-directory/a": {
+      "first_seen": "2026-01-31T13:48:46.687439",
+      "title": "A"
+    },
+    "https://www.brainscape.com/learn/ap-french": {
+      "first_seen": "2026-01-31T13:49:08.393516",
+      "title": "AP French Flashcards - AP French Exam Prep"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://www.brainscape.com/",
+      "to": "https://www.brainscape.com/subjects/entrance-exams",
+      "action": "auto",
+      "capture_id": "20260131-134510_001_auto",
+      "ts": "2026-01-31T13:45:16.454133"
+    },
+    {
+      "from": "https://www.brainscape.com/subjects/entrance-exams",
+      "to": "https://www.brainscape.com/packs/social-studies-8370541?origin=genome",
+      "action": "auto",
+      "capture_id": "20260131-134628_002_auto",
+      "ts": "2026-01-31T13:46:33.015153"
+    },
+    {
+      "from": "https://www.brainscape.com/packs/social-studies-8370541?origin=genome",
+      "to": "https://www.brainscape.com/subjects",
+      "action": "auto",
+      "capture_id": "20260131-134723_003_auto",
+      "ts": "2026-01-31T13:47:28.534520"
+    },
+    {
+      "from": "https://www.brainscape.com/subjects",
+      "to": "https://www.brainscape.com/subjects/colregs",
+      "action": "auto_click_0",
+      "capture_id": "20260131-134749_004_auto_click_0",
+      "ts": "2026-01-31T13:47:52.244429"
+    },
+    {
+      "from": "https://www.brainscape.com/subjects/colregs",
+      "to": "https://www.brainscape.com/packs/colregs-1972-sdb-19871803?origin=genome",
+      "action": "auto",
+      "capture_id": "20260131-134821_005_auto",
+      "ts": "2026-01-31T13:48:24.680007"
+    },
+    {
+      "from": "https://www.brainscape.com/packs/colregs-1972-sdb-19871803?origin=genome",
+      "to": "https://www.brainscape.com/subjects-directory/a",
+      "action": "auto",
+      "capture_id": "20260131-134840_006_auto",
+      "ts": "2026-01-31T13:48:46.687439"
+    },
+    {
+      "from": "https://www.brainscape.com/subjects-directory/a",
+      "to": "https://www.brainscape.com/learn/ap-french",
+      "action": "auto",
+      "capture_id": "20260131-134904_007_auto",
+      "ts": "2026-01-31T13:49:08.393516"
+    }
+  ]
+}

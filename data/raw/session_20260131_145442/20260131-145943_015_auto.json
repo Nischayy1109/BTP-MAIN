@@ -1,0 +1,1602 @@
+{
+  "session_id": "session_20260131_145442",
+  "capture_id": "20260131-145943_015_auto",
+  "timestamp": "2026-01-31T14:59:48.466851",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.684)",
+  "sequence": 15,
+  "page": {
+    "url": "https://www.getepic.com/educator-resources",
+    "title": "Get your Class on Epic - Educators Resources | Epic",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SDFIMkgySDJIMkgySDJIMkgxbWFyZ2lu",
+  "dom": {
+    "timestamp": "2026-01-31T09:29:45.510Z",
+    "url": "https://www.getepic.com/educator-resources",
+    "title": "Get your Class on Epic - Educators Resources | Epic",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Educator Resources",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H2",
+        "text": "Get Started",
+        "fontSize": "36px"
+      },
+      {
+        "tag": "H2",
+        "text": "Share Epic",
+        "fontSize": "36px"
+      },
+      {
+        "tag": "H2",
+        "text": "Motivate Students",
+        "fontSize": "36px"
+      },
+      {
+        "tag": "H2",
+        "text": "Classroom Reading Challenge",
+        "fontSize": "36px"
+      },
+      {
+        "tag": "H2",
+        "text": "Featured Book Collections",
+        "fontSize": "36px"
+      },
+      {
+        "tag": "H2",
+        "text": "Desktop Backgrounds",
+        "fontSize": "36px"
+      },
+      {
+        "tag": "H2",
+        "text": "We’re here to help!",
+        "fontSize": "36px"
+      },
+      {
+        "tag": "H1",
+        "text": "Reading worlds await!",
+        "fontSize": "40px"
+      }
+    ],
+    "interactive_count": 31,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": 62,
+        "width": 160,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "link-text-plans"
+        ],
+        "role": null,
+        "aria": {
+          "label": "PLANS",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/plans",
+        "text": "PLANS",
+        "placeholder": null,
+        "visible": true,
+        "x": 639,
+        "y": 32,
+        "width": 52,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mikado",
+          "color": "rgb(233, 85, 155)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "link-text-parents"
+        ],
+        "role": null,
+        "aria": {
+          "label": "PARENTS",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/parents",
+        "text": "PARENTS",
+        "placeholder": null,
+        "visible": true,
+        "x": 731,
+        "y": 32,
+        "width": 72,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mikado",
+          "color": "rgb(60, 75, 98)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "link-text-educators"
+        ],
+        "role": null,
+        "aria": {
+          "label": "EDUCATORS",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/educators",
+        "text": "EDUCATORS",
+        "placeholder": null,
+        "visible": true,
+        "x": 843,
+        "y": 32,
+        "width": 95,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mikado",
+          "color": "rgb(60, 75, 98)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "code",
+          "header-links",
+          "link-text-class"
+        ],
+        "role": null,
+        "aria": {
+          "label": "CLASS CODE",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/students",
+        "text": "CLASS CODE",
+        "placeholder": null,
+        "visible": true,
+        "x": 978,
+        "y": 32,
+        "width": 98,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mikado",
+          "color": "rgb(60, 75, 98)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "in",
+          "link-text-log"
+        ],
+        "role": null,
+        "aria": {
+          "label": "LOG IN",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/sign-in",
+        "text": "LOG IN",
+        "placeholder": null,
+        "visible": true,
+        "x": 1116,
+        "y": 32,
+        "width": 54,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mikado",
+          "color": "rgb(60, 75, 98)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "color-blue",
+          "fontWeight-bold"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "WATCH VIDEO",
+        "placeholder": null,
+        "visible": true,
+        "x": 296,
+        "y": 737,
+        "width": 106,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "color-blue",
+          "fontWeight-bold"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "WATCH VIDEO",
+        "placeholder": null,
+        "visible": true,
+        "x": 624,
+        "y": 737,
+        "width": 106,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "color-blue",
+          "fontWeight-bold"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "WATCH VIDEO",
+        "placeholder": null,
+        "visible": true,
+        "x": 952,
+        "y": 737,
+        "width": 106,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "color-blue",
+          "fontWeight-bold"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "WATCH VIDEO",
+        "placeholder": null,
+        "visible": true,
+        "x": 296,
+        "y": 967,
+        "width": 106,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "color-blue",
+          "fontWeight-bold"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "WATCH VIDEO",
+        "placeholder": null,
+        "visible": true,
+        "x": 624,
+        "y": 967,
+        "width": 106,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "color-blue",
+          "fontWeight-bold"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "WATCH VIDEO",
+        "placeholder": null,
+        "visible": true,
+        "x": 952,
+        "y": 967,
+        "width": 106,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "color-blue",
+          "fontWeight-bold"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "WATCH VIDEO",
+        "placeholder": null,
+        "visible": true,
+        "x": 296,
+        "y": 1196,
+        "width": 106,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "color-blue",
+          "fontWeight-bold"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "WATCH VIDEO",
+        "placeholder": null,
+        "visible": true,
+        "x": 624,
+        "y": 1196,
+        "width": 106,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "color-blue",
+          "fontWeight-bold"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "VISIT OUR CHANNEL",
+        "placeholder": null,
+        "visible": true,
+        "x": 928,
+        "y": 1196,
+        "width": 155,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "color-blue",
+          "fontWeight-bold"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "VIEW PRESENTATION",
+        "placeholder": null,
+        "visible": true,
+        "x": 213,
+        "y": 1651,
+        "width": 160,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "color-blue",
+          "fontWeight-bold"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "DOWNLOAD",
+        "placeholder": null,
+        "visible": true,
+        "x": 541,
+        "y": 1651,
+        "width": 88,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "color-blue",
+          "fontWeight-bold"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "DOWNLOAD",
+        "placeholder": null,
+        "visible": true,
+        "x": 869,
+        "y": 1651,
+        "width": 88,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "color-blue",
+          "fontWeight-bold"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "DOWNLOAD",
+        "placeholder": null,
+        "visible": true,
+        "x": 213,
+        "y": 2106,
+        "width": 88,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "color-blue",
+          "fontWeight-bold"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "DOWNLOAD",
+        "placeholder": null,
+        "visible": true,
+        "x": 541,
+        "y": 2106,
+        "width": 88,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "skip-to-content"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Skip to main content",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Skip to content",
+        "placeholder": null,
+        "visible": true,
+        "x": 12,
+        "y": -62,
+        "width": 118,
+        "height": 35,
+        "zIndex": "101",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "epic-btn-header",
+          "ng-star-inserted"
+        ],
+        "role": null,
+        "aria": {
+          "label": "get started",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Get Started",
+        "placeholder": null,
+        "visible": true,
+        "x": 1190,
+        "y": 24,
+        "width": 148,
+        "height": 38,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mikado",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(10, 150, 230)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mat-menu-trigger",
+          "backgroundColor-white",
+          "show-hamburger-menu",
+          "ng-star-inserted"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Open menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Roboto",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mat-menu-trigger",
+          "epic-btn",
+          "epic-btn--secondary"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Download Readerpillar",
+        "placeholder": null,
+        "visible": true,
+        "x": 438,
+        "y": 2725,
+        "width": 248,
+        "height": 37,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mikado",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mat-menu-trigger",
+          "epic-btn",
+          "epic-btn--secondary"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Download Badges",
+        "placeholder": null,
+        "visible": true,
+        "x": 702,
+        "y": 2725,
+        "width": 214,
+        "height": 37,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mikado",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "epic-btn",
+          "epic-btn--secondary"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Download All",
+        "placeholder": null,
+        "visible": true,
+        "x": 200,
+        "y": 3748,
+        "width": 242,
+        "height": 37,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mikado",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "epic-btn",
+          "epic-btn--secondary"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Go to Help & Support",
+        "placeholder": null,
+        "visible": true,
+        "x": 565,
+        "y": 4211,
+        "width": 225,
+        "height": 37,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mikado",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "slick-slide-control10",
+        "classes": [],
+        "role": "tab",
+        "aria": {
+          "label": "1 of 3",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "1",
+        "placeholder": null,
+        "visible": true,
+        "x": 125,
+        "y": 4747,
+        "width": 20,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "0px",
+          "fontFamily": "Roboto",
+          "color": "rgba(0, 0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "slick-slide-control11",
+        "classes": [],
+        "role": "tab",
+        "aria": {
+          "label": "2 of 3",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "2",
+        "placeholder": null,
+        "visible": true,
+        "x": 155,
+        "y": 4747,
+        "width": 20,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "0px",
+          "fontFamily": "Roboto",
+          "color": "rgba(0, 0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "slick-slide-control12",
+        "classes": [],
+        "role": "tab",
+        "aria": {
+          "label": "3 of 3",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "3",
+        "placeholder": null,
+        "visible": true,
+        "x": 185,
+        "y": 4747,
+        "width": 20,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "0px",
+          "fontFamily": "Roboto",
+          "color": "rgba(0, 0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "epic-btn",
+          "epic-btn--white",
+          "epic-btn--l"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Educators, Sign Up",
+        "placeholder": null,
+        "visible": true,
+        "x": 527,
+        "y": 5040,
+        "width": 300,
+        "height": 58,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "20px",
+          "fontFamily": "Mikado",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 33,
+    "imagesWithoutAlt": 25,
+    "layout": {
+      "totalElements": 527,
+      "flexContainers": 34,
+      "gridContainers": 0,
+      "fixedElements": 3
+    },
+    "accessibility": {
+      "linksWithoutText": 3
+    },
+    "textDensity": {
+      "totalTextLength": 2253,
+      "wordCount": 337
+    },
+    "focusable": [
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "skip-to-content"
+        ],
+        "text": "Skip to content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "link-text-plans"
+        ],
+        "text": "PLANS"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "link-text-parents"
+        ],
+        "text": "PARENTS"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "link-text-educators"
+        ],
+        "text": "EDUCATORS"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "code",
+          "header-links",
+          "link-text-class"
+        ],
+        "text": "CLASS CODE"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "in",
+          "link-text-log"
+        ],
+        "text": "LOG IN"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "epic-btn-header",
+          "ng-star-inserted"
+        ],
+        "text": "Get Started"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mat-menu-trigger",
+          "backgroundColor-white",
+          "show-hamburger-menu"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": "epic-main-content",
+        "classes": [
+          "epic-website-main"
+        ],
+        "text": "Educator Resources All you need to get y"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mat-menu-trigger",
+          "epic-btn",
+          "epic-btn--secondary"
+        ],
+        "text": "Download Readerpillar"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mat-menu-trigger",
+          "epic-btn",
+          "epic-btn--secondary"
+        ],
+        "text": "Download Badges"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "color-blue",
+          "fontWeight-bold"
+        ],
+        "text": "VIEW COLLECTION"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "color-blue",
+          "fontWeight-bold"
+        ],
+        "text": "VIEW COLLECTION"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "color-blue",
+          "fontWeight-bold"
+        ],
+        "text": "VIEW COLLECTION"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Download All"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "epic-btn",
+          "epic-btn--secondary"
+        ],
+        "text": "Download All"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "epic-btn",
+          "epic-btn--secondary"
+        ],
+        "text": "Go to Help & Support"
+      },
+      {
+        "tag": "DIV",
+        "id": "slick-slide10",
+        "classes": [
+          "slick-slide",
+          "slick-current",
+          "slick-active"
+        ],
+        "text": "I LOVE the Collections. I have used them"
+      },
+      {
+        "tag": "DIV",
+        "id": "slick-slide11",
+        "classes": [
+          "slick-slide",
+          "ng-star-inserted"
+        ],
+        "text": "I love that the teacher is able to assig"
+      },
+      {
+        "tag": "DIV",
+        "id": "slick-slide12",
+        "classes": [
+          "slick-slide",
+          "ng-star-inserted"
+        ],
+        "text": "I love how Epic has expanded over the ye"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "slick-slide-control10",
+        "classes": [],
+        "text": "1"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "slick-slide-control11",
+        "classes": [],
+        "text": "2"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "slick-slide-control12",
+        "classes": [],
+        "text": "3"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "epic-btn",
+          "epic-btn--white",
+          "epic-btn--l"
+        ],
+        "text": "Educators, Sign Up"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "here"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Epic Originals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Books"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Gifts"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Redeem Gift"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Epic School"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Educator Resources"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "School Privacy Promise"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "About Epic"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Press"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Testimonials"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Blogs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Help & Support"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Press Inquiries"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Publisher Inquiries"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Epic Originals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Books"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Gifts"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Redeem Gift"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Epic School"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Educator Resources"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "School Privacy Promise"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "About Epic"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Press"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Testimonials"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Blogs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile"
+        ],
+        "text": "Help & Support"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile"
+        ],
+        "text": "Press Inquiries"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile"
+        ],
+        "text": "Publisher Inquiries"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms & Conditions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy Policy"
+      }
+    ],
+    "domStructureHash": "SDFIMkgySDJIMkgySDJIMkgxbWFyZ2lu"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(248,249,250)",
+      "rgb(178,168,162)",
+      "rgb(37,159,228)",
+      "rgb(75,54,93)"
+    ],
+    "whitespace_ratio": 0.9688582633180131
+  },
+  "ui_events": []
+}

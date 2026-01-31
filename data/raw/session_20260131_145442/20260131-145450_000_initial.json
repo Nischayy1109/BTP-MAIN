@@ -1,0 +1,2111 @@
+{
+  "session_id": "session_20260131_145442",
+  "capture_id": "20260131-145450_000_initial",
+  "timestamp": "2026-01-31T14:54:52.968893",
+  "label": "initial",
+  "manual": true,
+  "reason": "DOM changed, Visual changed (sim=1.000)",
+  "sequence": 0,
+  "page": {
+    "url": "https://www.getepic.com/",
+    "title": "Instantly Access 40K+ Kids' Books & More | Epic",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SDNzcGxpdHRlci1kaWFsb2ctdGl0bGVT",
+  "dom": {
+    "timestamp": "2026-01-31T09:24:50.852Z",
+    "url": "https://www.getepic.com/",
+    "title": "Instantly Access 40K+ Kids' Books & More | Epic",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H3",
+        "text": "Welcome to a world of reading!",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H1",
+        "text": "Thousands of books. Unlimited potential.",
+        "fontSize": "44px"
+      },
+      {
+        "tag": "H1",
+        "text": "We help kids be their best selves.",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H3",
+        "text": "Fall in love with reading.",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "Grow through exploration.",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "Succeed in the classroom & beyond.",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "Fall in love with reading.",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "Grow through exploration.",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "Succeed in the classroom & beyond.",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H1",
+        "text": "Fuel curiosity & reading confidence.",
+        "fontSize": "44px"
+      },
+      {
+        "tag": "H1",
+        "text": "Why you’ll Epic",
+        "fontSize": "32px"
+      }
+    ],
+    "interactive_count": 40,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ehref"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "I'm an Educator",
+        "placeholder": null,
+        "visible": true,
+        "x": 319,
+        "y": 620,
+        "width": 198,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": 62,
+        "width": 160,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "link-text-plans"
+        ],
+        "role": null,
+        "aria": {
+          "label": "PLANS",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/plans",
+        "text": "PLANS",
+        "placeholder": null,
+        "visible": true,
+        "x": 639,
+        "y": 32,
+        "width": 52,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mikado",
+          "color": "rgb(233, 85, 155)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "link-text-parents"
+        ],
+        "role": null,
+        "aria": {
+          "label": "PARENTS",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/parents",
+        "text": "PARENTS",
+        "placeholder": null,
+        "visible": true,
+        "x": 731,
+        "y": 32,
+        "width": 72,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mikado",
+          "color": "rgb(60, 75, 98)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "link-text-educators"
+        ],
+        "role": null,
+        "aria": {
+          "label": "EDUCATORS",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/educators",
+        "text": "EDUCATORS",
+        "placeholder": null,
+        "visible": true,
+        "x": 843,
+        "y": 32,
+        "width": 95,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mikado",
+          "color": "rgb(60, 75, 98)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "code",
+          "header-links",
+          "link-text-class"
+        ],
+        "role": null,
+        "aria": {
+          "label": "CLASS CODE",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/students",
+        "text": "CLASS CODE",
+        "placeholder": null,
+        "visible": true,
+        "x": 978,
+        "y": 32,
+        "width": 98,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mikado",
+          "color": "rgb(60, 75, 98)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "in",
+          "link-text-log"
+        ],
+        "role": null,
+        "aria": {
+          "label": "LOG IN",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/sign-in",
+        "text": "LOG IN",
+        "placeholder": null,
+        "visible": true,
+        "x": 1116,
+        "y": 32,
+        "width": 54,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mikado",
+          "color": "rgb(60, 75, 98)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/educator-sign-up/profile",
+        "text": "Educators, get it free",
+        "placeholder": null,
+        "visible": true,
+        "x": 246,
+        "y": 489,
+        "width": 600,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Open Facebook",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.facebook.com/epic4kids",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 546,
+        "y": 8716,
+        "width": 32,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(60, 75, 98)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Open Instagram",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.instagram.com/epic4kids",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 592,
+        "y": 8716,
+        "width": 32,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(60, 75, 98)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Open Youtube",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.youtube.com/@epicforkids",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 638,
+        "y": 8716,
+        "width": 32,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(60, 75, 98)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Open Twitter",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://twitter.com/epic4kids",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 684,
+        "y": 8716,
+        "width": 32,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(60, 75, 98)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Open Pinterest",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.pinterest.com/epic4kids",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 730,
+        "y": 8716,
+        "width": 32,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(60, 75, 98)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Open Tiktok",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.tiktok.com/@epicforkids",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 776,
+        "y": 8716,
+        "width": 32,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(60, 75, 98)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/originals",
+        "text": "Epic Originals",
+        "placeholder": null,
+        "visible": true,
+        "x": 338,
+        "y": 8919,
+        "width": 107,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Roboto",
+          "color": "rgb(60, 75, 98)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/books",
+        "text": "Books",
+        "placeholder": null,
+        "visible": true,
+        "x": 338,
+        "y": 8947,
+        "width": 107,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Roboto",
+          "color": "rgb(60, 75, 98)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/gift",
+        "text": "Gifts",
+        "placeholder": null,
+        "visible": true,
+        "x": 338,
+        "y": 8975,
+        "width": 107,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Roboto",
+          "color": "rgb(60, 75, 98)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/redeem-gift",
+        "text": "Redeem Gift",
+        "placeholder": null,
+        "visible": true,
+        "x": 338,
+        "y": 9003,
+        "width": 107,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Roboto",
+          "color": "rgb(60, 75, 98)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/educators",
+        "text": "Epic School",
+        "placeholder": null,
+        "visible": true,
+        "x": 495,
+        "y": 8919,
+        "width": 167,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Roboto",
+          "color": "rgb(60, 75, 98)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/educator-resources",
+        "text": "Educator Resources",
+        "placeholder": null,
+        "visible": true,
+        "x": 495,
+        "y": 8947,
+        "width": 167,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Roboto",
+          "color": "rgb(60, 75, 98)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "pcta"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "I'm a Parent",
+        "placeholder": null,
+        "visible": true,
+        "x": 218,
+        "y": 385,
+        "width": 410,
+        "height": 90,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "32px",
+          "fontFamily": "Mikado",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "white",
+          "kcta"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "I'm a Kid",
+        "placeholder": null,
+        "visible": true,
+        "x": 218,
+        "y": 497,
+        "width": 410,
+        "height": 90,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "32px",
+          "fontFamily": "Mikado",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(10, 150, 230)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "skip-to-content"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Skip to main content",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Skip to content",
+        "placeholder": null,
+        "visible": true,
+        "x": 12,
+        "y": -62,
+        "width": 118,
+        "height": 35,
+        "zIndex": "101",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "epic-btn-header",
+          "ng-star-inserted"
+        ],
+        "role": null,
+        "aria": {
+          "label": "get started",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Get Started",
+        "placeholder": null,
+        "visible": true,
+        "x": 1190,
+        "y": 24,
+        "width": 148,
+        "height": 38,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mikado",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(10, 150, 230)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mat-menu-trigger",
+          "backgroundColor-white",
+          "show-hamburger-menu",
+          "ng-star-inserted"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Open menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Roboto",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "epic-btn",
+          "epic-btn--l",
+          "epic-btn--special-marketing",
+          "epic-btn-hero-slider"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Families, Start Reading",
+        "placeholder": null,
+        "visible": true,
+        "x": 246,
+        "y": 409,
+        "width": 287,
+        "height": 56,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Mikado",
+          "color": "rgb(233, 85, 155)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mat-ripple",
+          "mat-tab-header-pagination",
+          "mat-tab-header-pagination-before",
+          "mat-elevation-z4",
+          "mat-tab-header-pagination-disabled"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 77,
+        "y": 653,
+        "width": 36,
+        "height": 38,
+        "zIndex": "2",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Roboto",
+          "color": "rgba(16, 16, 16, 0.3)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mat-ripple",
+          "mat-tab-header-pagination",
+          "mat-tab-header-pagination-after",
+          "mat-elevation-z4"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1241,
+        "y": 653,
+        "width": 36,
+        "height": 38,
+        "zIndex": "2",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Roboto",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "Diary of a Wimpy Kid (Book 1)",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 119,
+        "y": 717,
+        "width": 122,
+        "height": 153,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Roboto",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "Clifford the Big Red Dog",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 261,
+        "y": 717,
+        "width": 122,
+        "height": 153,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Roboto",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "National Geographic Kids Ultimate Weird but True 3",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 403,
+        "y": 717,
+        "width": 122,
+        "height": 153,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Roboto",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "What Makes You Giggle?",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 545,
+        "y": 717,
+        "width": 122,
+        "height": 153,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Roboto",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "The Questioneers Book 2: Ada Twist and the Perilous Pants",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 687,
+        "y": 717,
+        "width": 122,
+        "height": 153,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Roboto",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "I Want My Hat Back",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 829,
+        "y": 717,
+        "width": 122,
+        "height": 153,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Roboto",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "Curious George: Librarian for a Day",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 971,
+        "y": 717,
+        "width": 122,
+        "height": 153,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Roboto",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "Cat Ninja Book 1: The Great Hamster Heist",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1113,
+        "y": 717,
+        "width": 122,
+        "height": 153,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Roboto",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "Nat Geo Wild Animal Atlas",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 119,
+        "y": 890,
+        "width": 122,
+        "height": 153,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Roboto",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "I Survived #06: I Survived the Attacks of September 11, 2001",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 261,
+        "y": 890,
+        "width": 122,
+        "height": 153,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Roboto",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "Ivy + Bean (Book 1)",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 403,
+        "y": 890,
+        "width": 122,
+        "height": 153,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Roboto",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "Big Nate: I Can't Take It!",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 545,
+        "y": 890,
+        "width": 122,
+        "height": 153,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Roboto",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 30,
+    "imagesWithoutAlt": 3,
+    "layout": {
+      "totalElements": 517,
+      "flexContainers": 16,
+      "gridContainers": 0,
+      "fixedElements": 3
+    },
+    "accessibility": {
+      "linksWithoutText": 3
+    },
+    "textDensity": {
+      "totalTextLength": 1488,
+      "wordCount": 234
+    },
+    "focusable": [
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "pcta"
+        ],
+        "text": "I'm a Parent"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "white",
+          "kcta"
+        ],
+        "text": "I'm a Kid"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ehref"
+        ],
+        "text": "I'm an Educator"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "skip-to-content"
+        ],
+        "text": "Skip to content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "link-text-plans"
+        ],
+        "text": "PLANS"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "link-text-parents"
+        ],
+        "text": "PARENTS"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "link-text-educators"
+        ],
+        "text": "EDUCATORS"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "code",
+          "header-links",
+          "link-text-class"
+        ],
+        "text": "CLASS CODE"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "in",
+          "link-text-log"
+        ],
+        "text": "LOG IN"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "epic-btn-header",
+          "ng-star-inserted"
+        ],
+        "text": "Get Started"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mat-menu-trigger",
+          "backgroundColor-white",
+          "show-hamburger-menu"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": "epic-main-content",
+        "classes": [
+          "epic-website-main"
+        ],
+        "text": "Thousands of books. Unlimited potential."
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "epic-btn",
+          "epic-btn--l",
+          "epic-btn--special-marketing"
+        ],
+        "text": "Families, Start Reading"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Educators, get it free"
+      },
+      {
+        "tag": "MAT-TAB-GROUP",
+        "id": null,
+        "classes": [
+          "mat-tab-group",
+          "mat-primary",
+          "ng-animate-disabled"
+        ],
+        "text": "Popular 5 & Under Ages 6-8 Ages 9-12 Aud"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mat-ripple",
+          "mat-tab-header-pagination",
+          "mat-tab-header-pagination-before"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": "mat-tab-label-0-0",
+        "classes": [
+          "mat-ripple",
+          "mat-tab-label",
+          "mat-focus-indicator"
+        ],
+        "text": "Popular"
+      },
+      {
+        "tag": "DIV",
+        "id": "mat-tab-label-0-1",
+        "classes": [
+          "mat-ripple",
+          "mat-tab-label",
+          "mat-focus-indicator"
+        ],
+        "text": "5 & Under"
+      },
+      {
+        "tag": "DIV",
+        "id": "mat-tab-label-0-2",
+        "classes": [
+          "mat-ripple",
+          "mat-tab-label",
+          "mat-focus-indicator"
+        ],
+        "text": "Ages 6-8"
+      },
+      {
+        "tag": "DIV",
+        "id": "mat-tab-label-0-3",
+        "classes": [
+          "mat-ripple",
+          "mat-tab-label",
+          "mat-focus-indicator"
+        ],
+        "text": "Ages 9-12"
+      },
+      {
+        "tag": "DIV",
+        "id": "mat-tab-label-0-4",
+        "classes": [
+          "mat-ripple",
+          "mat-tab-label",
+          "mat-focus-indicator"
+        ],
+        "text": "Audio"
+      },
+      {
+        "tag": "DIV",
+        "id": "mat-tab-label-0-5",
+        "classes": [
+          "mat-ripple",
+          "mat-tab-label",
+          "mat-focus-indicator"
+        ],
+        "text": "Award Winners"
+      },
+      {
+        "tag": "DIV",
+        "id": "mat-tab-label-0-6",
+        "classes": [
+          "mat-ripple",
+          "mat-tab-label",
+          "mat-focus-indicator"
+        ],
+        "text": "Nonfiction"
+      },
+      {
+        "tag": "DIV",
+        "id": "mat-tab-label-0-7",
+        "classes": [
+          "mat-ripple",
+          "mat-tab-label",
+          "mat-focus-indicator"
+        ],
+        "text": "Cats & Dogs"
+      },
+      {
+        "tag": "DIV",
+        "id": "mat-tab-label-0-8",
+        "classes": [
+          "mat-ripple",
+          "mat-tab-label",
+          "mat-focus-indicator"
+        ],
+        "text": "STEAM"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mat-ripple",
+          "mat-tab-header-pagination",
+          "mat-tab-header-pagination-after"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "hover-pointer",
+          "ng-star-inserted"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "epic-btn",
+          "epic-btn--l",
+          "epic-btn--pink"
+        ],
+        "text": "Sign Up To See All Books"
+      },
+      {
+        "tag": "IMG",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "epic-btn",
+          "epic-btn--pink",
+          "cta"
+        ],
+        "text": "Get Started"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "epic-btn",
+          "epic-btn--pink",
+          "cta"
+        ],
+        "text": "Get Started"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Epic Originals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Books"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Gifts"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Redeem Gift"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Epic School"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Educator Resources"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "School Privacy Promise"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "About Epic"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Press"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Testimonials"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Blogs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Help & Support"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Press Inquiries"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Publisher Inquiries"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Epic Originals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Books"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Gifts"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Redeem Gift"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Epic School"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Educator Resources"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "School Privacy Promise"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "About Epic"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Press"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Testimonials"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Blogs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile"
+        ],
+        "text": "Help & Support"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile"
+        ],
+        "text": "Press Inquiries"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile"
+        ],
+        "text": "Publisher Inquiries"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms & Conditions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy Policy"
+      }
+    ],
+    "domStructureHash": "SDNzcGxpdHRlci1kaWFsb2ctdGl0bGVT"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(253,253,253)",
+      "rgb(80,52,75)",
+      "rgb(36,156,227)",
+      "rgb(182,167,159)"
+    ],
+    "whitespace_ratio": 0.9873015574145734
+  },
+  "ui_events": []
+}

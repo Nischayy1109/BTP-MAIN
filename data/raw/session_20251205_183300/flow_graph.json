@@ -1,0 +1,235 @@
+{
+  "nodes": {
+    "https://www.masterclass.com/": {
+      "first_seen": "2025-12-05T18:33:11.975115",
+      "title": "MasterClass Online Classes"
+    },
+    "https://www.masterclass.com/promotion": {
+      "first_seen": "2025-12-05T18:33:42.263022",
+      "title": "MasterClass Online Classes"
+    },
+    "https://www.masterclass.com/classes/es-devlin-teaches-turning-ideas-into-art": {
+      "first_seen": "2025-12-05T18:34:47.823472",
+      "title": "Es Devlin Teaches Turning Ideas Into Art"
+    },
+    "https://www.masterclass.com/certificates": {
+      "first_seen": "2025-12-05T18:35:07.970877",
+      "title": "MasterClass Certificates"
+    },
+    "https://www.masterclass.com/auth/login?next_page=%2Fcertificates": {
+      "first_seen": "2025-12-05T18:35:47.047773",
+      "title": "MasterClass"
+    },
+    "https://www.masterclass.com/classes/paul-krugman-teaches-economics-and-society": {
+      "first_seen": "2025-12-05T18:36:54.159482",
+      "title": "Paul Krugman Teaches Economics and Society"
+    },
+    "https://www.masterclass.com/classes/the-art-of-intelligence": {
+      "first_seen": "2025-12-05T18:37:27.354062",
+      "title": "The Art of Intelligence"
+    },
+    "https://www.masterclass.com/classes/kim-kardashian": {
+      "first_seen": "2025-12-05T18:40:45.662315",
+      "title": "The New Rules of Business: The Ten Kimmandments"
+    },
+    "https://www.masterclass.com/classes/diane-von-furstenberg-teaches-building-a-fashion-brand": {
+      "first_seen": "2025-12-05T18:41:37.252118",
+      "title": "Diane von Furstenberg Teaches Building a Fashion Brand"
+    },
+    "https://www.masterclass.com/gift": {
+      "first_seen": "2025-12-05T18:42:03.349286",
+      "title": "Give the Gift of MasterClass"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://www.masterclass.com/",
+      "to": "https://www.masterclass.com/",
+      "action": "auto",
+      "capture_id": "20251205-183321_001_auto",
+      "ts": "2025-12-05T18:33:31.578613"
+    },
+    {
+      "from": "https://www.masterclass.com/",
+      "to": "https://www.masterclass.com/promotion",
+      "action": "auto",
+      "capture_id": "20251205-183334_002_auto",
+      "ts": "2025-12-05T18:33:42.263022"
+    },
+    {
+      "from": "https://www.masterclass.com/promotion",
+      "to": "https://www.masterclass.com/classes/es-devlin-teaches-turning-ideas-into-art",
+      "action": "auto",
+      "capture_id": "20251205-183440_003_auto",
+      "ts": "2025-12-05T18:34:47.823472"
+    },
+    {
+      "from": "https://www.masterclass.com/classes/es-devlin-teaches-turning-ideas-into-art",
+      "to": "https://www.masterclass.com/certificates",
+      "action": "auto",
+      "capture_id": "20251205-183500_004_auto",
+      "ts": "2025-12-05T18:35:07.970877"
+    },
+    {
+      "from": "https://www.masterclass.com/certificates",
+      "to": "https://www.masterclass.com/certificates",
+      "action": "auto_click_0",
+      "capture_id": "20251205-183510_005_auto_click_0",
+      "ts": "2025-12-05T18:35:16.472726"
+    },
+    {
+      "from": "https://www.masterclass.com/certificates",
+      "to": "https://www.masterclass.com/auth/login?next_page=%2Fcertificates",
+      "action": "auto",
+      "capture_id": "20251205-183540_006_auto",
+      "ts": "2025-12-05T18:35:47.047773"
+    },
+    {
+      "from": "https://www.masterclass.com/auth/login?next_page=%2Fcertificates",
+      "to": "https://www.masterclass.com/",
+      "action": "auto",
+      "capture_id": "20251205-183627_007_auto",
+      "ts": "2025-12-05T18:36:32.281677"
+    },
+    {
+      "from": "https://www.masterclass.com/",
+      "to": "https://www.masterclass.com/classes/paul-krugman-teaches-economics-and-society",
+      "action": "auto",
+      "capture_id": "20251205-183646_008_auto",
+      "ts": "2025-12-05T18:36:54.159482"
+    },
+    {
+      "from": "https://www.masterclass.com/classes/paul-krugman-teaches-economics-and-society",
+      "to": "https://www.masterclass.com/classes/the-art-of-intelligence",
+      "action": "auto",
+      "capture_id": "20251205-183718_009_auto",
+      "ts": "2025-12-05T18:37:27.354062"
+    },
+    {
+      "from": "https://www.masterclass.com/classes/the-art-of-intelligence",
+      "to": "https://www.masterclass.com/classes/the-art-of-intelligence",
+      "action": "auto",
+      "capture_id": "20251205-183729_010_auto",
+      "ts": "2025-12-05T18:37:38.267826"
+    },
+    {
+      "from": "https://www.masterclass.com/classes/the-art-of-intelligence",
+      "to": "https://www.masterclass.com/promotion",
+      "action": "auto",
+      "capture_id": "20251205-183843_011_auto",
+      "ts": "2025-12-05T18:38:51.395177"
+    },
+    {
+      "from": "https://www.masterclass.com/promotion",
+      "to": "https://www.masterclass.com/promotion",
+      "action": "auto_click_0",
+      "capture_id": "20251205-183854_012_auto_click_0",
+      "ts": "2025-12-05T18:38:57.929767"
+    },
+    {
+      "from": "https://www.masterclass.com/promotion",
+      "to": "https://www.masterclass.com/",
+      "action": "auto",
+      "capture_id": "20251205-183902_013_auto",
+      "ts": "2025-12-05T18:39:08.588789"
+    },
+    {
+      "from": "https://www.masterclass.com/",
+      "to": "https://www.masterclass.com/",
+      "action": "auto",
+      "capture_id": "20251205-183911_014_auto",
+      "ts": "2025-12-05T18:39:20.125286"
+    },
+    {
+      "from": "https://www.masterclass.com/",
+      "to": "https://www.masterclass.com/",
+      "action": "auto",
+      "capture_id": "20251205-183947_015_auto",
+      "ts": "2025-12-05T18:39:57.530968"
+    },
+    {
+      "from": "https://www.masterclass.com/",
+      "to": "https://www.masterclass.com/classes/kim-kardashian",
+      "action": "auto",
+      "capture_id": "20251205-184037_016_auto",
+      "ts": "2025-12-05T18:40:45.662315"
+    },
+    {
+      "from": "https://www.masterclass.com/classes/kim-kardashian",
+      "to": "https://www.masterclass.com/classes/kim-kardashian",
+      "action": "auto",
+      "capture_id": "20251205-184107_017_auto",
+      "ts": "2025-12-05T18:41:17.758979"
+    },
+    {
+      "from": "https://www.masterclass.com/classes/kim-kardashian",
+      "to": "https://www.masterclass.com/classes/diane-von-furstenberg-teaches-building-a-fashion-brand",
+      "action": "auto_click_1",
+      "capture_id": "20251205-184131_018_auto_click_1",
+      "ts": "2025-12-05T18:41:37.252118"
+    },
+    {
+      "from": "https://www.masterclass.com/classes/diane-von-furstenberg-teaches-building-a-fashion-brand",
+      "to": "https://www.masterclass.com/gift",
+      "action": "auto",
+      "capture_id": "20251205-184156_019_auto",
+      "ts": "2025-12-05T18:42:03.349286"
+    },
+    {
+      "from": "https://www.masterclass.com/gift",
+      "to": "https://www.masterclass.com/gift",
+      "action": "auto_click_0",
+      "capture_id": "20251205-184206_020_auto_click_0",
+      "ts": "2025-12-05T18:42:08.263714"
+    },
+    {
+      "from": "https://www.masterclass.com/gift",
+      "to": "https://www.masterclass.com/",
+      "action": "auto",
+      "capture_id": "20251205-184241_021_auto",
+      "ts": "2025-12-05T18:42:47.677863"
+    },
+    {
+      "from": "https://www.masterclass.com/",
+      "to": "https://www.masterclass.com/",
+      "action": "auto",
+      "capture_id": "20251205-184259_022_auto",
+      "ts": "2025-12-05T18:43:08.598680"
+    },
+    {
+      "from": "https://www.masterclass.com/",
+      "to": "https://www.masterclass.com/",
+      "action": "auto",
+      "capture_id": "20251205-184311_023_auto",
+      "ts": "2025-12-05T18:43:20.404598"
+    },
+    {
+      "from": "https://www.masterclass.com/",
+      "to": "https://www.masterclass.com/promotion",
+      "action": "auto",
+      "capture_id": "20251205-184322_024_auto",
+      "ts": "2025-12-05T18:43:34.068260"
+    },
+    {
+      "from": "https://www.masterclass.com/promotion",
+      "to": "https://www.masterclass.com/",
+      "action": "auto",
+      "capture_id": "20251205-184514_025_auto",
+      "ts": "2025-12-05T18:45:20.893532"
+    },
+    {
+      "from": "https://www.masterclass.com/",
+      "to": "https://www.masterclass.com/classes/kim-kardashian",
+      "action": "auto",
+      "capture_id": "20251205-184523_026_auto",
+      "ts": "2025-12-05T18:45:31.202058"
+    },
+    {
+      "from": "https://www.masterclass.com/classes/kim-kardashian",
+      "to": "https://www.masterclass.com/",
+      "action": "auto",
+      "capture_id": "20251205-184558_027_auto",
+      "ts": "2025-12-05T18:46:08.154819"
+    }
+  ]
+}

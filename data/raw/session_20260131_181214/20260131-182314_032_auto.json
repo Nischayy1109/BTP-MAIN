@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_181214",
+  "capture_id": "20260131-182314_032_auto",
+  "timestamp": "2026-01-31T18:23:22.502588",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.402)",
+  "sequence": 32,
+  "page": {
+    "url": "https://support.kahoot.com/hc/en-us",
+    "title": "Kahoot! Help & Resource Center",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2026-01-31T12:53:16.527Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(98,68,187)",
+      "rgb(241,241,242)",
+      "rgb(39,6,107)",
+      "rgb(191,160,169)"
+    ],
+    "whitespace_ratio": 0.9730202491781541
+  },
+  "ui_events": []
+}

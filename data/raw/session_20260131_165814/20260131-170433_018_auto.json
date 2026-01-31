@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_165814",
+  "capture_id": "20260131-170433_018_auto",
+  "timestamp": "2026-01-31T17:04:37.310628",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.457)",
+  "sequence": 18,
+  "page": {
+    "url": "https://www.merlot.org/merlot/communities.htm?type=0&fromAdvancedSearch=true",
+    "title": "Communities Search Results",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2026-01-31T11:34:35.113Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(253,253,253)",
+      "rgb(65,48,50)",
+      "rgb(228,233,236)",
+      "rgb(178,190,200)"
+    ],
+    "whitespace_ratio": 0.9611147344955343
+  },
+  "ui_events": []
+}

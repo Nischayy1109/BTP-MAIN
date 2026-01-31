@@ -1,0 +1,993 @@
+{
+  "session_id": "session_20260131_123041",
+  "capture_id": "20260131-123205_002_auto",
+  "timestamp": "2026-01-31T12:32:11.701664",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.585)",
+  "sequence": 2,
+  "page": {
+    "url": "https://edabit.com/docs/privacy",
+    "title": "Privacy Policy // Edabit",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSTUFJTk1haW5IMUgySDJIMkgy",
+  "dom": {
+    "timestamp": "2026-01-31T07:02:07.406Z",
+    "url": "https://edabit.com/docs/privacy",
+    "title": "Privacy Policy // Edabit",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Privacy Policy",
+        "fontSize": "35px"
+      },
+      {
+        "tag": "H2",
+        "text": "Definitions",
+        "fontSize": "23.996px"
+      },
+      {
+        "tag": "H2",
+        "text": "General",
+        "fontSize": "23.996px"
+      },
+      {
+        "tag": "H2",
+        "text": "How We Share Your Information",
+        "fontSize": "23.996px"
+      },
+      {
+        "tag": "H2",
+        "text": "How We Store And Process Your Information",
+        "fontSize": "23.996px"
+      },
+      {
+        "tag": "H2",
+        "text": "Links To Third-Party Sites",
+        "fontSize": "23.996px"
+      },
+      {
+        "tag": "H2",
+        "text": "Usage Outside of Canada",
+        "fontSize": "23.996px"
+      },
+      {
+        "tag": "H2",
+        "text": "Using Edabit from the EU",
+        "fontSize": "23.996px"
+      },
+      {
+        "tag": "H2",
+        "text": "Data Retention",
+        "fontSize": "23.996px"
+      },
+      {
+        "tag": "H2",
+        "text": "Changes To Our Privacy Policy",
+        "fontSize": "23.996px"
+      },
+      {
+        "tag": "H2",
+        "text": "Contact Information",
+        "fontSize": "23.996px"
+      }
+    ],
+    "interactive_count": 22,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "active",
+          "link",
+          "item",
+          "edabit-logo"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../",
+        "text": "edabit",
+        "placeholder": null,
+        "visible": true,
+        "x": 94,
+        "y": -0.0,
+        "width": 162,
+        "height": 70,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "40.6px",
+          "fontFamily": "Avenir",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link",
+          "item",
+          "navbar-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../tutorials",
+        "text": "Tutorials",
+        "placeholder": null,
+        "visible": true,
+        "x": 256,
+        "y": 19,
+        "width": 80,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.1px",
+          "fontFamily": "Avenir",
+          "color": "rgba(255, 255, 255, 0.9)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link",
+          "item",
+          "navbar-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../challenges",
+        "text": "Challenges",
+        "placeholder": null,
+        "visible": true,
+        "x": 336,
+        "y": 19,
+        "width": 100,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.1px",
+          "fontFamily": "Avenir",
+          "color": "rgba(255, 255, 255, 0.9)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link",
+          "item",
+          "navbar-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../practice",
+        "text": "Practice",
+        "placeholder": null,
+        "visible": true,
+        "x": 436,
+        "y": 19,
+        "width": 77,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.1px",
+          "fontFamily": "Avenir",
+          "color": "rgba(255, 255, 255, 0.9)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link",
+          "item",
+          "navbar-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../shuffle",
+        "text": "Shuffle",
+        "placeholder": null,
+        "visible": true,
+        "x": 513,
+        "y": 19,
+        "width": 68,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.1px",
+          "fontFamily": "Avenir",
+          "color": "rgba(255, 255, 255, 0.9)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "mailto:privacy@edabit.com",
+        "text": "privacy@edabit.com",
+        "placeholder": null,
+        "visible": true,
+        "x": 433,
+        "y": 281,
+        "width": 161,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18.9px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "www.allaboutcookies.org",
+        "text": "allaboutcookies.org",
+        "placeholder": null,
+        "visible": true,
+        "x": 495,
+        "y": 1660,
+        "width": 154,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18.9px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://www.networkadvertising.org/choices",
+        "text": "http://www.networkadvertising.org/choices",
+        "placeholder": null,
+        "visible": true,
+        "x": 399,
+        "y": 1841,
+        "width": 341,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18.9px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://www.aboutads.info/choices/",
+        "text": "http://www.aboutads.info/choices",
+        "placeholder": null,
+        "visible": true,
+        "x": 326,
+        "y": 1868,
+        "width": 267,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18.9px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.privacyshield.gov/list",
+        "text": "https://www.privacyshield.gov/list",
+        "placeholder": null,
+        "visible": true,
+        "x": 326,
+        "y": 4368,
+        "width": 269,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18.9px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://feedback-form.truste.com/watchdog/request",
+        "text": "https://feedback-form.truste.com/watchdog/request",
+        "placeholder": null,
+        "visible": true,
+        "x": 429,
+        "y": 4748,
+        "width": 411,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18.9px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.privacyshield.gov",
+        "text": "https://www.privacyshield.gov",
+        "placeholder": null,
+        "visible": true,
+        "x": 326,
+        "y": 4821,
+        "width": 238,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18.9px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "mailto:access@edabit.com",
+        "text": "access@edabit.com",
+        "placeholder": null,
+        "visible": true,
+        "x": 578,
+        "y": 5131,
+        "width": 153,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18.9px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "mailto:privacy@edabit.com",
+        "text": "privacy@edabit.com",
+        "placeholder": null,
+        "visible": true,
+        "x": 326,
+        "y": 5751,
+        "width": 161,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18.9px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "mailto:security@edabit.com",
+        "text": "security@edabit.com",
+        "placeholder": null,
+        "visible": true,
+        "x": 794,
+        "y": 5959,
+        "width": 165,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18.9px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "role": "listitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../contact",
+        "text": "Contact",
+        "placeholder": null,
+        "visible": true,
+        "x": 1092,
+        "y": 6072,
+        "width": 51,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "role": "listitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://dev.to/edabit",
+        "text": "Blog",
+        "placeholder": null,
+        "visible": true,
+        "x": 1157,
+        "y": 6072,
+        "width": 29,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "role": "listitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../about",
+        "text": "About",
+        "placeholder": null,
+        "visible": true,
+        "x": 1200,
+        "y": 6072,
+        "width": 39,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "role": "listitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../docs/terms",
+        "text": "Terms",
+        "placeholder": null,
+        "visible": true,
+        "x": 245,
+        "y": 6072,
+        "width": 39,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "role": "listitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../docs/privacy",
+        "text": "Privacy",
+        "placeholder": null,
+        "visible": true,
+        "x": 297,
+        "y": 6072,
+        "width": 47,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "inverted",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Sign In",
+        "placeholder": null,
+        "visible": true,
+        "x": 1040,
+        "y": 15,
+        "width": 84,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "inverted",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Register",
+        "placeholder": null,
+        "visible": true,
+        "x": 1138,
+        "y": 15,
+        "width": 94,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 0,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 225,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 1
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 13287,
+      "wordCount": 2053
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "active",
+          "link",
+          "item"
+        ],
+        "text": "edabit"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link",
+          "item",
+          "navbar-item"
+        ],
+        "text": "Tutorials"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link",
+          "item",
+          "navbar-item"
+        ],
+        "text": "Challenges"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link",
+          "item",
+          "navbar-item"
+        ],
+        "text": "Practice"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link",
+          "item",
+          "navbar-item"
+        ],
+        "text": "Shuffle"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "inverted",
+          "button"
+        ],
+        "text": "Sign In"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "inverted",
+          "button"
+        ],
+        "text": "Register"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "privacy@edabit.com"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "allaboutcookies.org"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.networkadvertising.org/choice"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "http://www.aboutads.info/choices"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://www.privacyshield.gov/list"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://feedback-form.truste.com/watchdo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "https://www.privacyshield.gov"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "access@edabit.com"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "privacy@edabit.com"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "security@edabit.com"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "Contact"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "About"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "Terms"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "Privacy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "Roadmap"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "Affiliates"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "Help"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "button",
+          "compact"
+        ],
+        "text": "EnglishEnglishEspañolFrançaisDeutschPort"
+      },
+      {
+        "tag": "IFRAME",
+        "id": "_hjSafeContext_32075509",
+        "classes": [],
+        "text": null
+      }
+    ],
+    "domStructureHash": "SEVBREVSTUFJTk1haW5IMUgySDJIMkgy"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,254)",
+      "rgb(55,187,83)",
+      "rgb(227,227,228)",
+      "rgb(236,237,237)"
+    ],
+    "whitespace_ratio": 0.9435817404504476
+  },
+  "ui_events": []
+}

@@ -1,0 +1,1204 @@
+{
+  "session_id": "session_20260131_165814",
+  "capture_id": "20260131-170259_015_auto",
+  "timestamp": "2026-01-31T17:03:02.401819",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.724)",
+  "sequence": 15,
+  "page": {
+    "url": "https://info.merlot.org/merlothelp/topic.htm#t=MERLOT_Peer_Review_Information.htm",
+    "title": "MERLOT Help",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SDF0aXRsZS10ZXh0",
+  "dom": {
+    "timestamp": "2026-01-31T11:33:01.282Z",
+    "url": "https://info.merlot.org/merlothelp/topic.htm#t=MERLOT_Peer_Review_Information.htm",
+    "title": "MERLOT Help",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "MERLOT Help",
+        "fontSize": "22.4px"
+      }
+    ],
+    "interactive_count": 28,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 113,
+        "y": 16,
+        "width": 80,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Helvetica Neue\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "table-cell"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "MERLOT Help",
+        "placeholder": null,
+        "visible": true,
+        "x": 201,
+        "y": 16,
+        "width": 181,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Arial",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "table-cell"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.merlot.org/",
+        "text": "MERLOT.org",
+        "placeholder": null,
+        "visible": true,
+        "x": 1093,
+        "y": 16,
+        "width": 160,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15.2px",
+          "fontFamily": "\"Helvetica Neue\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "browseSeqNextLandscape",
+        "classes": [
+          "wBSNextButton"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Next",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Next",
+        "placeholder": null,
+        "visible": true,
+        "x": 1205,
+        "y": 80,
+        "width": 48,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Helvetica Neue\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "browseSeqBackLandscape",
+        "classes": [
+          "wBSBackButton"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Previous",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Previous",
+        "placeholder": null,
+        "visible": true,
+        "x": 1149,
+        "y": 80,
+        "width": 48,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Helvetica Neue\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "unfavorite"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "Set as favorite",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Set as favorite",
+        "placeholder": null,
+        "visible": true,
+        "x": 1093,
+        "y": 80,
+        "width": 48,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Helvetica Neue\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": "button",
+        "aria": {
+          "label": "Favorites",
+          "hidden": "false"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Favorites",
+        "placeholder": null,
+        "visible": true,
+        "x": 1037,
+        "y": 80,
+        "width": 48,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Helvetica Neue\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Menu",
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": "javascript:rh.model.publish(rh.consts('SIDEBAR_STATE'), 'menu')",
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Helvetica Neue\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "to_top",
+          "rh-hide"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Go to top",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Helvetica Neue\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "unfavorite"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Set as favorite",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Set as favorite",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Helvetica Neue\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "wSearchLink"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Search",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1205,
+        "y": 150,
+        "width": 48,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Helvetica Neue\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Back",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "javascript:rh.model.publish(rh.consts('SIDEBAR_STATE'), 'false');",
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Helvetica Neue\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "javascript:rh.model.publish(rh.consts('SIDEBAR_STATE'), 'toc');",
+        "text": "Contents",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Helvetica Neue\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "javascript:rh.model.publish(rh.consts('SIDEBAR_STATE'), 'idx');",
+        "text": "Index",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Helvetica Neue\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "javascript:rh.model.publish(rh.consts('SIDEBAR_STATE'), 'glo');",
+        "text": "Glossary",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Helvetica Neue\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "javascript:rh.model.publish(rh.consts('SIDEBAR_STATE'), 'filter');",
+        "text": "Filter",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Helvetica Neue\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "javascript:rh.model.publish(rh.consts('SIDEBAR_STATE'), 'favorites');",
+        "text": "Favorites",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Helvetica Neue\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "javascript:rh.model.publish(rh.consts('SIDEBAR_STATE'), 'fts');",
+        "text": "Search",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Helvetica Neue\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.merlot.org/",
+        "text": "MERLOT.org",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Helvetica Neue\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Hide",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "javascript:rh.model.publish(rh.consts('SIDEBAR_STATE'), 'false');",
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Helvetica Neue\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "wSearchField",
+          "no-filter"
+        ],
+        "role": null,
+        "aria": {
+          "label": "-Search-",
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "-Search-",
+        "visible": true,
+        "x": 933,
+        "y": 150,
+        "width": 320,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Arial",
+          "color": "rgb(153, 153, 153)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "IdxFilter"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Filter Keywords",
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Filter Keywords",
+        "visible": true,
+        "x": 1399,
+        "y": 81,
+        "width": 290,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Arial",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(105, 20, 20)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "GloFilter"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Filter Terms",
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Filter Terms",
+        "visible": true,
+        "x": 1399,
+        "y": 81,
+        "width": 290,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Arial",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(105, 20, 20)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "wSearchField",
+          "no-filter"
+        ],
+        "role": null,
+        "aria": {
+          "label": "-Search-",
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "-Search-",
+        "visible": true,
+        "x": 1396,
+        "y": 81,
+        "width": 290,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Arial",
+          "color": "rgb(136, 136, 136)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "andsearch",
+        "classes": [
+          "wSearchAND"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "highlightsearch",
+        "classes": [
+          "wSearchHighlight"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "wSearchAndLabelResults"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Display results with all search words",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "\"Helvetica Neue\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "highlight-search"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Highlight Search Results",
+        "placeholder": null,
+        "visible": true,
+        "x": 1391,
+        "y": 160,
+        "width": 191,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "\"Helvetica Neue\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 0,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 208,
+      "flexContainers": 0,
+      "gridContainers": 3,
+      "fixedElements": 5
+    },
+    "accessibility": {
+      "linksWithoutText": 1
+    },
+    "textDensity": {
+      "totalTextLength": 153,
+      "wordCount": 22
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "MERLOT Help"
+      },
+      {
+        "tag": "DIV",
+        "id": "custom-link-1-header",
+        "classes": [
+          "custom-link"
+        ],
+        "text": "MERLOT.org"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "MERLOT.org"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "breadcrumb-holder",
+          "rh-hide"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": "browseSeqNextLandscape",
+        "classes": [
+          "wBSNextButton"
+        ],
+        "text": "Next"
+      },
+      {
+        "tag": "A",
+        "id": "browseSeqBackLandscape",
+        "classes": [
+          "wBSBackButton"
+        ],
+        "text": "Previous"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Favorites"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "topic-content"
+        ],
+        "text": "Go to top"
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "wSearchField",
+          "no-filter"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "wSearchLink"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "search-list",
+          "rh-hide"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Contents"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Index"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Glossary"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Filter"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Favorites"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Search"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "MERLOT.org"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "UL",
+        "id": null,
+        "classes": [
+          "toc",
+          "page-toc",
+          "rh-hide"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Back"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "IdxFilter"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rh-hide"
+        ],
+        "text": "Back"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Back"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "GloFilter"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rh-hide"
+        ],
+        "text": "Back"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Back"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rh-hide"
+        ],
+        "text": "Back"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Back"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "reset-button"
+        ],
+        "text": "Reset"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rh-hide"
+        ],
+        "text": "Back"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Back"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "wSearchField",
+          "no-filter"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "wSearchLink"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "andsearch",
+        "classes": [
+          "wSearchAND"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "highlightsearch",
+        "classes": [
+          "wSearchHighlight"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "rh-hide"
+        ],
+        "text": "Back"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Back"
+      }
+    ],
+    "domStructureHash": "SDF0aXRsZS10ZXh0"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(118,23,23)",
+      "rgb(254,254,254)",
+      "rgb(232,235,238)",
+      "rgb(186,167,168)"
+    ],
+    "whitespace_ratio": 0.9954091426712217
+  },
+  "ui_events": []
+}

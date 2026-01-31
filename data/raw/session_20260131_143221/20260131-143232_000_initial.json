@@ -1,0 +1,2310 @@
+{
+  "session_id": "session_20260131_143221",
+  "capture_id": "20260131-143232_000_initial",
+  "timestamp": "2026-01-31T14:32:33.434827",
+  "label": "initial",
+  "manual": true,
+  "reason": "DOM changed, Visual changed (sim=1.000)",
+  "sequence": 0,
+  "page": {
+    "url": "https://www.oxfordowl.co.uk/",
+    "title": "Oxford Owl for School and Home",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSYnJhbmRpbmctaGVhZGVyLW5h",
+  "dom": {
+    "timestamp": "2026-01-31T09:02:32.671Z",
+    "url": "https://www.oxfordowl.co.uk/",
+    "title": "Oxford Owl for School and Home",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H2",
+        "text": "Caution:",
+        "fontSize": "21px"
+      },
+      {
+        "tag": "H1",
+        "text": "Welcome to Oxford Owl",
+        "fontSize": "36px"
+      },
+      {
+        "tag": "H2",
+        "text": "Oxford Owl for School",
+        "fontSize": "36px"
+      },
+      {
+        "tag": "H3",
+        "text": "Teaching resources and expert school improvement support",
+        "fontSize": "21px"
+      },
+      {
+        "tag": "H2",
+        "text": "Oxford Owl for Home",
+        "fontSize": "36px"
+      },
+      {
+        "tag": "H3",
+        "text": "Free resources to support learning at home",
+        "fontSize": "21px"
+      },
+      {
+        "tag": "H2",
+        "text": "Cookie Consent Management",
+        "fontSize": "18.4px"
+      },
+      {
+        "tag": "H3",
+        "text": null,
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H4",
+        "text": "Functional Cookies",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H4",
+        "text": "Performance Cookies",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H4",
+        "text": "Targeting Cookies",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H4",
+        "text": "Strictly Necessary Cookies",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H3",
+        "text": "Cookie List",
+        "fontSize": "16px"
+      }
+    ],
+    "interactive_count": 55,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-logo"
+        ],
+        "role": "img",
+        "aria": {
+          "label": "Oxford Owl logo",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": "Oxford Owl",
+        "placeholder": null,
+        "visible": true,
+        "x": 26,
+        "y": 51,
+        "width": 152,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "21px",
+          "fontFamily": "source-sans-pro",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "help-link"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://support.oxfordowl.co.uk",
+        "text": "Help(Opens in a new tab)",
+        "placeholder": null,
+        "visible": true,
+        "x": 1109,
+        "y": 45,
+        "width": 59,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "source-sans-pro",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "join-us"
+        ],
+        "role": "text",
+        "aria": {
+          "label": "Register",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/user/sign_up.html",
+        "text": "Join us",
+        "placeholder": null,
+        "visible": true,
+        "x": 1169,
+        "y": 45,
+        "width": 82,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "source-sans-pro",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "login"
+        ],
+        "role": "text",
+        "aria": {
+          "label": "Login",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/login",
+        "text": "Log in",
+        "placeholder": null,
+        "visible": true,
+        "x": 1250,
+        "y": 45,
+        "width": 75,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "source-sans-pro",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://tools.kerboodle.com/browser/",
+        "text": "browser support page",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18.9px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(207, 28, 109)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "login-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/login?active-tab=teachers",
+        "text": "Log in",
+        "placeholder": null,
+        "visible": true,
+        "x": 193,
+        "y": 677,
+        "width": 45,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "join-us-link",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/user/sign_up",
+        "text": "Join us",
+        "placeholder": null,
+        "visible": true,
+        "x": 476,
+        "y": 677,
+        "width": 54,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "button",
+          "button-small",
+          "button-uncontained"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/about-oxford-owl-for-school",
+        "text": "About Oxford Owl for School",
+        "placeholder": null,
+        "visible": true,
+        "x": 231,
+        "y": 733,
+        "width": 257,
+        "height": 35,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://home.oxfordowl.co.uk",
+        "text": "Enter site",
+        "placeholder": null,
+        "visible": true,
+        "x": 731,
+        "y": 696,
+        "width": 523,
+        "height": 29,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "21px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-tile",
+          "square"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://www.oxfordowl.co.uk/direct-link/oxford-reading-tree--2?utm_medium=owl-highlight&utm_source=owl-school-site&utm_team=digital&utm_campaign=ORT2018&utm_brand=ORT&utm_content=owl-landing-page",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 92,
+        "y": 876,
+        "width": 65,
+        "height": 90,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "21px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-tile",
+          "square"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://www.oxfordowl.co.uk/direct-link/treetops--2?utm_medium=owl-highlight&utm_source=owl-school-site&utm_team=digital&utm_campaign=TT2018&utm_brand=TT&utm_content=owl-landing-page",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 157,
+        "y": 876,
+        "width": 90,
+        "height": 90,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "21px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-tile",
+          "square"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://www.oxfordowl.co.uk/direct-link/project-x--3?utm_medium=owl-highlight&utm_source=owl-school-site&utm_team=digital&utm_campaign=PX2018&utm_brand=PX&utm_content=owl-landing-page",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 247,
+        "y": 876,
+        "width": 90,
+        "height": 90,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "21px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-tile",
+          "landscape"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://www.oxfordowl.co.uk/direct-link/read-write-inc--2?utm_medium=owl-highlight&utm_source=owl-school-site&utm_team=digital&utm_campaign=RWI2018&utm_brand=RWI&utm_content=owl-landing-page",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 337,
+        "y": 876,
+        "width": 140,
+        "height": 90,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "21px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-tile",
+          "landscape"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://www.oxfordowl.co.uk/direct-link/nelson-english-skills?utm_medium=owl-highlight&utm_source=owl-school-site&utm_team=digital&utm_campaign=Nelson2018&utm_brand=nelson&utm_content=owl-landing-page",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 477,
+        "y": 876,
+        "width": 140,
+        "height": 90,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "21px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-tile",
+          "square"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://www.oxfordowl.co.uk/direct-link/big-writing--2?utm_medium=owl-highlight&utm_source=owl-school-site&utm_team=digital&utm_campaign=BWA2018&utm_brand=PX&utm_content=owl-landing-page",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 92,
+        "y": 966,
+        "width": 90,
+        "height": 90,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "21px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-tile",
+          "landscape"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://www.oxfordowl.co.uk/direct-link/numicon--2?utm_medium=owl-highlight&utm_source=owl-school-site&utm_team=digital&utm_campaign=Numicon2018&utm_brand=numicon&utm_content=owl-landing-page",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 182,
+        "y": 966,
+        "width": 140,
+        "height": 90,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "21px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-tile",
+          "landscape"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://www.oxfordowl.co.uk/direct-link/inspire-maths--2?utm_medium=owl-highlight&utm_source=owl-school-site&utm_team=digital&utm_campaign=Inspire2018&utm_brand=inspire&utm_content=owl-landing-page",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 322,
+        "y": 966,
+        "width": 140,
+        "height": 90,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "21px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-tile",
+          "landscape"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://www.oxfordowl.co.uk/direct-link/oxford-international-primary-programme",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 462,
+        "y": 966,
+        "width": 140,
+        "height": 90,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "21px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-tile",
+          "landscape"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://www.oxfordowl.co.uk/direct-link/oxford-international-english",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 92,
+        "y": 1056,
+        "width": 140,
+        "height": 90,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "21px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-tile",
+          "landscape"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://www.oxfordowl.co.uk/direct-link/dictionaries--2",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 232,
+        "y": 1056,
+        "width": 132,
+        "height": 90,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "21px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "log-in-school",
+        "classes": [
+          "button-contained",
+          "button-small"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Log in",
+        "placeholder": null,
+        "visible": true,
+        "x": 98,
+        "y": 668,
+        "width": 235,
+        "height": 43,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(207, 28, 109)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "join-us-school",
+        "classes": [
+          "button-contained",
+          "button-small"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Join us",
+        "placeholder": null,
+        "visible": true,
+        "x": 386,
+        "y": 668,
+        "width": 235,
+        "height": 43,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(207, 28, 109)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "enter-site-home",
+        "classes": [
+          "button-contained",
+          "button-small"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Enter site",
+        "placeholder": null,
+        "visible": true,
+        "x": 731,
+        "y": 668,
+        "width": 523,
+        "height": 43,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(207, 28, 109)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "button",
+          "button-small",
+          "button-uncontained"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Find out more",
+        "placeholder": null,
+        "visible": true,
+        "x": 917,
+        "y": 733,
+        "width": 150,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "cboxPrevious",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(240, 240, 240)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "cboxNext",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(240, 240, 240)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "cboxSlideshow",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(240, 240, 240)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "onetrust-pc-btn-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Reject and manage cookies",
+        "placeholder": null,
+        "visible": true,
+        "x": 76,
+        "y": 812,
+        "width": 218,
+        "height": 43,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(1, 30, 65)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "onetrust-accept-btn-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Accept all cookies",
+        "placeholder": null,
+        "visible": true,
+        "x": 303,
+        "y": 812,
+        "width": 153,
+        "height": 43,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(1, 30, 65)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "close-pc-btn-handler",
+        "classes": [
+          "ot-close-icon"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Close modal",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "accept-recommended-btn-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Accept all cookies",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(0, 67, 224)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ot-link-btn",
+          "back-btn-handler"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Back",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Back Button",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-btn-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Filter",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Filter Icon",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgb(56, 96, 190)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "clear-filters-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Clear",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-apply-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Apply",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(0, 67, 224)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-cancel-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Cancel",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(0, 67, 224)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0003",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "role": "switch",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "ot-group-id-C0003",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0002",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "role": "switch",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "ot-group-id-C0002",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0004",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "role": "switch",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "ot-group-id-C0004",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "vendor-search-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Cookie list search",
+          "hidden": null
+        },
+        "name": "vendor-search-handler",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search…",
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12.8px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(100, 104, 108)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "chkbox-id",
+        "classes": [
+          "category-filter-handler"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-hosts-groups-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-vendor-groups-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-vendor-leg-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "ot-switch"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Functional Cookies",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "ot-switch"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Performance Cookies",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "ot-switch"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Targeting Cookies",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "checkbox label",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "checkbox label",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "checkbox label",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "checkbox label",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 18,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 392,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 7
+    },
+    "accessibility": {
+      "linksWithoutText": 18
+    },
+    "textDensity": {
+      "totalTextLength": 1280,
+      "wordCount": 207
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-logo"
+        ],
+        "text": "Oxford Owl"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "help-link"
+        ],
+        "text": "Help(Opens in a new tab)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "join-us"
+        ],
+        "text": "Join us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "login"
+        ],
+        "text": "Log in"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "browser support page"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "welcome"
+        ],
+        "text": "Welcome to Oxford Owl Discover expert ad"
+      },
+      {
+        "tag": "H2",
+        "id": null,
+        "classes": [],
+        "text": "Oxford Owl for School"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "log-in-school",
+        "classes": [
+          "button-contained",
+          "button-small"
+        ],
+        "text": "Log in"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "login-link"
+        ],
+        "text": "Log in"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "join-us-school",
+        "classes": [
+          "button-contained",
+          "button-small"
+        ],
+        "text": "Join us"
+      },
+      {
+        "tag": "A",
+        "id": "join-us-link",
+        "classes": [],
+        "text": "Join us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "button",
+          "button-small",
+          "button-uncontained"
+        ],
+        "text": "About Oxford Owl for School"
+      },
+      {
+        "tag": "H2",
+        "id": null,
+        "classes": [],
+        "text": "Oxford Owl for Home"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Enter site"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "enter-site-home",
+        "classes": [
+          "button-contained",
+          "button-small"
+        ],
+        "text": "Enter site"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "button",
+          "button-small",
+          "button-uncontained"
+        ],
+        "text": "Find out more"
+      },
+      {
+        "tag": "P",
+        "id": null,
+        "classes": [],
+        "text": "For school"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-tile",
+          "square"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-tile",
+          "square"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-tile",
+          "square"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-tile",
+          "landscape"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-tile",
+          "landscape"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-tile",
+          "square"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-tile",
+          "landscape"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-tile",
+          "landscape"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-tile",
+          "landscape"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-tile",
+          "landscape"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-tile",
+          "landscape"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-tile",
+          "landscape"
+        ],
+        "text": null
+      },
+      {
+        "tag": "P",
+        "id": null,
+        "classes": [],
+        "text": "For home"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-tile",
+          "landscape"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-tile",
+          "landscape"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-tile",
+          "landscape"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "© Copyright Oxford University Press 2025"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms and Conditions(Opens in a new tab)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Accessibility Statement(Opens in a new t"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy Policy(Opens in a new tab)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Children's Privacy Policy(Opens in a new"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Legal Notice(Opens in a new tab)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Cookie Policy(Opens in a new tab)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "optanon-show-settings"
+        ],
+        "text": "Cookie Preferences"
+      },
+      {
+        "tag": "DIV",
+        "id": "colorbox",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "cboxPrevious",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "cboxNext",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "cboxSlideshow",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": "oupcookiepolicy_fancybox-left",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": "oupcookiepolicy_fancybox-right",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": "onetrust-banner-sdk",
+        "classes": [
+          "otFlat",
+          "otRelFont",
+          "bottom"
+        ],
+        "text": "Oxford University Press uses cookies to "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Cookie Policy"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "onetrust-pc-btn-handler",
+        "classes": [],
+        "text": "Reject and manage cookies"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "onetrust-accept-btn-handler",
+        "classes": [],
+        "text": "Accept all cookies"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "close-pc-btn-handler",
+        "classes": [
+          "ot-close-icon"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "privacy-notice-link"
+        ],
+        "text": "Cookie Policy"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "accept-recommended-btn-handler",
+        "classes": [],
+        "text": "Accept all cookies"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0003",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0002",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0004",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ot-link-btn",
+          "back-btn-handler"
+        ],
+        "text": "Back Button"
+      },
+      {
+        "tag": "INPUT",
+        "id": "vendor-search-handler",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-btn-handler",
+        "classes": [],
+        "text": "Filter Icon"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "clear-filters-handler",
+        "classes": [],
+        "text": "Clear"
+      },
+      {
+        "tag": "INPUT",
+        "id": "chkbox-id",
+        "classes": [
+          "category-filter-handler"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-apply-handler",
+        "classes": [],
+        "text": "Apply"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-cancel-handler",
+        "classes": [],
+        "text": "Cancel"
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-hosts-groups-handler",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-vendor-groups-handler",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-vendor-leg-handler",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ot-pc-refuse-all-handler"
+        ],
+        "text": "Reject all cookies"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "save-preference-btn-handler",
+          "onetrust-close-btn-handler"
+        ],
+        "text": "Save and close"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ot-floating-button__open"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ot-floating-button__close"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "svg",
+        "id": null,
+        "classes": [],
+        "text": null
+      }
+    ],
+    "domStructureHash": "SEVBREVSYnJhbmRpbmctaGVhZGVyLW5h"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(248,250,250)",
+      "rgb(6,34,69)",
+      "rgb(133,124,143)",
+      "rgb(207,212,49)"
+    ],
+    "whitespace_ratio": 0.9619140718337127
+  },
+  "ui_events": []
+}

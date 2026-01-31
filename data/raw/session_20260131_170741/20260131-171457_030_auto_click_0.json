@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_170741",
+  "capture_id": "20260131-171457_030_auto_click_0",
+  "timestamp": "2026-01-31T17:15:02.820359",
+  "label": "auto_click_0",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.635)",
+  "sequence": 30,
+  "page": {
+    "url": "https://learn.saylor.org/enrol/programs/catalogue/program.php?id=9",
+    "title": "Program catalogue | Saylor Academy",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+    "timestamp": "2026-01-31T17:14:57.494967",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,254)",
+      "rgb(34,62,95)",
+      "rgb(187,190,195)",
+      "rgb(239,241,242)"
+    ],
+    "whitespace_ratio": 0.9801897780647448
+  },
+  "ui_events": []
+}

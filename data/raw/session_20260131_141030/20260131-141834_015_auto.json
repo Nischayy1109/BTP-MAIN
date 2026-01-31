@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_141030",
+  "capture_id": "20260131-141834_015_auto",
+  "timestamp": "2026-01-31T14:18:38.932091",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.613)",
+  "sequence": 15,
+  "page": {
+    "url": "https://www.sparknotes.com/lit/",
+    "title": "Literature Study Guides - SparkNotes",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2026-01-31T08:48:37.209Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(3,27,49)",
+      "rgb(250,250,251)",
+      "rgb(188,166,156)",
+      "rgb(8,85,162)"
+    ],
+    "whitespace_ratio": 0.9612442513742098
+  },
+  "ui_events": []
+}

@@ -1,0 +1,195 @@
+{
+  "nodes": {
+    "https://kids.nationalgeographic.com/": {
+      "first_seen": "2026-01-31T12:55:47.168325",
+      "title": "National Geographic Kids | National Geographic Kids"
+    },
+    "https://kids.nationalgeographic.com/pages/topic/pet-central": {
+      "first_seen": "2026-01-31T12:56:08.521915",
+      "title": "Pet Central | National Geographic Kids"
+    },
+    "https://disneytermsofuse.com/english/": {
+      "first_seen": "2026-01-31T12:56:35.555163",
+      "title": "English – Disney Terms of Use – United States – Disney Terms Of Use"
+    },
+    "https://kids.nationalgeographic.com/games": {
+      "first_seen": "2026-01-31T12:58:11.433554",
+      "title": "Games | National Geographic Kids"
+    },
+    "https://kids.nationalgeographic.com/games/personality-quizzes": {
+      "first_seen": "2026-01-31T13:00:10.501448",
+      "title": "Personality quizzes | National Geographic Kids"
+    },
+    "https://kids.nationalgeographic.com/games/personality-quizzes/article/discover-which-historical-ruler-youre-like": {
+      "first_seen": "2026-01-31T13:00:18.067152",
+      "title": "Discover which historical ruler you’re like. | National Geographic Kids"
+    },
+    "https://kids.nationalgeographic.com/history/topic/women-heroes": {
+      "first_seen": "2026-01-31T13:01:11.451109",
+      "title": "Women Heroes | National Geographic Kids"
+    },
+    "https://kids.nationalgeographic.com/games/quizzes/article/seahorses": {
+      "first_seen": "2026-01-31T13:02:12.009817",
+      "title": "Seahorses | National Geographic Kids"
+    },
+    "https://kids.nationalgeographic.com/games/action-adventure/article/just-joking": {
+      "first_seen": "2026-01-31T13:02:49.084404",
+      "title": "Just Joking: Funny or Not? | National Geographic Kids"
+    },
+    "https://kids.nationalgeographic.com/games/action-adventure": {
+      "first_seen": "2026-01-31T13:03:13.902617",
+      "title": "Action and Adventure | National Geographic Kids"
+    },
+    "https://kids.nationalgeographic.com/videos": {
+      "first_seen": "2026-01-31T13:03:36.227833",
+      "title": "Videos | National Geographic Kids"
+    },
+    "https://kids.nationalgeographic.com/5-reasons-why": {
+      "first_seen": "2026-01-31T13:04:31.415252",
+      "title": "5 Reasons Why | National Geographic Kids"
+    },
+    "https://kids.nationalgeographic.com/5-reasons-why/article/5-reasons-tigers-are-terrific": {
+      "first_seen": "2026-01-31T13:04:59.800319",
+      "title": "5 reasons why tigers are terrific | National Geographic Kids"
+    },
+    "https://kids.nationalgeographic.com/games/puzzles/article/matching-countries": {
+      "first_seen": "2026-01-31T13:05:55.919387",
+      "title": "Matching: Countries | National Geographic Kids"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://kids.nationalgeographic.com/",
+      "to": "https://kids.nationalgeographic.com/pages/topic/pet-central",
+      "action": "auto",
+      "capture_id": "20260131-125602_001_auto",
+      "ts": "2026-01-31T12:56:08.521915"
+    },
+    {
+      "from": "https://kids.nationalgeographic.com/pages/topic/pet-central",
+      "to": "https://disneytermsofuse.com/english/",
+      "action": "auto",
+      "capture_id": "20260131-125626_002_auto",
+      "ts": "2026-01-31T12:56:35.555163"
+    },
+    {
+      "from": "https://disneytermsofuse.com/english/",
+      "to": "https://kids.nationalgeographic.com/games",
+      "action": "auto",
+      "capture_id": "20260131-125756_003_auto",
+      "ts": "2026-01-31T12:58:11.433554"
+    },
+    {
+      "from": "https://kids.nationalgeographic.com/games",
+      "to": "https://kids.nationalgeographic.com/games/personality-quizzes",
+      "action": "auto",
+      "capture_id": "20260131-130004_004_auto",
+      "ts": "2026-01-31T13:00:10.501448"
+    },
+    {
+      "from": "https://kids.nationalgeographic.com/games/personality-quizzes",
+      "to": "https://kids.nationalgeographic.com/games/personality-quizzes/article/discover-which-historical-ruler-youre-like",
+      "action": "auto",
+      "capture_id": "20260131-130013_005_auto",
+      "ts": "2026-01-31T13:00:18.067152"
+    },
+    {
+      "from": "https://kids.nationalgeographic.com/games/personality-quizzes/article/discover-which-historical-ruler-youre-like",
+      "to": "https://kids.nationalgeographic.com/",
+      "action": "auto_click_0",
+      "capture_id": "20260131-130038_006_auto_click_0",
+      "ts": "2026-01-31T13:00:42.314867"
+    },
+    {
+      "from": "https://kids.nationalgeographic.com/",
+      "to": "https://kids.nationalgeographic.com/history/topic/women-heroes",
+      "action": "auto_click_0",
+      "capture_id": "20260131-130108_007_auto_click_0",
+      "ts": "2026-01-31T13:01:11.451109"
+    },
+    {
+      "from": "https://kids.nationalgeographic.com/history/topic/women-heroes",
+      "to": "https://kids.nationalgeographic.com/games",
+      "action": "auto",
+      "capture_id": "20260131-130130_008_auto",
+      "ts": "2026-01-31T13:01:36.351354"
+    },
+    {
+      "from": "https://kids.nationalgeographic.com/games",
+      "to": "https://kids.nationalgeographic.com/games/quizzes/article/seahorses",
+      "action": "auto",
+      "capture_id": "20260131-130207_009_auto",
+      "ts": "2026-01-31T13:02:12.009817"
+    },
+    {
+      "from": "https://kids.nationalgeographic.com/games/quizzes/article/seahorses",
+      "to": "https://kids.nationalgeographic.com/games/action-adventure/article/just-joking",
+      "action": "auto_click_2",
+      "capture_id": "20260131-130247_010_auto_click_2",
+      "ts": "2026-01-31T13:02:49.084404"
+    },
+    {
+      "from": "https://kids.nationalgeographic.com/games/action-adventure/article/just-joking",
+      "to": "https://kids.nationalgeographic.com/games/action-adventure/article/just-joking",
+      "action": "auto",
+      "capture_id": "20260131-130304_011_auto",
+      "ts": "2026-01-31T13:03:07.699631"
+    },
+    {
+      "from": "https://kids.nationalgeographic.com/games/action-adventure/article/just-joking",
+      "to": "https://kids.nationalgeographic.com/games/action-adventure",
+      "action": "auto",
+      "capture_id": "20260131-130310_012_auto",
+      "ts": "2026-01-31T13:03:13.902617"
+    },
+    {
+      "from": "https://kids.nationalgeographic.com/games/action-adventure",
+      "to": "https://kids.nationalgeographic.com/games/action-adventure",
+      "action": "auto",
+      "capture_id": "20260131-130316_013_auto",
+      "ts": "2026-01-31T13:03:19.881168"
+    },
+    {
+      "from": "https://kids.nationalgeographic.com/games/action-adventure",
+      "to": "https://kids.nationalgeographic.com/videos",
+      "action": "auto",
+      "capture_id": "20260131-130333_014_auto",
+      "ts": "2026-01-31T13:03:36.227833"
+    },
+    {
+      "from": "https://kids.nationalgeographic.com/videos",
+      "to": "https://kids.nationalgeographic.com/",
+      "action": "auto_click_0",
+      "capture_id": "20260131-130403_015_auto_click_0",
+      "ts": "2026-01-31T13:04:07.306693"
+    },
+    {
+      "from": "https://kids.nationalgeographic.com/",
+      "to": "https://kids.nationalgeographic.com/5-reasons-why",
+      "action": "auto",
+      "capture_id": "20260131-130426_016_auto",
+      "ts": "2026-01-31T13:04:31.415252"
+    },
+    {
+      "from": "https://kids.nationalgeographic.com/5-reasons-why",
+      "to": "https://kids.nationalgeographic.com/5-reasons-why/article/5-reasons-tigers-are-terrific",
+      "action": "auto_click_0",
+      "capture_id": "20260131-130456_017_auto_click_0",
+      "ts": "2026-01-31T13:04:59.800319"
+    },
+    {
+      "from": "https://kids.nationalgeographic.com/5-reasons-why/article/5-reasons-tigers-are-terrific",
+      "to": "https://kids.nationalgeographic.com/",
+      "action": "auto",
+      "capture_id": "20260131-130519_018_auto",
+      "ts": "2026-01-31T13:05:26.128960"
+    },
+    {
+      "from": "https://kids.nationalgeographic.com/",
+      "to": "https://kids.nationalgeographic.com/games/puzzles/article/matching-countries",
+      "action": "auto",
+      "capture_id": "20260131-130551_019_auto",
+      "ts": "2026-01-31T13:05:55.919387"
+    }
+  ]
+}

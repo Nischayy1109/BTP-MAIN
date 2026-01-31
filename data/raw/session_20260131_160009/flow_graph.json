@@ -1,0 +1,46 @@
+{
+  "nodes": {
+    "https://colab.research.google.com/": {
+      "first_seen": "2026-01-31T16:00:21.313746",
+      "title": "Welcome To Colab - Colab"
+    },
+    "https://colab.research.google.com/#scrollTo=-Rh3-Vt9Nev9": {
+      "first_seen": "2026-01-31T16:02:29.992050",
+      "title": "Welcome To Colab - Colab"
+    },
+    "https://accounts.google.com/v3/signin/identifier?authuser=0&continue=https%3A%2F%2Fcolab.research.google.com%2F%23scrollTo%3D-Rh3-Vt9Nev9&dsh=S-1056859975%3A1769855828324675&hl=en&ifkv=AXbMIuCZI3ThaLp8z9Y1inM9cYH1apjZATCJFwE477PqwzZoLBnPxhdbIJNbbbJthwCoTRx6XCqdeQ&flowName=GlifWebSignIn&flowEntry=ServiceLogin": {
+      "first_seen": "2026-01-31T16:07:28.149961",
+      "title": "Sign in - Google Accounts"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://colab.research.google.com/",
+      "to": "https://colab.research.google.com/#scrollTo=-Rh3-Vt9Nev9",
+      "action": "auto",
+      "capture_id": "20260131-160225_001_auto",
+      "ts": "2026-01-31T16:02:29.992050"
+    },
+    {
+      "from": "https://colab.research.google.com/#scrollTo=-Rh3-Vt9Nev9",
+      "to": "https://colab.research.google.com/#scrollTo=-Rh3-Vt9Nev9",
+      "action": "auto",
+      "capture_id": "20260131-160457_002_auto",
+      "ts": "2026-01-31T16:05:03.211084"
+    },
+    {
+      "from": "https://colab.research.google.com/#scrollTo=-Rh3-Vt9Nev9",
+      "to": "https://accounts.google.com/v3/signin/identifier?authuser=0&continue=https%3A%2F%2Fcolab.research.google.com%2F%23scrollTo%3D-Rh3-Vt9Nev9&dsh=S-1056859975%3A1769855828324675&hl=en&ifkv=AXbMIuCZI3ThaLp8z9Y1inM9cYH1apjZATCJFwE477PqwzZoLBnPxhdbIJNbbbJthwCoTRx6XCqdeQ&flowName=GlifWebSignIn&flowEntry=ServiceLogin",
+      "action": "auto",
+      "capture_id": "20260131-160710_003_auto",
+      "ts": "2026-01-31T16:07:28.149961"
+    },
+    {
+      "from": "https://accounts.google.com/v3/signin/identifier?authuser=0&continue=https%3A%2F%2Fcolab.research.google.com%2F%23scrollTo%3D-Rh3-Vt9Nev9&dsh=S-1056859975%3A1769855828324675&hl=en&ifkv=AXbMIuCZI3ThaLp8z9Y1inM9cYH1apjZATCJFwE477PqwzZoLBnPxhdbIJNbbbJthwCoTRx6XCqdeQ&flowName=GlifWebSignIn&flowEntry=ServiceLogin",
+      "to": "https://accounts.google.com/v3/signin/identifier?authuser=0&continue=https%3A%2F%2Fcolab.research.google.com%2F%23scrollTo%3D-Rh3-Vt9Nev9&dsh=S-1056859975%3A1769855828324675&hl=en&ifkv=AXbMIuCZI3ThaLp8z9Y1inM9cYH1apjZATCJFwE477PqwzZoLBnPxhdbIJNbbbJthwCoTRx6XCqdeQ&flowName=GlifWebSignIn&flowEntry=ServiceLogin",
+      "action": "auto_click_2",
+      "capture_id": "20260131-160715_003_auto_click_2",
+      "ts": "2026-01-31T16:07:28.161847"
+    }
+  ]
+}

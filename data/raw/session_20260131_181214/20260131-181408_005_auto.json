@@ -1,0 +1,440 @@
+{
+  "session_id": "session_20260131_181214",
+  "capture_id": "20260131-181408_005_auto",
+  "timestamp": "2026-01-31T18:14:13.000957",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.484)",
+  "sequence": 5,
+  "page": {
+    "url": "https://kahoot.it/",
+    "title": "Enter Game PIN - Kahoot!",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "TUFJTnZlcnRpY2FsLWFsaWdubWVudF9f",
+  "dom": {
+    "timestamp": "2026-01-31T12:44:10.183Z",
+    "url": "https://kahoot.it/",
+    "title": "Enter Game PIN - Kahoot!",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [],
+    "interactive_count": 9,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "lobby-info__AppLink-sc-1jr7bna-2",
+          "fJDVOI"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://kahoot.com/?utm_name=controller_app&utm_source=controller&utm_campaign=controller_app&utm_medium=link",
+        "text": "kahoot.com",
+        "placeholder": null,
+        "visible": true,
+        "x": 761,
+        "y": 838,
+        "width": 79,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "legal-info__AppLink-sc-hxw0j7-1",
+          "eUIfwk"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://trust.kahoot.com/terms-and-conditions/?utm_name=controller_app&utm_source=controller&utm_campaign=controller_app&utm_medium=link&lang=en",
+        "text": "Terms",
+        "placeholder": null,
+        "visible": true,
+        "x": 594,
+        "y": 865,
+        "width": 35,
+        "height": 14,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "legal-info__AppLink-sc-hxw0j7-1",
+          "eUIfwk"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://trust.kahoot.com/privacy-policy/?utm_name=controller_app&utm_source=controller&utm_campaign=controller_app&utm_medium=link&lang=en",
+        "text": "Privacy",
+        "placeholder": null,
+        "visible": true,
+        "x": 640,
+        "y": 865,
+        "width": 43,
+        "height": 14,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "legal-info__AppLink-sc-hxw0j7-1",
+          "eUIfwk"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://trust.kahoot.com/cookie-notice/?utm_name=controller_app&utm_source=controller&utm_campaign=controller_app&utm_medium=link&lang=en",
+        "text": "Cookie notice",
+        "placeholder": null,
+        "visible": true,
+        "x": 693,
+        "y": 865,
+        "width": 79,
+        "height": 14,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "bypass-block__BypassBlock-sc-1nbyhin-0",
+          "fWZfzv"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Jump to main contentIcon",
+        "placeholder": null,
+        "visible": true,
+        "x": -999,
+        "y": 32,
+        "width": 1,
+        "height": 1,
+        "zIndex": "-999",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "language-picker-base__Trigger-sc-cvn81y-1",
+          "bbIFNC"
+        ],
+        "role": "combobox",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "ENEnglish (US)",
+        "placeholder": null,
+        "visible": true,
+        "x": 1288,
+        "y": 16,
+        "width": 62,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "button__Button-sc-vzgdbz-0",
+          "cOYBIH",
+          "enter-pin-form__SubmitButton-sc-z047z0-2",
+          "eHMrdk"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "submit",
+        "href": null,
+        "text": "Enter",
+        "placeholder": null,
+        "visible": true,
+        "x": 539,
+        "y": 509,
+        "width": 288,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(51, 51, 51)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "game-input",
+        "classes": [
+          "game-input__GameInput-sc-elvgbq-0",
+          "hVJYfB",
+          "enter-pin-form__GameInput-sc-z047z0-0",
+          "fKZzbl"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "gameId",
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": "Game PIN",
+        "visible": true,
+        "x": 539,
+        "y": 451,
+        "width": 288,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "labelId-:r0:",
+        "classes": [
+          "visually-hidden__SROnly-sc-18gl3eq-0",
+          "fLRPag"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Select language",
+        "placeholder": null,
+        "visible": true,
+        "x": 1287,
+        "y": 32,
+        "width": 1,
+        "height": 1,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": "#",
+        "method": "get",
+        "input_count": 1
+      }
+    ],
+    "images_count": 2,
+    "imagesWithoutAlt": 2,
+    "layout": {
+      "totalElements": 73,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 1
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 174,
+      "wordCount": 31
+    },
+    "focusable": [
+      {
+        "tag": "P",
+        "id": null,
+        "classes": [
+          "visually-hidden__SROnly-sc-18gl3eq-0",
+          "fLRPag"
+        ],
+        "text": "New page"
+      },
+      {
+        "tag": "P",
+        "id": null,
+        "classes": [
+          "visually-hidden__SROnly-sc-18gl3eq-0",
+          "fLRPag"
+        ],
+        "text": "Enter Game PIN - Kahoot!"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "bypass-block__BypassBlock-sc-1nbyhin-0",
+          "fWZfzv"
+        ],
+        "text": "Jump to main contentIcon"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "language-picker-base__Trigger-sc-cvn81y-1",
+          "bbIFNC"
+        ],
+        "text": "ENEnglish (US)"
+      },
+      {
+        "tag": "INPUT",
+        "id": "game-input",
+        "classes": [
+          "game-input__GameInput-sc-elvgbq-0",
+          "hVJYfB",
+          "enter-pin-form__GameInput-sc-z047z0-0"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "button__Button-sc-vzgdbz-0",
+          "cOYBIH",
+          "enter-pin-form__SubmitButton-sc-z047z0-2"
+        ],
+        "text": "Enter"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "lobby-info__AppLink-sc-1jr7bna-2",
+          "fJDVOI"
+        ],
+        "text": "kahoot.com"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "legal-info__AppLink-sc-hxw0j7-1",
+          "eUIfwk"
+        ],
+        "text": "Terms"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "legal-info__AppLink-sc-hxw0j7-1",
+          "eUIfwk"
+        ],
+        "text": "Privacy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "legal-info__AppLink-sc-hxw0j7-1",
+          "eUIfwk"
+        ],
+        "text": "Cookie notice"
+      }
+    ],
+    "domStructureHash": "TUFJTnZlcnRpY2FsLWFsaWdubWVudF9f"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(114,23,195)",
+      "rgb(57,21,86)",
+      "rgb(234,228,238)",
+      "rgb(82,11,166)"
+    ],
+    "whitespace_ratio": 0.9902562225475842
+  },
+  "ui_events": []
+}

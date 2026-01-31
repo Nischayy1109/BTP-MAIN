@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_175846",
+  "capture_id": "20260131-180314_007_auto",
+  "timestamp": "2026-01-31T18:03:22.059920",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.526)",
+  "sequence": 7,
+  "page": {
+    "url": "https://amplify.com/customer-privacy/",
+    "title": "Amplify I Customer privacy policy",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2026-01-31T12:33:14.273Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(237,237,237)",
+      "rgb(254,254,254)",
+      "rgb(248,248,247)",
+      "rgb(243,242,242)"
+    ],
+    "whitespace_ratio": 0.9460147917030132
+  },
+  "ui_events": []
+}

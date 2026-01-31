@@ -1,0 +1,50 @@
+{
+  "nodes": {
+    "https://www.skillshare.com/en/": {
+      "first_seen": "2025-12-05T18:28:33.387591",
+      "title": "Online Classes for Creatives | Skillshare"
+    },
+    "https://www.skillshare.com/en/profile/Marques-Brownlee/214644816?via=loh_rdsgn": {
+      "first_seen": "2025-12-05T18:28:50.708559",
+      "title": "Marques Brownlee - Skillshare"
+    },
+    "https://legal.skillshare.com/hc/en-us/articles/27194821849869-Teacher-Host-Rules-and-Requirements": {
+      "first_seen": "2025-12-05T18:29:15.924767",
+      "title": "Teacher/Host Rules and Requirements – Skillshare Legal"
+    },
+    "https://www.skillshare.com/en/press": {
+      "first_seen": "2025-12-05T18:30:07.116392",
+      "title": "Skillshare - Press"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://www.skillshare.com/en/",
+      "to": "https://www.skillshare.com/en/profile/Marques-Brownlee/214644816?via=loh_rdsgn",
+      "action": "auto",
+      "capture_id": "20251205-182844_001_auto",
+      "ts": "2025-12-05T18:28:50.708559"
+    },
+    {
+      "from": "https://www.skillshare.com/en/profile/Marques-Brownlee/214644816?via=loh_rdsgn",
+      "to": "https://legal.skillshare.com/hc/en-us/articles/27194821849869-Teacher-Host-Rules-and-Requirements",
+      "action": "auto",
+      "capture_id": "20251205-182909_002_auto",
+      "ts": "2025-12-05T18:29:15.924767"
+    },
+    {
+      "from": "https://legal.skillshare.com/hc/en-us/articles/27194821849869-Teacher-Host-Rules-and-Requirements",
+      "to": "https://www.skillshare.com/en/profile/Marques-Brownlee/214644816?via=loh_rdsgn",
+      "action": "auto",
+      "capture_id": "20251205-182935_003_auto",
+      "ts": "2025-12-05T18:29:43.580724"
+    },
+    {
+      "from": "https://www.skillshare.com/en/profile/Marques-Brownlee/214644816?via=loh_rdsgn",
+      "to": "https://www.skillshare.com/en/press",
+      "action": "auto",
+      "capture_id": "20251205-183002_004_auto",
+      "ts": "2025-12-05T18:30:07.116392"
+    }
+  ]
+}

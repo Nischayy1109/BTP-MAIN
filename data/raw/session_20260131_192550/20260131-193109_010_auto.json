@@ -1,0 +1,1591 @@
+{
+  "session_id": "session_20260131_192550",
+  "capture_id": "20260131-193109_010_auto",
+  "timestamp": "2026-01-31T19:31:23.218826",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.671)",
+  "sequence": 10,
+  "page": {
+    "url": "https://www.hackerrank.com/",
+    "title": "HackerRank - Online Coding Tests and Technical Interviews",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "U0VDVElPTkxhbmRpbmdIZWFkZXJOYXZu",
+  "dom": {
+    "timestamp": "2026-01-31T14:01:11.627Z",
+    "url": "https://www.hackerrank.com/",
+    "title": "HackerRank - Online Coding Tests and Technical Interviews",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Hire the next generation developer",
+        "fontSize": "64px"
+      },
+      {
+        "tag": "H2",
+        "text": "The Developer Skills Platform",
+        "fontSize": "56px"
+      },
+      {
+        "tag": "H2",
+        "text": "Prepare and apply for your dream job",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Showcase your tech brand",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Take-home assessments that ensure fairness and integrity",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Pair-programming interviews on demand",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Find skills inside your company",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H3",
+        "text": "Loved by companies of all sizes and developers from all backgrounds",
+        "fontSize": "48px"
+      }
+    ],
+    "interactive_count": 20,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": "PageNav-logo-sm",
+        "classes": [
+          "pagenav_logosm",
+          "w-inline-block",
+          "w--current"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(25, 170, 89)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "PageNav-logo-lg",
+        "classes": [
+          "pagenav_logolg",
+          "w-inline-block",
+          "w--current"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 34,
+        "y": 24,
+        "width": 0,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(25, 170, 89)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/products/screen/",
+        "text": "ScreenSave time and accelerate your hiring",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/products/interview/",
+        "text": "InterviewConduct stellar technical interviews",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/products/engage/",
+        "text": "EngagePromote your tech brand",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/products/skillup/",
+        "text": "SkillUpMobilize your tech talent",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/features/certified-assessments/",
+        "text": "Certified AssessmentsLaunch standardized, role-based tests in minutes",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/features/plagiarism-detection/",
+        "text": "Plagiarism DetectionEnsure fairness with AI-powered plagiarism detection",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/features/real-world-questions/",
+        "text": "Real-World QuestionsAssess technical hires with real-world coding questions",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/integrations/",
+        "text": "IntegrationsSeamlessly connect with your favorite tools",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/features/hiring/ai-add-on",
+        "text": "AI Add-onRedefine hiring with integrity, depth and speed.",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/solutions/skills-strategy/",
+        "text": "Set Up Your Skills Strategy",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/solutions/talent-brand/",
+        "text": "Showcase Your Tech Brand",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/solutions/optimize-hiring/",
+        "text": "Optimize Your Hiring Process",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/solutions/internal-mobility/",
+        "text": "Mobilize Your Internal Talent",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/ai/services",
+        "text": "AI Data Services",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/solutions/remote-hiring/",
+        "text": "Remote Hiring",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/solutions/university-hiring/",
+        "text": "University Hiring",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.hackerrank.com/blog/",
+        "text": "BlogHiring best practices and industry insights",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.hackerrank.com/roles-directory/",
+        "text": "Roles DirectoryExplore the definitive directory of tech roles",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 49,
+    "imagesWithoutAlt": 4,
+    "layout": {
+      "totalElements": 583,
+      "flexContainers": 17,
+      "gridContainers": 0,
+      "fixedElements": 1
+    },
+    "accessibility": {
+      "linksWithoutText": 7
+    },
+    "textDensity": {
+      "totalTextLength": 4191,
+      "wordCount": 639
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": "PageNav-logo-sm",
+        "classes": [
+          "pagenav_logosm",
+          "w-inline-block",
+          "w--current"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": "PageNav-logo-lg",
+        "classes": [
+          "pagenav_logolg",
+          "w-inline-block",
+          "w--current"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "ScreenSave time and accelerate your hiri"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "InterviewConduct stellar technical inter"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "EngagePromote your tech brand"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "SkillUpMobilize your tech talent"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Certified AssessmentsLaunch standardized"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Plagiarism DetectionEnsure fairness with"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Real-World QuestionsAssess technical hir"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "IntegrationsSeamlessly connect with your"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "AI Add-onRedefine hiring with integrity,"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Set Up Your Skills Strategy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Showcase Your Tech Brand"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Optimize Your Hiring Process"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Mobilize Your Internal Talent"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "AI Data Services"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Remote Hiring"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "University Hiring"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "BlogHiring best practices and industry i"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Roles DirectoryExplore the definitive di"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Resource LibraryGuides, datasheets, and "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Customer StoriesHow leading companies us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Developer Skills ReportKey trends and fo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "What's NewGet the latest product news an"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "PartnersLearn more about the HackerRank "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "SupportEverything you need to know to ge"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_linktext",
+          "w-inline-block"
+        ],
+        "text": "Pricing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_linktext",
+          "w-inline-block"
+        ],
+        "text": "Human Data"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "button",
+          "button-text",
+          "button-small"
+        ],
+        "text": "Log In"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "button",
+          "button-secondary",
+          "button-small"
+        ],
+        "text": "Request Demo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "button",
+          "button-primary",
+          "button-small"
+        ],
+        "text": "Create a free account"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "ScreenSave time and accelerate your hiri"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "InterviewConduct stellar technical inter"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "EngagePromote your tech brand"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "SkillUpMobilize your tech talent"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Showcase Your Tech Brand"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Set Up Your Skills Strategy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Optimize Your Hiring Process"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Mobilize Your Internal Talent"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Remote Hiring"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "University Hiring"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "BlogHiring best practices and industry i"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Roles DirectoryExplore the definitive di"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Resource LibraryGuides, datasheets, and "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Customer StoriesHow leading companies us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Developer Skills ReportKey trends and fo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Responsible AILearn more about how we wo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "What's NewGet the latest product news an"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "PartnersLearn more about the HackerRank "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "SupportEverything you need to know to ge"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_narrowtriggertext",
+          "w-inline-block"
+        ],
+        "text": "Pricing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "button",
+          "button-text",
+          "button-small"
+        ],
+        "text": "Log in"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "button",
+          "button-primary",
+          "button-small"
+        ],
+        "text": "Request Demo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "button",
+          "button-primary",
+          "button-small"
+        ],
+        "text": "Create a Free Account"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "button",
+          "button-primary",
+          "w-button"
+        ],
+        "text": "Start a free trial"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "button",
+          "button-secondary",
+          "w-button"
+        ],
+        "text": "For developers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block_media-actions--secondary",
+          "button",
+          "button-link"
+        ],
+        "text": "Learn more➜"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block_media-actions--secondary",
+          "button",
+          "button-link"
+        ],
+        "text": "Learn more➜"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block_media-actions--secondary",
+          "button",
+          "button-link"
+        ],
+        "text": "Learn more➜"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block_media-actions--secondary",
+          "button",
+          "button-link"
+        ],
+        "text": "Learn more➜"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block_media-actions--secondary",
+          "button",
+          "button-link"
+        ],
+        "text": "Learn more➜"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "button",
+          "button-dark",
+          "w-inline-block"
+        ],
+        "text": "Join the Community"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "button",
+          "button-dark",
+          "w-inline-block"
+        ],
+        "text": "Start a Free Trial"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_header"
+        ],
+        "text": "Products"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Screen"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Interview"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Engage"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "SkillUp"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Certified assessments"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Plagiarism detection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Real-world questions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_header"
+        ],
+        "text": "Solutions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Set up your skills strategy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Showcase your tech brand"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Optimize your hiring process"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Mobilize your internal talent"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Customer stories"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Roles directory"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Partners"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Integrations"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "What's new"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Writing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Status"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Trust"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Pricing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Free Trial"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Request a demo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Product support"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "For developers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_brand",
+          "w-inline-block"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "social",
+          "w-inline-block"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "social",
+          "w-inline-block"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "social",
+          "w-inline-block"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "social",
+          "w-inline-block"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "subfooter_link"
+        ],
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "subfooter_link"
+        ],
+        "text": "Terms of Service"
+      }
+    ],
+    "domStructureHash": "U0VDVElPTkxhbmRpbmdIZWFkZXJOYXZu"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(129,179,173)",
+      "rgb(5,12,23)",
+      "rgb(244,245,247)",
+      "rgb(42,85,97)"
+    ],
+    "whitespace_ratio": 0.9808556472796419
+  },
+  "ui_events": []
+}

@@ -1,0 +1,104 @@
+{
+  "nodes": {
+    "https://brilliant.org/": {
+      "first_seen": "2026-01-31T13:10:13.356404",
+      "title": "Brilliant | Learn by doing"
+    },
+    "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S-1758964132%3A1769845228370986&client_id=252005599926.apps.googleusercontent.com&o2v=2&redirect_uri=https%3A%2F%2Fbrilliant.org%2Faccount%2Fgoogle%2Flogin%2Fcallback%2F&response_type=code&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile&service=lso&state=GaGjyNyEodC9&flowName=GeneralOAuthFlow&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAOuhQXdHRMUXh81qrPLhikoGFi8QQSJ5eyadmdPjz_yBwluP1tp-K1_QaGvGQ0aKV80TawTXYrL3bofT748-PXg1DwwPxEt8uxujDXfhhDFJ_dUk7b6uIeAapIg9R6dbQ1SgwaRqnoAFYqr1dYR93vN9us7sIG7MuKODeEP95Q-8MVYG_U825UI93kUU1fXvWa7UKRdnhtihRholDbhrWJSTv1jdF7HG9UEOlnxQnGENcJqn4HVdlkKVZ30XhdZZN0OjD084StW_n4zNMIaZ0MMSeEH8uL0KzwKA5mX_JxpdwsnT0TT_zY3H80Juco_1Dfg-nolAGWbhF1MQDT5t0B4FAWhrfAqN8JvBImCmY0_G83L7S1Yca4_S60YusLrV0gW_WaHD-I6NHDdmwYoNSeJ4MKgu2rKUNbYPTtQ3EnD1_cs49Q%26flowName%3DGeneralOAuthFlow%26as%3DS-1758964132%253A1769845228370986%26client_id%3D252005599926.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fconsent%23&app_domain=https%3A%2F%2Fbrilliant.org&rart=ANgoxcd7FeD2pmTZLt2Yw08l7J7pFvcbfwjTUpZVH_unUp1dQt6JDCt25iNn2BKO3I2kvANeSWxi6OMV7mRohNkegnyOHpmnbOo2svjFvzWk7a3UK6xN9qI": {
+      "first_seen": "2026-01-31T13:10:37.134373",
+      "title": "Sign in - Google Accounts"
+    },
+    "https://blog.brilliant.org/hand-crafted-machine-made/": {
+      "first_seen": "2026-01-31T13:12:08.008587",
+      "title": "Hand-crafted, machine-made: How we make learning games with AI"
+    },
+    "https://brilliant.org/careers/": {
+      "first_seen": "2026-01-31T13:12:51.309335",
+      "title": "Careers | Brilliant"
+    },
+    "https://brilliant.org/ccpa-policy/": {
+      "first_seen": "2026-01-31T13:13:14.380359",
+      "title": "Brilliant | Learn by doing"
+    },
+    "https://blog.brilliant.org/solving-equations/": {
+      "first_seen": "2026-01-31T13:13:40.959972",
+      "title": "Game on: Solving for x-citement with interactive Algebra"
+    },
+    "https://brilliant.org/welcome/": {
+      "first_seen": "2026-01-31T13:15:54.918649",
+      "title": "Brilliant | Learn by doing"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://brilliant.org/",
+      "to": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S-1758964132%3A1769845228370986&client_id=252005599926.apps.googleusercontent.com&o2v=2&redirect_uri=https%3A%2F%2Fbrilliant.org%2Faccount%2Fgoogle%2Flogin%2Fcallback%2F&response_type=code&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile&service=lso&state=GaGjyNyEodC9&flowName=GeneralOAuthFlow&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAOuhQXdHRMUXh81qrPLhikoGFi8QQSJ5eyadmdPjz_yBwluP1tp-K1_QaGvGQ0aKV80TawTXYrL3bofT748-PXg1DwwPxEt8uxujDXfhhDFJ_dUk7b6uIeAapIg9R6dbQ1SgwaRqnoAFYqr1dYR93vN9us7sIG7MuKODeEP95Q-8MVYG_U825UI93kUU1fXvWa7UKRdnhtihRholDbhrWJSTv1jdF7HG9UEOlnxQnGENcJqn4HVdlkKVZ30XhdZZN0OjD084StW_n4zNMIaZ0MMSeEH8uL0KzwKA5mX_JxpdwsnT0TT_zY3H80Juco_1Dfg-nolAGWbhF1MQDT5t0B4FAWhrfAqN8JvBImCmY0_G83L7S1Yca4_S60YusLrV0gW_WaHD-I6NHDdmwYoNSeJ4MKgu2rKUNbYPTtQ3EnD1_cs49Q%26flowName%3DGeneralOAuthFlow%26as%3DS-1758964132%253A1769845228370986%26client_id%3D252005599926.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fconsent%23&app_domain=https%3A%2F%2Fbrilliant.org&rart=ANgoxcd7FeD2pmTZLt2Yw08l7J7pFvcbfwjTUpZVH_unUp1dQt6JDCt25iNn2BKO3I2kvANeSWxi6OMV7mRohNkegnyOHpmnbOo2svjFvzWk7a3UK6xN9qI",
+      "action": "auto",
+      "capture_id": "20260131-131031_001_auto",
+      "ts": "2026-01-31T13:10:37.134373"
+    },
+    {
+      "from": "https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S-1758964132%3A1769845228370986&client_id=252005599926.apps.googleusercontent.com&o2v=2&redirect_uri=https%3A%2F%2Fbrilliant.org%2Faccount%2Fgoogle%2Flogin%2Fcallback%2F&response_type=code&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile&service=lso&state=GaGjyNyEodC9&flowName=GeneralOAuthFlow&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAOuhQXdHRMUXh81qrPLhikoGFi8QQSJ5eyadmdPjz_yBwluP1tp-K1_QaGvGQ0aKV80TawTXYrL3bofT748-PXg1DwwPxEt8uxujDXfhhDFJ_dUk7b6uIeAapIg9R6dbQ1SgwaRqnoAFYqr1dYR93vN9us7sIG7MuKODeEP95Q-8MVYG_U825UI93kUU1fXvWa7UKRdnhtihRholDbhrWJSTv1jdF7HG9UEOlnxQnGENcJqn4HVdlkKVZ30XhdZZN0OjD084StW_n4zNMIaZ0MMSeEH8uL0KzwKA5mX_JxpdwsnT0TT_zY3H80Juco_1Dfg-nolAGWbhF1MQDT5t0B4FAWhrfAqN8JvBImCmY0_G83L7S1Yca4_S60YusLrV0gW_WaHD-I6NHDdmwYoNSeJ4MKgu2rKUNbYPTtQ3EnD1_cs49Q%26flowName%3DGeneralOAuthFlow%26as%3DS-1758964132%253A1769845228370986%26client_id%3D252005599926.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fconsent%23&app_domain=https%3A%2F%2Fbrilliant.org&rart=ANgoxcd7FeD2pmTZLt2Yw08l7J7pFvcbfwjTUpZVH_unUp1dQt6JDCt25iNn2BKO3I2kvANeSWxi6OMV7mRohNkegnyOHpmnbOo2svjFvzWk7a3UK6xN9qI",
+      "to": "https://brilliant.org/",
+      "action": "auto_click_0",
+      "capture_id": "20260131-131050_002_auto_click_0",
+      "ts": "2026-01-31T13:10:55.235667"
+    },
+    {
+      "from": "https://brilliant.org/",
+      "to": "https://blog.brilliant.org/hand-crafted-machine-made/",
+      "action": "auto",
+      "capture_id": "20260131-131201_003_auto",
+      "ts": "2026-01-31T13:12:08.008587"
+    },
+    {
+      "from": "https://blog.brilliant.org/hand-crafted-machine-made/",
+      "to": "https://brilliant.org/careers/",
+      "action": "auto",
+      "capture_id": "20260131-131245_004_auto",
+      "ts": "2026-01-31T13:12:51.309335"
+    },
+    {
+      "from": "https://brilliant.org/careers/",
+      "to": "https://brilliant.org/ccpa-policy/",
+      "action": "auto",
+      "capture_id": "20260131-131309_005_auto",
+      "ts": "2026-01-31T13:13:14.380359"
+    },
+    {
+      "from": "https://brilliant.org/ccpa-policy/",
+      "to": "https://blog.brilliant.org/solving-equations/",
+      "action": "auto",
+      "capture_id": "20260131-131336_006_auto",
+      "ts": "2026-01-31T13:13:40.959972"
+    },
+    {
+      "from": "https://blog.brilliant.org/solving-equations/",
+      "to": "https://brilliant.org/ccpa-policy/",
+      "action": "auto",
+      "capture_id": "20260131-131411_007_auto",
+      "ts": "2026-01-31T13:14:16.616114"
+    },
+    {
+      "from": "https://brilliant.org/ccpa-policy/",
+      "to": "https://blog.brilliant.org/solving-equations/",
+      "action": "auto",
+      "capture_id": "20260131-131425_008_auto",
+      "ts": "2026-01-31T13:14:29.707535"
+    },
+    {
+      "from": "https://blog.brilliant.org/solving-equations/",
+      "to": "https://brilliant.org/careers/",
+      "action": "auto",
+      "capture_id": "20260131-131542_009_auto",
+      "ts": "2026-01-31T13:15:47.690132"
+    },
+    {
+      "from": "https://brilliant.org/careers/",
+      "to": "https://brilliant.org/welcome/",
+      "action": "auto",
+      "capture_id": "20260131-131550_010_auto",
+      "ts": "2026-01-31T13:15:54.918649"
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "nodes": {
+    "https://www.merlot.org/merlot/": {
+      "first_seen": "2026-01-31T16:58:25.967610",
+      "title": "MERLOT"
+    },
+    "https://www.merlot.org/merlot/materials.htm?sort.property=overallRating": {
+      "first_seen": "2026-01-31T16:58:40.109784",
+      "title": "Material Search Results"
+    },
+    "https://www.merlot.org/merlot/viewMaterial.htm?id=79032": {
+      "first_seen": "2026-01-31T16:59:04.615228",
+      "title": "Crisis at Fort Sumter"
+    },
+    "https://www.merlot.org/merlot/login.htm": {
+      "first_seen": "2026-01-31T16:59:26.491021",
+      "title": "Log in"
+    },
+    "https://info.merlot.org/merlothelp/topic.htm#t=Become_a_Partner.htm": {
+      "first_seen": "2026-01-31T16:59:52.048720",
+      "title": "MERLOT Help"
+    },
+    "https://info.merlot.org/merlothelp/index.htm": {
+      "first_seen": "2026-01-31T17:01:29.104404",
+      "title": "MERLOT Help"
+    },
+    "https://info.merlot.org/merlothelp/topic.htm#t=MERLOT_Technologies.htm": {
+      "first_seen": "2026-01-31T17:01:41.778515",
+      "title": "MERLOT Help"
+    },
+    "https://info.merlot.org/merlothelp/topic.htm#t=Communities.htm": {
+      "first_seen": "2026-01-31T17:02:16.653786",
+      "title": "MERLOT Help"
+    },
+    "https://info.merlot.org/merlothelp/topic.htm#t=MERLOT_Peer_Review_Information.htm": {
+      "first_seen": "2026-01-31T17:03:02.407097",
+      "title": "MERLOT Help"
+    },
+    "https://www.merlot.org/merlot/communities.htm?type=0&fromAdvancedSearch=true": {
+      "first_seen": "2026-01-31T17:04:37.312199",
+      "title": "Communities Search Results"
+    },
+    "https://www.merlot.org/merlot/members.htm": {
+      "first_seen": "2026-01-31T17:05:05.095367",
+      "title": "Member Search Results"
+    },
+    "https://partner.skillscommons.org/": {
+      "first_seen": "2026-01-31T17:06:14.586304",
+      "title": "SkillsCommons – Partner with Us"
+    },
+    "https://www.merlot.org/merlot/join.htm": {
+      "first_seen": "2026-01-31T17:06:49.812601",
+      "title": "Register for MERLOT"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://www.merlot.org/merlot/",
+      "to": "https://www.merlot.org/merlot/",
+      "action": "auto",
+      "capture_id": "20260131-165825_001_auto",
+      "ts": "2026-01-31T16:58:31.624169"
+    },
+    {
+      "from": "https://www.merlot.org/merlot/",
+      "to": "https://www.merlot.org/merlot/materials.htm?sort.property=overallRating",
+      "action": "auto",
+      "capture_id": "20260131-165834_002_auto",
+      "ts": "2026-01-31T16:58:40.109784"
+    },
+    {
+      "from": "https://www.merlot.org/merlot/materials.htm?sort.property=overallRating",
+      "to": "https://www.merlot.org/merlot/materials.htm?sort.property=overallRating",
+      "action": "auto",
+      "capture_id": "20260131-165849_003_auto",
+      "ts": "2026-01-31T16:58:55.297764"
+    },
+    {
+      "from": "https://www.merlot.org/merlot/materials.htm?sort.property=overallRating",
+      "to": "https://www.merlot.org/merlot/viewMaterial.htm?id=79032",
+      "action": "auto",
+      "capture_id": "20260131-165857_004_auto",
+      "ts": "2026-01-31T16:59:04.615228"
+    },
+    {
+      "from": "https://www.merlot.org/merlot/viewMaterial.htm?id=79032",
+      "to": "https://www.merlot.org/merlot/viewMaterial.htm?id=79032",
+      "action": "auto",
+      "capture_id": "20260131-165907_005_auto",
+      "ts": "2026-01-31T16:59:11.498308"
+    },
+    {
+      "from": "https://www.merlot.org/merlot/viewMaterial.htm?id=79032",
+      "to": "https://www.merlot.org/merlot/login.htm",
+      "action": "auto",
+      "capture_id": "20260131-165920_006_auto",
+      "ts": "2026-01-31T16:59:26.491021"
+    },
+    {
+      "from": "https://www.merlot.org/merlot/login.htm",
+      "to": "https://www.merlot.org/merlot/login.htm",
+      "action": "auto",
+      "capture_id": "20260131-165929_007_auto",
+      "ts": "2026-01-31T16:59:31.689800"
+    },
+    {
+      "from": "https://www.merlot.org/merlot/login.htm",
+      "to": "https://info.merlot.org/merlothelp/topic.htm#t=Become_a_Partner.htm",
+      "action": "auto",
+      "capture_id": "20260131-165949_008_auto",
+      "ts": "2026-01-31T16:59:52.048720"
+    },
+    {
+      "from": "https://info.merlot.org/merlothelp/topic.htm#t=Become_a_Partner.htm",
+      "to": "https://info.merlot.org/merlothelp/topic.htm#t=Become_a_Partner.htm",
+      "action": "auto_click_0",
+      "capture_id": "20260131-165951_008_auto_click_0",
+      "ts": "2026-01-31T16:59:52.058937"
+    },
+    {
+      "from": "https://info.merlot.org/merlothelp/topic.htm#t=Become_a_Partner.htm",
+      "to": "https://info.merlot.org/merlothelp/index.htm",
+      "action": "auto",
+      "capture_id": "20260131-170126_010_auto",
+      "ts": "2026-01-31T17:01:29.104404"
+    },
+    {
+      "from": "https://info.merlot.org/merlothelp/index.htm",
+      "to": "https://info.merlot.org/merlothelp/topic.htm#t=MERLOT_Technologies.htm",
+      "action": "auto",
+      "capture_id": "20260131-170139_011_auto",
+      "ts": "2026-01-31T17:01:41.778515"
+    },
+    {
+      "from": "https://info.merlot.org/merlothelp/topic.htm#t=MERLOT_Technologies.htm",
+      "to": "https://info.merlot.org/merlothelp/index.htm",
+      "action": "auto_click_3",
+      "capture_id": "20260131-170158_012_auto_click_3",
+      "ts": "2026-01-31T17:01:59.069249"
+    },
+    {
+      "from": "https://info.merlot.org/merlothelp/index.htm",
+      "to": "https://info.merlot.org/merlothelp/topic.htm#t=Communities.htm",
+      "action": "auto",
+      "capture_id": "20260131-170213_013_auto",
+      "ts": "2026-01-31T17:02:16.653786"
+    },
+    {
+      "from": "https://info.merlot.org/merlothelp/topic.htm#t=Communities.htm",
+      "to": "https://info.merlot.org/merlothelp/index.htm",
+      "action": "auto",
+      "capture_id": "20260131-170249_014_auto",
+      "ts": "2026-01-31T17:02:51.883080"
+    },
+    {
+      "from": "https://info.merlot.org/merlothelp/index.htm",
+      "to": "https://info.merlot.org/merlothelp/topic.htm#t=MERLOT_Peer_Review_Information.htm",
+      "action": "auto",
+      "capture_id": "20260131-170259_015_auto",
+      "ts": "2026-01-31T17:03:02.407097"
+    },
+    {
+      "from": "https://info.merlot.org/merlothelp/topic.htm#t=MERLOT_Peer_Review_Information.htm",
+      "to": "https://www.merlot.org/merlot/login.htm",
+      "action": "auto",
+      "capture_id": "20260131-170344_016_auto",
+      "ts": "2026-01-31T17:03:49.390124"
+    },
+    {
+      "from": "https://www.merlot.org/merlot/login.htm",
+      "to": "https://www.merlot.org/merlot/login.htm",
+      "action": "auto",
+      "capture_id": "20260131-170351_017_auto",
+      "ts": "2026-01-31T17:03:55.791852"
+    },
+    {
+      "from": "https://www.merlot.org/merlot/login.htm",
+      "to": "https://www.merlot.org/merlot/communities.htm?type=0&fromAdvancedSearch=true",
+      "action": "auto",
+      "capture_id": "20260131-170433_018_auto",
+      "ts": "2026-01-31T17:04:37.312199"
+    },
+    {
+      "from": "https://www.merlot.org/merlot/communities.htm?type=0&fromAdvancedSearch=true",
+      "to": "https://www.merlot.org/merlot/communities.htm?type=0&fromAdvancedSearch=true",
+      "action": "auto_click_0",
+      "capture_id": "20260131-170440_019_auto_click_0",
+      "ts": "2026-01-31T17:04:42.769599"
+    },
+    {
+      "from": "https://www.merlot.org/merlot/communities.htm?type=0&fromAdvancedSearch=true",
+      "to": "https://www.merlot.org/merlot/communities.htm?type=0&fromAdvancedSearch=true",
+      "action": "auto",
+      "capture_id": "20260131-170446_020_auto",
+      "ts": "2026-01-31T17:04:50.988799"
+    },
+    {
+      "from": "https://www.merlot.org/merlot/communities.htm?type=0&fromAdvancedSearch=true",
+      "to": "https://www.merlot.org/merlot/members.htm",
+      "action": "auto",
+      "capture_id": "20260131-170500_021_auto",
+      "ts": "2026-01-31T17:05:05.095367"
+    },
+    {
+      "from": "https://www.merlot.org/merlot/members.htm",
+      "to": "https://www.merlot.org/merlot/members.htm",
+      "action": "auto",
+      "capture_id": "20260131-170507_022_auto",
+      "ts": "2026-01-31T17:05:13.156725"
+    },
+    {
+      "from": "https://www.merlot.org/merlot/members.htm",
+      "to": "https://www.merlot.org/merlot/members.htm",
+      "action": "auto_click_0",
+      "capture_id": "20260131-170534_023_auto_click_0",
+      "ts": "2026-01-31T17:05:38.020386"
+    },
+    {
+      "from": "https://www.merlot.org/merlot/members.htm",
+      "to": "https://www.merlot.org/merlot/communities.htm?type=0&fromAdvancedSearch=true",
+      "action": "auto",
+      "capture_id": "20260131-170542_024_auto",
+      "ts": "2026-01-31T17:05:47.704691"
+    },
+    {
+      "from": "https://www.merlot.org/merlot/communities.htm?type=0&fromAdvancedSearch=true",
+      "to": "https://www.merlot.org/merlot/communities.htm?type=0&fromAdvancedSearch=true",
+      "action": "auto",
+      "capture_id": "20260131-170550_025_auto",
+      "ts": "2026-01-31T17:05:55.136209"
+    },
+    {
+      "from": "https://www.merlot.org/merlot/communities.htm?type=0&fromAdvancedSearch=true",
+      "to": "https://www.merlot.org/merlot/login.htm",
+      "action": "auto",
+      "capture_id": "20260131-170557_026_auto",
+      "ts": "2026-01-31T17:06:01.434392"
+    },
+    {
+      "from": "https://www.merlot.org/merlot/login.htm",
+      "to": "https://partner.skillscommons.org/",
+      "action": "auto",
+      "capture_id": "20260131-170608_027_auto",
+      "ts": "2026-01-31T17:06:14.586304"
+    },
+    {
+      "from": "https://partner.skillscommons.org/",
+      "to": "https://www.merlot.org/merlot/login.htm",
+      "action": "auto_click_1",
+      "capture_id": "20260131-170629_028_auto_click_1",
+      "ts": "2026-01-31T17:06:37.049556"
+    },
+    {
+      "from": "https://www.merlot.org/merlot/login.htm",
+      "to": "https://www.merlot.org/merlot/join.htm",
+      "action": "auto",
+      "capture_id": "20260131-170645_029_auto",
+      "ts": "2026-01-31T17:06:49.812601"
+    }
+  ]
+}

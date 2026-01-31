@@ -1,0 +1,1364 @@
+{
+  "session_id": "session_20260131_181214",
+  "capture_id": "20260131-182325_033_auto",
+  "timestamp": "2026-01-31T18:23:28.731092",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.729)",
+  "sequence": 33,
+  "page": {
+    "url": "https://support.kahoot.com/hc/en-us",
+    "title": "Kahoot! Help & Resource Center",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSaGVhZGVyTUFJTlNFQ1RJT05o",
+  "dom": {
+    "timestamp": "2026-01-31T12:53:26.875Z",
+    "url": "https://support.kahoot.com/hc/en-us",
+    "title": "Kahoot! Help & Resource Center",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H3",
+        "text": "Kahoot! Help & Resource Center",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H2",
+        "text": "Need help getting started?",
+        "fontSize": "35px"
+      },
+      {
+        "tag": "H3",
+        "text": "Sign up for our Kahoot! live training webinars and learn helpful tips and tricks!",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H2",
+        "text": "What can we help you with?",
+        "fontSize": "35px"
+      },
+      {
+        "tag": "H2",
+        "text": "What's new?",
+        "fontSize": "35px"
+      },
+      {
+        "tag": "H2",
+        "text": "Still have questions?",
+        "fontSize": "35px"
+      }
+    ],
+    "interactive_count": 30,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://kahoot.com",
+        "text": ".st0{fill:#36009e}",
+        "placeholder": null,
+        "visible": true,
+        "x": 14,
+        "y": 6,
+        "width": 94,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/hc/en-us/requests/new",
+        "text": "Ask support",
+        "placeholder": null,
+        "visible": true,
+        "x": 949,
+        "y": 7,
+        "width": 100,
+        "height": 31,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(0, 87, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://create.kahoot.it/auth/register?utm_source=support",
+        "text": "Sign up FREE",
+        "placeholder": null,
+        "visible": true,
+        "x": 1057,
+        "y": 7,
+        "width": 108,
+        "height": 31,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(38, 137, 12)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sign-in"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/hc/en-us/signin?return_to=https%3A%2F%2Fsupport.kahoot.com%2Fhc%2Fen-us",
+        "text": "Log in",
+        "placeholder": null,
+        "visible": true,
+        "x": 1178,
+        "y": 14,
+        "width": 45,
+        "height": 17,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://status.kahoot.com",
+        "text": "Server status page",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/hc/change_language/ar?return_to=%2Fhc%2Far",
+        "text": "العربية",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/hc/change_language/da?return_to=%2Fhc%2Fda",
+        "text": "Dansk",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/hc/change_language/de?return_to=%2Fhc%2Fde",
+        "text": "Deutsch",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/hc/change_language/es?return_to=%2Fhc%2Fes",
+        "text": "Español",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/hc/change_language/fr?return_to=%2Fhc%2Ffr",
+        "text": "Français",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/hc/change_language/id?return_to=%2Fhc%2Fid",
+        "text": "Bahasa Indonesia",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/hc/change_language/it?return_to=%2Fhc%2Fit",
+        "text": "Italiano",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/hc/change_language/ja?return_to=%2Fhc%2Fja",
+        "text": "日本語",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/hc/change_language/ko?return_to=%2Fhc%2Fko",
+        "text": "한국어",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/hc/change_language/nb?return_to=%2Fhc%2Fnb",
+        "text": "Bokmål",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/hc/change_language/nl?return_to=%2Fhc%2Fnl",
+        "text": "Nederlands",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/hc/change_language/pl?return_to=%2Fhc%2Fpl",
+        "text": "Polski",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/hc/change_language/pt-br?return_to=%2Fhc%2Fpt-br",
+        "text": "Português do Brasil",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/hc/change_language/sv?return_to=%2Fhc%2Fsv",
+        "text": "Svenska",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/hc/change_language/th?return_to=%2Fhc%2Fth",
+        "text": "ไทย",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-item",
+          "support-btn"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Ask support",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Ask support",
+        "placeholder": null,
+        "visible": true,
+        "x": 949,
+        "y": 7,
+        "width": 100,
+        "height": 31,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-item",
+          "signup"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Sign up FREE",
+        "placeholder": null,
+        "visible": true,
+        "x": 1057,
+        "y": 14,
+        "width": 108,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Log in",
+        "placeholder": null,
+        "visible": true,
+        "x": 1178,
+        "y": 14,
+        "width": 45,
+        "height": 17,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "statusBtn",
+        "classes": [
+          "nav-item",
+          "server-status"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "All Systems Operational Server status page",
+        "placeholder": null,
+        "visible": true,
+        "x": 1238,
+        "y": 4,
+        "width": 36,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "helpBtn",
+        "classes": [
+          "nav-item",
+          "language-btn"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "en-us العربية Dansk Deutsch Español Français Bahasa Indonesia Italiano 日本語 한국어 B",
+        "placeholder": null,
+        "visible": true,
+        "x": 1282,
+        "y": 10,
+        "width": 71,
+        "height": 25,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "chatbot-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Start chat",
+        "placeholder": null,
+        "visible": true,
+        "x": 923,
+        "y": 2325,
+        "width": 125,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Montserrat",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(28, 99, 91)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "utf8",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "query",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "\"How do I share my kahoot?\"",
+          "hidden": null
+        },
+        "name": "query",
+        "type": "search",
+        "href": null,
+        "text": null,
+        "placeholder": "\"How do I share my kahoot?\"",
+        "visible": true,
+        "x": 256,
+        "y": 521,
+        "width": 656,
+        "height": 45,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "commit",
+        "type": "submit",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 920,
+        "y": 521,
+        "width": 190,
+        "height": 45,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(28, 99, 91)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "chat-footer",
+        "classes": [
+          "chatbot-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Ask us a question",
+        "visible": true,
+        "x": 319,
+        "y": 2325,
+        "width": 600,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": "/hc/en-us/search",
+        "method": "get",
+        "input_count": 3
+      }
+    ],
+    "images_count": 7,
+    "imagesWithoutAlt": 5,
+    "layout": {
+      "totalElements": 304,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 0
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 1962,
+      "wordCount": 302
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ".st0{fill:#36009e}"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-item",
+          "support-btn"
+        ],
+        "text": "Ask support"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Ask support"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-item",
+          "signup"
+        ],
+        "text": "Sign up FREE"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Sign up FREE"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "text": "Log in"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sign-in"
+        ],
+        "text": "Log in"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "statusBtn",
+        "classes": [
+          "nav-item",
+          "server-status"
+        ],
+        "text": "All Systems Operational Server status pa"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Server status page"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "helpBtn",
+        "classes": [
+          "nav-item",
+          "language-btn"
+        ],
+        "text": "en-us العربية Dansk Deutsch Español Fran"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "العربية"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Dansk"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Deutsch"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Español"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Français"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Bahasa Indonesia"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Italiano"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "日本語"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "한국어"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Bokmål"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Nederlands"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Polski"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Português do Brasil"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Svenska"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "ไทย"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Türkçe"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Українська"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Tiếng Việt"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "简体中文"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "繁體中文"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn--primary"
+        ],
+        "text": "Register now"
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "query",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mosaic-tile",
+          "tile-start"
+        ],
+        "text": "Get started Learn the basics of Kahoot!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mosaic-tile",
+          "tile-features"
+        ],
+        "text": "Using Kahoot! features Unlock engaging l"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mosaic-tile",
+          "tile-youtube"
+        ],
+        "text": "Video tutorials Follow along with step-b"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mosaic-tile",
+          "tile-webinars"
+        ],
+        "text": "Live training webinars Join a live train"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mosaic-tile",
+          "tile-billing"
+        ],
+        "text": "Billing and subscriptions All you need t"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mosaic-tile",
+          "tile-learning"
+        ],
+        "text": "Learning hub Take your skills to the nex"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mosaic-tile",
+          "tile-apps"
+        ],
+        "text": "Mobile apps & self-study Create and play"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mosaic-tile",
+          "tile-forum"
+        ],
+        "text": "Community Vote or suggest a feature, or "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mosaic-tile",
+          "tile-language"
+        ],
+        "text": "Language Learning Learn a new language, "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mosaic-tile",
+          "tile-trust"
+        ],
+        "text": "Trust center Get to know our legal terms"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mosaic-tile",
+          "tile-technical"
+        ],
+        "text": "Technical area Explore advanced & techni"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Drops"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "DragonBox"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Motimate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Actimo"
+      },
+      {
+        "tag": "A",
+        "id": "blogPost1",
+        "classes": [
+          "post-collection__post"
+        ],
+        "text": "Kahoot! Impact: Game-based learning brid"
+      },
+      {
+        "tag": "A",
+        "id": "blogPost2",
+        "classes": [
+          "post-collection__post"
+        ],
+        "text": "Report: Gen Z workers say learning oppor"
+      },
+      {
+        "tag": "A",
+        "id": "blogPost3",
+        "classes": [
+          "post-collection__post"
+        ],
+        "text": "Kahoot! named in the Top 25 Global Impac"
+      },
+      {
+        "tag": "A",
+        "id": "blogPost4",
+        "classes": [
+          "post-collection__post"
+        ],
+        "text": "Enhance classroom engagement with Kahoot"
+      },
+      {
+        "tag": "INPUT",
+        "id": "chat-footer",
+        "classes": [
+          "chatbot-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "chatbot-button"
+        ],
+        "text": "Start chat"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Check Kahoot!'s system status here."
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-preference-centre"
+        ],
+        "text": "Cookie preference center"
+      }
+    ],
+    "domStructureHash": "SEVBREVSaGVhZGVyTUFJTlNFQ1RJT05o"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(240,240,241)",
+      "rgb(39,6,108)",
+      "rgb(96,65,181)",
+      "rgb(179,148,153)"
+    ],
+    "whitespace_ratio": 0.968921197124795
+  },
+  "ui_events": []
+}

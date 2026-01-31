@@ -1,0 +1,1508 @@
+{
+  "session_id": "session_20260131_160009",
+  "capture_id": "20260131-160225_001_auto",
+  "timestamp": "2026-01-31T16:02:29.986553",
+  "label": "auto",
+  "manual": false,
+  "reason": "Visual changed (sim=0.700)",
+  "sequence": 1,
+  "page": {
+    "url": "https://colab.research.google.com/#scrollTo=-Rh3-Vt9Nev9",
+    "title": "Welcome To Colab - Colab",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SDNsZWZ0LXBhbmUtY29udGVudC10aXRs",
+  "dom": {
+    "timestamp": "2026-01-31T10:32:27.792Z",
+    "url": "https://colab.research.google.com/#scrollTo=-Rh3-Vt9Nev9",
+    "title": "Welcome To Colab - Colab",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H3",
+        "text": "Data explorer",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H1",
+        "text": "Welcome to Colab!",
+        "fontSize": "26px"
+      },
+      {
+        "tag": "H2",
+        "text": "Google Colab is available in VS Code!",
+        "fontSize": "23px"
+      },
+      {
+        "tag": "H2",
+        "text": "🎁 Free Pro Plan for Gemini & Colab for US College Students 🎓",
+        "fontSize": "23px"
+      },
+      {
+        "tag": "H2",
+        "text": "Access popular AI models via Google-Colab-AI Without an API Key",
+        "fontSize": "23px"
+      },
+      {
+        "tag": "H2",
+        "text": "Explore the Gemini API",
+        "fontSize": "23px"
+      },
+      {
+        "tag": "H2",
+        "text": "What is Colab?",
+        "fontSize": "23px"
+      },
+      {
+        "tag": "H2",
+        "text": "Getting started",
+        "fontSize": "23px"
+      },
+      {
+        "tag": "H2",
+        "text": "Data science",
+        "fontSize": "23px"
+      },
+      {
+        "tag": "H2",
+        "text": "Machine learning",
+        "fontSize": "23px"
+      },
+      {
+        "tag": "H2",
+        "text": "More Resources",
+        "fontSize": "23px"
+      },
+      {
+        "tag": "H3",
+        "text": "Working with Notebooks in Colab",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Working with Data",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Machine Learning",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Using Accelerated Hardware",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Featured examples",
+        "fontSize": "20px"
+      }
+    ],
+    "interactive_count": 22,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": "private-outputs-notebook-info-link",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": "Notebook settings",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Google Sans Text\"",
+          "color": "rgb(11, 87, 208)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "View in Google Drive",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://drive.google.com/drive/search?q=owner%3Ame%20(type%3Aapplication%2Fvnd.google.colaboratory%20%7C%7C%20type%3Aapplication%2Fvnd.google.colab)&authuser=0",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 17,
+        "y": 47,
+        "width": 40,
+        "height": 17,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "\"Google Sans Text\"",
+          "color": "rgb(11, 87, 208)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "gb_Va",
+          "gb_Wd",
+          "gb_Od",
+          "gb_Ed"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Sign in",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://accounts.google.com/ServiceLogin?passive=true&continue=https%3A%2F%2Fcolab.research.google.com%2F&ec=GAZAqQM",
+        "text": "Sign in",
+        "placeholder": null,
+        "visible": true,
+        "x": 1246,
+        "y": 14,
+        "width": 96,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(26, 115, 232)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Google Colab extension Link will open in a new tab",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.google.com/url?q=https%3A%2F%2Fmarketplace.visualstudio.com%2Fitems%3FitemName%3DGoogle.colab",
+        "text": "Google Colab extension",
+        "placeholder": null,
+        "visible": true,
+        "x": 531,
+        "y": -4925,
+        "width": 173,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Google Sans Text\"",
+          "color": "rgb(11, 87, 208)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "announcement blog here Link will open in a new tab",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.google.com/url?q=https%3A%2F%2Fdevelopers.googleblog.com%2Fgoogle-colab-is-coming-to-vs-code",
+        "text": "announcement blog here",
+        "placeholder": null,
+        "visible": true,
+        "x": 613,
+        "y": -4678,
+        "width": 182,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Google Sans Text\"",
+          "color": "rgb(11, 87, 208)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "gemini.google/students Link will open in a new tab",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.google.com/url?q=https%3A%2F%2Fgemini.google%2Fstudents%3Futm_source%3Dcolab%26utm_medium%3Dbanner%26utm_campaign%3Dstudents_xpa_us-colab-banner",
+        "text": "gemini.google/students",
+        "placeholder": null,
+        "visible": true,
+        "x": 646,
+        "y": -4418,
+        "width": 169,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Google Sans Text\"",
+          "color": "rgb(11, 87, 208)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "colab.research.google.com/signup Link will open in a new tab",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://colab.research.google.com/signup",
+        "text": "colab.research.google.com/signup",
+        "placeholder": null,
+        "visible": true,
+        "x": 638,
+        "y": -4392,
+        "width": 249,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Google Sans Text\"",
+          "color": "rgb(11, 87, 208)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "getting started with google colab ai Link will open in a new tab",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://colab.research.google.com/github/googlecolab/colabtools/blob/main/notebooks/Getting_started_with_google_colab_ai.ipynb",
+        "text": "getting started with google colab ai",
+        "placeholder": null,
+        "visible": true,
+        "x": 443,
+        "y": -4165,
+        "width": 511,
+        "height": 46,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Google Sans Text\"",
+          "color": "rgb(11, 87, 208)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Google AI Studio Link will open in a new tab",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.google.com/url?q=https%3A%2F%2Faistudio.google.com%2F",
+        "text": "Google AI Studio",
+        "placeholder": null,
+        "visible": true,
+        "x": 527,
+        "y": -3813,
+        "width": 122,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Google Sans Text\"",
+          "color": "rgb(11, 87, 208)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Create an API key Link will open in a new tab",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.google.com/url?q=https%3A%2F%2Faistudio.google.com%2Fapp%2Fapikey",
+        "text": "Create an API key",
+        "placeholder": null,
+        "visible": true,
+        "x": 483,
+        "y": -3787,
+        "width": 126,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Google Sans Text\"",
+          "color": "rgb(11, 87, 208)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Python Link will open in a new tab",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://colab.research.google.com/github/google-gemini/cookbook/blob/main/quickstarts/Get_started.ipynb",
+        "text": "Python",
+        "placeholder": null,
+        "visible": true,
+        "x": 629,
+        "y": -3761,
+        "width": 52,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Google Sans Text\"",
+          "color": "rgb(11, 87, 208)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "curl Link will open in a new tab",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://colab.research.google.com/github/google-gemini/cookbook/blob/main/quickstarts/rest/Prompting_REST.ipynb",
+        "text": "curl",
+        "placeholder": null,
+        "visible": true,
+        "x": 877,
+        "y": -3761,
+        "width": 27,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Google Sans Text\"",
+          "color": "rgb(11, 87, 208)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "multimodal outputs Link will open in a new tab",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://colab.research.google.com/github/google-gemini/cookbook/blob/main/quickstarts/Image-out.ipynb",
+        "text": "multimodal outputs",
+        "placeholder": null,
+        "visible": true,
+        "x": 606,
+        "y": -3694,
+        "width": 140,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Google Sans Text\"",
+          "color": "rgb(11, 87, 208)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "multimodal Live API Link will open in a new tab",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://colab.research.google.com/github/google-gemini/cookbook/blob/main/quickstarts/Get_started_LiveAPI.ipynb",
+        "text": "multimodal Live API",
+        "placeholder": null,
+        "visible": true,
+        "x": 578,
+        "y": -3643,
+        "width": 141,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Google Sans Text\"",
+          "color": "rgb(11, 87, 208)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "here Link will open in a new tab",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.google.com/url?q=https%3A%2F%2Faistudio.google.com%2Flive",
+        "text": "here",
+        "placeholder": null,
+        "visible": true,
+        "x": 774,
+        "y": -3643,
+        "width": 33,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Google Sans Text\"",
+          "color": "rgb(11, 87, 208)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "analyze images and detect items in your pictures Link will open in a new tab",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://colab.research.google.com/github/google-gemini/cookbook/blob/main/quickstarts/Spatial_understanding.ipynb%22",
+        "text": "analyze images and detect items in your pictures",
+        "placeholder": null,
+        "visible": true,
+        "x": 581,
+        "y": -3617,
+        "width": 353,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Google Sans Text\"",
+          "color": "rgb(11, 87, 208)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "3D version Link will open in a new tab",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://colab.research.google.com/github/google-gemini/cookbook/blob/main/examples/Spatial_understanding_3d.ipynb",
+        "text": "3D version",
+        "placeholder": null,
+        "visible": true,
+        "x": 706,
+        "y": -3592,
+        "width": 76,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Google Sans Text\"",
+          "color": "rgb(11, 87, 208)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Gemini thinking model Link will open in a new tab",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://colab.research.google.com/github/google-gemini/cookbook/blob/main/quickstarts/Get_started_thinking.ipynb",
+        "text": "Gemini thinking model",
+        "placeholder": null,
+        "visible": true,
+        "x": 633,
+        "y": -3566,
+        "width": 161,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Google Sans Text\"",
+          "color": "rgb(11, 87, 208)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Gemini grounding capabilities Link will open in a new tab",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://colab.research.google.com/github/google-gemini/cookbook/blob/main/examples/Search_grounding_for_research_report.ipynb",
+        "text": "Gemini grounding capabilities",
+        "placeholder": null,
+        "visible": true,
+        "x": 515,
+        "y": -3473,
+        "width": 215,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Google Sans Text\"",
+          "color": "rgb(11, 87, 208)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "invoices and form data from PDF Link will open in a new tab",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://colab.research.google.com/github/google-gemini/cookbook/blob/main/examples/Pdf_structured_outputs_on_invoices_and_forms.ipynb",
+        "text": "invoices and form data from PDF",
+        "placeholder": null,
+        "visible": true,
+        "x": 539,
+        "y": -3422,
+        "width": 236,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Google Sans Text\"",
+          "color": "rgb(11, 87, 208)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "doc-name",
+        "classes": [
+          "doc-name"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Notebook name",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 70,
+        "y": 10,
+        "width": 169,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"Google Sans\"",
+          "color": "rgb(31, 31, 31)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "g-recaptcha-response-100000",
+        "classes": [
+          "g-recaptcha-response"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "g-recaptcha-response",
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "monospace",
+          "color": "rgb(31, 31, 31)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "none"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 2,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 1488,
+      "flexContainers": 12,
+      "gridContainers": 0,
+      "fixedElements": 2
+    },
+    "accessibility": {
+      "linksWithoutText": 3
+    },
+    "textDensity": {
+      "totalTextLength": 8404,
+      "wordCount": 1305
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": "private-outputs-notebook-info-link",
+        "classes": [],
+        "text": "Notebook settings"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "INPUT",
+        "id": "doc-name",
+        "classes": [
+          "doc-name"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": "top-menubar",
+        "classes": [
+          "goog-menubar",
+          "format-lightborder"
+        ],
+        "text": "File Edit View Insert Runtime Tools Help"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "gb_Va",
+          "gb_Wd",
+          "gb_Od"
+        ],
+        "text": "Sign in"
+      },
+      {
+        "tag": "MD-ICON-BUTTON",
+        "id": null,
+        "classes": [],
+        "text": "format_list_bulleted"
+      },
+      {
+        "tag": "MD-ICON-BUTTON",
+        "id": null,
+        "classes": [],
+        "text": "find_in_page"
+      },
+      {
+        "tag": "MD-ICON-BUTTON",
+        "id": null,
+        "classes": [],
+        "text": "code"
+      },
+      {
+        "tag": "MD-ICON-BUTTON",
+        "id": null,
+        "classes": [],
+        "text": "eye_tracking"
+      },
+      {
+        "tag": "MD-ICON-BUTTON",
+        "id": null,
+        "classes": [],
+        "text": "vpn_key"
+      },
+      {
+        "tag": "MD-ICON-BUTTON",
+        "id": null,
+        "classes": [],
+        "text": "folder"
+      },
+      {
+        "tag": "MD-PRIMARY-TAB",
+        "id": null,
+        "classes": [
+          "selected-tab"
+        ],
+        "text": "Notebook"
+      },
+      {
+        "tag": "COLAB-SCROLLER",
+        "id": "notebook-main",
+        "classes": [
+          "notebook-container"
+        ],
+        "text": "add Code add Text spark Gemini keyboard_"
+      },
+      {
+        "tag": "DIV",
+        "id": "cell-Wf5KrEb6vrkR",
+        "classes": [
+          "cell",
+          "text",
+          "notebook-cell"
+        ],
+        "text": "spark Gemini keyboard_arrow_downWelcome "
+      },
+      {
+        "tag": "DIV",
+        "id": "cell-1edGr7JPAZyr",
+        "classes": [
+          "cell",
+          "text",
+          "notebook-cell"
+        ],
+        "text": "spark Gemini keyboard_arrow_downGoogle C"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Google Colab extension"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "announcement blog here"
+      },
+      {
+        "tag": "DIV",
+        "id": "cell-Jp6c2c5p22J0",
+        "classes": [
+          "cell",
+          "text",
+          "notebook-cell"
+        ],
+        "text": "spark Gemini keyboard_arrow_down🎁 Free "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "gemini.google/students"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "colab.research.google.com/signup"
+      },
+      {
+        "tag": "DIV",
+        "id": "cell-C1XfGyQXQK1n",
+        "classes": [
+          "cell",
+          "text",
+          "notebook-cell"
+        ],
+        "text": "spark Gemini keyboard_arrow_downAccess p"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "getting started with google colab ai"
+      },
+      {
+        "tag": "DIV",
+        "id": "cell-JQesyTg7QSU-",
+        "classes": [
+          "cell",
+          "code",
+          "notebook-cell"
+        ],
+        "text": "spark Gemini from google.colab import ai"
+      },
+      {
+        "tag": "PRE",
+        "id": null,
+        "classes": [
+          "lazy-virtualized"
+        ],
+        "text": "from google.colab import airesponse = ai"
+      },
+      {
+        "tag": "DIV",
+        "id": "cell--sdyeRMXPvU_",
+        "classes": [
+          "cell",
+          "text",
+          "notebook-cell"
+        ],
+        "text": "spark Gemini keyboard_arrow_downExplore "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Google AI Studio"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Create an API key"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "curl"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "multimodal outputs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "multimodal Live API"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "here"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "analyze images and detect items in your "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "3D version"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Gemini thinking model"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Gemini grounding capabilities"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "invoices and form data from PDF"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "illustrations based on a whole book"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Gemini cookbook"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Gemini API documentation"
+      },
+      {
+        "tag": "DIV",
+        "id": "cell-Nma_JWh-W-IF",
+        "classes": [
+          "cell",
+          "text",
+          "notebook-cell"
+        ],
+        "text": "spark Gemini Colab now has AI features p"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Gemini"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "cell-5fCEDCU_qrC0",
+        "classes": [
+          "cell",
+          "text",
+          "notebook-cell"
+        ],
+        "text": "spark Gemini keyboard_arrow_downWhat is "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Colab"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Colab Features You May Have Missed"
+      },
+      {
+        "tag": "DIV",
+        "id": "cell-GJBs_flRovLc",
+        "classes": [
+          "cell",
+          "text",
+          "notebook-cell"
+        ],
+        "text": "spark Gemini keyboard_arrow_downGetting "
+      },
+      {
+        "tag": "DIV",
+        "id": "cell-gJr_9dXGpJ05",
+        "classes": [
+          "cell",
+          "code",
+          "notebook-cell"
+        ],
+        "text": "spark Gemini seconds_in_a_day = 24 * 60 "
+      },
+      {
+        "tag": "PRE",
+        "id": null,
+        "classes": [
+          "lazy-virtualized"
+        ],
+        "text": "seconds_in_a_day = 24 * 60 * 60seconds_i"
+      },
+      {
+        "tag": "COLAB-STATIC-OUTPUT-RENDERER",
+        "id": null,
+        "classes": [],
+        "text": "86400"
+      },
+      {
+        "tag": "DIV",
+        "id": "cell-2fhs6GZ4qFMx",
+        "classes": [
+          "cell",
+          "text",
+          "notebook-cell"
+        ],
+        "text": "spark Gemini To execute the code in the "
+      },
+      {
+        "tag": "DIV",
+        "id": "cell--gE-Ez1qtyIA",
+        "classes": [
+          "cell",
+          "code",
+          "notebook-cell"
+        ],
+        "text": "spark Gemini seconds_in_a_week = 7 * sec"
+      },
+      {
+        "tag": "PRE",
+        "id": null,
+        "classes": [
+          "lazy-virtualized"
+        ],
+        "text": "seconds_in_a_week = 7 * seconds_in_a_day"
+      },
+      {
+        "tag": "COLAB-STATIC-OUTPUT-RENDERER",
+        "id": null,
+        "classes": [],
+        "text": "604800"
+      },
+      {
+        "tag": "DIV",
+        "id": "cell-lSrWNr3MuFUS",
+        "classes": [
+          "cell",
+          "text",
+          "notebook-cell"
+        ],
+        "text": "spark Gemini Colab notebooks allow you t"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Overview of Colab"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "create a new Colab notebook"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "jupyter.org"
+      },
+      {
+        "tag": "DIV",
+        "id": "cell-UdRyKR44dcNI",
+        "classes": [
+          "cell",
+          "text",
+          "notebook-cell"
+        ],
+        "text": "spark Gemini keyboard_arrow_downData sci"
+      },
+      {
+        "tag": "DIV",
+        "id": "cell-4_kCnsPUqS6o",
+        "classes": [
+          "cell",
+          "text",
+          "notebook-cell"
+        ],
+        "text": "spark Gemini You can import your own dat"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Working with Data"
+      },
+      {
+        "tag": "DIV",
+        "id": "cell-C4HZx7Gndbrh",
+        "classes": [
+          "cell",
+          "code",
+          "notebook-cell"
+        ],
+        "text": "spark Gemini import numpy as npimport IP"
+      },
+      {
+        "tag": "PRE",
+        "id": null,
+        "classes": [
+          "lazy-virtualized"
+        ],
+        "text": "import numpy as npimport IPython.display"
+      },
+      {
+        "tag": "DIV",
+        "id": "cell-VYV91hbKwP2J",
+        "classes": [
+          "cell",
+          "text",
+          "notebook-cell"
+        ],
+        "text": "spark Gemini Colab notebooks execute cod"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "GPUs and TPUs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "RAPIDS cuDF"
+      },
+      {
+        "tag": "DIV",
+        "id": "cell-vwnNlNIEwoZ8",
+        "classes": [
+          "cell",
+          "text",
+          "notebook-cell"
+        ],
+        "text": "spark Gemini To learn more about acceler"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "10 minute guide"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "US stock market data analysis demo"
+      },
+      {
+        "tag": "DIV",
+        "id": "cell-OwuxHmxllTwN",
+        "classes": [
+          "cell",
+          "text",
+          "notebook-cell"
+        ],
+        "text": "spark Gemini keyboard_arrow_downMachine "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "a few lines of code"
+      },
+      {
+        "tag": "DIV",
+        "id": "cell-ufxBm1yRnruN",
+        "classes": [
+          "cell",
+          "text",
+          "notebook-cell"
+        ],
+        "text": "spark Gemini Colab is used extensively i"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "machine learning examples"
+      },
+      {
+        "tag": "DIV",
+        "id": "cell--Rh3-Vt9Nev9",
+        "classes": [
+          "cell",
+          "text",
+          "notebook-cell"
+        ],
+        "text": "spark Gemini keyboard_arrow_downMore Res"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Overview of Colab"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Guide to Markdown"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Importing libraries and installing depen"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Saving and loading notebooks in GitHub"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Interactive forms"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Interactive widgets"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Loading data: Drive, Sheets, and Google "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Charts: visualizing data"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Getting started with BigQuery"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "full course website"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Intro to Pandas DataFrame"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Intro to RAPIDS cuDF to accelerate panda"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Getting Started with cuML's accelerator "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Train a CNN to classify handwritten digi"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Train a Vision Transformer (ViT) for ima"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Text classification with a transformer l"
+      },
+      {
+        "tag": "DIV",
+        "id": "cell-P-H6Lw1vyNNd",
+        "classes": [
+          "cell",
+          "text",
+          "notebook-cell"
+        ],
+        "text": "spark Gemini keyboard_arrow_downFeatured"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Train a miniGPT language model with JAX "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "LoRA/QLoRA finetuning for LLM using Tuni"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Parameter-efficient fine-tuning of Gemma"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Loading Hugging Face Transformers Checkp"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "8-bit Integer Quantization in Keras"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Float8 training and inference with a sim"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Pretraining a Transformer from scratch w"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Simple MNIST convnet"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Image classification from scratch using "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Image Classification with KerasHub"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Colab paid products"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Cancel contracts here"
+      },
+      {
+        "tag": "MD-PRIMARY-TAB",
+        "id": null,
+        "classes": [
+          "selected-tab"
+        ],
+        "text": "Variables close"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "g-recaptcha-response-100000",
+        "classes": [
+          "g-recaptcha-response"
+        ],
+        "text": null
+      }
+    ],
+    "domStructureHash": "SDNsZWZ0LXBhbmUtY29udGVudC10aXRs"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(248,250,251)",
+      "rgb(198,210,228)",
+      "rgb(63,97,147)",
+      "rgb(164,173,185)"
+    ],
+    "whitespace_ratio": 0.9432511794371238
+  },
+  "ui_events": []
+}

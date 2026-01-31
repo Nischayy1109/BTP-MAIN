@@ -1,0 +1,144 @@
+{
+  "nodes": {
+    "https://oeru.org/": {
+      "first_seen": "2025-12-05T18:09:44.223481",
+      "title": "OERu - Free Online Courses For Students Worldwide"
+    },
+    "https://oeru.org/oeru-partners/the-university-of-the-highlands-and-islands/": {
+      "first_seen": "2025-12-05T18:09:59.119667",
+      "title": "The University Of The Highlands And Islands | OERu Partner"
+    },
+    "https://oeru.org/credits": {
+      "first_seen": "2025-12-05T18:10:45.914395",
+      "title": ""
+    },
+    "https://oeru.org/oeru-partners/university-of-southern-queensland/": {
+      "first_seen": "2025-12-05T18:11:19.167333",
+      "title": ""
+    },
+    "https://oeru.org/privacy": {
+      "first_seen": "2025-12-05T18:13:01.447161",
+      "title": "Privacy Policy | OERu"
+    },
+    "https://oeru.org/courses/": {
+      "first_seen": "2025-12-05T18:13:16.278139",
+      "title": "Free Online Courses | OERu"
+    },
+    "https://oeru.org/oeru-partners/ryerson-cacede/professional-web-accessibility-auditing/": {
+      "first_seen": "2025-12-05T18:13:44.354709",
+      "title": "Professional Web Accessibility Auditing - QERu"
+    },
+    "https://oeru.org/qualifications/": {
+      "first_seen": "2025-12-05T18:16:27.676626",
+      "title": "Qualifications | OERu"
+    },
+    "https://wikieducator.org/images/5/58/OERu_Business_Model_Brochure.pdf": {
+      "first_seen": "2025-12-05T18:17:28.840245",
+      "title": ""
+    },
+    "https://oeru.org/invite/": {
+      "first_seen": "2025-12-05T18:17:46.552028",
+      "title": "Join the OERu Institutional Partnership Programme | OERu"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://oeru.org/",
+      "to": "https://oeru.org/oeru-partners/the-university-of-the-highlands-and-islands/",
+      "action": "auto_click_0",
+      "capture_id": "20251205-180957_001_auto_click_0",
+      "ts": "2025-12-05T18:09:59.119667"
+    },
+    {
+      "from": "https://oeru.org/oeru-partners/the-university-of-the-highlands-and-islands/",
+      "to": "https://oeru.org/credits",
+      "action": "auto",
+      "capture_id": "20251205-181025_002_auto",
+      "ts": "2025-12-05T18:10:45.914395"
+    },
+    {
+      "from": "https://oeru.org/credits",
+      "to": "https://oeru.org/credits",
+      "action": "auto",
+      "capture_id": "20251205-181048_003_auto",
+      "ts": "2025-12-05T18:11:02.974112"
+    },
+    {
+      "from": "https://oeru.org/credits",
+      "to": "https://oeru.org/oeru-partners/university-of-southern-queensland/",
+      "action": "auto",
+      "capture_id": "20251205-181115_004_auto",
+      "ts": "2025-12-05T18:11:19.167333"
+    },
+    {
+      "from": "https://oeru.org/oeru-partners/university-of-southern-queensland/",
+      "to": "https://oeru.org/privacy",
+      "action": "auto",
+      "capture_id": "20251205-181254_005_auto",
+      "ts": "2025-12-05T18:13:01.447161"
+    },
+    {
+      "from": "https://oeru.org/privacy",
+      "to": "https://oeru.org/courses/",
+      "action": "auto",
+      "capture_id": "20251205-181303_006_auto",
+      "ts": "2025-12-05T18:13:16.278139"
+    },
+    {
+      "from": "https://oeru.org/courses/",
+      "to": "https://oeru.org/oeru-partners/ryerson-cacede/professional-web-accessibility-auditing/",
+      "action": "auto_click_0",
+      "capture_id": "20251205-181331_007_auto_click_0",
+      "ts": "2025-12-05T18:13:44.354709"
+    },
+    {
+      "from": "https://oeru.org/oeru-partners/ryerson-cacede/professional-web-accessibility-auditing/",
+      "to": "https://oeru.org/oeru-partners/ryerson-cacede/professional-web-accessibility-auditing/",
+      "action": "auto",
+      "capture_id": "20251205-181318_007_auto",
+      "ts": "2025-12-05T18:13:51.193837"
+    },
+    {
+      "from": "https://oeru.org/oeru-partners/ryerson-cacede/professional-web-accessibility-auditing/",
+      "to": "https://oeru.org/oeru-partners/ryerson-cacede/professional-web-accessibility-auditing/",
+      "action": "auto",
+      "capture_id": "20251205-181353_009_auto",
+      "ts": "2025-12-05T18:14:08.578892"
+    },
+    {
+      "from": "https://oeru.org/oeru-partners/ryerson-cacede/professional-web-accessibility-auditing/",
+      "to": "https://oeru.org/courses/",
+      "action": "auto",
+      "capture_id": "20251205-181411_010_auto",
+      "ts": "2025-12-05T18:14:22.425014"
+    },
+    {
+      "from": "https://oeru.org/courses/",
+      "to": "https://oeru.org/qualifications/",
+      "action": "auto",
+      "capture_id": "20251205-181612_011_auto",
+      "ts": "2025-12-05T18:16:27.676626"
+    },
+    {
+      "from": "https://oeru.org/qualifications/",
+      "to": "https://oeru.org/",
+      "action": "auto",
+      "capture_id": "20251205-181635_012_auto",
+      "ts": "2025-12-05T18:16:41.388133"
+    },
+    {
+      "from": "https://oeru.org/",
+      "to": "https://wikieducator.org/images/5/58/OERu_Business_Model_Brochure.pdf",
+      "action": "auto",
+      "capture_id": "20251205-181725_013_auto",
+      "ts": "2025-12-05T18:17:28.840245"
+    },
+    {
+      "from": "https://wikieducator.org/images/5/58/OERu_Business_Model_Brochure.pdf",
+      "to": "https://oeru.org/invite/",
+      "action": "auto",
+      "capture_id": "20251205-181741_014_auto",
+      "ts": "2025-12-05T18:17:46.552028"
+    }
+  ]
+}

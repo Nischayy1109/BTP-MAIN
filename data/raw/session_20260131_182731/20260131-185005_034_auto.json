@@ -1,0 +1,943 @@
+{
+  "session_id": "session_20260131_182731",
+  "capture_id": "20260131-185005_034_auto",
+  "timestamp": "2026-01-31T18:50:20.496865",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.468)",
+  "sequence": 34,
+  "page": {
+    "url": "https://profile.w3schools.com/signup?redirect_url=https%3A%2F%2Fspaces.w3schools.com%2F&origin=https%3A%2F%2Fwww.w3schools.com%2Fspaces%2Findex.php",
+    "title": "Log in - W3Schools",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SDFMZWZ0U2lkZV90aXRsZV9fV3FEeWpI",
+  "dom": {
+    "timestamp": "2026-01-31T13:20:07.440Z",
+    "url": "https://profile.w3schools.com/signup?redirect_url=https%3A%2F%2Fspaces.w3schools.com%2F&origin=https%3A%2F%2Fwww.w3schools.com%2Fspaces%2Findex.php",
+    "title": "Log in - W3Schools",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Enjoy 7-days",
+        "fontSize": "44px"
+      },
+      {
+        "tag": "H1",
+        "text": "of Hero plan for free 💚",
+        "fontSize": "44px"
+      },
+      {
+        "tag": "H2",
+        "text": "Create your account",
+        "fontSize": "24px"
+      }
+    ],
+    "interactive_count": 24,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://w3schools.com/academy/index.php",
+        "text": "Learn more here!",
+        "placeholder": null,
+        "visible": true,
+        "x": 852,
+        "y": 8,
+        "width": 120,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "W3Schools logo",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.w3schools.com",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 72,
+        "y": 176,
+        "width": 69,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(13, 110, 253)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.w3schools.com/spaces/index.php",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1222,
+        "y": 147,
+        "width": 30,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "W3Schools logo",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.w3schools.com",
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(13, 110, 253)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.w3schools.com/spaces/index.php",
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(13, 110, 253)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.w3schools.com/about/about_copyright.asp",
+        "text": "Terms of Service",
+        "placeholder": null,
+        "visible": true,
+        "x": 1092,
+        "y": 656,
+        "width": 114,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(13, 110, 253)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.w3schools.com/about/about_privacy.asp",
+        "text": "Privacy Policy",
+        "placeholder": null,
+        "visible": true,
+        "x": 1009,
+        "y": 680,
+        "width": 98,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(13, 110, 253)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "YouTube",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.youtube.com/@w3schools",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 60,
+        "y": 1096,
+        "width": 24,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "LinkedIn",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.linkedin.com/company/w3schools.com/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 94,
+        "y": 1096,
+        "width": 24,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Discord",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://discord.gg/6Z7UaRbUQM",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 128,
+        "y": 1096,
+        "width": 24,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Facebook",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.facebook.com/w3schoolscom/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 162,
+        "y": 1096,
+        "width": 24,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Instagram",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.instagram.com/w3schools.com_official/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 196,
+        "y": 1096,
+        "width": 24,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "//w3schools.com/about/about_copyright.asp",
+        "text": "Copyright 1999-2025",
+        "placeholder": null,
+        "visible": true,
+        "x": 60,
+        "y": 1213,
+        "width": 112,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "//w3schools.com/w3css/default.asp",
+        "text": "W3Schools is Powered by W3.CSS",
+        "placeholder": null,
+        "visible": true,
+        "x": 372,
+        "y": 1213,
+        "width": 179,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "LoginPanel_social_login_button__N4C-u"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Google",
+        "placeholder": null,
+        "visible": true,
+        "x": 878,
+        "y": 273,
+        "width": 167,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "grid"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "LoginPanel_social_login_button__N4C-u"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Facebook",
+        "placeholder": null,
+        "visible": true,
+        "x": 1050,
+        "y": 273,
+        "width": 167,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "grid"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "LoginPanel_social_login_button__N4C-u"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Github",
+        "placeholder": null,
+        "visible": true,
+        "x": 878,
+        "y": 318,
+        "width": 167,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "grid"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "LoginPanel_social_login_button__N4C-u"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "FeideHorisontal_Feide",
+        "placeholder": null,
+        "visible": true,
+        "x": 1050,
+        "y": 318,
+        "width": 167,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "grid"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "CustomButton_button__V5-G+",
+          "SignUpForm_signup_button__8vhWI",
+          "CustomButton_primary__ZDr5g"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "submit",
+        "href": null,
+        "text": "Create account",
+        "placeholder": null,
+        "visible": true,
+        "x": 878,
+        "y": 603,
+        "width": 330,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(4, 170, 109)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "SignUpForm_signup_input__6r1Lr"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "email",
+        "visible": true,
+        "x": 878,
+        "y": 414,
+        "width": 330,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "SignUpForm_signup_input__6r1Lr"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "password",
+        "href": null,
+        "text": null,
+        "placeholder": "password",
+        "visible": true,
+        "x": 878,
+        "y": 457,
+        "width": 330,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "SignUpForm_signup_input__6r1Lr"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "first name",
+        "visible": true,
+        "x": 878,
+        "y": 500,
+        "width": 330,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "SignUpForm_signup_input__6r1Lr"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "last name",
+        "visible": true,
+        "x": 878,
+        "y": 543,
+        "width": 330,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 922,
+        "y": 716,
+        "width": 13,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": null,
+        "method": "get",
+        "input_count": 5
+      }
+    ],
+    "images_count": 1,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 250,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 0
+    },
+    "accessibility": {
+      "linksWithoutText": 2
+    },
+    "textDensity": {
+      "totalTextLength": 1005,
+      "wordCount": 161
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Learn more here!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "LoginPanel_social_login_button__N4C-u"
+        ],
+        "text": "Google"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "LoginPanel_social_login_button__N4C-u"
+        ],
+        "text": "Facebook"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "LoginPanel_social_login_button__N4C-u"
+        ],
+        "text": "Github"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "LoginPanel_social_login_button__N4C-u"
+        ],
+        "text": "FeideHorisontal_Feide"
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "SignUpForm_signup_input__6r1Lr"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "SignUpForm_signup_input__6r1Lr"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "SignUpForm_signup_input__6r1Lr"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "SignUpForm_signup_input__6r1Lr"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "CustomButton_button__V5-G+",
+          "SignUpForm_signup_button__8vhWI",
+          "CustomButton_primary__ZDr5g"
+        ],
+        "text": "Create account"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms of Service"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Copyright 1999-2025"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "W3Schools is Powered by W3.CSS"
+      },
+      {
+        "tag": "IFRAME",
+        "id": null,
+        "classes": [],
+        "text": null
+      }
+    ],
+    "domStructureHash": "SDFMZWZ0U2lkZV90aXRsZV9fV3FEeWpI"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(41,43,54)",
+      "rgb(251,251,251)",
+      "rgb(148,162,154)",
+      "rgb(54,139,127)"
+    ],
+    "whitespace_ratio": 0.9718788551690106
+  },
+  "ui_events": []
+}

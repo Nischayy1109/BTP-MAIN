@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_134322",
+  "capture_id": "20260131-134749_004_auto_click_0",
+  "timestamp": "2026-01-31T13:47:52.243021",
+  "label": "auto_click_0",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.695)",
+  "sequence": 4,
+  "page": {
+    "url": "https://www.brainscape.com/subjects/colregs",
+    "title": "COLREG Flashcards | Study COLREG Rules Online",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+    "timestamp": "2026-01-31T13:47:49.854985",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(25,32,42)",
+      "rgb(247,247,247)",
+      "rgb(62,88,123)",
+      "rgb(168,169,178)"
+    ],
+    "whitespace_ratio": 0.9698985309848273
+  },
+  "ui_events": []
+}

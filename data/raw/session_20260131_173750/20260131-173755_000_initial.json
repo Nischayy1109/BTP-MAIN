@@ -1,0 +1,3518 @@
+{
+  "session_id": "session_20260131_173750",
+  "capture_id": "20260131-173755_000_initial",
+  "timestamp": "2026-01-31T17:37:56.892179",
+  "label": "initial",
+  "manual": true,
+  "reason": "DOM changed, Visual changed (sim=1.000)",
+  "sequence": 0,
+  "page": {
+    "url": "https://commons.wikimedia.org/wiki/Main_Page",
+    "title": "Wikimedia Commons",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSdmVjdG9yLWhlYWRlcm13LWhl",
+  "dom": {
+    "timestamp": "2026-01-31T12:07:55.453Z",
+    "url": "https://commons.wikimedia.org/wiki/Main_Page",
+    "title": "Wikimedia Commons",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H3",
+        "text": "Language select",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H1",
+        "text": "Main Page",
+        "fontSize": "28.8px"
+      }
+    ],
+    "interactive_count": 61,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mw-jump-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#bodyContent",
+        "text": "Jump to content",
+        "placeholder": null,
+        "visible": true,
+        "x": -1,
+        "y": -1,
+        "width": 1,
+        "height": 1,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(51, 102, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/wiki/Main_Page",
+        "text": "Main page",
+        "placeholder": null,
+        "visible": true,
+        "x": 53,
+        "y": 124,
+        "width": 185,
+        "height": 29,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(51, 102, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/wiki/Commons:Welcome",
+        "text": "Welcome",
+        "placeholder": null,
+        "visible": true,
+        "x": 53,
+        "y": 154,
+        "width": 185,
+        "height": 29,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(51, 102, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/wiki/Commons:Community_portal",
+        "text": "Community portal",
+        "placeholder": null,
+        "visible": true,
+        "x": 53,
+        "y": 184,
+        "width": 185,
+        "height": 29,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(51, 102, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/wiki/Commons:Village_pump",
+        "text": "Village pump",
+        "placeholder": null,
+        "visible": true,
+        "x": 53,
+        "y": 214,
+        "width": 185,
+        "height": 29,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(51, 102, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/wiki/Special:MyLanguage/Help:Contents",
+        "text": "Help center",
+        "placeholder": null,
+        "visible": true,
+        "x": 53,
+        "y": 245,
+        "width": 185,
+        "height": 29,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(51, 102, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/wiki/Special:UploadWizard",
+        "text": "Upload file",
+        "placeholder": null,
+        "visible": true,
+        "x": 53,
+        "y": 382,
+        "width": 185,
+        "height": 29,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(51, 102, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/wiki/Special:RecentChanges",
+        "text": "Recent changes",
+        "placeholder": null,
+        "visible": true,
+        "x": 53,
+        "y": 413,
+        "width": 185,
+        "height": 29,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(51, 102, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/wiki/Special:NewFiles",
+        "text": "Latest files",
+        "placeholder": null,
+        "visible": true,
+        "x": 53,
+        "y": 443,
+        "width": 185,
+        "height": 29,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(51, 102, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/wiki/Special:Random/File",
+        "text": "Random file",
+        "placeholder": null,
+        "visible": true,
+        "x": 53,
+        "y": 473,
+        "width": 185,
+        "height": 29,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(51, 102, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/wiki/Commons:Contact_us",
+        "text": "Contact us",
+        "placeholder": null,
+        "visible": true,
+        "x": 53,
+        "y": 503,
+        "width": 185,
+        "height": 29,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(51, 102, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/wiki/Special:SpecialPages",
+        "text": "Special pages",
+        "placeholder": null,
+        "visible": true,
+        "x": 53,
+        "y": 533,
+        "width": 185,
+        "height": 29,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(51, 102, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://ab.wikipedia.org/wiki/%D0%98%D1%85%D0%B0%D0%B4%D0%BE%D1%83_%D0%B0%D0%B4%D0%B0%D2%9F%D1%8C%D0%B0",
+        "text": "Аԥсшәа",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(51, 102, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://ace.wikipedia.org/wiki/%C3%94n_Keue",
+        "text": "Acèh",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(51, 102, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://ady.wikipedia.org/wiki/%D0%9D%D1%8D%D0%BA%D3%80%D1%83%D0%B1%D0%B3%D1%8A%D0%BE_%D1%88%D1%8A%D1%85%D1%8C%D0%B0%D3%80",
+        "text": "Адыгабзэ",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(51, 102, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://af.wikipedia.org/wiki/Tuisblad",
+        "text": "Afrikaans",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(51, 102, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://als.wikipedia.org/wiki/Wikipedia:Houptsyte",
+        "text": "Alemannisch",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(51, 102, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://alt.wikipedia.org/wiki/%D0%A2%D3%A7%D1%81_%D0%B1%D3%B1%D0%BA",
+        "text": "Алтай тил",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(51, 102, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://am.wikipedia.org/wiki/%E1%8B%8B%E1%8A%93%E1%8B%8D_%E1%8C%88%E1%8C%BD",
+        "text": "አማርኛ",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(51, 102, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://ami.wikipedia.org/wiki/Sa%E2%80%99ayayaw_pising_no_tyin-naw",
+        "text": "Pangcah",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(51, 102, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "vector-pinnable-header-toggle-button",
+          "vector-pinnable-header-pin-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "move to sidebar",
+        "placeholder": null,
+        "visible": true,
+        "x": 53,
+        "y": 89,
+        "width": 101,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Arial",
+          "color": "rgb(32, 33, 34)",
+          "backgroundColor": "rgb(234, 236, 240)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "vector-pinnable-header-toggle-button",
+          "vector-pinnable-header-unpin-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "hide",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Arial",
+          "color": "rgb(32, 33, 34)",
+          "backgroundColor": "rgb(234, 236, 240)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mw-interlanguage-selector",
+          "cdx-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "337 more",
+        "placeholder": null,
+        "visible": true,
+        "x": 53,
+        "y": 898,
+        "width": 109,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(32, 33, 34)",
+          "backgroundColor": "rgb(248, 249, 250)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "cdx-button",
+          "cdx-search-input__end-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Search",
+        "placeholder": null,
+        "visible": true,
+        "x": 705,
+        "y": 17,
+        "width": 70,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(32, 33, 34)",
+          "backgroundColor": "rgb(248, 249, 250)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "vector-pinnable-header-toggle-button",
+          "vector-pinnable-header-pin-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "move to sidebar",
+        "placeholder": null,
+        "visible": true,
+        "x": 955,
+        "y": 142,
+        "width": 101,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Arial",
+          "color": "rgb(32, 33, 34)",
+          "backgroundColor": "rgb(234, 236, 240)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "vector-pinnable-header-toggle-button",
+          "vector-pinnable-header-unpin-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "hide",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Arial",
+          "color": "rgb(32, 33, 34)",
+          "backgroundColor": "rgb(234, 236, 240)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "vector-pinnable-header-toggle-button",
+          "vector-pinnable-header-pin-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "move to sidebar",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Arial",
+          "color": "rgb(32, 33, 34)",
+          "backgroundColor": "rgb(234, 236, 240)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "vector-pinnable-header-toggle-button",
+          "vector-pinnable-header-unpin-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "hide",
+        "placeholder": null,
+        "visible": true,
+        "x": 1219,
+        "y": 136,
+        "width": 39,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Arial",
+          "color": "rgb(32, 33, 34)",
+          "backgroundColor": "rgb(234, 236, 240)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "cdx-button",
+          "cdx-button--weight-quiet",
+          "cdx-button--icon-only",
+          "vector-sticky-header-search-toggle"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Search",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(32, 33, 34)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "cdx-button",
+          "cdx-search-input__end-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Search",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(32, 33, 34)",
+          "backgroundColor": "rgb(248, 249, 250)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "vector-main-menu-dropdown-checkbox",
+        "classes": [
+          "vector-dropdown-checkbox"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "Main menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 38,
+        "y": 17,
+        "width": 32,
+        "height": 32,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "searchInput",
+        "classes": [
+          "cdx-text-input__input",
+          "mw-searchInput"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Search Wikimedia Commons",
+          "hidden": null
+        },
+        "name": "search",
+        "type": "search",
+        "href": null,
+        "text": null,
+        "placeholder": "Search Wikimedia Commons",
+        "visible": true,
+        "x": 275,
+        "y": 17,
+        "width": 431,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(32, 33, 34)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "title",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "vector-appearance-dropdown-checkbox",
+        "classes": [
+          "vector-dropdown-checkbox"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "Appearance",
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "vector-user-links-dropdown-checkbox",
+        "classes": [
+          "vector-dropdown-checkbox"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "Personal tools",
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "vector-variants-dropdown-checkbox",
+        "classes": [
+          "vector-dropdown-checkbox"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "Change language variant",
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "vector-page-tools-dropdown-checkbox",
+        "classes": [
+          "vector-dropdown-checkbox"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "Tools",
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1037,
+        "y": 90,
+        "width": 51,
+        "height": 35,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "skin-client-pref-vector-feature-custom-font-size-value-0",
+        "classes": [
+          "cdx-radio__input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "skin-client-pref-vector-feature-custom-font-size-group",
+        "type": "radio",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1127,
+        "y": 215,
+        "width": 20,
+        "height": 20,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "skin-client-pref-vector-feature-custom-font-size-value-1",
+        "classes": [
+          "cdx-radio__input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "skin-client-pref-vector-feature-custom-font-size-group",
+        "type": "radio",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1127,
+        "y": 243,
+        "width": 20,
+        "height": 20,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "skin-client-pref-vector-feature-custom-font-size-value-2",
+        "classes": [
+          "cdx-radio__input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "skin-client-pref-vector-feature-custom-font-size-group",
+        "type": "radio",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1127,
+        "y": 271,
+        "width": 20,
+        "height": 20,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "skin-client-pref-vector-feature-limited-width-value-1",
+        "classes": [
+          "cdx-radio__input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "skin-client-pref-vector-feature-limited-width-group",
+        "type": "radio",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1127,
+        "y": 346,
+        "width": 20,
+        "height": 20,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "skin-client-pref-vector-feature-limited-width-value-0",
+        "classes": [
+          "cdx-radio__input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "skin-client-pref-vector-feature-limited-width-group",
+        "type": "radio",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1127,
+        "y": 374,
+        "width": 20,
+        "height": 20,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "skin-client-pref-skin-theme-value-os",
+        "classes": [
+          "cdx-radio__input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "skin-client-pref-skin-theme-group",
+        "type": "radio",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1127,
+        "y": 450,
+        "width": 20,
+        "height": 20,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "skin-client-pref-skin-theme-value-day",
+        "classes": [
+          "cdx-radio__input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "skin-client-pref-skin-theme-group",
+        "type": "radio",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1127,
+        "y": 478,
+        "width": 20,
+        "height": 20,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "skin-client-pref-skin-theme-value-night",
+        "classes": [
+          "cdx-radio__input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "skin-client-pref-skin-theme-group",
+        "type": "radio",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1127,
+        "y": 506,
+        "width": 20,
+        "height": 20,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "cdx-text-input__input",
+          "mw-searchInput"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "search",
+        "type": "search",
+        "href": null,
+        "text": null,
+        "placeholder": "Search Wikimedia Commons",
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(32, 33, 34)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "title",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "mw-AnonymousI18N-picker",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "mw-AnonymousI18N-picker",
+        "type": null,
+        "href": null,
+        "text": "Qafár afАҧсшәаbahasa ambonAcèhадыгабзэадыгабзэتونسي/TûnsîتونسيTûnsîAfrikaansAkan",
+        "placeholder": null,
+        "visible": true,
+        "x": 53,
+        "y": 322,
+        "width": 159,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "vector-main-menu-dropdown-label",
+        "classes": [
+          "vector-dropdown-label",
+          "cdx-button",
+          "cdx-button--fake-button",
+          "cdx-button--fake-button--enabled",
+          "cdx-button--weight-quiet"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Main menu",
+        "placeholder": null,
+        "visible": true,
+        "x": 38,
+        "y": 17,
+        "width": 32,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(32, 33, 34)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "vector-appearance-dropdown-label",
+        "classes": [
+          "vector-dropdown-label",
+          "cdx-button",
+          "cdx-button--fake-button",
+          "cdx-button--fake-button--enabled",
+          "cdx-button--weight-quiet"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Appearance",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(32, 33, 34)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "vector-user-links-dropdown-label",
+        "classes": [
+          "vector-dropdown-label",
+          "cdx-button",
+          "cdx-button--fake-button",
+          "cdx-button--fake-button--enabled",
+          "cdx-button--weight-quiet"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Personal tools",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(32, 33, 34)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "vector-variants-dropdown-label",
+        "classes": [
+          "vector-dropdown-label",
+          "cdx-button",
+          "cdx-button--fake-button",
+          "cdx-button--fake-button--enabled",
+          "cdx-button--weight-quiet"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "English",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(32, 33, 34)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "vector-page-tools-dropdown-label",
+        "classes": [
+          "vector-dropdown-label",
+          "cdx-button",
+          "cdx-button--fake-button",
+          "cdx-button--fake-button--enabled",
+          "cdx-button--weight-quiet"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Tools",
+        "placeholder": null,
+        "visible": true,
+        "x": 1037,
+        "y": 90,
+        "width": 51,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(32, 33, 34)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "cdx-label",
+          "cdx-radio__label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Small",
+        "placeholder": null,
+        "visible": true,
+        "x": 1127,
+        "y": 214,
+        "width": 164,
+        "height": 22,
+        "zIndex": "0",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(32, 33, 34)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "cdx-label",
+          "cdx-radio__label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Standard",
+        "placeholder": null,
+        "visible": true,
+        "x": 1127,
+        "y": 242,
+        "width": 164,
+        "height": 22,
+        "zIndex": "0",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(32, 33, 34)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "cdx-label",
+          "cdx-radio__label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Large",
+        "placeholder": null,
+        "visible": true,
+        "x": 1127,
+        "y": 270,
+        "width": 164,
+        "height": 22,
+        "zIndex": "0",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(32, 33, 34)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "cdx-label",
+          "cdx-radio__label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Standard",
+        "placeholder": null,
+        "visible": true,
+        "x": 1127,
+        "y": 345,
+        "width": 164,
+        "height": 22,
+        "zIndex": "0",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(32, 33, 34)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "cdx-label",
+          "cdx-radio__label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Wide",
+        "placeholder": null,
+        "visible": true,
+        "x": 1127,
+        "y": 373,
+        "width": 164,
+        "height": 22,
+        "zIndex": "0",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(32, 33, 34)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "cdx-label",
+          "cdx-radio__label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Automatic",
+        "placeholder": null,
+        "visible": true,
+        "x": 1127,
+        "y": 449,
+        "width": 164,
+        "height": 22,
+        "zIndex": "0",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(32, 33, 34)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "cdx-label",
+          "cdx-radio__label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Light",
+        "placeholder": null,
+        "visible": true,
+        "x": 1127,
+        "y": 477,
+        "width": 164,
+        "height": 22,
+        "zIndex": "0",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(32, 33, 34)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "cdx-label",
+          "cdx-radio__label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Dark",
+        "placeholder": null,
+        "visible": true,
+        "x": 1127,
+        "y": 505,
+        "width": 164,
+        "height": 22,
+        "zIndex": "0",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(32, 33, 34)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": "/w/index.php",
+        "method": "get",
+        "input_count": 2
+      },
+      {
+        "action": null,
+        "method": "get",
+        "input_count": 3
+      },
+      {
+        "action": null,
+        "method": "get",
+        "input_count": 2
+      },
+      {
+        "action": null,
+        "method": "get",
+        "input_count": 3
+      },
+      {
+        "action": "/w/index.php",
+        "method": "get",
+        "input_count": 2
+      }
+    ],
+    "images_count": 21,
+    "imagesWithoutAlt": 18,
+    "layout": {
+      "totalElements": 3135,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 2
+    },
+    "accessibility": {
+      "linksWithoutText": 27
+    },
+    "textDensity": {
+      "totalTextLength": 4500,
+      "wordCount": 503
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mw-jump-link"
+        ],
+        "text": "Jump to content"
+      },
+      {
+        "tag": "INPUT",
+        "id": "vector-main-menu-dropdown-checkbox",
+        "classes": [
+          "vector-dropdown-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "vector-pinnable-header-toggle-button",
+          "vector-pinnable-header-pin-button"
+        ],
+        "text": "move to sidebar"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "vector-pinnable-header-toggle-button",
+          "vector-pinnable-header-unpin-button"
+        ],
+        "text": "hide"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Main page"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Welcome"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Community portal"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Village pump"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Help center"
+      },
+      {
+        "tag": "SELECT",
+        "id": "mw-AnonymousI18N-picker",
+        "classes": [],
+        "text": "Qafár afАҧсшәаbahasa ambonAcèhадыгабзэад"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Upload file"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Recent changes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Latest files"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Random file"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Contact us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Special pages"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Аԥсшәа"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Acèh"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Адыгабзэ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Afrikaans"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Alemannisch"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Алтай тил"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "አማርኛ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Pangcah"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Aragonés"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Ænglisc"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Obolo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "अंगिका"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "العربية"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "ܐܪܡܝܐ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "الدارجة"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "مصرى"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "অসমীয়া"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Asturianu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Atikamekw"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Авар"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Kotava"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "अवधी"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Aymar aru"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Azərbaycanca"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "تۆرکجه"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Башҡортса"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Basa Bali"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Boarisch"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Žemaitėška"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Batak Toba"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Bikol Central"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Bajau Sama"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Беларуская"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Беларуская (тарашкевіца)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Betawi"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Български"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "भोजपुरी"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Bislama"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Banjar"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "ပအိုဝ်ႏဘာႏသာႏ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Bamanankan"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "বাংলা"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "བོད་ཡིག"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "বিষ্ণুপ্রিয়া মণিপুরী"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Brezhoneg"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Bosanski"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Batak Mandailing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Basa Ugi"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Буряад"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Català"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Chavacano de Zamboanga"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "閩東語 / Mìng-dĕ̤ng-ngṳ̄"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Нохчийн"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Cebuano"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Chamoru"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "ᏣᎳᎩ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Tsetsêhestâhese"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "کوردی"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Corsu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Nēhiyawēwin / ᓀᐦᐃᔭᐍᐏᐣ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Qırımtatarca"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Čeština"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Kaszëbsczi"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Словѣньскъ / ⰔⰎⰑⰂⰡⰐⰠⰔⰍⰟ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Чӑвашла"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Cymraeg"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Dansk"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Dagbanli"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Deutsch"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Dagaare"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Thuɔŋjäŋ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Zazaki"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Dolnoserbski"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Kadazandusun"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "डोटेली"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "ދިވެހިބަސް"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "ཇོང་ཁ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Eʋegbe"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Ελληνικά"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Emiliàn e rumagnòl"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "English"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Esperanto"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Español"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Eesti"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Euskara"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Estremeñu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "فارسی"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Mfantse"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Fulfulde"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Suomi"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Võro"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Na Vosa Vakaviti"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Føroyskt"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Fɔ̀ngbè"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Français"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Arpetan"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Nordfriisk"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Furlan"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Frysk"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Gaeilge"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Gagauz"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "贛語"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Kriyòl gwiyannen"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Gàidhlig"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Galego"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "گیلکی"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Avañe'ẽ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "गोंयची कोंकणी / Gõychi Konknni"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Bahasa Hulontalo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "𐌲𐌿𐍄𐌹𐍃𐌺"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Ghanaian Pidgin"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "ગુજરાતી"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Wayuunaiki"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Farefare"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Gungbe"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Gaelg"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Hausa"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "客家語 / Hak-kâ-ngî"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Hawaiʻi"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "עברית"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "हिन्दी"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Fiji Hindi"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Hrvatski"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Hornjoserbsce"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Kreyòl ayisyen"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Magyar"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Հայերեն"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Արեւմտահայերէն"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Interlingua"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Jaku Iban"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Bahasa Indonesia"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Interlingue"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Igbo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Igala"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Iñupiatun"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Ilokano"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "ГӀалгӀай"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Ido"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Íslenska"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Italiano"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "ᐃᓄᒃᑎᑐᑦ / inuktitut"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "日本語"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Patois"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "La .lojban."
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Jawa"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "ქართული"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Qaraqalpaqsha"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Taqbaylit"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Jju"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Адыгэбзэ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Kabɩyɛ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Tyap"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Kongo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Kumoring"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Gĩkũyũ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Қазақша"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Kalaallisut"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "ភាសាខ្មែរ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "ಕನ್ನಡ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Yerwa Kanuri"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "한국어"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Перем коми"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Къарачай-малкъар"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "کٲشُر"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Ripoarisch"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Kurdî"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Kʋsaal"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Коми"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Kernowek"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Кыргызча"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Latina"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Ladino"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Lëtzebuergesch"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Лакку"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Лезги"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Lingua Franca Nova"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Luganda"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Limburgs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Ligure"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Ladin"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Lombard"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Lingála"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "ລາວ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "interlanguage-link-target"
+        ],
+        "text": "Lietuvių"
+      }
+    ],
+    "domStructureHash": "SEVBREVSdmVjdG9yLWhlYWRlcm13LWhl"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(253,253,254)",
+      "rgb(68,57,49)",
+      "rgb(185,175,139)",
+      "rgb(215,221,230)"
+    ],
+    "whitespace_ratio": 0.9478417114633148
+  },
+  "ui_events": []
+}

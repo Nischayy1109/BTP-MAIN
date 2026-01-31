@@ -1,0 +1,101 @@
+{
+  "nodes": {
+    "https://brilliant.org/": {
+      "first_seen": "2026-01-31T13:17:26.536336",
+      "title": "Brilliant | Learn by doing"
+    },
+    "https://blog.brilliant.org/decomposition-and-abstraction/": {
+      "first_seen": "2026-01-31T13:17:54.521298",
+      "title": "Programming in 2025: A preview of our upcoming CS courses"
+    },
+    "https://brilliant.org/ccpa-policy/": {
+      "first_seen": "2026-01-31T13:18:14.826666",
+      "title": "Brilliant | Learn by doing"
+    },
+    "https://blog.brilliant.org/when-almost-right-is-catastrophically-wrong-evals-for-ai-learning-games/": {
+      "first_seen": "2026-01-31T13:18:35.742510",
+      "title": "When “almost right” is catastrophically wrong: Evals for AI learning games"
+    },
+    "https://brilliant.org/welcome/": {
+      "first_seen": "2026-01-31T13:19:59.033990",
+      "title": "Brilliant | Learn by doing"
+    },
+    "https://blog.brilliant.org/thinking-in-code/": {
+      "first_seen": "2026-01-31T13:20:43.222653",
+      "title": "Coding rebooted: Computer Science on Brilliant"
+    },
+    "https://educator.brilliant.org/#educators": {
+      "first_seen": "2026-01-31T13:21:07.291728",
+      "title": "Brilliant for Educators"
+    },
+    "https://educator.brilliant.org/apply": {
+      "first_seen": "2026-01-31T13:22:23.612736",
+      "title": "Application | Brilliant for Educators"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://brilliant.org/",
+      "to": "https://blog.brilliant.org/decomposition-and-abstraction/",
+      "action": "auto_click_0",
+      "capture_id": "20260131-131746_001_auto_click_0",
+      "ts": "2026-01-31T13:17:54.521298"
+    },
+    {
+      "from": "https://blog.brilliant.org/decomposition-and-abstraction/",
+      "to": "https://blog.brilliant.org/decomposition-and-abstraction/",
+      "action": "auto",
+      "capture_id": "20260131-131745_001_auto",
+      "ts": "2026-01-31T13:17:54.538111"
+    },
+    {
+      "from": "https://blog.brilliant.org/decomposition-and-abstraction/",
+      "to": "https://brilliant.org/ccpa-policy/",
+      "action": "auto",
+      "capture_id": "20260131-131810_003_auto",
+      "ts": "2026-01-31T13:18:14.826666"
+    },
+    {
+      "from": "https://brilliant.org/ccpa-policy/",
+      "to": "https://blog.brilliant.org/when-almost-right-is-catastrophically-wrong-evals-for-ai-learning-games/",
+      "action": "auto",
+      "capture_id": "20260131-131830_004_auto",
+      "ts": "2026-01-31T13:18:35.742510"
+    },
+    {
+      "from": "https://blog.brilliant.org/when-almost-right-is-catastrophically-wrong-evals-for-ai-learning-games/",
+      "to": "https://brilliant.org/",
+      "action": "auto",
+      "capture_id": "20260131-131923_005_auto",
+      "ts": "2026-01-31T13:19:30.546031"
+    },
+    {
+      "from": "https://brilliant.org/",
+      "to": "https://brilliant.org/welcome/",
+      "action": "auto",
+      "capture_id": "20260131-131953_006_auto",
+      "ts": "2026-01-31T13:19:59.033990"
+    },
+    {
+      "from": "https://brilliant.org/welcome/",
+      "to": "https://blog.brilliant.org/thinking-in-code/",
+      "action": "auto_click_0",
+      "capture_id": "20260131-132042_007_auto_click_0",
+      "ts": "2026-01-31T13:20:43.222653"
+    },
+    {
+      "from": "https://blog.brilliant.org/thinking-in-code/",
+      "to": "https://educator.brilliant.org/#educators",
+      "action": "auto",
+      "capture_id": "20260131-132102_008_auto",
+      "ts": "2026-01-31T13:21:07.291728"
+    },
+    {
+      "from": "https://educator.brilliant.org/#educators",
+      "to": "https://educator.brilliant.org/apply",
+      "action": "auto",
+      "capture_id": "20260131-132149_009_auto",
+      "ts": "2026-01-31T13:22:23.612736"
+    }
+  ]
+}

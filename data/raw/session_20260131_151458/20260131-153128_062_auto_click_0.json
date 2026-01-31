@@ -1,0 +1,3347 @@
+{
+  "session_id": "session_20260131_151458",
+  "capture_id": "20260131-153128_062_auto_click_0",
+  "timestamp": "2026-01-31T15:31:58.881254",
+  "label": "auto_click_0",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.417)",
+  "sequence": 63,
+  "page": {
+    "url": "https://help.pluralsight.com/hc/en-us/articles/24428176323476-Firewall-and-mail-server-configuration",
+    "title": "Firewall and mail server configuration – Pluralsight Help Center",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSaGVhZGVycmVsYXRpdmVib3Jk",
+  "dom": {
+    "timestamp": "2026-01-31T10:01:28.697Z",
+    "url": "https://help.pluralsight.com/hc/en-us/articles/24428176323476-Firewall-and-mail-server-configuration",
+    "title": "Firewall and mail server configuration – Pluralsight Help Center",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Admin & manager resources",
+        "fontSize": "48px"
+      },
+      {
+        "tag": "H1",
+        "text": "Firewall and mail server configuration",
+        "fontSize": "36px"
+      },
+      {
+        "tag": "H3",
+        "text": "In this article",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H2",
+        "text": "Email",
+        "fontSize": "28px"
+      },
+      {
+        "tag": "H2",
+        "text": "Web",
+        "fontSize": "28px"
+      },
+      {
+        "tag": "H2",
+        "text": "Video content",
+        "fontSize": "28px"
+      },
+      {
+        "tag": "H3",
+        "text": "Video course exercise files",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "Discussion boards",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "Hands-on learning",
+        "fontSize": "28px"
+      },
+      {
+        "tag": "H2",
+        "text": "Migrated customers from ACG",
+        "fontSize": "28px"
+      },
+      {
+        "tag": "H3",
+        "text": "Email",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "Web",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "Troubleshooting",
+        "fontSize": "28px"
+      },
+      {
+        "tag": "H4",
+        "text": "Previous article",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H4",
+        "text": "Next article",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H4",
+        "text": "Was this article helpful?",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H2",
+        "text": "Related articles",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Categories",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H3",
+        "text": "In this article",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H3",
+        "text": "Can't find what you're looking for?",
+        "fontSize": "30px"
+      }
+    ],
+    "interactive_count": 42,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sr-only",
+          "sr-only-focusable"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#page-container",
+        "text": "Skip to main content",
+        "placeholder": null,
+        "visible": true,
+        "x": -1,
+        "y": -1,
+        "width": 1,
+        "height": 1,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "navbar-brand",
+          "mr-auto"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/hc/en-us",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 32,
+        "y": 18,
+        "width": 254,
+        "height": 35,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "button",
+          "m-2",
+          "header-link",
+          "ml-auto",
+          "fixed-submit-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/hc/en-us/requests/new",
+        "text": "Submit a request",
+        "placeholder": null,
+        "visible": true,
+        "x": 1146,
+        "y": 17,
+        "width": 180,
+        "height": 38,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(231, 0, 94)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://help.pluralsight.com",
+        "text": "help.pluralsight.com",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/hc/en-us",
+        "text": "Pluralsight Help Center",
+        "placeholder": null,
+        "visible": true,
+        "x": 24,
+        "y": 186,
+        "width": 175,
+        "height": 34,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/hc/en-us/categories/40676313889940-Admin-manager-resources",
+        "text": "Admin & manager resources",
+        "placeholder": null,
+        "visible": true,
+        "x": 208,
+        "y": 186,
+        "width": 206,
+        "height": 34,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/hc/en-us/sections/24174065811092-Technical-documentation",
+        "text": "Technical documentation",
+        "placeholder": null,
+        "visible": true,
+        "x": 424,
+        "y": 186,
+        "width": 189,
+        "height": 34,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/hc/en-us/articles/24404712611092",
+        "text": "Tags",
+        "placeholder": null,
+        "visible": true,
+        "x": 408,
+        "y": 377,
+        "width": 31,
+        "height": 17,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(32, 95, 173)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/hc/en-us/search?content_tags=01K2HWFV8KMP2EWWEJ9THME3G1&utf8=%E2%9C%93",
+        "text": "Plan admin",
+        "placeholder": null,
+        "visible": true,
+        "x": 452,
+        "y": 373,
+        "width": 89,
+        "height": 25,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(42, 236, 250)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/hc/en-us/search?content_tags=01K2HWJPXKRCFQH2WET9J9SKB9&utf8=%E2%9C%93",
+        "text": "Team plan",
+        "placeholder": null,
+        "visible": true,
+        "x": 562,
+        "y": 373,
+        "width": 84,
+        "height": 25,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(207, 255, 110)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "border-radius",
+          "is-active"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#email",
+        "text": "Email",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(231, 0, 94)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "border-radius"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#web",
+        "text": "Web",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(32, 95, 173)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "border-radius"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#video-content",
+        "text": "Video content",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(32, 95, 173)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "border-radius"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#hands-on",
+        "text": "Hands-on learning",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(32, 95, 173)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "border-radius"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#ACG",
+        "text": "Migrated customers from ACG",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(32, 95, 173)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "border-radius"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#troubleshooting",
+        "text": "Troubleshooting",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(32, 95, 173)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link-anchor"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#email",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 474,
+        "y": 565,
+        "width": 26,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "28px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(32, 95, 173)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link-anchor"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#web",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 462,
+        "y": 1191,
+        "width": 26,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "28px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(32, 95, 173)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://cachefly.cachefly.net/ips/cdn.txt",
+        "text": "this Cachefly list (external site, opens in new tab)",
+        "placeholder": null,
+        "visible": true,
+        "x": 432,
+        "y": 1505,
+        "width": 537,
+        "height": 51,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(32, 95, 173)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://support.globaldots.com/hc/en-us/articles/115004003849-Edgecast-IP-addresses",
+        "text": "this Edgecast list (external site, opens in new tab)",
+        "placeholder": null,
+        "visible": true,
+        "x": 432,
+        "y": 1553,
+        "width": 545,
+        "height": 51,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(32, 95, 173)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "navbar-toggle",
+          "ml-2",
+          "xl:hidden"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Toggle navigation menu",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "100",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "button",
+          "button-outline-primary"
+        ],
+        "role": null,
+        "aria": {
+          "label": "This article was helpful",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Yes",
+        "placeholder": null,
+        "visible": true,
+        "x": 631,
+        "y": 4048,
+        "width": 68,
+        "height": 43,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(231, 0, 94)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "button",
+          "button-outline-primary"
+        ],
+        "role": null,
+        "aria": {
+          "label": "This article was not helpful",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "No",
+        "placeholder": null,
+        "visible": true,
+        "x": 703,
+        "y": 4048,
+        "width": 64,
+        "height": 43,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(231, 0, 94)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button",
+          "border-radius",
+          "transition"
+        ],
+        "role": null,
+        "aria": {
+          "label": "close-message",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 299,
+        "y": 261,
+        "width": 28,
+        "height": 43,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button",
+          "border-radius",
+          "transition"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button",
+          "border-radius",
+          "transition"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button",
+          "border-radius",
+          "transition"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button",
+          "border-radius",
+          "transition"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button",
+          "border-radius",
+          "transition"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button",
+          "border-radius",
+          "transition"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button",
+          "border-radius",
+          "transition"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button",
+          "border-radius",
+          "transition"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button",
+          "border-radius",
+          "transition"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button",
+          "border-radius",
+          "transition"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button",
+          "border-radius",
+          "transition"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button",
+          "border-radius",
+          "transition"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button",
+          "border-radius",
+          "transition"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 299,
+        "y": 330,
+        "width": 28,
+        "height": 43,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button",
+          "border-radius",
+          "transition"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 299,
+        "y": 409,
+        "width": 28,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button",
+          "border-radius",
+          "transition"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button",
+          "border-radius",
+          "transition"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 299,
+        "y": 480,
+        "width": 28,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "utf8",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "query",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Search ",
+          "hidden": null
+        },
+        "name": "query",
+        "type": "search",
+        "href": null,
+        "text": null,
+        "placeholder": "Search ",
+        "visible": true,
+        "x": 310,
+        "y": 16,
+        "width": 320,
+        "height": 39,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"PS TT Commons Roman\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": "/hc/en-us/search",
+        "method": "get",
+        "input_count": 2
+      }
+    ],
+    "images_count": 2,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 1334,
+      "flexContainers": 101,
+      "gridContainers": 0,
+      "fixedElements": 4
+    },
+    "accessibility": {
+      "linksWithoutText": 7
+    },
+    "textDensity": {
+      "totalTextLength": 5355,
+      "wordCount": 737
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sr-only",
+          "sr-only-focusable"
+        ],
+        "text": "Skip to main content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "navbar-brand",
+          "mr-auto"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "navbar-toggle",
+          "ml-2",
+          "xl:hidden"
+        ],
+        "text": "Toggle navigation menu"
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "query",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "button",
+          "m-2",
+          "header-link"
+        ],
+        "text": "Submit a request"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "help.pluralsight.com"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Pluralsight Help Center"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Admin & manager resources"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Technical documentation"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Tags"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Plan admin"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Team plan"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "border-radius",
+          "is-active"
+        ],
+        "text": "Email"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "border-radius"
+        ],
+        "text": "Web"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "border-radius"
+        ],
+        "text": "Video content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "border-radius"
+        ],
+        "text": "Hands-on learning"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "border-radius"
+        ],
+        "text": "Migrated customers from ACG"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "border-radius"
+        ],
+        "text": "Troubleshooting"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link-anchor"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link-anchor"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "this Cachefly list (external site, opens"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "this Edgecast list (external site, opens"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "this AWS list (external site, opens in n"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link-anchor"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "video checkup tool (opens in new tab)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "video troubleshooting steps"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link-anchor"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "labs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "sandboxes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "list of IP addresses (external site, ope"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "list of URLs (external site, opens in ne"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "in-course Qwiklabs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Google Cloud self-paced labs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "list of ports (external site, opens in n"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Cloud servers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Isolation mode"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link-anchor"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link-anchor"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "contact Support"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Users & Usage analytics"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Skills APIs and integrations"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "button",
+          "button-outline-primary"
+        ],
+        "text": "Yes"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "button",
+          "button-outline-primary"
+        ],
+        "text": "No"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Recommended browsers and operating syste"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Reporting a bug"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Invalid certificate warning"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Isolation mode for labs and sandboxes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "flex-1",
+          "py-3",
+          "text-inherit"
+        ],
+        "text": "Learner resources"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "flex-1",
+          "py-2",
+          "text-inherit"
+        ],
+        "text": "Getting started for learners"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Signing in to Pluralsight"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Chapter 1—Start skilling up"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Chapter 2—Make it a habit"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Iris overview"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Iris features"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Accepting a team plan invite"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "flex-1",
+          "py-2",
+          "text-inherit"
+        ],
+        "text": "Taking courses"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "AI-translated courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Certificate of completion"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Video courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Video player"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Exercise files"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Discussion boards"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Learning checks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "History"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Badges"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "DCWF work roles certificate program"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "flex-1",
+          "py-2",
+          "text-inherit"
+        ],
+        "text": "Assessing your skills"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Assessments overview and comparison"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Introduction to Skill IQ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Taking a Skill IQ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Remeasuring a Skill IQ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Personalized skill analysis"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Retired Skill IQ assessments"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Skill IQ topics"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Learning recommendations"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Role IQ for learners"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "flex-1",
+          "py-2",
+          "text-inherit"
+        ],
+        "text": "Organizing your learning"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Introduction to channels"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Creating a channel and adding content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Editing channels"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Understanding the different roles in cha"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Archiving channels"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Adding channel members, contributors, an"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Bookmarks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Paths"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Priorities for learners"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "flex-1",
+          "py-2",
+          "text-inherit"
+        ],
+        "text": "Leveraging hands-on learning"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "flex-1",
+          "py-2",
+          "text-inherit"
+        ],
+        "text": "Hands-on playground"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Hands-on playground overview"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Cloud sandboxes: getting started"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "AWS cloud sandbox"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Azure cloud sandbox"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "GCP cloud sandbox"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "AI sandboxes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Cloud servers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Instant terminal"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Custom cloud sandboxes for learners"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "flex-1",
+          "py-2",
+          "text-inherit"
+        ],
+        "text": "Labs"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Labs overview"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Hands-on labs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Challenge labs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Code labs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Sandboxes overview"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Google Cloud self-paced labs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Google Cloud in-course Qwiklabs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Interactive courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Hands-on playground and labs abuse proto"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Code editors and IDEs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Isolation mode for labs and sandboxes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Isolation mode FAQ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "flex-1",
+          "py-2",
+          "text-inherit"
+        ],
+        "text": "Preparing for certifications"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Preparing for certifications on Skills"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Using Skills for continuing education pr"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Certification practice exams"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Certification prep center"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Exam voucher tracker"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "CompTIA certification and CEUs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "ITIL® certification"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "PMI® certifications and PDUs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "PRINCE2® certification"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Adding industry certifications to your S"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Microsoft Azure certification"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Amazon Web Services certification"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Google Cloud Platform certification"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "flex-1",
+          "py-2",
+          "text-inherit"
+        ],
+        "text": "Learning with Pluralsight apps"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Mobile and offline systems support"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Downloading the Pluralsight mobile and d"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Using SSO or device authorization with t"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Features available on Pluralsight's mobi"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Downloading courses on Pluralsight's And"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Playing Stack up"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Using SSO or device authorization with t"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Using the macOS desktop app"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "flex-1",
+          "py-2",
+          "text-inherit"
+        ],
+        "text": "Tech Foundations for learners"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Tech Foundations overview"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Tech Foundations features"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "flex-1",
+          "py-2",
+          "text-inherit"
+        ],
+        "text": "Managing your individual account"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "flex-1",
+          "py-2",
+          "text-inherit"
+        ],
+        "text": "Individual billing"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Free trial for individuals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Entering a promo code"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Promotion FAQ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Accepted payment methods and currencies"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Individual subscription renewal"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Viewing payment history for your individ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Changing your payment method"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Upgrading your subscription or billing c"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Managing subscriptions purchased through"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Subscriptions with companies acquired by"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Redeeming an offer code"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Canceling an individual subscription"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Profile"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Changing your email address"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Resetting or updating your password"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Updating your first and last name"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Changing your username"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Changing your communication preferences"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Deleting your personal data"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Leaving a team plan"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Multi-factor authentication"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "flex-1",
+          "py-3"
+        ],
+        "text": "Admin & manager resources"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "flex-1",
+          "py-2",
+          "text-inherit"
+        ],
+        "text": "Admin success center: Skills"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "flex-1",
+          "py-2",
+          "text-inherit"
+        ],
+        "text": "Tools for success"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Admin onboarding navigator"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Pre-launch checklist"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Best practices for nested teams"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Host a lunch-and-learn"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Prepare for certifications"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "All resources"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Lay the groundwork"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Invite your team"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Structure curriculum"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Explore content types"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Leverage analytics"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Encourage learning"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Know what's new"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "flex-1",
+          "py-2",
+          "text-inherit"
+        ],
+        "text": "Plan and team management"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "flex-1",
+          "py-2",
+          "text-inherit"
+        ],
+        "text": "People page"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "p-2",
+          "ml-1",
+          "not-a-button"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Directory tab"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Teams tab"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Pending invites tab"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "block",
+          "px-3",
+          "py-2"
+        ],
+        "text": "Unassigned tab"
+      }
+    ],
+    "domStructureHash": "SEVBREVSaGVhZGVycmVsYXRpdmVib3Jk"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(253,254,254)",
+      "rgb(24,21,40)",
+      "rgb(144,155,156)",
+      "rgb(218,223,224)"
+    ],
+    "whitespace_ratio": 0.9686155312070392
+  },
+  "ui_events": []
+}

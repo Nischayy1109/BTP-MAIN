@@ -1,0 +1,1585 @@
+{
+  "session_id": "session_20260131_123041",
+  "capture_id": "20260131-123357_010_auto",
+  "timestamp": "2026-01-31T12:34:01.852240",
+  "label": "auto",
+  "manual": false,
+  "reason": "Visual changed (sim=0.659)",
+  "sequence": 10,
+  "page": {
+    "url": "https://edabit.com/challenges",
+    "title": "10,000+ Coding Practice Challenges // Edabit",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSTUFJTk1haW5IM2hlYWRlckgz",
+  "dom": {
+    "timestamp": "2026-01-31T07:03:59.754Z",
+    "url": "https://edabit.com/challenges",
+    "title": "10,000+ Coding Practice Challenges // Edabit",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H3",
+        "text": "Return the Sum of Two Numbers",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Convert Age to Days",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Return the Next Number from the Integer Passed",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Correct the Mistakes",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Multiple of 100",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Football Points",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Area of a Rectangle",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Find Out the Leap Year",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Slice of Pie",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Triangular Number Sequence",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Leap Year Function ⌚",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Missing Third Angle",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Amplify the Multiples of Four",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Sum of Cubes",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "How Many Solutions Does This Quadratic Have?",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Matchstick Houses",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Last Digit Ultimate",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "The Collatz Conjecture",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Simple Circle Collision Detection",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "Return the Factorial",
+        "fontSize": "17.92px"
+      }
+    ],
+    "interactive_count": 26,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "active",
+          "link",
+          "item",
+          "edabit-logo"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../challenges",
+        "text": "edabit",
+        "placeholder": null,
+        "visible": true,
+        "x": 102,
+        "y": -0.0,
+        "width": 162,
+        "height": 70,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "40.6px",
+          "fontFamily": "Avenir",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link",
+          "item",
+          "navbar-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../tutorials",
+        "text": "Tutorials",
+        "placeholder": null,
+        "visible": true,
+        "x": 263,
+        "y": 19,
+        "width": 80,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.1px",
+          "fontFamily": "Avenir",
+          "color": "rgba(255, 255, 255, 0.9)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "active",
+          "link",
+          "item",
+          "navbar-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../challenges",
+        "text": "Challenges",
+        "placeholder": null,
+        "visible": true,
+        "x": 343,
+        "y": 18,
+        "width": 100,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.1px",
+          "fontFamily": "Avenir",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link",
+          "item",
+          "navbar-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../practice",
+        "text": "Practice",
+        "placeholder": null,
+        "visible": true,
+        "x": 443,
+        "y": 19,
+        "width": 77,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.1px",
+          "fontFamily": "Avenir",
+          "color": "rgba(255, 255, 255, 0.9)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link",
+          "item",
+          "navbar-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../shuffle",
+        "text": "Shuffle",
+        "placeholder": null,
+        "visible": true,
+        "x": 520,
+        "y": 19,
+        "width": 68,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.1px",
+          "fontFamily": "Avenir",
+          "color": "rgba(255, 255, 255, 0.9)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "pointer",
+          "navbar-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "0 REP",
+        "placeholder": null,
+        "visible": true,
+        "x": 902,
+        "y": 19,
+        "width": 63,
+        "height": 27,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Avenir",
+          "color": "rgba(255, 255, 255, 0.9)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "role": "option",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../user/ixd6no7ogbBn5rLkj",
+        "text": "Your Profile",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "role": "option",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../user/ixd6no7ogbBn5rLkj?tab=collections",
+        "text": "Your Collections",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "role": "option",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../user/ixd6no7ogbBn5rLkj?tab=bookmarks",
+        "text": "Your Bookmarks",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "role": "option",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../help",
+        "text": "Help Center",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "REMOVE TAG",
+        "placeholder": null,
+        "visible": true,
+        "x": 309,
+        "y": 235,
+        "width": 72,
+        "height": 14,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "Lato",
+          "color": "rgb(219, 40, 40)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/challenge/C6pdpgxDQFh7KpX9j",
+        "text": "Return the Sum of Two NumbersCreate a function that takes two numbers as argumen",
+        "placeholder": null,
+        "visible": true,
+        "x": 416,
+        "y": 183,
+        "width": 822,
+        "height": 77,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15.82px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/challenge/u5HHbopiCmtvGEbxC",
+        "text": "Convert Age to DaysCreate a function that takes the age in years and returns the",
+        "placeholder": null,
+        "visible": true,
+        "x": 416,
+        "y": 319,
+        "width": 822,
+        "height": 77,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15.82px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/challenge/yeCrZRffPjqZQJPEw",
+        "text": "Return the Next Number from the Integer PassedCreate a function that takes a num",
+        "placeholder": null,
+        "visible": true,
+        "x": 416,
+        "y": 455,
+        "width": 822,
+        "height": 77,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15.82px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/challenge/smHa6Ln6KFQfRRwAa",
+        "text": "Correct the MistakesFix the code in the code tab to pass this challenge (only sy",
+        "placeholder": null,
+        "visible": true,
+        "x": 416,
+        "y": 591,
+        "width": 822,
+        "height": 77,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15.82px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/challenge/vXvgKmM6vqL5amPSp",
+        "text": "Multiple of 100Create a function that takes an integer and returns true if it's ",
+        "placeholder": null,
+        "visible": true,
+        "x": 416,
+        "y": 727,
+        "width": 822,
+        "height": 77,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15.82px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/challenge/ZQTshofMt5yfvugEs",
+        "text": "Football PointsCreate a function that takes the number of wins, draws and losses",
+        "placeholder": null,
+        "visible": true,
+        "x": 416,
+        "y": 863,
+        "width": 822,
+        "height": 77,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15.82px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/challenge/XGmF8GiGwbWBSGCo6",
+        "text": "Area of a RectangleCreate a function that calculates the area of a rectangle. If",
+        "placeholder": null,
+        "visible": true,
+        "x": 416,
+        "y": 999,
+        "width": 822,
+        "height": 68,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15.82px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/challenge/kut7YSAhRnbzaJ6WY",
+        "text": "Find Out the Leap YearA leap year happens every four years, so it's a year that ",
+        "placeholder": null,
+        "visible": true,
+        "x": 416,
+        "y": 1126,
+        "width": 822,
+        "height": 77,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15.82px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/challenge/oJroaFXBuxK6gWJ7R",
+        "text": "Slice of PieCreate a function that determines whether or not it's possible to sp",
+        "placeholder": null,
+        "visible": true,
+        "x": 416,
+        "y": 1262,
+        "width": 822,
+        "height": 77,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15.82px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "blue",
+          "tiny",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "WATCH DEMO",
+        "placeholder": null,
+        "visible": true,
+        "x": 1108,
+        "y": 108,
+        "width": 118,
+        "height": 31,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(33, 133, 208)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "fluid",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "LOAD MORE",
+        "placeholder": null,
+        "visible": true,
+        "x": 408,
+        "y": 2890,
+        "width": 838,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgba(0, 0, 0, 0.6)",
+          "backgroundColor": "rgb(224, 225, 226)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "prompt"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search",
+        "visible": true,
+        "x": 972,
+        "y": 18,
+        "width": 144,
+        "height": 30,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "Lato",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "search"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 121,
+        "y": 189,
+        "width": 259,
+        "height": 36,
+        "zIndex": "2",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "hidden"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "-1",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(22, 28, 32)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 323,
+        "y": 269,
+        "width": 49,
+        "height": 21,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": null,
+        "method": "get",
+        "input_count": 1
+      }
+    ],
+    "images_count": 1,
+    "imagesWithoutAlt": 1,
+    "layout": {
+      "totalElements": 1005,
+      "flexContainers": 0,
+      "gridContainers": 1,
+      "fixedElements": 3
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 8392,
+      "wordCount": 1470
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "active",
+          "link",
+          "item"
+        ],
+        "text": "edabit"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link",
+          "item",
+          "navbar-item"
+        ],
+        "text": "Tutorials"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "active",
+          "link",
+          "item"
+        ],
+        "text": "Challenges"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link",
+          "item",
+          "navbar-item"
+        ],
+        "text": "Practice"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link",
+          "item",
+          "navbar-item"
+        ],
+        "text": "Shuffle"
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "prompt"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "top",
+          "right"
+        ],
+        "text": "NotificationsYou don't have any notifica"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "top",
+          "right"
+        ],
+        "text": "New ChallengeNew TranslationNew Collecti"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "top",
+          "right"
+        ],
+        "text": "Signed in as nischa...Your ProfileYour C"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "text": "Your Profile"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "text": "Your Collections"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "text": "Your Bookmarks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "text": "Help Center"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "fluid",
+          "selection"
+        ],
+        "text": "SwiftC#C++JavaJavaScriptPHPPythonRubySwi"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "fluid",
+          "selection"
+        ],
+        "text": "Very EasyVery EasyEasyMediumHardVery Har"
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "search"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "hidden"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "blue",
+          "tiny"
+        ],
+        "text": "WATCH DEMO"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Return the Sum of Two NumbersCreate a fu"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Convert Age to DaysCreate a function tha"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Return the Next Number from the Integer "
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Correct the MistakesFix the code in the "
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Multiple of 100Create a function that ta"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Football PointsCreate a function that ta"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Area of a RectangleCreate a function tha"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Find Out the Leap YearA leap year happen"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Slice of PieCreate a function that deter"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Triangular Number SequenceThis Triangula"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Leap Year Function ⌚Write a function tha"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Missing Third AngleYou are given 2 out o"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Amplify the Multiples of FourCreate a fu"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Sum of CubesCreate a function that takes"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "How Many Solutions Does This Quadratic H"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Matchstick HousesThis challenge will hel"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Last Digit UltimateYour job is to create"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "The Collatz ConjectureConsider the follo"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Simple Circle Collision DetectionCreate "
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "simple",
+          "top"
+        ],
+        "text": "Add to bookmarksAdd to collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "content"
+        ],
+        "text": "Return the FactorialCreate a function th"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "fluid",
+          "button"
+        ],
+        "text": "LOAD MORE"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "Contact"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "About"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "Terms"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "Privacy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "Roadmap"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "Affiliates"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "Help"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "button",
+          "compact"
+        ],
+        "text": "EnglishEnglishEspañolFrançaisDeutschPort"
+      },
+      {
+        "tag": "IFRAME",
+        "id": "_hjSafeContext_32075509",
+        "classes": [],
+        "text": null
+      }
+    ],
+    "domStructureHash": "SEVBREVSTUFJTk1haW5IM2hlYWRlckgz"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(216,220,220)",
+      "rgb(31,31,31)",
+      "rgb(253,253,253)",
+      "rgb(52,184,86)"
+    ],
+    "whitespace_ratio": 0.9607642239567931
+  },
+  "ui_events": []
+}

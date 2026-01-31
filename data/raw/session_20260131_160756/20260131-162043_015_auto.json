@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_160756",
+  "capture_id": "20260131-162043_015_auto",
+  "timestamp": "2026-01-31T16:20:50.898232",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.554)",
+  "sequence": 15,
+  "page": {
+    "url": "https://github.com/Kaggle/kagglehub",
+    "title": "GitHub - Kaggle/kagglehub: Python library to access Kaggle resources",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2026-01-31T10:50:46.223Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,254)",
+      "rgb(48,51,56)",
+      "rgb(229,231,235)",
+      "rgb(243,245,246)"
+    ],
+    "whitespace_ratio": 0.9644837996936887
+  },
+  "ui_events": []
+}

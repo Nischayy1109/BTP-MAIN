@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_182820",
+  "capture_id": "20251205-182909_002_auto",
+  "timestamp": "2025-12-05T18:29:15.923634",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.407)",
+  "sequence": 2,
+  "page": {
+    "url": "https://legal.skillshare.com/hc/en-us/articles/27194821849869-Teacher-Host-Rules-and-Requirements",
+    "title": "Teacher/Host Rules and Requirements – Skillshare Legal",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-12-05T12:59:11.212Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(253,253,253)",
+      "rgb(95,93,83)",
+      "rgb(234,234,234)",
+      "rgb(11,12,9)"
+    ],
+    "whitespace_ratio": 0.9560247791460927
+  },
+  "ui_events": []
+}

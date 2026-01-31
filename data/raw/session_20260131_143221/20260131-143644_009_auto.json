@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_143221",
+  "capture_id": "20260131-143644_009_auto",
+  "timestamp": "2026-01-31T14:36:52.462872",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.728)",
+  "sequence": 9,
+  "page": {
+    "url": "https://home.oxfordowl.co.uk/product/very-short-introduction-for-curious-young-minds-robots-gadgets-and-artificial-intelligence-9780192780287/",
+    "title": "Very Short Introduction for Curious Young Minds: Robots, Gadgets, and Artificial Intelligence (Very Short Introductions for Curious Young Minds) - Oxford Owl for Home",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2026-01-31T09:06:47.402Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(248,248,242)",
+      "rgb(178,179,175)",
+      "rgb(124,138,98)",
+      "rgb(215,215,210)"
+    ],
+    "whitespace_ratio": 0.9690628995356975
+  },
+  "ui_events": []
+}

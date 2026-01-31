@@ -1,0 +1,133 @@
+{
+  "session_id": "session_20260131_155244",
+  "capture_id": "20260131-155345_002_auto",
+  "timestamp": "2026-01-31T15:53:54.704783",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.426)",
+  "sequence": 2,
+  "page": {
+    "url": "https://www.datacamp.com/affiliates",
+    "title": "Just a moment...",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SDF6b25lLW5hbWUtdGl0bGVoMQ==",
+  "dom": {
+    "timestamp": "2026-01-31T10:23:46.919Z",
+    "url": "https://www.datacamp.com/affiliates",
+    "title": "Just a moment...",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "www.datacamp.com",
+        "fontSize": "40px"
+      }
+    ],
+    "interactive_count": 2,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.cloudflare.com?utm_source=challenge&utm_campaign=j",
+        "text": "Cloudflare",
+        "placeholder": null,
+        "visible": true,
+        "x": 727,
+        "y": 867,
+        "width": 54,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "system-ui",
+          "color": "rgb(0, 81, 195)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "cf-chl-widget-rhmak_response",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "cf-turnstile-response",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 0,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 40,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 0
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 218,
+      "wordCount": 30
+    },
+    "focusable": [
+      {
+        "tag": "INPUT",
+        "id": "cf-chl-widget-rhmak_response",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Cloudflare"
+      }
+    ],
+    "domStructureHash": "SDF6b25lLW5hbWUtdGl0bGVoMQ=="
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,254)",
+      "rgb(170,170,171)",
+      "rgb(207,208,208)",
+      "rgb(126,126,127)"
+    ],
+    "whitespace_ratio": 0.9919285830486416
+  },
+  "ui_events": []
+}

@@ -1,0 +1,2010 @@
+{
+  "session_id": "session_20260131_155446",
+  "capture_id": "20260131-155739_009_auto",
+  "timestamp": "2026-01-31T15:57:45.458955",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.491)",
+  "sequence": 9,
+  "page": {
+    "url": "https://www.datacamp.com/webinars",
+    "title": "Upcoming Events | DataCamp",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "U0VDVElPTk5BVmNzcy0xbWtkNHI3TkFW",
+  "dom": {
+    "timestamp": "2026-01-31T10:27:40.749Z",
+    "url": "https://www.datacamp.com/webinars",
+    "title": "Upcoming Events | DataCamp",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Upcoming Events",
+        "fontSize": "50px"
+      },
+      {
+        "tag": "H2",
+        "text": "Super Bowl Analytics with polars",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H2",
+        "text": "Build a No-Code Email Personalization AI Workflow with Zapier",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H2",
+        "text": "Strategic AI Transformation",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H2",
+        "text": "Build An AI-Native Enterprise",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H2",
+        "text": "Transform Your Learning Culture",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H2",
+        "text": "Progress from Junior Developer to 10x Senior",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H2",
+        "text": "DataCamp Professional Services, Served",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H2",
+        "text": "Build a Personal Brand To Help Your Career",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H2",
+        "text": "Understand the AI Engineer's Tech Stack",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H2",
+        "text": "Create a Financial AI Copilot",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H2",
+        "text": "Designing Trustworthy AI Products",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H2",
+        "text": "Building Trustworthy AI Products",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H2",
+        "text": "Governing Data to Govern AI",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H2",
+        "text": "Context Engineering for AI Agents",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H2",
+        "text": "Evals for Agents with Arize",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H2",
+        "text": "Making AI Work in Healthcare",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H2",
+        "text": "Data Visualization Best Practices for Dashboards",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H2",
+        "text": "Create a Marketing Funnel with Excel + Copilot",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H2",
+        "text": "Grow your data skills with DataCamp for Mobile",
+        "fontSize": "32px"
+      }
+    ],
+    "interactive_count": 23,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/courses-all",
+        "text": "Courses",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/courses-all?skillLevel=Beginner",
+        "text": "See all Beginner courses",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/courses/introduction-to-alteryx",
+        "text": "Introduction to Alteryx",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/courses/understanding-microsoft-azure",
+        "text": "Understanding Microsoft Azure",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/courses/aws-concepts",
+        "text": "AWS Concepts",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/courses/understanding-data-science",
+        "text": "Understanding Data Science",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/courses/intro-to-python-for-data-science",
+        "text": "Introduction to Python",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/courses/free-introduction-to-r",
+        "text": "Introduction to R",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/courses/introduction-to-chatgpt",
+        "text": "Learn ChatGPT",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/courses/introduction-to-sql",
+        "text": "Introduction to SQL",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/courses/introduction-to-tableau",
+        "text": "Introduction to Tableau",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/courses/introduction-to-power-bi",
+        "text": "Learn Power BI",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/courses/foundations-of-git",
+        "text": "Foundations of Git",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/courses/introduction-to-relational-databases-in-sql",
+        "text": "Introduction to Relational Databases in SQL",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/courses/introduction-to-statistics-in-google-sheets",
+        "text": "Introduction to Statistics in Google Sheets",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/courses/data-driven-decision-making-for-business",
+        "text": "Data-Driven Decision Making for Business",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/courses-all?skillLevel=Intermediate",
+        "text": "See all Intermediate courses",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/courses/introduction-to-data-engineering",
+        "text": "Introduction to Data Engineering",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/courses/reporting-in-sql",
+        "text": "Reporting in SQL",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/courses/introduction-to-deep-learning-with-pytorch",
+        "text": "Introduction to Deep Learning with PyTorch",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "css-iyvw6g"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Search",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": ".css-6su6fj{-webkit-flex-shrink:0;-ms-flex-negative:0;flex-shrink:0;}",
+        "placeholder": null,
+        "visible": true,
+        "x": 1140,
+        "y": 14,
+        "width": 32,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "dropdown-trigger-:R2cqlqkqtadm:",
+        "classes": [
+          "css-1btafzz"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Select language",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": ".css-1lsep5x{color:#ffffff;margin-right:6px;}.css-1oabu11{-webkit-flex-shrink:0;",
+        "placeholder": null,
+        "visible": true,
+        "x": 1180,
+        "y": 14,
+        "width": 57,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "css-oe4nkt"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Open mobile menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 1,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 1843,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 1
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 10123,
+      "wordCount": 1544
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "See all Beginner courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Alteryx"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Understanding Microsoft Azure"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "AWS Concepts"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Understanding Data Science"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to R"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Learn ChatGPT"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to SQL"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Tableau"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Learn Power BI"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Foundations of Git"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Relational Databases in "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Statistics in Google She"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data-Driven Decision Making for Business"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "See all Intermediate courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Data Engineering"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Reporting in SQL"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Deep Learning with PyTor"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data-Driven Decision Making in SQL"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Statistics in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Statistics in R"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Statistical Techniques in Tableau"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Supervised Learning with scikit-learn"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Python Toolbox"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Natural Language Process"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Intermediate Data Modeling in Power BI"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Cleaning Data in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "See all Advanced courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Deep Learning for Images with PyTorch"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to dbt"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to MLflow"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Reinforcement Learning with Gymnasium in"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Apache Airflow in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Feature Engineering with PySpark"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Machine Learning for Time Series Data in"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to LLMs in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Big Data Fundamentals with PySpark"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Monitoring Machine Learning in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Intermediate Object-Oriented Programming"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Machine Learning with caret in R"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Engineering"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "See Data Engineering Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Understanding Data Engineering"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Database Design"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Warehousing Concepts"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to dbt"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Apache Airflow in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to NoSQL"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Monitoring Machine Learning Concepts"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Analysis"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "See Data Analysis Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Analysis in Excel"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Exploratory Data Analysis in Power BI"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Analysis in Google Sheets"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Exploratory Data Analysis in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Exploratory Data Analysis in SQL"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Exploratory Data Analysis in R"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Bayesian Data Analysis in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Fundamentals of Data Analysis in R"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Software Development"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "See all courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Docker"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Intermediate Object-Oriented Programming"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to APIs in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Python for Developers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Python Toolbox"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Software Engineering Principles in Pytho"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Monitoring Machine Learning Concepts"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Developing AI Systems with the OpenAI AP"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Testing in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "See all Data Preparation courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Importing Data in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Importing Data in R"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Cleaning Data in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Cleaning Data in R"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Preparation in Power BI"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "See all Data Manipulation courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Joining Data in SQL"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Manipulation with pandas"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Transformation in Power BI"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Intermediate DAX in Power BI"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Analysis in Excel"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Probability & Statistics"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "See all courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Statistics in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Sampling in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Experimental Design in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "A/B Testing in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Foundations of Probability in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Analyzing Survey Data in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Bayesian Data Analysis in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Statistics in Google She"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Regression in R"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Cloud"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "See Cloud Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Understanding Cloud Computing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Understanding Microsoft Azure"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "AWS Concepts"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Understanding Microsoft Azure Architectu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Understanding Microsoft Azure Architectu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "AWS Cloud Technology and Services"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to AWS Boto in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Streaming Data with AWS Kinesis and Lamb"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "AWS Security and Cost Management"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Artificial Intelligence (AI)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "See all AI Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to ChatGPT"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Understanding Prompt Engineering"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Generative AI Concepts"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Understanding Artificial Intelligence"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Large Language Models (LLMs) Concepts"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Working with the OpenAI API"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Deep Learning with PyTor"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Developing LLM Applications with LangCha"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Machine Learning"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "See Machine Learning Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Understanding Machine Learning"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Machine Learning for Business"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Supervised Learning with scikit-learn"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Unsupervised Learning in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Machine Learning with Tree-Based Models "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Natural Language Processing with spaCy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Ensemble Methods in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Deep Learning with PyTor"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Visualization"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "See Data Visualization courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Visualization for Everyone"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Learn Power BI"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Tableau"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Visualization in R"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Visualization in Google Sheets"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Data Visualization with "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Creating Dashboards in Tableau"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Visualization in Power BI"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Visualization in Tableau"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Interactive Data Visualization with plot"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "See all Applied Finance courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Python for Finance"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to R for Finance"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Portfolio Risk Managemen"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Financial Trading in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Financial Modeling in Google Sheets"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Quantitative Risk Management in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Credit Risk Modeling in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Financial Analytics in Google Sheets"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Importing and Managing Financial Data in"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "See all Reporting courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Reporting with R Markdown"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Analyzing Business Data in SQL"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Communication Concepts"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Reporting in SQL"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Building Dashboards with shinydashboard"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Case Studies: Building Web Applications "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Building Dashboards with flexdashboard"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Report Design in Power BI"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Career & Skill Tracks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "See all Skill Tracks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Microsoft Azure Fundamentals (AZ-900)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Python Data Fundamentals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "SQL Fundamentals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "R Programming Fundamentals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "AI Fundamentals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Machine Learning Fundamentals with Pytho"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Power BI Fundamentals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Literacy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Manipulation with R"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Manipulation with Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Marketing Analytics"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "See all Career Tracks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Associate Data Scientist in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Associate Data Analyst in SQL"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Analyst with Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Associate AI Engineer"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Associate Data Scientist in R"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Associate Data Analyst in SQL"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Engineer in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Analyst with Power BI"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Python Developer"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Analyst with R"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Machine Learning Scientist with Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Machine Learning Scientist with R"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "See Python Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Intermediate Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Functions in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Writing Efficient Python Code"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to Python for Finance"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "See Tracks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Python Data Fundamentals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Python Programming Toolbox"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Python Developer"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Importing & Cleaning Data with Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Machine Learning Fundamentals with Pytho"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "R"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "See R Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to R"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Introduction to the Tidyverse"
+      }
+    ],
+    "domStructureHash": "U0VDVElPTk5BVmNzcy0xbWtkNHI3TkFW"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(242,200,21)",
+      "rgb(129,69,252)",
+      "rgb(14,25,46)",
+      "rgb(238,237,242)"
+    ],
+    "whitespace_ratio": 0.9712796617578746
+  },
+  "ui_events": []
+}

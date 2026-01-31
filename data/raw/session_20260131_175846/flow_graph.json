@@ -1,0 +1,116 @@
+{
+  "nodes": {
+    "https://classroom.amplify.com/discover": {
+      "first_seen": "2026-01-31T17:59:14.469759",
+      "title": "Amplify Classroom Activities"
+    },
+    "https://classroom.amplify.com/activity/6802d249907aef8d981bcbcb?collections=6802a773907aef8d98d13ec7%2C6802d248907aef8d981bc0e8": {
+      "first_seen": "2026-01-31T17:59:38.250475",
+      "title": "Hamster Homes • 4th Grade Math Activity by Amplify Classroom"
+    },
+    "https://classroom.amplify.com/activity/6802d248907aef8d981bc3b5?collections=6802a773907aef8d98d13ec7%2C6802d248907aef8d981bc0e8": {
+      "first_seen": "2026-01-31T18:00:02.695252",
+      "title": "How Does It Grow? • 4th Grade Math Activity by Amplify Classroom"
+    },
+    "https://classroom.amplify.com/activity/6802d248907aef8d981bc101?collections=6802a773907aef8d98d13ec7%2C6802d248907aef8d981bc0e8": {
+      "first_seen": "2026-01-31T18:00:08.932242",
+      "title": "4.1 Unit Overview • 4th Grade Math Activity by Amplify Classroom"
+    },
+    "https://amplify.com/acceptable-use-policy/": {
+      "first_seen": "2026-01-31T18:02:10.494439",
+      "title": "Amplify | Acceptable Use Policy"
+    },
+    "https://classroom.amplify.com/collection/6802d249907aef8d981bd068?collections=6802d248907aef8d981bc0e8": {
+      "first_seen": "2026-01-31T18:02:26.056870",
+      "title": "4.1 Lesson Practice • 4th Grade Activities by Amplify Classroom"
+    },
+    "https://amplify.com/customer-privacy/": {
+      "first_seen": "2026-01-31T18:03:22.061905",
+      "title": "Amplify I Customer privacy policy"
+    },
+    "https://classroom.amplify.com/activity/6802d248907aef8d981bc20a?collections=6802d248907aef8d981bc0e8": {
+      "first_seen": "2026-01-31T18:03:48.390173",
+      "title": "4.1 Pre-Unit Check • 4th Grade Math Activity by Amplify Classroom"
+    },
+    "https://classroom.amplify.com/collection/6650a6bf104164c7e8b0b129?collections=651ca31cf69ee59aa9e3818a%2C68da94e0a0a96c33d5677a4f": {
+      "first_seen": "2026-01-31T18:07:45.735394",
+      "title": "Kindergarten Math Lessons • Kindergarten Activities by Amplify Classroom"
+    },
+    "https://amplify.com/site-privacy/": {
+      "first_seen": "2026-01-31T18:08:02.717433",
+      "title": "Website Privacy Policy | Amplify"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://classroom.amplify.com/discover",
+      "to": "https://classroom.amplify.com/activity/6802d249907aef8d981bcbcb?collections=6802a773907aef8d98d13ec7%2C6802d248907aef8d981bc0e8",
+      "action": "auto",
+      "capture_id": "20260131-175933_001_auto",
+      "ts": "2026-01-31T17:59:38.250475"
+    },
+    {
+      "from": "https://classroom.amplify.com/activity/6802d249907aef8d981bcbcb?collections=6802a773907aef8d98d13ec7%2C6802d248907aef8d981bc0e8",
+      "to": "https://classroom.amplify.com/activity/6802d248907aef8d981bc3b5?collections=6802a773907aef8d98d13ec7%2C6802d248907aef8d981bc0e8",
+      "action": "auto",
+      "capture_id": "20260131-175958_002_auto",
+      "ts": "2026-01-31T18:00:02.695252"
+    },
+    {
+      "from": "https://classroom.amplify.com/activity/6802d248907aef8d981bc3b5?collections=6802a773907aef8d98d13ec7%2C6802d248907aef8d981bc0e8",
+      "to": "https://classroom.amplify.com/activity/6802d248907aef8d981bc101?collections=6802a773907aef8d98d13ec7%2C6802d248907aef8d981bc0e8",
+      "action": "auto",
+      "capture_id": "20260131-180005_003_auto",
+      "ts": "2026-01-31T18:00:08.932242"
+    },
+    {
+      "from": "https://classroom.amplify.com/activity/6802d248907aef8d981bc101?collections=6802a773907aef8d98d13ec7%2C6802d248907aef8d981bc0e8",
+      "to": "https://amplify.com/acceptable-use-policy/",
+      "action": "auto",
+      "capture_id": "20260131-180201_004_auto",
+      "ts": "2026-01-31T18:02:10.494439"
+    },
+    {
+      "from": "https://amplify.com/acceptable-use-policy/",
+      "to": "https://classroom.amplify.com/collection/6802d249907aef8d981bd068?collections=6802d248907aef8d981bc0e8",
+      "action": "auto_click_2",
+      "capture_id": "20260131-180210_004_auto_click_2",
+      "ts": "2026-01-31T18:02:26.056870"
+    },
+    {
+      "from": "https://classroom.amplify.com/collection/6802d249907aef8d981bd068?collections=6802d248907aef8d981bc0e8",
+      "to": "https://classroom.amplify.com/collection/6802d249907aef8d981bd068?collections=6802d248907aef8d981bc0e8",
+      "action": "auto",
+      "capture_id": "20260131-180240_006_auto",
+      "ts": "2026-01-31T18:02:49.292725"
+    },
+    {
+      "from": "https://classroom.amplify.com/collection/6802d249907aef8d981bd068?collections=6802d248907aef8d981bc0e8",
+      "to": "https://amplify.com/customer-privacy/",
+      "action": "auto",
+      "capture_id": "20260131-180314_007_auto",
+      "ts": "2026-01-31T18:03:22.061905"
+    },
+    {
+      "from": "https://amplify.com/customer-privacy/",
+      "to": "https://classroom.amplify.com/activity/6802d248907aef8d981bc20a?collections=6802d248907aef8d981bc0e8",
+      "action": "auto_click_0",
+      "capture_id": "20260131-180318_007_auto_click_0",
+      "ts": "2026-01-31T18:03:48.390173"
+    },
+    {
+      "from": "https://classroom.amplify.com/activity/6802d248907aef8d981bc20a?collections=6802d248907aef8d981bc0e8",
+      "to": "https://classroom.amplify.com/collection/6650a6bf104164c7e8b0b129?collections=651ca31cf69ee59aa9e3818a%2C68da94e0a0a96c33d5677a4f",
+      "action": "auto_click_0",
+      "capture_id": "20260131-180730_009_auto_click_0",
+      "ts": "2026-01-31T18:07:45.735394"
+    },
+    {
+      "from": "https://classroom.amplify.com/collection/6650a6bf104164c7e8b0b129?collections=651ca31cf69ee59aa9e3818a%2C68da94e0a0a96c33d5677a4f",
+      "to": "https://amplify.com/site-privacy/",
+      "action": "auto",
+      "capture_id": "20260131-180749_010_auto",
+      "ts": "2026-01-31T18:08:02.717433"
+    }
+  ]
+}

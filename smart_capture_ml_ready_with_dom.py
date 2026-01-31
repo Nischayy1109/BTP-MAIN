@@ -22,7 +22,7 @@ SESSION_DIR = os.path.join(OUTPUT_DIR, SESSION_ID)
 os.makedirs(SESSION_DIR, exist_ok=True)
 
 # thresholds
-SIMILARITY_THRESHOLD = 0.70
+SIMILARITY_THRESHOLD = 0.75
 MIN_CHANGE_INTERVAL = 2.5   # seconds
 STABILITY_CHECK_DURATION = 1.8
 MAX_FULLPAGE_HEIGHT = 12000  # if page taller than this, use tiled capture (stitching)
@@ -598,7 +598,7 @@ async def main():
         await setup_page(page)
 
         print('Open site to monitor. Type capture <label> to force capture or exit to stop.')
-        await page.goto('https://www.open.edu/openlearn/', wait_until='networkidle', timeout=60000)
+        await page.goto('https://jsfiddle.net', wait_until='networkidle', timeout=60000)
 
         # initial capture
         await asyncio.sleep(1.5)

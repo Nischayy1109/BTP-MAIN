@@ -1,0 +1,3286 @@
+{
+  "session_id": "session_20260131_123041",
+  "capture_id": "20260131-123534_015_auto_click_3",
+  "timestamp": "2026-01-31T12:35:38.312481",
+  "label": "auto_click_3",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.667)",
+  "sequence": 15,
+  "page": {
+    "url": "https://edabit.com/tutorial/javascript",
+    "title": "The #1 JavaScript Tutorial for Beginners // Edabit",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSTUFJTk1haW5IMUgySDJIMm5v",
+  "dom": {
+    "timestamp": "2026-01-31T07:05:34.400Z",
+    "url": "https://edabit.com/tutorial/javascript",
+    "title": "The #1 JavaScript Tutorial for Beginners // Edabit",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "JavaScript Tutorial for Beginners",
+        "fontSize": "34px"
+      },
+      {
+        "tag": "H2",
+        "text": "Learn by doing with this interactive tutorial.",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "Table of Contents",
+        "fontSize": "23.996px"
+      },
+      {
+        "tag": "H2",
+        "text": "# Strings",
+        "fontSize": "23.996px"
+      },
+      {
+        "tag": "H2",
+        "text": "# Variables",
+        "fontSize": "23.996px"
+      },
+      {
+        "tag": "H2",
+        "text": "# Numbers",
+        "fontSize": "23.996px"
+      },
+      {
+        "tag": "H2",
+        "text": "# Operators",
+        "fontSize": "23.996px"
+      },
+      {
+        "tag": "H2",
+        "text": "# Functions",
+        "fontSize": "23.996px"
+      },
+      {
+        "tag": "H2",
+        "text": "# Arrays",
+        "fontSize": "23.996px"
+      },
+      {
+        "tag": "H3",
+        "text": "# Indexes",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "# Mutability",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "# .length",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H2",
+        "text": "# Objects",
+        "fontSize": "23.996px"
+      },
+      {
+        "tag": "H3",
+        "text": "# Key-Value Pairs",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "# Dot Notation",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H2",
+        "text": "# Loops",
+        "fontSize": "23.996px"
+      },
+      {
+        "tag": "H3",
+        "text": "# .map()",
+        "fontSize": "17.92px"
+      },
+      {
+        "tag": "H3",
+        "text": "# .filter()",
+        "fontSize": "17.92px"
+      }
+    ],
+    "interactive_count": 54,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "active",
+          "link",
+          "item",
+          "edabit-logo"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../challenges",
+        "text": "edabit",
+        "placeholder": null,
+        "visible": true,
+        "x": 94,
+        "y": -0.0,
+        "width": 162,
+        "height": 70,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "40.6px",
+          "fontFamily": "Avenir",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "active",
+          "link",
+          "item",
+          "navbar-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../tutorials",
+        "text": "Tutorials",
+        "placeholder": null,
+        "visible": true,
+        "x": 256,
+        "y": 18,
+        "width": 80,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.1px",
+          "fontFamily": "Avenir",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link",
+          "item",
+          "navbar-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../challenges",
+        "text": "Challenges",
+        "placeholder": null,
+        "visible": true,
+        "x": 336,
+        "y": 19,
+        "width": 100,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.1px",
+          "fontFamily": "Avenir",
+          "color": "rgba(255, 255, 255, 0.9)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link",
+          "item",
+          "navbar-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../practice",
+        "text": "Practice",
+        "placeholder": null,
+        "visible": true,
+        "x": 436,
+        "y": 19,
+        "width": 77,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.1px",
+          "fontFamily": "Avenir",
+          "color": "rgba(255, 255, 255, 0.9)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link",
+          "item",
+          "navbar-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../shuffle",
+        "text": "Shuffle",
+        "placeholder": null,
+        "visible": true,
+        "x": 513,
+        "y": 19,
+        "width": 68,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.1px",
+          "fontFamily": "Avenir",
+          "color": "rgba(255, 255, 255, 0.9)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "pointer",
+          "navbar-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "0 REP",
+        "placeholder": null,
+        "visible": true,
+        "x": 895,
+        "y": 19,
+        "width": 63,
+        "height": 27,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Avenir",
+          "color": "rgba(255, 255, 255, 0.9)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "role": "option",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../user/ixd6no7ogbBn5rLkj",
+        "text": "Your Profile",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "role": "option",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../user/ixd6no7ogbBn5rLkj?tab=collections",
+        "text": "Your Collections",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "role": "option",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../user/ixd6no7ogbBn5rLkj?tab=bookmarks",
+        "text": "Your Bookmarks",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "role": "option",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../help",
+        "text": "Help Center",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "section"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../tutorials",
+        "text": "Tutorials",
+        "placeholder": null,
+        "visible": true,
+        "x": 326,
+        "y": 193,
+        "width": 64,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../challenges/javascript",
+        "text": "JavaScript exercises",
+        "placeholder": null,
+        "visible": true,
+        "x": 326,
+        "y": 271,
+        "width": 645,
+        "height": 47,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "role": "listitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#strings",
+        "text": "Strings",
+        "placeholder": null,
+        "visible": true,
+        "x": 358,
+        "y": 539,
+        "width": 653,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "list-item"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "role": "listitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#variables",
+        "text": "Variables",
+        "placeholder": null,
+        "visible": true,
+        "x": 358,
+        "y": 563,
+        "width": 653,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "list-item"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "role": "listitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#numbers",
+        "text": "Numbers",
+        "placeholder": null,
+        "visible": true,
+        "x": 358,
+        "y": 591,
+        "width": 653,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "list-item"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "role": "listitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#operators",
+        "text": "Operators",
+        "placeholder": null,
+        "visible": true,
+        "x": 358,
+        "y": 619,
+        "width": 653,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "list-item"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "role": "listitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#functions",
+        "text": "Functions",
+        "placeholder": null,
+        "visible": true,
+        "x": 358,
+        "y": 648,
+        "width": 653,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "list-item"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "role": "listitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#arrays",
+        "text": "ArraysIndexesMutability.length",
+        "placeholder": null,
+        "visible": true,
+        "x": 358,
+        "y": 676,
+        "width": 653,
+        "height": 118,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "list-item"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "role": "listitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#indexes",
+        "text": "Indexes",
+        "placeholder": null,
+        "visible": true,
+        "x": 385,
+        "y": 714,
+        "width": 626,
+        "height": 23,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "list-item"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "role": "listitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#mutability",
+        "text": "Mutability",
+        "placeholder": null,
+        "visible": true,
+        "x": 385,
+        "y": 737,
+        "width": 626,
+        "height": 26,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "list-item"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "green",
+          "large",
+          "fluid",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Check",
+        "placeholder": null,
+        "visible": true,
+        "x": 350,
+        "y": 1956,
+        "width": 652,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(33, 186, 69)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "green",
+          "large",
+          "fluid",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Check",
+        "placeholder": null,
+        "visible": true,
+        "x": 350,
+        "y": 2338,
+        "width": 652,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(33, 186, 69)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "green",
+          "large",
+          "fluid",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Check",
+        "placeholder": null,
+        "visible": true,
+        "x": 350,
+        "y": 2824,
+        "width": 652,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(33, 186, 69)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "green",
+          "large",
+          "fluid",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Check",
+        "placeholder": null,
+        "visible": true,
+        "x": 350,
+        "y": 3237,
+        "width": 652,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(33, 186, 69)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "green",
+          "large",
+          "fluid",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Check",
+        "placeholder": null,
+        "visible": true,
+        "x": 350,
+        "y": 3783,
+        "width": 652,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(33, 186, 69)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "green",
+          "large",
+          "fluid",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Check",
+        "placeholder": null,
+        "visible": true,
+        "x": 350,
+        "y": 4648,
+        "width": 652,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(33, 186, 69)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "green",
+          "large",
+          "fluid",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Check",
+        "placeholder": null,
+        "visible": true,
+        "x": 350,
+        "y": 5854,
+        "width": 652,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(33, 186, 69)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "green",
+          "large",
+          "fluid",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Check",
+        "placeholder": null,
+        "visible": true,
+        "x": 350,
+        "y": 6430,
+        "width": 652,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(33, 186, 69)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "green",
+          "large",
+          "fluid",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Check",
+        "placeholder": null,
+        "visible": true,
+        "x": 350,
+        "y": 7068,
+        "width": 652,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(33, 186, 69)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "green",
+          "large",
+          "fluid",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Check",
+        "placeholder": null,
+        "visible": true,
+        "x": 350,
+        "y": 8802,
+        "width": 652,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(33, 186, 69)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "green",
+          "large",
+          "fluid",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Check",
+        "placeholder": null,
+        "visible": true,
+        "x": 350,
+        "y": 9191,
+        "width": 652,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(33, 186, 69)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "green",
+          "large",
+          "fluid",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Check",
+        "placeholder": null,
+        "visible": true,
+        "x": 350,
+        "y": 10103,
+        "width": 652,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(33, 186, 69)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "green",
+          "large",
+          "fluid",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Check",
+        "placeholder": null,
+        "visible": true,
+        "x": 350,
+        "y": 10904,
+        "width": 652,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(33, 186, 69)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "prompt"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search",
+        "visible": true,
+        "x": 964,
+        "y": 18,
+        "width": 144,
+        "height": 30,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "11px",
+          "fontFamily": "Lato",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "\"edabit.com\"",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 339,
+        "y": 1203,
+        "width": 1000,
+        "height": 14,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.42px",
+          "fontFamily": "\"monospace\"",
+          "color": "rgb(128, 128, 128)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "'edabit.com'",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 339,
+        "y": 1261,
+        "width": 1000,
+        "height": 14,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.42px",
+          "fontFamily": "\"monospace\"",
+          "color": "rgb(128, 128, 128)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "var animal = \"Fox\"",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 339,
+        "y": 1643,
+        "width": 1000,
+        "height": 14,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.42px",
+          "fontFamily": "\"monospace\"",
+          "color": "rgb(128, 128, 128)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "var website =",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 392,
+        "y": 1902,
+        "width": 1000,
+        "height": 14,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.42px",
+          "fontFamily": "\"monospace\"",
+          "color": "rgb(128, 128, 128)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "// enter code below this line",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 392,
+        "y": 2260,
+        "width": 1000,
+        "height": 14,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.42px",
+          "fontFamily": "\"monospace\"",
+          "color": "rgb(128, 128, 128)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "const temperature = -7.5",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 339,
+        "y": 2568,
+        "width": 1000,
+        "height": 14,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.42px",
+          "fontFamily": "\"monospace\"",
+          "color": "rgb(128, 128, 128)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "// enter code below this line",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 392,
+        "y": 2746,
+        "width": 1000,
+        "height": 14,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.42px",
+          "fontFamily": "\"monospace\"",
+          "color": "rgb(128, 128, 128)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "const division =",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 392,
+        "y": 3183,
+        "width": 1000,
+        "height": 14,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.42px",
+          "fontFamily": "\"monospace\"",
+          "color": "rgb(128, 128, 128)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "const firstName = \"Luke \" const lastName = \"Skywalker\" // enter code below this ",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 392,
+        "y": 3631,
+        "width": 1000,
+        "height": 14,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.42px",
+          "fontFamily": "\"monospace\"",
+          "color": "rgb(128, 128, 128)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "function addTwoNumbers(num1, num2) { return num1 + num2 }",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(102, 102, 102)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 339,
+        "y": 4058,
+        "width": 1000,
+        "height": 14,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.42px",
+          "fontFamily": "\"monospace\"",
+          "color": "rgb(128, 128, 128)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 2,
+    "imagesWithoutAlt": 2,
+    "layout": {
+      "totalElements": 2301,
+      "flexContainers": 0,
+      "gridContainers": 13,
+      "fixedElements": 1
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 9877,
+      "wordCount": 1693
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "active",
+          "link",
+          "item"
+        ],
+        "text": "edabit"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "active",
+          "link",
+          "item"
+        ],
+        "text": "Tutorials"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link",
+          "item",
+          "navbar-item"
+        ],
+        "text": "Challenges"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link",
+          "item",
+          "navbar-item"
+        ],
+        "text": "Practice"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "link",
+          "item",
+          "navbar-item"
+        ],
+        "text": "Shuffle"
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "prompt"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "top",
+          "right"
+        ],
+        "text": "NotificationsYou don't have any notifica"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "top",
+          "right"
+        ],
+        "text": "New ChallengeNew TranslationNew Collecti"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "top",
+          "right"
+        ],
+        "text": "Signed in as nischa...Your ProfileYour C"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "text": "Your Profile"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "text": "Your Collections"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "text": "Your Bookmarks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "text": "Help Center"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "section"
+        ],
+        "text": "Tutorials"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "JavaScript exercises"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "text": "Strings"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "text": "Variables"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "text": "Numbers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "text": "Operators"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "text": "Functions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "text": "ArraysIndexesMutability.length"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "text": "Indexes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "text": "Mutability"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "text": ".length"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "text": "ObjectsKey-Value PairsDot Notation"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "text": "Key-Value Pairs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "text": "Dot Notation"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "text": "Loops.map().filter()"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "text": ".map()"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item"
+        ],
+        "text": ".filter()"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "#"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": "\"edabit.com\""
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-vscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-hscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-scroll"
+        ],
+        "text": "xxxxxxxxxx \"edabit.com\""
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": "'edabit.com'"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-vscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-hscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-scroll"
+        ],
+        "text": "xxxxxxxxxx 'edabit.com'"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "#"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": "var animal = \"Fox\""
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-vscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-hscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-scroll"
+        ],
+        "text": "xxxxxxxxxx var animal = \"Fox\""
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": "var website ="
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-vscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-hscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-scroll"
+        ],
+        "text": "xxxxxxxxxx 1var website ="
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "green",
+          "large"
+        ],
+        "text": "Check"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": "// enter code below this line"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-vscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-hscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-scroll"
+        ],
+        "text": "xxxxxxxxxx 1// enter code below this lin"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "green",
+          "large"
+        ],
+        "text": "Check"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "#"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": "const temperature = -7.5"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-vscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-hscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-scroll"
+        ],
+        "text": "xxxxxxxxxx const temperature = -7.5"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": "// enter code below this line"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-vscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-hscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-scroll"
+        ],
+        "text": "xxxxxxxxxx 1// enter code below this lin"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "green",
+          "large"
+        ],
+        "text": "Check"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "#"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": "const division ="
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-vscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-hscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-scroll"
+        ],
+        "text": "xxxxxxxxxx 1const division ="
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "green",
+          "large"
+        ],
+        "text": "Check"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": "const firstName = \"Luke \" const lastName"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-vscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-hscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-scroll"
+        ],
+        "text": "xxxxxxxxxx 1const firstName = \"Luke \"2co"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "green",
+          "large"
+        ],
+        "text": "Check"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "#"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": "function addTwoNumbers(num1, num2) { ret"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-vscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-hscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-scroll"
+        ],
+        "text": "xxxxxxxxxx function addTwoNumbers(num1, "
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": "function multiplyTwoNumbers(num1, num2) "
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-vscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-hscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-scroll"
+        ],
+        "text": "xxxxxxxxxx 1function multiplyTwoNumbers("
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "green",
+          "large"
+        ],
+        "text": "Check"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": "function hello() { return \"Hello World!\""
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-vscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-hscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-scroll"
+        ],
+        "text": "xxxxxxxxxx function hello() { return \"He"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "#"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": "const fruit = [\"apple\", \"banana\", \"orang"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-vscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-hscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-scroll"
+        ],
+        "text": "xxxxxxxxxx const fruit = [\"apple\", \"bana"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": "const stuff = [true, 1976, null, \"hey\"]"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-vscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-hscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-scroll"
+        ],
+        "text": "xxxxxxxxxx const stuff = [true, 1976, nu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "#"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": "fruit[2]"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-vscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-hscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-scroll"
+        ],
+        "text": "xxxxxxxxxx fruit[2]"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": "const turtles = [\"Raphael\", \"Michelangel"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-vscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-hscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-scroll"
+        ],
+        "text": "xxxxxxxxxx 1const turtles = [\"Raphael\", "
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "green",
+          "large"
+        ],
+        "text": "Check"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "#"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": "const numbers = [14, 56, 78]"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-vscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-hscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-scroll"
+        ],
+        "text": "xxxxxxxxxx const numbers = [14, 56, 78]"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": "numbers[0] = 35"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-vscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-hscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-scroll"
+        ],
+        "text": "xxxxxxxxxx numbers[0] = 35"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": "const numbers = [1, 4, 6, 8, 0] // enter"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-vscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-hscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-scroll"
+        ],
+        "text": "xxxxxxxxxx 1const numbers = [1, 4, 6, 8,"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "green",
+          "large"
+        ],
+        "text": "Check"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "#"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": "const movies = [\"The Matrix\", \"Se7en\", \""
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-vscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-hscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-scroll"
+        ],
+        "text": "xxxxxxxxxx const movies = [\"The Matrix\","
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": "movies.length"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-vscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-hscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-scroll"
+        ],
+        "text": "xxxxxxxxxx movies.length"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": "function getLength(arr) { }"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-vscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-hscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-scroll"
+        ],
+        "text": "xxxxxxxxxx 1function getLength(arr) {2 3"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "green",
+          "large"
+        ],
+        "text": "Check"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "#"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": "const firstNames = [\"Tyrion\", \"Jon\", \"Jo"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-vscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-hscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-scroll"
+        ],
+        "text": "xxxxxxxxxx const firstNames = [\"Tyrion\","
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": "const person1 = { firstName: \"Joffery\", "
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-vscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-hscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-scroll"
+        ],
+        "text": "xxxxxxxxxx const person1 = { firstName: "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "#"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": "const person2 = { firstName: \"Jon\", last"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-vscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-hscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-scroll"
+        ],
+        "text": "xxxxxxxxxx const person2 = { firstName: "
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": "const person4 = { }"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-vscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-hscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-scroll"
+        ],
+        "text": "xxxxxxxxxx 1const person4 = {2 3}"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "green",
+          "large"
+        ],
+        "text": "Check"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "#"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": "function getEmail(person) { }"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-vscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-hscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-scroll"
+        ],
+        "text": "xxxxxxxxxx 1function getEmail(person) {2"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "green",
+          "large"
+        ],
+        "text": "Check"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "#"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "#"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": "const numbers = [1, 4, 9, 16]"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-vscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-hscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-scroll"
+        ],
+        "text": "xxxxxxxxxx const numbers = [1, 4, 9, 16]"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": "numbers.map(x => x * 2)"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-vscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-hscrollbar"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "CodeMirror-scroll"
+        ],
+        "text": "xxxxxxxxxx numbers.map(x => x * 2)"
+      }
+    ],
+    "domStructureHash": "SEVBREVSTUFJTk1haW5IMUgySDJIMm5v"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(202,232,208)",
+      "rgb(241,242,242)",
+      "rgb(116,209,137)",
+      "rgb(254,254,254)"
+    ],
+    "whitespace_ratio": 0.9728428951515271
+  },
+  "ui_events": []
+}

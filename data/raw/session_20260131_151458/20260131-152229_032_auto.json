@@ -1,0 +1,3482 @@
+{
+  "session_id": "session_20260131_151458",
+  "capture_id": "20260131-152229_032_auto",
+  "timestamp": "2026-01-31T15:22:36.265678",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.697)",
+  "sequence": 32,
+  "page": {
+    "url": "https://www.pluralsight.com/resources/blog?unified-tags=guides",
+    "title": "Blog | Online Courses, Learning Paths, and Certifications - Pluralsight",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "TUFJTmNvbnRhaW5lcnJlc3BvbnNpdmVn",
+  "dom": {
+    "timestamp": "2026-01-31T09:52:31.760Z",
+    "url": "https://www.pluralsight.com/resources/blog?unified-tags=guides",
+    "title": "Blog | Online Courses, Learning Paths, and Certifications - Pluralsight",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 4278.39990234375
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Blog",
+        "fontSize": "56px"
+      },
+      {
+        "tag": "H2",
+        "text": "Filter",
+        "fontSize": "48px"
+      },
+      {
+        "tag": "H3",
+        "text": "Topic",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H3",
+        "text": "Technology",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H3",
+        "text": "Programming Language",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H3",
+        "text": "Organization",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H3",
+        "text": "Tutorials",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H3",
+        "text": "Community",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H3",
+        "text": "A guide to class types in Python",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H3",
+        "text": "How to define a function in Python",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H3",
+        "text": "How to run an LLM locally on your desktop",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H3",
+        "text": "MongoDB: From beginner to advanced optimization",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H3",
+        "text": "How to detect AI-generated text: Ethics and implementation",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H3",
+        "text": "How to implement an AI‑native mobile app: Facial recognition",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H3",
+        "text": "What is static or non-Static in Java: Concepts and use cases",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H3",
+        "text": "How to build a multimodal agentic RAG AI assistant: A guide",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H3",
+        "text": "Should You Use AI to Learn to Code? A Developer's Guide",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H3",
+        "text": "Data storytelling: The IT skill that drives decisions & career growth",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H3",
+        "text": "How to use LangChain and LangGraph for Agentic AI",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H3",
+        "text": "Vector Databases: Building a Local LangChain Store in Python",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H2",
+        "text": "Support",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H2",
+        "text": "Community",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H2",
+        "text": "Company",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H2",
+        "text": "Industries",
+        "fontSize": "20px"
+      }
+    ],
+    "interactive_count": 70,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": "psMainLogo",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Pluralsight",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 50,
+        "y": 13,
+        "width": 143,
+        "height": 35,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hidden",
+          "header_search--url"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/search",
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "menu-dropdown-skills"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://app.pluralsight.com/id",
+        "text": "Sign in to",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "menu-dropdown-cloud-guru"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.acloud.guru/",
+        "text": "Sign in to",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g3p-main-nav__btn"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/resources/blog",
+        "text": "Explore",
+        "placeholder": null,
+        "visible": true,
+        "x": 50,
+        "y": 62,
+        "width": 56,
+        "height": 71,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(165, 170, 207)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g3p-main-nav__btn"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/resources/blog?unified-tags=software-development",
+        "text": "Software dev",
+        "placeholder": null,
+        "visible": true,
+        "x": 136,
+        "y": 62,
+        "width": 95,
+        "height": 71,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(165, 170, 207)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g3p-main-nav__btn"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/resources/blog?unified-tags=cloud",
+        "text": "Cloud",
+        "placeholder": null,
+        "visible": true,
+        "x": 262,
+        "y": 62,
+        "width": 44,
+        "height": 71,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(165, 170, 207)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g3p-main-nav__btn"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/resources/blog?unified-tags=tech-operations",
+        "text": "Tech Operations",
+        "placeholder": null,
+        "visible": true,
+        "x": 335,
+        "y": 62,
+        "width": 119,
+        "height": 71,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(165, 170, 207)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g3p-main-nav__btn"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/resources/blog?unified-tags=ai-and-data",
+        "text": "AI & Data",
+        "placeholder": null,
+        "visible": true,
+        "x": 484,
+        "y": 62,
+        "width": 70,
+        "height": 71,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(165, 170, 207)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g3p-main-nav__btn"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/resources/blog?unified-tags=cybersecurity",
+        "text": "Cybersecurity",
+        "placeholder": null,
+        "visible": true,
+        "x": 584,
+        "y": 62,
+        "width": 100,
+        "height": 71,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(165, 170, 207)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g3p-nav-contact-sales",
+          "ps-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/contact-sales",
+        "text": "Contact sales",
+        "placeholder": null,
+        "visible": true,
+        "x": 1004,
+        "y": 80,
+        "width": 141,
+        "height": 34,
+        "zIndex": "2",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "get-started__icon"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/individuals/pricing",
+        "text": "For individuals",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "get-started__icon"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/businesses/pricing",
+        "text": "For businesses",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "get-started__icon"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/industries/public-sector/pricing",
+        "text": "For public sector",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g3p-nav-mobile-logo"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hidden",
+          "header_search--url"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/search",
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mobile-nav--signin"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": "Sign in",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g3p-sign-in--modal_item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://app.pluralsight.com/id",
+        "text": "Sign in to Skills",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g3p-sign-in--modal_item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.acloud.guru/",
+        "text": "Sign in to A Cloud Guru",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g3p-mobile-navs-header"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/resources/blog",
+        "text": "Explore",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "toggleGetStarted",
+        "classes": [
+          "g3p-nav-get-started"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "View plans",
+        "placeholder": null,
+        "visible": true,
+        "x": 1165,
+        "y": 81,
+        "width": 136,
+        "height": 32,
+        "zIndex": "2",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(231, 0, 94)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "menuIcon",
+        "classes": [
+          "g3p-menu-btn"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Open menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-accordion-button-168771022",
+        "classes": [
+          "filter-search-cards-accordion-button",
+          "-filter"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Filter",
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": -3918,
+        "width": 45,
+        "height": 21,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(240, 240, 240)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-accordion-button-Topic",
+        "classes": [
+          "filter-search-cards-accordion-button",
+          "new-accordion-button",
+          "-active",
+          "-resource"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Topic",
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": -3689,
+        "width": 46,
+        "height": 21,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(240, 240, 240)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-accordion-button-Technology",
+        "classes": [
+          "filter-search-cards-accordion-button",
+          "new-accordion-button",
+          "-active",
+          "-resource"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Technology",
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": -3183,
+        "width": 83,
+        "height": 21,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(240, 240, 240)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-accordion-button-Programming Language",
+        "classes": [
+          "filter-search-cards-accordion-button",
+          "new-accordion-button",
+          "-active",
+          "-resource"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Programming Language",
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": -2868,
+        "width": 158,
+        "height": 21,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(240, 240, 240)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-accordion-button-Organization",
+        "classes": [
+          "filter-search-cards-accordion-button",
+          "new-accordion-button",
+          "-active",
+          "-resource"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Organization",
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": -2481,
+        "width": 91,
+        "height": 21,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(240, 240, 240)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-accordion-button-Tutorials",
+        "classes": [
+          "filter-search-cards-accordion-button",
+          "new-accordion-button",
+          "-active",
+          "-resource"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Tutorials",
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": -2166,
+        "width": 66,
+        "height": 21,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(240, 240, 240)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-accordion-button-Community",
+        "classes": [
+          "filter-search-cards-accordion-button",
+          "new-accordion-button",
+          "-active",
+          "-resource"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Community",
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": -1947,
+        "width": 83,
+        "height": 21,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(240, 240, 240)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "cmp-button",
+          "ps-button",
+          "style-primary"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Clear",
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": -1816,
+        "width": 106,
+        "height": 50,
+        "zIndex": "2",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(19, 15, 37)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "header_search--input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "q",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "What do you want to learn?",
+        "visible": true,
+        "x": 634,
+        "y": 21,
+        "width": 540,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "mobile_header_search--input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "q",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "What do you want to learn?",
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Arial",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "filter-search-cards-search-168771022",
+        "classes": [
+          "filter-search-cards-search-field"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "q",
+        "type": "search",
+        "href": null,
+        "text": null,
+        "placeholder": "Search",
+        "visible": true,
+        "x": 19,
+        "y": -4007,
+        "width": 170,
+        "height": 21,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-ai-and-data",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "unified-tags",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 20,
+        "y": -3613,
+        "width": 13,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-business-and-leadership",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "unified-tags",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 20,
+        "y": -3589,
+        "width": 13,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-career-roadmaps",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "unified-tags",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 20,
+        "y": -3565,
+        "width": 13,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-certification",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "unified-tags",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 20,
+        "y": -3541,
+        "width": 13,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-cloud",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "unified-tags",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 20,
+        "y": -3517,
+        "width": 13,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-cybersecurity",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "unified-tags",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 20,
+        "y": -3493,
+        "width": 13,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-devops",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "unified-tags",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 20,
+        "y": -3469,
+        "width": 13,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-developer-success-lab",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "unified-tags",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 20,
+        "y": -3445,
+        "width": 13,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-guides",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "unified-tags",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 20,
+        "y": -3421,
+        "width": 13,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-news",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "unified-tags",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 20,
+        "y": -3397,
+        "width": 13,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-public-sector",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "unified-tags",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 20,
+        "y": -3373,
+        "width": 13,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-software-development",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "unified-tags",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 20,
+        "y": -3349,
+        "width": 13,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-tech-operations",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "unified-tags",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 20,
+        "y": -3325,
+        "width": 13,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-upskilling",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "unified-tags",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 20,
+        "y": -3301,
+        "width": 13,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-user-experience",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "unified-tags",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 20,
+        "y": -3277,
+        "width": 13,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Technology-aws",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "unified-tags",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 20,
+        "y": -3106,
+        "width": 13,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Technology-azure",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "unified-tags",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 20,
+        "y": -3082,
+        "width": 13,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "filter-search-cards-filter-checkbox-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "AI & Data",
+        "placeholder": null,
+        "visible": true,
+        "x": 39,
+        "y": -3614,
+        "width": 68,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "filter-search-cards-filter-checkbox-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Business & Leadership",
+        "placeholder": null,
+        "visible": true,
+        "x": 40,
+        "y": -3590,
+        "width": 164,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "filter-search-cards-filter-checkbox-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Career Roadmaps",
+        "placeholder": null,
+        "visible": true,
+        "x": 40,
+        "y": -3566,
+        "width": 131,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "filter-search-cards-filter-checkbox-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Certification",
+        "placeholder": null,
+        "visible": true,
+        "x": 40,
+        "y": -3542,
+        "width": 84,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "filter-search-cards-filter-checkbox-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Cloud",
+        "placeholder": null,
+        "visible": true,
+        "x": 40,
+        "y": -3518,
+        "width": 42,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "filter-search-cards-filter-checkbox-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Cybersecurity",
+        "placeholder": null,
+        "visible": true,
+        "x": 40,
+        "y": -3494,
+        "width": 98,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "filter-search-cards-filter-checkbox-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "DevOps",
+        "placeholder": null,
+        "visible": true,
+        "x": 40,
+        "y": -3470,
+        "width": 58,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "filter-search-cards-filter-checkbox-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Developer Success Lab",
+        "placeholder": null,
+        "visible": true,
+        "x": 40,
+        "y": -3446,
+        "width": 169,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "filter-search-cards-filter-checkbox-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Guides",
+        "placeholder": null,
+        "visible": true,
+        "x": 40,
+        "y": -3422,
+        "width": 51,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "filter-search-cards-filter-checkbox-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "News",
+        "placeholder": null,
+        "visible": true,
+        "x": 40,
+        "y": -3398,
+        "width": 40,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "filter-search-cards-filter-checkbox-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Public sector",
+        "placeholder": null,
+        "visible": true,
+        "x": 40,
+        "y": -3374,
+        "width": 92,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "filter-search-cards-filter-checkbox-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Software Development",
+        "placeholder": null,
+        "visible": true,
+        "x": 40,
+        "y": -3350,
+        "width": 162,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "filter-search-cards-filter-checkbox-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Tech Operations",
+        "placeholder": null,
+        "visible": true,
+        "x": 40,
+        "y": -3326,
+        "width": 117,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "filter-search-cards-filter-checkbox-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Upskilling",
+        "placeholder": null,
+        "visible": true,
+        "x": 40,
+        "y": -3302,
+        "width": 68,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "filter-search-cards-filter-checkbox-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "User experience",
+        "placeholder": null,
+        "visible": true,
+        "x": 40,
+        "y": -3278,
+        "width": 117,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "filter-search-cards-filter-checkbox-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "AWS",
+        "placeholder": null,
+        "visible": true,
+        "x": 39,
+        "y": -3107,
+        "width": 36,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "filter-search-cards-filter-checkbox-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Azure",
+        "placeholder": null,
+        "visible": true,
+        "x": 39,
+        "y": -3083,
+        "width": 42,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "filter-search-cards-filter-checkbox-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Docker",
+        "placeholder": null,
+        "visible": true,
+        "x": 40,
+        "y": -3059,
+        "width": 51,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "filter-search-cards-filter-checkbox-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "GCP",
+        "placeholder": null,
+        "visible": true,
+        "x": 40,
+        "y": -3035,
+        "width": 35,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "filter-search-cards-filter-checkbox-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Kubernetes",
+        "placeholder": null,
+        "visible": true,
+        "x": 40,
+        "y": -3011,
+        "width": 82,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"PS TT Commons Regular\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": null,
+        "method": "get",
+        "input_count": 1
+      },
+      {
+        "action": null,
+        "method": "get",
+        "input_count": 1
+      },
+      {
+        "action": null,
+        "method": "get",
+        "input_count": 45
+      }
+    ],
+    "images_count": 14,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 1048,
+      "flexContainers": 2,
+      "gridContainers": 40,
+      "fixedElements": 8
+    },
+    "accessibility": {
+      "linksWithoutText": 9
+    },
+    "textDensity": {
+      "totalTextLength": 2761,
+      "wordCount": 443
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": "psMainLogo",
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "header_search--input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hidden",
+          "header_search--url"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "g3p-signin-wrapper"
+        ],
+        "text": "Sign in Sign in to Sign in to"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "menu-dropdown-skills"
+        ],
+        "text": "Sign in to"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "menu-dropdown-cloud-guru"
+        ],
+        "text": "Sign in to"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g3p-main-nav__btn"
+        ],
+        "text": "Explore"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g3p-main-nav__btn"
+        ],
+        "text": "Software dev"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g3p-main-nav__btn"
+        ],
+        "text": "Cloud"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g3p-main-nav__btn"
+        ],
+        "text": "Tech Operations"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g3p-main-nav__btn"
+        ],
+        "text": "AI & Data"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g3p-main-nav__btn"
+        ],
+        "text": "Cybersecurity"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g3p-nav-contact-sales",
+          "ps-button"
+        ],
+        "text": "Contact sales"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "toggleGetStarted",
+        "classes": [
+          "g3p-nav-get-started"
+        ],
+        "text": "View plans"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "get-started__icon"
+        ],
+        "text": "For individuals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "get-started__icon"
+        ],
+        "text": "For businesses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "get-started__icon"
+        ],
+        "text": "For public sector"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g3p-nav-mobile-logo"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "id": "menuIcon",
+        "classes": [
+          "g3p-menu-btn"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "mobile_header_search--input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hidden",
+          "header_search--url"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mobile-nav--signin"
+        ],
+        "text": "Sign in"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g3p-sign-in--modal_item"
+        ],
+        "text": "Sign in to Skills"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g3p-sign-in--modal_item"
+        ],
+        "text": "Sign in to A Cloud Guru"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g3p-mobile-navs-header"
+        ],
+        "text": "Explore"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g3p-mobile-navs-header"
+        ],
+        "text": "Software dev"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g3p-mobile-navs-header"
+        ],
+        "text": "Cloud"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g3p-mobile-navs-header"
+        ],
+        "text": "Tech Operations"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g3p-mobile-navs-header"
+        ],
+        "text": "AI & Data"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g3p-mobile-navs-header"
+        ],
+        "text": "Cybersecurity"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "g3p-nav-contact-sales-mobile",
+          "contact-sales",
+          "ps-button"
+        ],
+        "text": "Contact sales"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "get-started__icon"
+        ],
+        "text": "For individuals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "get-started__icon"
+        ],
+        "text": "For businesses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "get-started__icon"
+        ],
+        "text": "For public sector"
+      },
+      {
+        "tag": "INPUT",
+        "id": "filter-search-cards-search-168771022",
+        "classes": [
+          "filter-search-cards-search-field"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-accordion-button-168771022",
+        "classes": [
+          "filter-search-cards-accordion-button",
+          "-filter"
+        ],
+        "text": "Filter"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-accordion-button-Topic",
+        "classes": [
+          "filter-search-cards-accordion-button",
+          "new-accordion-button",
+          "-active"
+        ],
+        "text": "Topic"
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-ai-and-data",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-business-and-leadership",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-career-roadmaps",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-certification",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-cloud",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-cybersecurity",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-devops",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-developer-success-lab",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-guides",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-news",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-public-sector",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-software-development",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-tech-operations",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-upskilling",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Topic-user-experience",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-accordion-button-Technology",
+        "classes": [
+          "filter-search-cards-accordion-button",
+          "new-accordion-button",
+          "-active"
+        ],
+        "text": "Technology"
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Technology-aws",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Technology-azure",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Technology-docker",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Technology-gcp",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Technology-kubernetes",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Technology-react",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Technology-spring",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-accordion-button-Programming Language",
+        "classes": [
+          "filter-search-cards-accordion-button",
+          "new-accordion-button",
+          "-active"
+        ],
+        "text": "Programming Language"
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Programming Language-c-sharp",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Programming Language-c-plus-plus",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Programming Language-go",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Programming Language-java",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Programming Language-javascript",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Programming Language-powershell",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Programming Language-python",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Programming Language-r",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Programming Language-ruby",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Programming Language-sql",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-accordion-button-Organization",
+        "classes": [
+          "filter-search-cards-accordion-button",
+          "new-accordion-button",
+          "-active"
+        ],
+        "text": "Organization"
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Organization-amazon",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Organization-anthropic",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Organization-google",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Organization-microsoft",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Organization-openai",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Organization-pluralsight",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Organization-pluralsight-one",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-accordion-button-Tutorials",
+        "classes": [
+          "filter-search-cards-accordion-button",
+          "new-accordion-button",
+          "-active"
+        ],
+        "text": "Tutorials"
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Tutorials-advanced",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Tutorials-beginner",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Tutorials-intermediate",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-accordion-button-Community",
+        "classes": [
+          "filter-search-cards-accordion-button",
+          "new-accordion-button",
+          "-active"
+        ],
+        "text": "Community"
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Community-community-piece",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "checkbox-Community-success-stories",
+        "classes": [
+          "filter-search-cards-filter-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "cmp-button",
+          "ps-button",
+          "style-primary"
+        ],
+        "text": "Clear"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-wrapper",
+          "ps-button"
+        ],
+        "text": "Guide A guide to class types in Python b"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-wrapper",
+          "ps-button"
+        ],
+        "text": "Guide How to define a function in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-wrapper",
+          "ps-button"
+        ],
+        "text": "Guide How to run an LLM locally on your "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-wrapper",
+          "ps-button"
+        ],
+        "text": "Guide MongoDB: From beginner to advanced"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-wrapper",
+          "ps-button"
+        ],
+        "text": "Guide How to detect AI-generated text: E"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-wrapper",
+          "ps-button"
+        ],
+        "text": "Guide How to implement an AI‑native mobi"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-wrapper",
+          "ps-button"
+        ],
+        "text": "Guide What is static or non-Static in Ja"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-wrapper",
+          "ps-button"
+        ],
+        "text": "Guide How to build a multimodal agentic "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-wrapper",
+          "ps-button"
+        ],
+        "text": "Guide Should You Use AI to Learn to Code"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-wrapper",
+          "ps-button"
+        ],
+        "text": "Guide Data storytelling: The IT skill th"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-wrapper",
+          "ps-button"
+        ],
+        "text": "Guide How to use LangChain and LangGraph"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-wrapper",
+          "ps-button"
+        ],
+        "text": "Guide Vector Databases: Building a Local"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "filter-search-cards-pagination-button",
+          "-visible",
+          "-caret"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "filter-search-cards-pagination-button",
+          "-visible",
+          "-current"
+        ],
+        "text": "1"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "filter-search-cards-pagination-button",
+          "-visible",
+          "-mobile-hide"
+        ],
+        "text": "2"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "filter-search-cards-pagination-button",
+          "-visible",
+          "-mobile-hide"
+        ],
+        "text": "3"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "filter-search-cards-pagination-button",
+          "-visible",
+          "-ellipsis"
+        ],
+        "text": "..."
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "filter-search-cards-pagination-button",
+          "-visible",
+          "-mobile-hide"
+        ],
+        "text": "127"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "filter-search-cards-pagination-button",
+          "-visible",
+          "-caret"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "be-related-link"
+        ],
+        "text": "Top-Tier Training for Small Businesses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "be-related-link"
+        ],
+        "text": "Technology skills for enterprise"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "be-related-link"
+        ],
+        "text": "Solutions for Tech Workforce Transformat"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link-name"
+        ],
+        "text": "Contact"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link-name"
+        ],
+        "text": "Help Center"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link-name"
+        ],
+        "text": "IP Allowlist"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link-name"
+        ],
+        "text": "Sitemap"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link-name"
+        ],
+        "text": "Download Pluralsight"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link-name"
+        ],
+        "text": "View Plans"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link-name"
+        ],
+        "text": "Professional Services"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link-name"
+        ],
+        "text": "Guides"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link-name"
+        ],
+        "text": "Teach"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link-name"
+        ],
+        "text": "Partner with Pluralsight"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link-name"
+        ],
+        "text": "Affiliate Partners"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link-name"
+        ],
+        "text": "Pluralsight One"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link-name"
+        ],
+        "text": "Authors"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link-name"
+        ],
+        "text": "About Us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link-name"
+        ],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link-name"
+        ],
+        "text": "Newsroom"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link-name"
+        ],
+        "text": "Resources"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link-name"
+        ],
+        "text": "Education"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link-name"
+        ],
+        "text": "Financial Services (FSBI)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link-name"
+        ],
+        "text": "Healthcare"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link-name"
+        ],
+        "text": "Insurance"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link-name"
+        ],
+        "text": "Non-Profit"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link-name"
+        ],
+        "text": "Public Sector"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "button-wrapper"
+        ],
+        "text": "Sign up now"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "logo-link"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms of Use"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Code of Conduct"
+      }
+    ],
+    "domStructureHash": "TUFJTmNvbnRhaW5lcnJlc3BvbnNpdmVn"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(31,31,55)",
+      "rgb(246,247,250)",
+      "rgb(73,207,242)",
+      "rgb(217,91,147)"
+    ],
+    "whitespace_ratio": 0.9698330916536799
+  },
+  "ui_events": []
+}

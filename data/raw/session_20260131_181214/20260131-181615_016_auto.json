@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_181214",
+  "capture_id": "20260131-181615_016_auto",
+  "timestamp": "2026-01-31T18:16:22.686416",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.670)",
+  "sequence": 16,
+  "page": {
+    "url": "https://kahoot.com/kahoot-study/",
+    "title": "Best Online Study Tools for Students | Interactive Resources by Kahoot!",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2026-01-31T12:46:17.063Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(251,251,251)",
+      "rgb(61,50,75)",
+      "rgb(244,151,5)",
+      "rgb(176,166,174)"
+    ],
+    "whitespace_ratio": 0.9825474762059622
+  },
+  "ui_events": []
+}

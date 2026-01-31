@@ -1,0 +1,2811 @@
+{
+  "session_id": "session_20260131_160756",
+  "capture_id": "20260131-161318_008_auto",
+  "timestamp": "2026-01-31T16:13:20.935881",
+  "label": "auto",
+  "manual": false,
+  "reason": "Visual changed (sim=0.677)",
+  "sequence": 8,
+  "page": {
+    "url": "https://www.kaggle.com/btejas",
+    "title": "Pima Indians Diabetes Database",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "TkFWc2MtYmp6TVBTaVpSVU9xTkFWc2Mt",
+  "dom": {
+    "timestamp": "2026-01-31T10:43:20.109Z",
+    "url": "https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database",
+    "title": "Pima Indians Diabetes Database",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Pima Indians Diabetes Database",
+        "fontSize": "36px"
+      },
+      {
+        "tag": "H2",
+        "text": "Pima Indians Diabetes Database",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "About Dataset",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "Context",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H2",
+        "text": "Content",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H2",
+        "text": "Acknowledgements",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H2",
+        "text": "Inspiration",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H2",
+        "text": "Usability",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H2",
+        "text": "License",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H2",
+        "text": "Equivalent Dataset",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H2",
+        "text": "Expected update frequency",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H2",
+        "text": "Tags",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H2",
+        "text": "diabetes.csv(23.87 kB)",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H2",
+        "text": "Data Explorer",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H2",
+        "text": "Summary",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H2",
+        "text": "See what others are saying about this dataset",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "What have you used this dataset for?",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H3",
+        "text": "How would you describe this dataset?",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H2",
+        "text": "Metadata",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "Collaborators",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Authors",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Coverage",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "DOI Citation",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Provenance",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "License",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Expected Update Frequency",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H2",
+        "text": "Activity Overview",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "Views",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H3",
+        "text": "Downloads",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H3",
+        "text": "Engagement",
+        "fontSize": "16px"
+      }
+    ],
+    "interactive_count": 44,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-JQDoe",
+          "iXfHEZ"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#site-content",
+        "text": "Skip tocontent",
+        "placeholder": null,
+        "visible": true,
+        "x": -9999,
+        "y": 12,
+        "width": 57,
+        "height": 39,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Return to Kaggle home page",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 68,
+        "y": 35,
+        "width": 82,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Home",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": "exploreHome",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 134,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Competitions",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/competitions",
+        "text": "emoji_eventsCompetitions",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 178,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Datasets",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/datasets",
+        "text": "table_chartDatasets",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 222,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Models",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/models",
+        "text": "tenancyModels",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 266,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Benchmarks",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/benchmarks",
+        "text": "leaderboardBenchmarks",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 310,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Game Arena",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/game-arena",
+        "text": "smart_toyGame Arena",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 354,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Code",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/code",
+        "text": "codeCode",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 398,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Discussions",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/discussions",
+        "text": "commentDiscussions",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 442,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Kaggle Learn",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/learn",
+        "text": "schoolLearn",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 486,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "More on Kaggle",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": "expand_moreMore",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 530,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-JQDoe",
+          "iXfHEZ"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#site-content",
+        "text": "Skip tocontent",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Return to Kaggle home page",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/account/login?phase=startSignInTab&returnUrl=%2Fdatasets%2Fuciml%2Fpima-indians-diabetes-database",
+        "text": "Sign In",
+        "placeholder": null,
+        "visible": true,
+        "x": 1079,
+        "y": 22,
+        "width": 94,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/account/login?phase=startRegisterTab&returnUrl=%2Fdatasets%2Fuciml%2Fpima-indians-diabetes-database",
+        "text": "Register",
+        "placeholder": null,
+        "visible": true,
+        "x": 1190,
+        "y": 22,
+        "width": 105,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-dTvVRJ",
+          "gSHFhQ"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/cookies",
+        "text": "Learn more",
+        "placeholder": null,
+        "visible": true,
+        "x": 1176,
+        "y": 865,
+        "width": 97,
+        "height": 23,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "CJWUG"
+        ],
+        "role": null,
+        "aria": {
+          "label": "UCI Machine Learning's profile",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/organizations/uciml",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 304,
+        "y": -3830,
+        "width": 32,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary",
+          "Mui-selected",
+          "sc-gzDksD"
+        ],
+        "role": "tab",
+        "aria": {
+          "label": "Data Card, 1 of 4",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/datasets/uciml/pima-indians-diabetes-database/data",
+        "text": "Data Card",
+        "placeholder": null,
+        "visible": true,
+        "x": 316,
+        "y": 112,
+        "width": 76,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 190, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary",
+          "sc-gzDksD",
+          "dWZiMZ"
+        ],
+        "role": "tab",
+        "aria": {
+          "label": "Code (3890), 2 of 4",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/datasets/uciml/pima-indians-diabetes-database/code",
+        "text": "Code (3890)",
+        "placeholder": null,
+        "visible": true,
+        "x": 416,
+        "y": 112,
+        "width": 96,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgba(0, 0, 0, 0.6)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols",
+          "notranslate"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Navigation menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "menu",
+        "placeholder": null,
+        "visible": true,
+        "x": 12,
+        "y": 8,
+        "width": 48,
+        "height": 48,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "\"Google Symbols\"",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-fgnnHK",
+          "PKjEX"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Create",
+        "placeholder": null,
+        "visible": true,
+        "x": 6,
+        "y": 75,
+        "width": 135,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-dIiYZJ",
+          "kKmGHi"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "auto_awesome_motionView Active Events",
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": 848,
+        "width": 256,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols",
+          "notranslate"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Navigation menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "menu",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "\"Google Symbols\"",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "druOFB"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Sign In",
+        "placeholder": null,
+        "visible": true,
+        "x": 1079,
+        "y": 14,
+        "width": 94,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dWiDzy"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Register",
+        "placeholder": null,
+        "visible": true,
+        "x": 1190,
+        "y": 14,
+        "width": 105,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(32, 33, 36)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "bqqXjS",
+          "eykFIL"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Upvote",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "arrow_drop_up",
+        "placeholder": null,
+        "visible": true,
+        "x": 872,
+        "y": 28,
+        "width": 36,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-fqMPVk",
+          "bqqXjS",
+          "caShFN"
+        ],
+        "role": null,
+        "aria": {
+          "label": "4928 votes",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "4928",
+        "placeholder": null,
+        "visible": true,
+        "x": 908,
+        "y": 28,
+        "width": 58,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "jwTgeH",
+          "sc-iOSulD",
+          "hkRIbf"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "codeCode",
+        "placeholder": null,
+        "visible": true,
+        "x": 982,
+        "y": 28,
+        "width": 92,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "eWiRij",
+          "sc-iOSulD",
+          "hkRIbf"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "file_downloadDownload",
+        "placeholder": null,
+        "visible": true,
+        "x": 1090,
+        "y": 28,
+        "width": 123,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(32, 33, 36)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols",
+          "notranslate"
+        ],
+        "role": null,
+        "aria": {
+          "label": "More options for this dataset",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "more_vert",
+        "placeholder": null,
+        "visible": true,
+        "x": 1262,
+        "y": 22,
+        "width": 48,
+        "height": 48,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "\"Google Symbols\"",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary",
+          "Mui-selected",
+          "sc-gzDksD"
+        ],
+        "role": "tab",
+        "aria": {
+          "label": "Detail, 1 of 3",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Detail",
+        "placeholder": null,
+        "visible": true,
+        "x": 329,
+        "y": -2830,
+        "width": 43,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 190, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary",
+          "sc-gzDksD",
+          "dWZiMZ"
+        ],
+        "role": "tab",
+        "aria": {
+          "label": "Compact, 2 of 3",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Compact",
+        "placeholder": null,
+        "visible": true,
+        "x": 396,
+        "y": -2830,
+        "width": 69,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgba(0, 0, 0, 0.6)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary",
+          "sc-gzDksD",
+          "dWZiMZ"
+        ],
+        "role": "tab",
+        "aria": {
+          "label": "Column, 3 of 3",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Column",
+        "placeholder": null,
+        "visible": true,
+        "x": 488,
+        "y": -2830,
+        "width": 58,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgba(0, 0, 0, 0.6)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-cDPTom",
+          "eMSllt"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Change displayed columns",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "9 of 9 columnskeyboard_arrow_down",
+        "placeholder": null,
+        "visible": true,
+        "x": 925,
+        "y": -2816,
+        "width": 127,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-fBVhZl",
+          "fNmjjw"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "grid_3x3Pregnanciessort",
+        "placeholder": null,
+        "visible": true,
+        "x": 317,
+        "y": -2602,
+        "width": 150,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-fBVhZl",
+          "fNmjjw"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "grid_3x3Glucosesort",
+        "placeholder": null,
+        "visible": true,
+        "x": 492,
+        "y": -2602,
+        "width": 150,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-fBVhZl",
+          "fNmjjw"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "grid_3x3BloodPressuresort",
+        "placeholder": null,
+        "visible": true,
+        "x": 666,
+        "y": -2602,
+        "width": 150,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-fBVhZl",
+          "fNmjjw"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "grid_3x3SkinThicknesssort",
+        "placeholder": null,
+        "visible": true,
+        "x": 841,
+        "y": -2602,
+        "width": 150,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-fBVhZl",
+          "fNmjjw"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "grid_3x3Insulinsort",
+        "placeholder": null,
+        "visible": true,
+        "x": 1016,
+        "y": -2602,
+        "width": 150,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r6n:",
+        "classes": [
+          "MuiInputBase-input",
+          "MuiOutlinedInput-input",
+          "MuiInputBase-inputAdornedStart",
+          "css-r1vfnz"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search",
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r6o:",
+        "classes": [
+          "MuiInputBase-input",
+          "MuiOutlinedInput-input",
+          "MuiInputBase-inputAdornedStart",
+          "css-r1vfnz"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search",
+        "visible": true,
+        "x": 359,
+        "y": 5,
+        "width": 690,
+        "height": 53,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "MuiSelect-nativeInput",
+          "css-1k3x8v3"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 739,
+        "y": -615,
+        "width": 113,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "MuiSelect-nativeInput",
+          "css-1k3x8v3"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 739,
+        "y": -381,
+        "width": 113,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Arial",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 16,
+    "imagesWithoutAlt": 11,
+    "layout": {
+      "totalElements": 2804,
+      "flexContainers": 2,
+      "gridContainers": 0,
+      "fixedElements": 4
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 11082,
+      "wordCount": 2258
+    },
+    "focusable": [
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols"
+        ],
+        "text": "menu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-JQDoe",
+          "iXfHEZ"
+        ],
+        "text": "Skip tocontent"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-fgnnHK",
+          "PKjEX"
+        ],
+        "text": "Create"
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r6n:",
+        "classes": [
+          "MuiInputBase-input",
+          "MuiOutlinedInput-input",
+          "MuiInputBase-inputAdornedStart"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "exploreHome"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "emoji_eventsCompetitions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "table_chartDatasets"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "tenancyModels"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "leaderboardBenchmarks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "smart_toyGame Arena"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "codeCode"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "commentDiscussions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "schoolLearn"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "expand_moreMore"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-dIiYZJ",
+          "kKmGHi"
+        ],
+        "text": "auto_awesome_motionView Active Events"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols"
+        ],
+        "text": "menu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-JQDoe",
+          "iXfHEZ"
+        ],
+        "text": "Skip tocontent"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r6o:",
+        "classes": [
+          "MuiInputBase-input",
+          "MuiOutlinedInput-input",
+          "MuiInputBase-inputAdornedStart"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "Sign In"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "druOFB"
+        ],
+        "text": "Sign In"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "Register"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dWiDzy"
+        ],
+        "text": "Register"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-dTvVRJ",
+          "gSHFhQ"
+        ],
+        "text": "Learn more"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "CJWUG"
+        ],
+        "text": null
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": "UCI Machine Learning and 1 collaborator"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "bqqXjS"
+        ],
+        "text": "arrow_drop_up"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-fqMPVk",
+          "bqqXjS"
+        ],
+        "text": "4928"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "jwTgeH",
+          "sc-iOSulD"
+        ],
+        "text": "codeCode"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "eWiRij",
+          "sc-iOSulD"
+        ],
+        "text": "file_downloadDownload"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols"
+        ],
+        "text": "more_vert"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary"
+        ],
+        "text": "Data Card"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary"
+        ],
+        "text": "Code (3890)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary"
+        ],
+        "text": "Discussion (55)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary"
+        ],
+        "text": "Suggestions (0)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Using the ADAP learning algorithm to for"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [
+          "google-symbols",
+          "notranslate",
+          "MuiIcon-root"
+        ],
+        "text": "info"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "kKxFJJ",
+          "sc-eMGJcd"
+        ],
+        "text": "CC0: Public Domain"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": "info"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "kKxFJJ",
+          "sc-eMGJcd"
+        ],
+        "text": "OpenML"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "bkWqRJ"
+        ],
+        "text": "Earth and Nature"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "bkWqRJ"
+        ],
+        "text": "Health"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "bkWqRJ"
+        ],
+        "text": "Diabetes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "bkWqRJ"
+        ],
+        "text": "India"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "bkWqRJ"
+        ],
+        "text": "Healthcare"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "bkWqRJ"
+        ],
+        "text": "Benchmark"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": "get_app"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [
+          "google-symbols",
+          "notranslate",
+          "MuiIcon-root"
+        ],
+        "text": "get_app"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": "fullscreen"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [
+          "google-symbols",
+          "notranslate",
+          "MuiIcon-root"
+        ],
+        "text": "fullscreen"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": "chevron_right"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [
+          "google-symbols",
+          "notranslate",
+          "MuiIcon-root"
+        ],
+        "text": "chevron_right"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary"
+        ],
+        "text": "Detail"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary"
+        ],
+        "text": "Compact"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary"
+        ],
+        "text": "Column"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-cDPTom",
+          "eMSllt"
+        ],
+        "text": "9 of 9 columnskeyboard_arrow_down"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-fBVhZl",
+          "fNmjjw"
+        ],
+        "text": "grid_3x3Pregnanciessort"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-fBVhZl",
+          "fNmjjw"
+        ],
+        "text": "grid_3x3Glucosesort"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-fBVhZl",
+          "fNmjjw"
+        ],
+        "text": "grid_3x3BloodPressuresort"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-fBVhZl",
+          "fNmjjw"
+        ],
+        "text": "grid_3x3SkinThicknesssort"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-fBVhZl",
+          "fNmjjw"
+        ],
+        "text": "grid_3x3Insulinsort"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-fBVhZl",
+          "fNmjjw"
+        ],
+        "text": "grid_3x3BMIsort"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-fBVhZl",
+          "fNmjjw"
+        ],
+        "text": "grid_3x3DiabetesPedigreeFunctionsort"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-fBVhZl",
+          "fNmjjw"
+        ],
+        "text": "grid_3x3Agesort"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-fBVhZl",
+          "fNmjjw"
+        ],
+        "text": "grid_3x3Outcomesort"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-feZTIg",
+          "csamKg"
+        ],
+        "text": "Version 1"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": "diabetes.csv"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "sc-jwLBxG",
+          "jrjRWk"
+        ],
+        "text": "arrow_rightfolder1 file"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "sc-jwLBxG",
+          "jrjRWk"
+        ],
+        "text": "arrow_rightcalendar_view_week9 columns"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau"
+        ],
+        "text": "Learning 477"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau"
+        ],
+        "text": "Research 186"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau"
+        ],
+        "text": "Application 79"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau"
+        ],
+        "text": "LLM Fine-Tuning 37"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau"
+        ],
+        "text": "Well-documented 151"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau"
+        ],
+        "text": "Well-maintained 54"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau"
+        ],
+        "text": "Clean data 130"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau"
+        ],
+        "text": "Original 46"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau"
+        ],
+        "text": "High-quality notebooks 52"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau"
+        ],
+        "text": "Other"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dUDCus"
+        ],
+        "text": "unfold_moreExpand All"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols"
+        ],
+        "text": "keyboard_arrow_down"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols"
+        ],
+        "text": "keyboard_arrow_down"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols"
+        ],
+        "text": "keyboard_arrow_down"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols"
+        ],
+        "text": "keyboard_arrow_down"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols"
+        ],
+        "text": "keyboard_arrow_down"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols"
+        ],
+        "text": "keyboard_arrow_down"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols"
+        ],
+        "text": "keyboard_arrow_down"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": "person"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols"
+        ],
+        "text": "keyboard_arrow_up"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "MuiSelect-select",
+          "MuiSelect-standard",
+          "MuiInputBase-input"
+        ],
+        "text": "Last month"
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "MuiSelect-nativeInput",
+          "css-1k3x8v3"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "MuiSelect-select",
+          "MuiSelect-standard",
+          "MuiInputBase-input"
+        ],
+        "text": "Last month"
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "MuiSelect-nativeInput",
+          "css-1k3x8v3"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "druOFB"
+        ],
+        "text": "See all"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty"
+        ],
+        "text": "Step by Step Diabetes Classificationmore"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kQNjxk",
+          "google-symbols"
+        ],
+        "text": "more_vert"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_up"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty"
+        ],
+        "text": "Pima Indians Diabetes - EDA & Prediction"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kQNjxk",
+          "google-symbols"
+        ],
+        "text": "more_vert"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_up"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty"
+        ],
+        "text": "Predict Diabetes From Medical Recordsmor"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kQNjxk",
+          "google-symbols"
+        ],
+        "text": "more_vert"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_up"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": "2502732",
+        "classes": [
+          "sc-clQurS",
+          "ihQgty"
+        ],
+        "text": "Diabetesmore_vertAmirreza LotfiUsability"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kQNjxk",
+          "google-symbols"
+        ],
+        "text": "more_vert"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Amirreza Lotfi"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": "Usability 5.3"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_up"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": "5723413",
+        "classes": [
+          "sc-clQurS",
+          "ihQgty"
+        ],
+        "text": "Indians Diabetesmore_vertwillian oliveir"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kQNjxk",
+          "google-symbols"
+        ],
+        "text": "more_vert"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "willian oliveira"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": "Usability 10.0"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_up"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": "839141",
+        "classes": [
+          "sc-clQurS",
+          "ihQgty"
+        ],
+        "text": "diabetes_Datasetmore_vertYasir Hussein S"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kQNjxk",
+          "google-symbols"
+        ],
+        "text": "more_vert"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Yasir Hussein Shakir"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": "Usability 4.7"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_up"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": "583828",
+        "classes": [
+          "sc-clQurS",
+          "ihQgty"
+        ],
+        "text": "Indian_diabetes_datasetmore_vertTejas Ba"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kQNjxk",
+          "google-symbols"
+        ],
+        "text": "more_vert"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Tejas Bachhav"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": "Usability 4.1"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-kcoZcm",
+          "sc-diLodP",
+          "dLKwpj"
+        ],
+        "text": "arrow_drop_up"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ"
+        ],
+        "text": null
+      }
+    ],
+    "domStructureHash": "TkFWc2MtYmp6TVBTaVpSVU9xTkFWc2Mt"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(253,253,253)",
+      "rgb(93,54,45)",
+      "rgb(205,173,172)",
+      "rgb(239,77,45)"
+    ],
+    "whitespace_ratio": 0.9610273304050756
+  },
+  "ui_events": []
+}

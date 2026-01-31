@@ -1,0 +1,1416 @@
+{
+  "session_id": "session_20260131_175527",
+  "capture_id": "20260131-175608_000_initial",
+  "timestamp": "2026-01-31T17:56:10.263249",
+  "label": "initial",
+  "manual": true,
+  "reason": "DOM changed, Visual changed (sim=1.000)",
+  "sequence": 0,
+  "page": {
+    "url": "https://creativecommons.org/",
+    "title": "Homepage - Creative Commons",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSSDFOQVZwcmltYXJ5LW1lbnVO",
+  "dom": {
+    "timestamp": "2026-01-31T12:26:08.989Z",
+    "url": "https://creativecommons.org/",
+    "title": "Homepage - Creative Commons",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Creative Commons",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Better Sharing, Brighter Future",
+        "fontSize": "56.96px"
+      },
+      {
+        "tag": "H2",
+        "text": "The nonprofit behind the licenses and tools the world uses to share",
+        "fontSize": "45.84px"
+      },
+      {
+        "tag": "H2",
+        "text": "Wikipedia",
+        "fontSize": "33.6px"
+      },
+      {
+        "tag": "H3",
+        "text": "55+ million articles",
+        "fontSize": "28px"
+      },
+      {
+        "tag": "H2",
+        "text": "The Met",
+        "fontSize": "33.6px"
+      },
+      {
+        "tag": "H3",
+        "text": "492,000+ images",
+        "fontSize": "28px"
+      },
+      {
+        "tag": "H2",
+        "text": "Khan Academy",
+        "fontSize": "33.6px"
+      },
+      {
+        "tag": "H3",
+        "text": "100,000+ lessons",
+        "fontSize": "28px"
+      },
+      {
+        "tag": "H2",
+        "text": "Latest News",
+        "fontSize": "45.84px"
+      },
+      {
+        "tag": "H3",
+        "text": "Building the Future in 2026",
+        "fontSize": "33.6px"
+      },
+      {
+        "tag": "H3",
+        "text": "What We Built Together in 2025",
+        "fontSize": "22.4px"
+      },
+      {
+        "tag": "H3",
+        "text": "CC Signals: What We’ve Been Working On",
+        "fontSize": "22.4px"
+      },
+      {
+        "tag": "H3",
+        "text": "Where CC Stands on Pay-to-Crawl",
+        "fontSize": "22.4px"
+      },
+      {
+        "tag": "H3",
+        "text": "Global Call to Action: Open Heritage Statement Now Open for Signature",
+        "fontSize": "22.4px"
+      },
+      {
+        "tag": "H2",
+        "text": "Images Attri­bution",
+        "fontSize": "33.6px"
+      },
+      {
+        "tag": "H2",
+        "text": "Contact Us",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H2",
+        "text": "Subscribe to our Newsletter",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H2",
+        "text": "Support Our Work",
+        "fontSize": "20px"
+      }
+    ],
+    "interactive_count": 26,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "skip-to-content"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#main-content-marker",
+        "text": "Skip to content",
+        "placeholder": null,
+        "visible": true,
+        "x": -1000,
+        "y": -1000,
+        "width": 97,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Times New Roman\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "identity-logo"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": "Creative Commons",
+        "placeholder": null,
+        "visible": true,
+        "x": 68,
+        "y": 40,
+        "width": 191,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "32px",
+          "fontFamily": "\"Times New Roman\"",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgb(0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/about/mission",
+        "text": "Who We Are",
+        "placeholder": null,
+        "visible": true,
+        "x": 710,
+        "y": 66,
+        "width": 97,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "17.6px",
+          "fontFamily": "\"Roboto Condensed\"",
+          "color": "rgb(118, 118, 118)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/about",
+        "text": "What We Do",
+        "placeholder": null,
+        "visible": true,
+        "x": 827,
+        "y": 66,
+        "width": 97,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "17.6px",
+          "fontFamily": "\"Roboto Condensed\"",
+          "color": "rgb(118, 118, 118)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/share-your-work",
+        "text": "Licenses and Tools",
+        "placeholder": null,
+        "visible": true,
+        "x": 944,
+        "y": 66,
+        "width": 164,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "17.6px",
+          "fontFamily": "\"Roboto Condensed\"",
+          "color": "rgb(118, 118, 118)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/blog",
+        "text": "Blog",
+        "placeholder": null,
+        "visible": true,
+        "x": 1128,
+        "y": 66,
+        "width": 40,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "17.6px",
+          "fontFamily": "\"Roboto Condensed\"",
+          "color": "rgb(118, 118, 118)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/about/support-cc/",
+        "text": "Support Us",
+        "placeholder": null,
+        "visible": true,
+        "x": 1188,
+        "y": 66,
+        "width": 96,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "17.6px",
+          "fontFamily": "\"Roboto Condensed\"",
+          "color": "rgb(118, 118, 118)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "search",
+          "icon-attach",
+          "fa-search"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/?s",
+        "text": "Search",
+        "placeholder": null,
+        "visible": true,
+        "x": 1034,
+        "y": 10,
+        "width": 75,
+        "height": 27,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12.8px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(245, 245, 245)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "donate",
+          "icon-attach",
+          "fa-heart"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.classy.org/give/313412/#!/donation/checkout?c_src=website&c_src2=top-of-page-banner",
+        "text": "Donate",
+        "placeholder": null,
+        "visible": true,
+        "x": 1119,
+        "y": 10,
+        "width": 78,
+        "height": 27,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12.8px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(144, 49, 1)",
+          "backgroundColor": "rgb(254, 237, 233)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://network.creativecommons.org/",
+        "text": "Global Network",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(5, 181, 218)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://certificate.creativecommons.org/",
+        "text": "Certificate",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(5, 181, 218)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://summit.creativecommons.org/",
+        "text": "Global Summit",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(5, 181, 218)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/choose",
+        "text": "Chooser",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(5, 181, 218)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://search.creativecommons.org/",
+        "text": "Search Portal",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(5, 181, 218)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://opensource.creativecommons.org/",
+        "text": "Open Source",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(5, 181, 218)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.classy.org/give/313412/#!/donation/checkout?c_src=website&c_src2=temp-banner",
+        "text": "Donate today!",
+        "placeholder": null,
+        "visible": true,
+        "x": 887,
+        "y": 160,
+        "width": 180,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "19.2px",
+          "fontFamily": "\"Roboto Condensed\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(5, 181, 218)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.flickr.com/photos/creativecommons/52543574218/",
+        "text": "Twenty Years of Creative Commons (in Sixty Seconds)",
+        "placeholder": null,
+        "visible": true,
+        "x": 682,
+        "y": 611,
+        "width": 354,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(144, 49, 1)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://www.junell.net/",
+        "text": "Ryan Junell",
+        "placeholder": null,
+        "visible": true,
+        "x": 1066,
+        "y": 611,
+        "width": 78,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(144, 49, 1)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.linkedin.com/in/gotisbrown/",
+        "text": "Glenn Otis Brown",
+        "placeholder": null,
+        "visible": true,
+        "x": 676,
+        "y": 611,
+        "width": 569,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(144, 49, 1)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://creativecommons.org/",
+        "text": "Creative Commons",
+        "placeholder": null,
+        "visible": true,
+        "x": 744,
+        "y": 635,
+        "width": 126,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(144, 49, 1)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "expand-menu"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Menu",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Times New Roman\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(240, 240, 240)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "explore"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Explore CC",
+        "placeholder": null,
+        "visible": true,
+        "x": 1207,
+        "y": 0,
+        "width": 77,
+        "height": 37,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12.8px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "expand-attribution"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "view",
+        "placeholder": null,
+        "visible": true,
+        "x": 1169,
+        "y": 3645,
+        "width": 49,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(240, 240, 240)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "mce-EMAIL",
+        "classes": [
+          "email",
+          "input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "EMAIL",
+        "type": "email",
+        "href": null,
+        "text": null,
+        "placeholder": "Your email",
+        "visible": true,
+        "x": 382,
+        "y": 4056,
+        "width": 465,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(118, 118, 118)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "b_fd30364b6577b471373d6076c_4603fe102a",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": -5000,
+        "y": 4056,
+        "width": 201,
+        "height": 26,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(118, 118, 118)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "mc-embedded-subscribe",
+        "classes": [
+          "button",
+          "small"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "submit",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 846,
+        "y": 4056,
+        "width": 123,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"Roboto Condensed\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(118, 118, 118)",
+          "display": "flex"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": "https://creativecommons.us4.list-manage.com/subscribe/post?u=fd30364b6577b471373d6076c&id=4603fe102a",
+        "method": "post",
+        "input_count": 3
+      }
+    ],
+    "images_count": 13,
+    "imagesWithoutAlt": 1,
+    "layout": {
+      "totalElements": 295,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 0
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 3677,
+      "wordCount": 575
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "skip-to-content"
+        ],
+        "text": "Skip to content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "identity-logo"
+        ],
+        "text": "Creative Commons"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "expand-menu"
+        ],
+        "text": "Menu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Who We Are"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "What We Do"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Licenses and Tools"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Support Us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "search",
+          "icon-attach",
+          "fa-search"
+        ],
+        "text": "Search"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "donate",
+          "icon-attach",
+          "fa-heart"
+        ],
+        "text": "Donate"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "explore"
+        ],
+        "text": "Explore CC"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Global Network"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Certificate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Global Summit"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Chooser"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Search Portal"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Open Source"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Donate today!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Twenty Years of Creative Commons (in Six"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Ryan Junell"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Glenn Otis Brown"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Creative Commons"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "CC BY 4.0"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "on Flickr"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Learn more"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Farmer and his brother making music"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Russell Lee"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "CC PDM 1.0"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Flickr photowalk at the Creative Commons"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Sebastiaan ter Burg"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "CC BY 2.0"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Novel Coronavirus SARS-CoV-2"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "NIAID"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "CC BY 2.0"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Children kabuki theater in Nagahama (war"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "lensonjapan"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "CC BY 2.0"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Building the Future in 2026"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Anna Tumadóttir"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "About CC"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Input"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Adam Pieniazek"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "CC BY 2.0"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "What We Built Together in 2025"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Anna Tumadóttir"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "About CC"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "CC Signals: What We’ve Been Working On"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Sarah Hinchliff Pearson"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Licenses & Tools"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Where CC Stands on Pay-to-Crawl"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Creative Commons"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Sustaining the Commons"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Global Call to Action: Open Heritage Sta"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Brigitte Vézina"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Dee Harris"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Open Culture"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Open Heritage"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "more"
+        ],
+        "text": "more posts"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "expand-attribution"
+        ],
+        "text": "view"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "identity-logo"
+        ],
+        "text": "Creative Commons"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Contact"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Newsletter"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Policies"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "info@creativecommons.org"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "icon-replace",
+          "fa-bluesky"
+        ],
+        "text": "Bluesky"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "icon-replace",
+          "fa-mastodon"
+        ],
+        "text": "Mastodon"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "icon-replace",
+          "fa-linkedin"
+        ],
+        "text": "LinkedIn"
+      },
+      {
+        "tag": "INPUT",
+        "id": "mce-EMAIL",
+        "classes": [
+          "email",
+          "input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "mc-embedded-subscribe",
+        "classes": [
+          "button",
+          "small"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "donate",
+          "icon-attach",
+          "cc-heart-filled"
+        ],
+        "text": "Donate Now"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "noted"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Creative Commons Attribution 4.0 Interna"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Font Awesome"
+      }
+    ],
+    "domStructureHash": "SEVBREVSSDFOQVZwcmltYXJ5LW1lbnVO"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(246,245,245)",
+      "rgb(202,78,16)",
+      "rgb(6,7,8)",
+      "rgb(171,142,148)"
+    ],
+    "whitespace_ratio": 0.9622470793455249
+  },
+  "ui_events": []
+}

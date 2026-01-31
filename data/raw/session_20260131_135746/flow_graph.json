@@ -1,0 +1,32 @@
+{
+  "nodes": {
+    "https://www.brainscape.com/": {
+      "first_seen": "2026-01-31T13:57:55.455455",
+      "title": "Brainscape: The Best Flashcards App | Make Flashcards Online"
+    },
+    "https://www.brainscape.com/subjects/medical-nursing": {
+      "first_seen": "2026-01-31T13:58:28.199492",
+      "title": "Medical Flashcards | Online Nursing Flashcards"
+    },
+    "https://www.brainscape.com/packs/large-animal-medicine-ii-9634986?origin=genome": {
+      "first_seen": "2026-01-31T13:59:03.802071",
+      "title": "Large Animal Medicine II - Online Flashcards by Jacob Quin"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://www.brainscape.com/",
+      "to": "https://www.brainscape.com/subjects/medical-nursing",
+      "action": "auto",
+      "capture_id": "20260131-135822_001_auto",
+      "ts": "2026-01-31T13:58:28.199492"
+    },
+    {
+      "from": "https://www.brainscape.com/subjects/medical-nursing",
+      "to": "https://www.brainscape.com/packs/large-animal-medicine-ii-9634986?origin=genome",
+      "action": "auto",
+      "capture_id": "20260131-135900_002_auto",
+      "ts": "2026-01-31T13:59:03.802071"
+    }
+  ]
+}

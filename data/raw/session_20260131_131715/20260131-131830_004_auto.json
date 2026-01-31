@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_131715",
+  "capture_id": "20260131-131830_004_auto",
+  "timestamp": "2026-01-31T13:18:35.741339",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.580)",
+  "sequence": 4,
+  "page": {
+    "url": "https://blog.brilliant.org/when-almost-right-is-catastrophically-wrong-evals-for-ai-learning-games/",
+    "title": "When “almost right” is catastrophically wrong: Evals for AI learning games",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2026-01-31T07:48:32.495Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,254)",
+      "rgb(204,206,205)",
+      "rgb(119,155,146)",
+      "rgb(234,234,234)"
+    ],
+    "whitespace_ratio": 0.976561269499292
+  },
+  "ui_events": []
+}

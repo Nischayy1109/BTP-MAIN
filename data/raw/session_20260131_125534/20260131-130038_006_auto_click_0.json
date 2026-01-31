@@ -1,0 +1,1888 @@
+{
+  "session_id": "session_20260131_125534",
+  "capture_id": "20260131-130038_006_auto_click_0",
+  "timestamp": "2026-01-31T13:00:42.309019",
+  "label": "auto_click_0",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.636)",
+  "sequence": 6,
+  "page": {
+    "url": "https://kids.nationalgeographic.com/",
+    "title": "National Geographic Kids | National Geographic Kids",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SDJSaWNoVGV4dEhlYWRlcl9fSGVhZGxp",
+  "dom": {
+    "timestamp": "2026-01-31T07:30:38.902Z",
+    "url": "https://kids.nationalgeographic.com/",
+    "title": "National Geographic Kids | National Geographic Kids",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H2",
+        "text": "",
+        "fontSize": "22px"
+      },
+      {
+        "tag": "H2",
+        "text": null,
+        "fontSize": "42px"
+      },
+      {
+        "tag": "H2",
+        "text": "Brain Boosters",
+        "fontSize": "54px"
+      },
+      {
+        "tag": "H3",
+        "text": "Cool Stuff",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H2",
+        "text": "Play Now!",
+        "fontSize": "42px"
+      }
+    ],
+    "interactive_count": 27,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "TopNavBar__Button",
+          "TopNavBar__Button--search"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Search",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/search",
+        "text": "Search",
+        "placeholder": null,
+        "visible": true,
+        "x": 1075,
+        "y": 11,
+        "width": 116,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "GeoBrandBlack",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "TopNavBar__Button",
+          "TopNavBar__Button--shop"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Shop",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.shopdisney.com/franchises/national-geographic/?cmp=NATGEO_NatGeoKids_NatGeo_Site_IntegratedLink_012521_NatGeoSite_kids",
+        "text": "Shop",
+        "placeholder": null,
+        "visible": true,
+        "x": 1222,
+        "y": 11,
+        "width": 119,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "GeoBrandBlack",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "BottomNavBar__Link",
+          "BottomNavBar__Link--kids-logo"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 19,
+        "y": 67,
+        "width": 165,
+        "height": 70,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "GeoBrandRegular",
+          "color": "rgb(0, 102, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "BottomNavBar__Link"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Games",
+          "hidden": "false"
+        },
+        "name": null,
+        "type": null,
+        "href": "/games",
+        "text": "Games",
+        "placeholder": null,
+        "visible": true,
+        "x": 336,
+        "y": 74,
+        "width": 64,
+        "height": 62,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "GeoBrandRegular",
+          "color": "rgb(0, 102, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Quizzes",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/games/quizzes",
+        "text": "Quizzes",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "GeoBrandBlack",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Personality Quizzes",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/games/personality-quizzes",
+        "text": "Personality Quizzes",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "GeoBrandBlack",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Puzzles",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/games/puzzles/",
+        "text": "Puzzles",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "GeoBrandBlack",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Action",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/games/action-and-adventure/",
+        "text": "Action",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "GeoBrandBlack",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Funny Fill-In",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/games/funny-fill-in/",
+        "text": "Funny Fill-In",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "GeoBrandBlack",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "BottomNavBar__Link"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Videos",
+          "hidden": "false"
+        },
+        "name": null,
+        "type": null,
+        "href": "/videos",
+        "text": "Videos",
+        "placeholder": null,
+        "visible": true,
+        "x": 440,
+        "y": 74,
+        "width": 67,
+        "height": 62,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "GeoBrandRegular",
+          "color": "rgb(0, 102, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Amazing Animals",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/videos/topic/amazing-animals",
+        "text": "Amazing Animals",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "GeoBrandBlack",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Weird But True!",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/videos/topic/weird-but-true-shorts",
+        "text": "Weird But True!",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "GeoBrandBlack",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Party Animals",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/videos/topic/party-animals",
+        "text": "Party Animals",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "GeoBrandBlack",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Try This!",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/videos/topic/try-this",
+        "text": "Try This!",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "GeoBrandBlack",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "BottomNavBar__Link"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Animals",
+          "hidden": "false"
+        },
+        "name": null,
+        "type": null,
+        "href": "/animals",
+        "text": "Animals",
+        "placeholder": null,
+        "visible": true,
+        "x": 547,
+        "y": 74,
+        "width": 84,
+        "height": 62,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "GeoBrandRegular",
+          "color": "rgb(0, 102, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Mammals",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/animals/mammals",
+        "text": "Mammals",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "GeoBrandBlack",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Birds",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/animals/birds",
+        "text": "Birds",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "GeoBrandBlack",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Prehistoric",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/animals/prehistoric",
+        "text": "Prehistoric",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "GeoBrandBlack",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Reptiles",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/animals/reptiles",
+        "text": "Reptiles",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "GeoBrandBlack",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Amphibians",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/animals/amphibians",
+        "text": "Amphibians",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "GeoBrandBlack",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button--unstyled",
+          "SkipNav"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Skip to content",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Skip to content",
+        "placeholder": null,
+        "visible": true,
+        "x": 12,
+        "y": 15,
+        "width": 153,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "GeoBrandBold",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button--unstyled",
+          "BottomNavBar__Link"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Explore More",
+          "hidden": "false"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Explore More",
+        "placeholder": null,
+        "visible": true,
+        "x": 671,
+        "y": 74,
+        "width": 138,
+        "height": 62,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "GeoBrandRegular",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button--unstyled",
+          "BottomNavBar__Link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "false"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 983,
+        "y": 94,
+        "width": 32,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "GeoBrandRegular",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button",
+          "Button--default",
+          "MobileMenu__Button"
+        ],
+        "role": null,
+        "aria": {
+          "label": "menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "menu",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "GeoBrandBlack",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 204, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "CarouselArrow",
+          "CarouselArrow--right"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "false"
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1317,
+        "y": 1796,
+        "width": 34,
+        "height": 281,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "0px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "CarouselArrow",
+          "CarouselArrow--right"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "false"
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1317,
+        "y": 2224,
+        "width": 34,
+        "height": 275,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "0px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "CarouselArrow",
+          "CarouselArrow--right"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "false"
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1317,
+        "y": 2564,
+        "width": 34,
+        "height": 251,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "0px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 3,
+    "imagesWithoutAlt": 1,
+    "layout": {
+      "totalElements": 2880,
+      "flexContainers": 9,
+      "gridContainers": 0,
+      "fixedElements": 0
+    },
+    "accessibility": {
+      "linksWithoutText": 2
+    },
+    "textDensity": {
+      "totalTextLength": 2308,
+      "wordCount": 354
+    },
+    "focusable": [
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button--unstyled",
+          "SkipNav"
+        ],
+        "text": "Skip to content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "TopNavBar__Button"
+        ],
+        "text": "Search"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "TopNavBar__Button"
+        ],
+        "text": "Shop"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "BottomNavBar__Link"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "BottomNavBar__Link"
+        ],
+        "text": "Games"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "text": "Quizzes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "text": "Personality Quizzes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "text": "Puzzles"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "text": "Action"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "text": "Funny Fill-In"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "BottomNavBar__Link"
+        ],
+        "text": "Videos"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "text": "Amazing Animals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "text": "Weird But True!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "text": "Party Animals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "text": "Try This!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "BottomNavBar__Link"
+        ],
+        "text": "Animals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "text": "Mammals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "text": "Birds"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "text": "Prehistoric"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "text": "Reptiles"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "text": "Amphibians"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "text": "Invertebrates"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "text": "Fish"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button--unstyled",
+          "BottomNavBar__Link"
+        ],
+        "text": "Explore More"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "text": "Magazine"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "text": "history"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "text": "Science"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "text": "Space"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "text": "U.S. States"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "DropDownNavBar__Link__Text"
+        ],
+        "text": "Weird But True!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button--unstyled",
+          "BottomNavBar__Link"
+        ],
+        "text": "Subscribe"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button--unstyled",
+          "BottomNavBar__Link"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button",
+          "Button--default",
+          "MobileMenu__Button"
+        ],
+        "text": "menu"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "PageLayout__Main"
+        ],
+        "text": "01:18Birds Shake Their Tail FeathersWatc"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "MediaPlaceholder",
+          "relative",
+          "MediaPlaceholder--16x9"
+        ],
+        "text": "01:18"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "ListItem__Link"
+        ],
+        "text": "Moment of Burrow"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "ListItem__Link"
+        ],
+        "text": "Zebra"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "ListItem__Link"
+        ],
+        "text": "Snow day snacks"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ad-wrapper"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "CarouselArrow",
+          "CarouselArrow--right"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Check out the issue!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Groundhog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Lunar New Year animals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Moment of Brr!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Winter Celebrations"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Native Americans"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Women codebreakers of World War II"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink"
+        ],
+        "text": "Women Heroes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "What’s the winter solstice?"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "How to write an animal report"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Tips for a plastic-free back-to-school s"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Axolotl"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Fall harvest recipes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Funny Fill-Ins"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Endangered Species Act"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Save the Earth tips"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Homework help"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Matching: Countries"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink"
+        ],
+        "text": "Puzzles"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "History of the national parks"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "CarouselArrow",
+          "CarouselArrow--right"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Quizzes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Pet Central"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "History"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Personality quizzes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Learn about plastic and how to reduce yo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Craft corner"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Women Heroes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Zeus the Mighty"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Awesome 8"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "5 Reasons Why"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Space"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "CarouselArrow",
+          "CarouselArrow--right"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Countries"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Nat Geo Kids books"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Wacky Weekend"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Moment of ..."
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Gemstones"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Save the Earth"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "RegularStandardPrismTile__ContentLink"
+        ],
+        "text": "Amazing Animals"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ad-wrapper"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "Button",
+          "Button--anchorLink"
+        ],
+        "text": "SEE ALL GAMES"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "ListItem__Link"
+        ],
+        "text": "Outdoor sports quiz"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink"
+        ],
+        "text": "Quiz"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "ListItem__Link"
+        ],
+        "text": "Krill Smackdown"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink"
+        ],
+        "text": "Action and Adventure"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "ListItem__Link"
+        ],
+        "text": "Matching: Gemstones"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink"
+        ],
+        "text": "Puzzles"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "GlobalFooter__Menu__List__Item--link"
+        ],
+        "text": "Terms of Use"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "GlobalFooter__Menu__List__Item--link"
+        ],
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "GlobalFooter__Menu__List__Item--link"
+        ],
+        "text": "Your US State Privacy Rights"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "GlobalFooter__Menu__List__Item--link"
+        ],
+        "text": "Children's Online Privacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "GlobalFooter__Menu__List__Item--link"
+        ],
+        "text": "Interest-Based Ads"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "GlobalFooter__Menu__List__Item--link"
+        ],
+        "text": "About Nielsen Measurement"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "GlobalFooter__Menu__List__Item--link",
+          "ot-sdk-show-settings"
+        ],
+        "text": "Do Not Sell or Share My Personal Informa"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "GlobalFooter__Menu__List__Item--link"
+        ],
+        "text": "National Geographic"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "GlobalFooter__Menu__List__Item--link"
+        ],
+        "text": "National Geographic Education"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "GlobalFooter__Menu__List__Item--link"
+        ],
+        "text": "Shop Nat Geo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "GlobalFooter__Menu__List__Item--link"
+        ],
+        "text": "Customer Service"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "GlobalFooter__Menu__List__Item--link"
+        ],
+        "text": "Subscribe"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink",
+          "GlobalFooter__Menu__List__Item--link"
+        ],
+        "text": "Manage Your Subscription"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "AnchorLink"
+        ],
+        "text": null
+      }
+    ],
+    "domStructureHash": "SDJSaWNoVGV4dEhlYWRlcl9fSGVhZGxp"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(246,245,244)",
+      "rgb(219,143,53)",
+      "rgb(111,168,181)",
+      "rgb(53,105,47)"
+    ],
+    "whitespace_ratio": 0.9585125175603229
+  },
+  "ui_events": []
+}

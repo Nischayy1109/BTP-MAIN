@@ -1,0 +1,93 @@
+{
+  "nodes": {
+    "https://www.brainpop.com/discover/": {
+      "first_seen": "2026-01-31T14:45:58.893951",
+      "title": "BrainPOP"
+    },
+    "https://www.brainpop.com/discover/post/how-brainpop-sparks-deeper-learning-in-elko-county": {
+      "first_seen": "2026-01-31T14:46:24.925198",
+      "title": "How BrainPOP Sparks Deeper Learning in Elko County"
+    },
+    "https://www.brainpop.com/discover/post/brighter-way-to-build-background-knowledge": {
+      "first_seen": "2026-01-31T14:47:17.771733",
+      "title": "A Brighter Way to Build Background Knowledge Together with BrainPOP Jr."
+    },
+    "https://www.brainpop.com/discover/research": {
+      "first_seen": "2026-01-31T14:47:49.057809",
+      "title": "Research and Efficacy | BrainPOP"
+    },
+    "https://www.brainpop.com/store/plans/cart": {
+      "first_seen": "2026-01-31T14:48:39.221707",
+      "title": "Plans and Pricing - BrainPOP Store"
+    },
+    "https://fr.brainpop.com/": {
+      "first_seen": "2026-01-31T14:49:02.757694",
+      "title": "BrainPOP Français"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://www.brainpop.com/discover/",
+      "to": "https://www.brainpop.com/discover/post/how-brainpop-sparks-deeper-learning-in-elko-county",
+      "action": "auto_click_0",
+      "capture_id": "20260131-144619_001_auto_click_0",
+      "ts": "2026-01-31T14:46:24.925198"
+    },
+    {
+      "from": "https://www.brainpop.com/discover/post/how-brainpop-sparks-deeper-learning-in-elko-county",
+      "to": "https://www.brainpop.com/discover/post/how-brainpop-sparks-deeper-learning-in-elko-county",
+      "action": "auto",
+      "capture_id": "20260131-144637_002_auto",
+      "ts": "2026-01-31T14:46:44.208551"
+    },
+    {
+      "from": "https://www.brainpop.com/discover/post/how-brainpop-sparks-deeper-learning-in-elko-county",
+      "to": "https://www.brainpop.com/discover/post/how-brainpop-sparks-deeper-learning-in-elko-county",
+      "action": "auto_click_1",
+      "capture_id": "20260131-144657_003_auto_click_1",
+      "ts": "2026-01-31T14:47:03.028029"
+    },
+    {
+      "from": "https://www.brainpop.com/discover/post/how-brainpop-sparks-deeper-learning-in-elko-county",
+      "to": "https://www.brainpop.com/discover/post/brighter-way-to-build-background-knowledge",
+      "action": "auto",
+      "capture_id": "20260131-144706_004_auto",
+      "ts": "2026-01-31T14:47:17.771733"
+    },
+    {
+      "from": "https://www.brainpop.com/discover/post/brighter-way-to-build-background-knowledge",
+      "to": "https://www.brainpop.com/discover/research",
+      "action": "auto",
+      "capture_id": "20260131-144742_005_auto",
+      "ts": "2026-01-31T14:47:49.057809"
+    },
+    {
+      "from": "https://www.brainpop.com/discover/research",
+      "to": "https://www.brainpop.com/store/plans/cart",
+      "action": "auto",
+      "capture_id": "20260131-144833_006_auto",
+      "ts": "2026-01-31T14:48:39.221707"
+    },
+    {
+      "from": "https://www.brainpop.com/store/plans/cart",
+      "to": "https://fr.brainpop.com/",
+      "action": "auto_click_0",
+      "capture_id": "20260131-144901_007_auto_click_0",
+      "ts": "2026-01-31T14:49:02.757694"
+    },
+    {
+      "from": "https://fr.brainpop.com/",
+      "to": "https://www.brainpop.com/discover/",
+      "action": "auto",
+      "capture_id": "20260131-144925_008_auto",
+      "ts": "2026-01-31T14:49:34.692099"
+    },
+    {
+      "from": "https://www.brainpop.com/discover/",
+      "to": "https://www.brainpop.com/discover/",
+      "action": "auto_click_1",
+      "capture_id": "20260131-144929_008_auto_click_1",
+      "ts": "2026-01-31T14:49:34.715852"
+    }
+  ]
+}

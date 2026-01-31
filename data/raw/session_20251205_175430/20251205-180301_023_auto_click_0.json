@@ -1,0 +1,1715 @@
+{
+  "session_id": "session_20251205_175430",
+  "capture_id": "20251205-180301_023_auto_click_0",
+  "timestamp": "2025-12-05T18:03:03.060345",
+  "label": "auto_click_0",
+  "manual": false,
+  "reason": "Visual changed (sim=0.640)",
+  "sequence": 23,
+  "page": {
+    "url": "https://oeru.org/oeru-partners/",
+    "title": "OERu Partners | OERu",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSSDFOQVZuYXZiYXJTRUNUSU9O",
+  "dom": {
+    "timestamp": "2025-12-05T12:33:01.299Z",
+    "url": "https://oeru.org/oeru-partners/",
+    "title": "OERu Partners | OERu",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "",
+        "fontSize": "36px"
+      },
+      {
+        "tag": "H3",
+        "text": "OERu partners",
+        "fontSize": "42px"
+      },
+      {
+        "tag": "H4",
+        "text": "Take a look at our list of partners, sponsors and donors below",
+        "fontSize": "30px"
+      },
+      {
+        "tag": "H2",
+        "text": "Stay connected",
+        "fontSize": "18.2px"
+      }
+    ],
+    "interactive_count": 36,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "brand"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 106,
+        "y": 50,
+        "width": 242,
+        "height": 49,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "36px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(66, 139, 202)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/stay-connected",
+        "text": "Tell me more!",
+        "placeholder": null,
+        "visible": true,
+        "x": 1077,
+        "y": 67,
+        "width": 99,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": "Home",
+        "placeholder": null,
+        "visible": true,
+        "x": 106,
+        "y": 168,
+        "width": 68,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(212, 227, 199)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/how-it-works/",
+        "text": "How it works",
+        "placeholder": null,
+        "visible": true,
+        "x": 175,
+        "y": 168,
+        "width": 111,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(212, 227, 199)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/courses/",
+        "text": "Courses",
+        "placeholder": null,
+        "visible": true,
+        "x": 285,
+        "y": 168,
+        "width": 81,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(212, 227, 199)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/oeru-partners/",
+        "text": "Partners",
+        "placeholder": null,
+        "visible": true,
+        "x": 367,
+        "y": 168,
+        "width": 84,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(90, 147, 25)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/qualifications/",
+        "text": "Qualifications",
+        "placeholder": null,
+        "visible": true,
+        "x": 450,
+        "y": 168,
+        "width": 115,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(212, 227, 199)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/oeru-partners/#",
+        "text": "Show All",
+        "placeholder": null,
+        "visible": true,
+        "x": 106,
+        "y": 642,
+        "width": 60,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/oeru-partners/#",
+        "text": "Africa",
+        "placeholder": null,
+        "visible": true,
+        "x": 209,
+        "y": 642,
+        "width": 40,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/oeru-partners/#",
+        "text": "Asia",
+        "placeholder": null,
+        "visible": true,
+        "x": 293,
+        "y": 642,
+        "width": 29,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/oeru-partners/#",
+        "text": "Europe",
+        "placeholder": null,
+        "visible": true,
+        "x": 366,
+        "y": 642,
+        "width": 52,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/oeru-partners/#",
+        "text": "Middle East",
+        "placeholder": null,
+        "visible": true,
+        "x": 462,
+        "y": 642,
+        "width": 83,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/oeru-partners/#",
+        "text": "North America",
+        "placeholder": null,
+        "visible": true,
+        "x": 589,
+        "y": 642,
+        "width": 105,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/oeru-partners/#",
+        "text": "Oceania",
+        "placeholder": null,
+        "visible": true,
+        "x": 737,
+        "y": 642,
+        "width": 59,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/oeru-partners/#",
+        "text": "Sponsors",
+        "placeholder": null,
+        "visible": true,
+        "x": 839,
+        "y": 642,
+        "width": 68,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/oeru-partners/#",
+        "text": "Donors",
+        "placeholder": null,
+        "visible": true,
+        "x": 950,
+        "y": 642,
+        "width": 53,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/oeru-partners/ambedkar-university-delhi/",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 106,
+        "y": 705,
+        "width": 240,
+        "height": 130,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(66, 139, 202)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/oeru-partners/government-college-for-women-parade-ground-jammu/",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 346,
+        "y": 705,
+        "width": 240,
+        "height": 130,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(66, 139, 202)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/oeru-partners/zimbabwe-open-university/",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 586,
+        "y": 705,
+        "width": 240,
+        "height": 130,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(66, 139, 202)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/oeru-partners/unesco-col-chair-in-oer-athabasca-university/",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 826,
+        "y": 705,
+        "width": 240,
+        "height": 111,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(66, 139, 202)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "navbar-toggle"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Toggle navigation",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(110, 167, 45)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "mauticform_input_stayconnected_submit",
+        "classes": [
+          "mauticform-button",
+          "btn",
+          "btn-default"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "mauticform[submit]",
+        "type": "submit",
+        "href": null,
+        "text": "Subscribe",
+        "placeholder": null,
+        "visible": true,
+        "x": 1056,
+        "y": 2810,
+        "width": 113,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(204, 122, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "SearchForm_SearchForm_Search",
+        "classes": [
+          "form-control"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "Search",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1047,
+        "y": 176,
+        "width": 150,
+        "height": 34,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(111, 169, 46)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "SearchForm_SearchForm_action_results",
+        "classes": [
+          "btn",
+          "btn-default"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "action_results",
+        "type": "submit",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1211,
+        "y": 183,
+        "width": 19,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "mauticform_checkboxgrp_checkbox_id_like_information_for_Learners0",
+        "classes": [
+          "mauticform-checkboxgrp-checkbox"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "mauticform[id_like_information_for][]",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 106,
+        "y": 2821,
+        "width": 13,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "mauticform_checkboxgrp_checkbox_id_like_information_for_Institutions1",
+        "classes": [
+          "mauticform-checkboxgrp-checkbox"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "mauticform[id_like_information_for][]",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 208,
+        "y": 2821,
+        "width": 13,
+        "height": 13,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "mauticform_input_stayconnected_first_name",
+        "classes": [
+          "mauticform-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "mauticform[first_name]",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "First name",
+        "visible": true,
+        "x": 391,
+        "y": 2816,
+        "width": 171,
+        "height": 27,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "mauticform_input_stayconnected_last_name",
+        "classes": [
+          "mauticform-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "mauticform[last_name]",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Last name",
+        "visible": true,
+        "x": 581,
+        "y": 2816,
+        "width": 171,
+        "height": 27,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "mauticform_input_stayconnected_email",
+        "classes": [
+          "mauticform-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "mauticform[email]",
+        "type": "email",
+        "href": null,
+        "text": null,
+        "placeholder": "Email",
+        "visible": true,
+        "x": 771,
+        "y": 2816,
+        "width": 257,
+        "height": 27,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "mauticform_stayconnected_id",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "mauticform[formId]",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "mauticform_stayconnected_return",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "mauticform[return]",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "mauticform_stayconnected_name",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "mauticform[formName]",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "mauticform_stayconnected_messenger",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "mauticform[messenger]",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "mauticform-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "I'd like information for",
+        "placeholder": null,
+        "visible": true,
+        "x": 106,
+        "y": 2790,
+        "width": 285,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15.4px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(204, 204, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "mauticform_checkboxgrp_label_id_like_information_for_Learners0",
+        "classes": [
+          "mauticform-checkboxgrp-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Learners",
+        "placeholder": null,
+        "visible": true,
+        "x": 106,
+        "y": 2817,
+        "width": 74,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(204, 204, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "mauticform_checkboxgrp_label_id_like_information_for_Institutions1",
+        "classes": [
+          "mauticform-checkboxgrp-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Institutions",
+        "placeholder": null,
+        "visible": true,
+        "x": 208,
+        "y": 2817,
+        "width": 90,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(204, 204, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": "/home/SearchForm",
+        "method": "get",
+        "input_count": 2
+      },
+      {
+        "action": "https://mautic.oeru.org/form/submit?formId=1",
+        "method": "post",
+        "input_count": 9
+      }
+    ],
+    "images_count": 49,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 372,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 0
+    },
+    "accessibility": {
+      "linksWithoutText": 52
+    },
+    "textDensity": {
+      "totalTextLength": 1331,
+      "wordCount": 191
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "brand"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Tell me more!"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "navbar-toggle"
+        ],
+        "text": "Toggle navigation"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Home"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "How it works"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Partners"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Qualifications"
+      },
+      {
+        "tag": "INPUT",
+        "id": "SearchForm_SearchForm_Search",
+        "classes": [
+          "form-control"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "SearchForm_SearchForm_action_results",
+        "classes": [
+          "btn",
+          "btn-default"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Show All"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Africa"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Asia"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Europe"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Middle East"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "North America"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Oceania"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Sponsors"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Donors"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "About OERu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Prospective partners"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "News"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Organisation FAQs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Join OERu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Contact"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "History"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Media"
+      },
+      {
+        "tag": "INPUT",
+        "id": "mauticform_checkboxgrp_checkbox_id_like_information_for_Learners0",
+        "classes": [
+          "mauticform-checkboxgrp-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "mauticform_checkboxgrp_checkbox_id_like_information_for_Institutions1",
+        "classes": [
+          "mauticform-checkboxgrp-checkbox"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "mauticform_input_stayconnected_first_name",
+        "classes": [
+          "mauticform-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "mauticform_input_stayconnected_last_name",
+        "classes": [
+          "mauticform-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "mauticform_input_stayconnected_email",
+        "classes": [
+          "mauticform-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "mauticform_input_stayconnected_submit",
+        "classes": [
+          "mauticform-button",
+          "btn",
+          "btn-default"
+        ],
+        "text": "Subscribe"
+      },
+      {
+        "tag": "INPUT",
+        "id": "mauticform_stayconnected_id",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "mauticform_stayconnected_return",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "mauticform_stayconnected_name",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "mauticform_stayconnected_messenger",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Creative Commons Attribution 4.0 Interna"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mastodon",
+          "social-icon"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "gitlab",
+          "social-icon"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "facebook",
+          "social-icon"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "linkedin",
+          "social-icon"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms of Service"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Credits"
+      }
+    ],
+    "domStructureHash": "SEVBREVSSDFOQVZuYXZiYXJTRUNUSU9O"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(250,248,245)",
+      "rgb(57,66,74)",
+      "rgb(124,163,55)",
+      "rgb(188,188,186)"
+    ],
+    "whitespace_ratio": 0.9630106338916631
+  },
+  "ui_events": []
+}

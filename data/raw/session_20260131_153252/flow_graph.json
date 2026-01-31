@@ -1,0 +1,205 @@
+{
+  "nodes": {
+    "https://teamtreehouse.com/": {
+      "first_seen": "2026-01-31T15:33:08.676236",
+      "title": "Learn to Code Online | Treehouse"
+    },
+    "https://teamtreehouse.com/techdegree/ux-design": {
+      "first_seen": "2026-01-31T15:33:36.370052",
+      "title": "UX Design Online Bootcamp & Certification | Treehouse"
+    },
+    "https://teamtreehouse.com/library/css-layout": {
+      "first_seen": "2026-01-31T15:34:00.849836",
+      "title": "CSS Layout Course (How To) | Treehouse"
+    },
+    "https://teamtreehouse.com/tracks/beginning-sql": {
+      "first_seen": "2026-01-31T15:34:23.572290",
+      "title": "Learn SQL – Build Essential Database Skills | Treehouse"
+    },
+    "https://teamtreehouse.com/terms": {
+      "first_seen": "2026-01-31T15:35:31.041800",
+      "title": "Treehouse Terms & Conditions"
+    },
+    "https://teamtreehouse.com/techdegree/full-stack-javascript": {
+      "first_seen": "2026-01-31T15:36:47.997836",
+      "title": "Full Stack JavaScript Bootcamp | Treehouse Techdegree"
+    },
+    "https://uproer.com/": {
+      "first_seen": "2026-01-31T15:39:03.114836",
+      "title": "Uproer | Search Marketing Agency for SaaS & Ecommerce"
+    },
+    "https://uproer.com/book-an-intro/": {
+      "first_seen": "2026-01-31T15:39:09.831310",
+      "title": "Book An Intro | Uproer"
+    },
+    "https://uproer.com/careers/": {
+      "first_seen": "2026-01-31T15:40:28.817201",
+      "title": "Careers | Uproer"
+    },
+    "https://uproer.com/meet-the-team/": {
+      "first_seen": "2026-01-31T15:41:21.182856",
+      "title": "Meet The Team | Uproer"
+    },
+    "https://uproer.com/results/": {
+      "first_seen": "2026-01-31T15:43:17.969574",
+      "title": "Results: SEO & SEM Case Studies | Uproer"
+    },
+    "https://uproer.com/articles/": {
+      "first_seen": "2026-01-31T15:43:36.952995",
+      "title": "Insights: SEO & SEM Articles | Uproer"
+    },
+    "https://uproer.com/ecommerce-sem/": {
+      "first_seen": "2026-01-31T15:45:37.413711",
+      "title": "Meet Your Next Ecommerce Paid Search Agency | Uproer"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://teamtreehouse.com/",
+      "to": "https://teamtreehouse.com/techdegree/ux-design",
+      "action": "auto",
+      "capture_id": "20260131-153322_001_auto",
+      "ts": "2026-01-31T15:33:36.370052"
+    },
+    {
+      "from": "https://teamtreehouse.com/techdegree/ux-design",
+      "to": "https://teamtreehouse.com/techdegree/ux-design",
+      "action": "auto",
+      "capture_id": "20260131-153338_002_auto",
+      "ts": "2026-01-31T15:33:42.995946"
+    },
+    {
+      "from": "https://teamtreehouse.com/techdegree/ux-design",
+      "to": "https://teamtreehouse.com/library/css-layout",
+      "action": "auto",
+      "capture_id": "20260131-153353_003_auto",
+      "ts": "2026-01-31T15:34:00.849836"
+    },
+    {
+      "from": "https://teamtreehouse.com/library/css-layout",
+      "to": "https://teamtreehouse.com/tracks/beginning-sql",
+      "action": "auto",
+      "capture_id": "20260131-153420_004_auto",
+      "ts": "2026-01-31T15:34:23.572290"
+    },
+    {
+      "from": "https://teamtreehouse.com/tracks/beginning-sql",
+      "to": "https://teamtreehouse.com/terms",
+      "action": "auto",
+      "capture_id": "20260131-153447_005_auto",
+      "ts": "2026-01-31T15:35:31.041800"
+    },
+    {
+      "from": "https://teamtreehouse.com/terms",
+      "to": "https://teamtreehouse.com/terms",
+      "action": "auto",
+      "capture_id": "20260131-153554_006_auto",
+      "ts": "2026-01-31T15:36:09.360226"
+    },
+    {
+      "from": "https://teamtreehouse.com/terms",
+      "to": "https://teamtreehouse.com/terms",
+      "action": "auto_click_1",
+      "capture_id": "20260131-153609_006_auto_click_1",
+      "ts": "2026-01-31T15:36:13.393900"
+    },
+    {
+      "from": "https://teamtreehouse.com/terms",
+      "to": "https://teamtreehouse.com/techdegree/full-stack-javascript",
+      "action": "auto",
+      "capture_id": "20260131-153636_008_auto",
+      "ts": "2026-01-31T15:36:47.997836"
+    },
+    {
+      "from": "https://teamtreehouse.com/techdegree/full-stack-javascript",
+      "to": "https://uproer.com/",
+      "action": "auto",
+      "capture_id": "20260131-153855_009_auto",
+      "ts": "2026-01-31T15:39:03.114836"
+    },
+    {
+      "from": "https://uproer.com/",
+      "to": "https://uproer.com/book-an-intro/",
+      "action": "auto",
+      "capture_id": "20260131-153905_010_auto",
+      "ts": "2026-01-31T15:39:09.831310"
+    },
+    {
+      "from": "https://uproer.com/book-an-intro/",
+      "to": "https://uproer.com/",
+      "action": "auto",
+      "capture_id": "20260131-153927_011_auto",
+      "ts": "2026-01-31T15:39:30.649356"
+    },
+    {
+      "from": "https://uproer.com/",
+      "to": "https://uproer.com/book-an-intro/",
+      "action": "auto",
+      "capture_id": "20260131-154010_012_auto",
+      "ts": "2026-01-31T15:40:14.679405"
+    },
+    {
+      "from": "https://uproer.com/book-an-intro/",
+      "to": "https://uproer.com/careers/",
+      "action": "auto",
+      "capture_id": "20260131-154027_013_auto",
+      "ts": "2026-01-31T15:40:28.817201"
+    },
+    {
+      "from": "https://uproer.com/careers/",
+      "to": "https://uproer.com/meet-the-team/",
+      "action": "auto",
+      "capture_id": "20260131-154117_014_auto",
+      "ts": "2026-01-31T15:41:21.182856"
+    },
+    {
+      "from": "https://uproer.com/meet-the-team/",
+      "to": "https://uproer.com/book-an-intro/",
+      "action": "auto",
+      "capture_id": "20260131-154220_015_auto",
+      "ts": "2026-01-31T15:42:24.849398"
+    },
+    {
+      "from": "https://uproer.com/book-an-intro/",
+      "to": "https://uproer.com/",
+      "action": "auto",
+      "capture_id": "20260131-154242_016_auto",
+      "ts": "2026-01-31T15:42:46.171430"
+    },
+    {
+      "from": "https://uproer.com/",
+      "to": "https://uproer.com/results/",
+      "action": "auto_click_1",
+      "capture_id": "20260131-154308_017_auto_click_1",
+      "ts": "2026-01-31T15:43:17.969574"
+    },
+    {
+      "from": "https://uproer.com/results/",
+      "to": "https://uproer.com/articles/",
+      "action": "auto",
+      "capture_id": "20260131-154326_018_auto",
+      "ts": "2026-01-31T15:43:36.952995"
+    },
+    {
+      "from": "https://uproer.com/articles/",
+      "to": "https://uproer.com/articles/",
+      "action": "auto_click_2",
+      "capture_id": "20260131-154328_018_auto_click_2",
+      "ts": "2026-01-31T15:43:36.973593"
+    },
+    {
+      "from": "https://uproer.com/articles/",
+      "to": "https://uproer.com/results/",
+      "action": "auto",
+      "capture_id": "20260131-154448_020_auto",
+      "ts": "2026-01-31T15:44:55.242187"
+    },
+    {
+      "from": "https://uproer.com/results/",
+      "to": "https://uproer.com/ecommerce-sem/",
+      "action": "auto",
+      "capture_id": "20260131-154527_021_auto",
+      "ts": "2026-01-31T15:45:37.413711"
+    }
+  ]
+}

@@ -1,0 +1,2793 @@
+{
+  "session_id": "session_20260131_175846",
+  "capture_id": "20260131-175913_000_initial",
+  "timestamp": "2026-01-31T17:59:14.462021",
+  "label": "initial",
+  "manual": true,
+  "reason": "DOM changed, Visual changed (sim=1.000)",
+  "sequence": 0,
+  "page": {
+    "url": "https://classroom.amplify.com/discover",
+    "title": "Amplify Classroom Activities",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "U0VDVElPTmNvb2tpZS1jb25zZW50LXRl",
+  "dom": {
+    "timestamp": "2026-01-31T12:29:13.072Z",
+    "url": "https://classroom.amplify.com/discover",
+    "title": "Amplify Classroom Activities",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H2",
+        "text": "Cookie Consent",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H1",
+        "text": "Welcome to Amplify Classroom",
+        "fontSize": "39.0625px"
+      },
+      {
+        "tag": "H4",
+        "text": "Explore our content library",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H1",
+        "text": "Most Popular",
+        "fontSize": "18.75px"
+      },
+      {
+        "tag": "H4",
+        "text": "Polypad Virtual Manipulatives",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H1",
+        "text": "Featured Activities",
+        "fontSize": "18.75px"
+      },
+      {
+        "tag": "H1",
+        "text": "Featured Collections",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H2",
+        "text": "Explore our K‑12 math program",
+        "fontSize": "31px"
+      },
+      {
+        "tag": "H2",
+        "text": "Explore our K‑5 literacy program",
+        "fontSize": "31px"
+      }
+    ],
+    "interactive_count": 51,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://amplify.com/site-privacy/",
+        "text": "Website Privacy Policy",
+        "placeholder": null,
+        "visible": true,
+        "x": 154,
+        "y": 794,
+        "width": 164,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(156, 13, 99)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "keyboard-nav-item",
+          "btn",
+          "rhythm-button",
+          "type-scale-minus-1",
+          "btn-secondary"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#jumptocontent",
+        "text": "Skip to Main Content",
+        "placeholder": null,
+        "visible": true,
+        "x": 580,
+        "y": 5,
+        "width": 191,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "amp-nav-logo",
+          "logged-out-navigation__logo"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Amplify Logo",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://classroom.amplify.com",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 50,
+        "y": 14,
+        "width": 148,
+        "height": 33,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "22px",
+          "fontFamily": "Amplify",
+          "color": "rgb(243, 115, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-secondary",
+          "btn-oval"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/popular",
+        "text": "View All",
+        "placeholder": null,
+        "visible": true,
+        "x": 1181,
+        "y": 468,
+        "width": 102,
+        "height": 38,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-background"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/activity/6802d096907aef8d98030ec2",
+        "text": "Try It!Leaping Lily Pads!By Amplify45-60 minutesLessonGrade 1 Math LessonsAdding",
+        "placeholder": null,
+        "visible": true,
+        "x": 56,
+        "y": 531,
+        "width": 1227,
+        "height": 108,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "collections-bg-orange"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/6650b7d7f0405248404ff80b",
+        "text": "Grade 1 Math Lessons",
+        "placeholder": null,
+        "visible": true,
+        "x": 400,
+        "y": 576,
+        "width": 142,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12.825px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(206, 117, 77)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "book-collections-bg-yellow"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/6802d095907aef8d9802fc2e",
+        "text": "Adding, Subtracting, and Working With Data",
+        "placeholder": null,
+        "visible": true,
+        "x": 550,
+        "y": 576,
+        "width": 150,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12.825px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(230, 198, 82)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-background"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/activity/566b31784e38e1e21a10aade",
+        "text": "Marbleslides: ParabolasBy Desmos Classroom45-60 minutesDevelopmentMarbleslidesAl",
+        "placeholder": null,
+        "visible": true,
+        "x": 56,
+        "y": 654,
+        "width": 1227,
+        "height": 129,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "collections-bg-blue"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/632c77b104648305feffcfda",
+        "text": "Marbleslides",
+        "placeholder": null,
+        "visible": true,
+        "x": 511,
+        "y": 699,
+        "width": 88,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12.825px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(79, 135, 191)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "collections-bg-teal"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/5e73b204d560367270838c4b",
+        "text": "Algebra 1",
+        "placeholder": null,
+        "visible": true,
+        "x": 606,
+        "y": 699,
+        "width": 66,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12.825px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(62, 155, 150)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "collections-bg-coral"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/68263e6a698c70b9a3b5264e",
+        "text": "Desmos Classics",
+        "placeholder": null,
+        "visible": true,
+        "x": 681,
+        "y": 699,
+        "width": 112,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12.825px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(229, 103, 118)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-background"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/activity/6802d249907aef8d981bcbcb",
+        "text": "Try It!Hamster HomesBy Amplify45-60 minutesLessonGrade 4 Math LessonsFactors and",
+        "placeholder": null,
+        "visible": true,
+        "x": 56,
+        "y": 798,
+        "width": 1227,
+        "height": 107,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "collections-bg-blue"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/6650c4a6fa7cdf4f86a94106",
+        "text": "Grade 4 Math Lessons",
+        "placeholder": null,
+        "visible": true,
+        "x": 400,
+        "y": 844,
+        "width": 144,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12.825px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(79, 135, 191)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "book-collections-bg-yellow"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/6802d248907aef8d981bc0e8",
+        "text": "Factors and Multiples",
+        "placeholder": null,
+        "visible": true,
+        "x": 552,
+        "y": 844,
+        "width": 139,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12.825px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(230, 198, 82)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-background"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/activity/684db779f3a9fb0b96ae649a",
+        "text": "Try It!Floats and AnchorsBy AmplifyLessonGrade 7 Math LessonsStudents develop a ",
+        "placeholder": null,
+        "visible": true,
+        "x": 56,
+        "y": 921,
+        "width": 1227,
+        "height": 107,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "collections-bg-purple"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/5e72d28669f1f80f4025bcc1",
+        "text": "Grade 7 Math Lessons",
+        "placeholder": null,
+        "visible": true,
+        "x": 286,
+        "y": 966,
+        "width": 143,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12.825px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(133, 81, 193)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-background"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/activity/6807fc83907aef8d988a276e",
+        "text": "Try It!Scaling RobotsBy AmplifyLessonGrade 7 Math Lessons8.2 DifferentiationScal",
+        "placeholder": null,
+        "visible": true,
+        "x": 56,
+        "y": 1043,
+        "width": 1227,
+        "height": 107,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "collections-bg-purple"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/5e72d28669f1f80f4025bcc1",
+        "text": "Grade 7 Math Lessons",
+        "placeholder": null,
+        "visible": true,
+        "x": 286,
+        "y": 1089,
+        "width": 143,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12.825px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(133, 81, 193)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "book-collections-bg-blue"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/6835bef306c057e7a4bd00f3",
+        "text": "8.2 Differentiation",
+        "placeholder": null,
+        "visible": true,
+        "x": 437,
+        "y": 1089,
+        "width": 119,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12.825px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(103, 166, 229)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "book-collections-bg-yellow"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/6807fc82907aef8d9889d65f",
+        "text": "Scale Drawings",
+        "placeholder": null,
+        "visible": true,
+        "x": 564,
+        "y": 1089,
+        "width": 103,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12.825px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(230, 198, 82)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-secondary",
+          "rhythm-button",
+          "toast-close"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Close message",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "OK",
+        "placeholder": null,
+        "visible": true,
+        "x": 1280,
+        "y": 745,
+        "width": 58,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "keyboard-nav-item",
+          "btn",
+          "rhythm-button",
+          "type-scale-minus-1",
+          "btn-secondary"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Open Keyboard Shortcuts (CTRL + ALT + /)",
+        "placeholder": null,
+        "visible": true,
+        "x": 498,
+        "y": 5,
+        "width": 355,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "language-settings__button"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Select language",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1008,
+        "y": 846,
+        "width": 38,
+        "height": 38,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "logged-out-navigation__log-in-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Log in",
+        "placeholder": null,
+        "visible": true,
+        "x": 1083,
+        "y": 845,
+        "width": 66,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "logged-out-navigation__sign-up-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Sign up for free",
+        "placeholder": null,
+        "visible": true,
+        "x": 1162,
+        "y": 845,
+        "width": 139,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(32, 36, 47)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-blue",
+          "btn-search",
+          "empty-search"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Search",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1224,
+        "y": 224,
+        "width": 59,
+        "height": 40,
+        "zIndex": "3",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(50, 120, 200)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-clear-search"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Clear search",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1184,
+        "y": 224,
+        "width": 27,
+        "height": 40,
+        "zIndex": "3",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(103, 103, 103)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "grade-filter",
+          "btn",
+          "rhythm-button",
+          "btn-oval"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "PreK/TKPK",
+        "placeholder": null,
+        "visible": true,
+        "x": 57,
+        "y": 300,
+        "width": 120,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "grade-filter",
+          "btn",
+          "rhythm-button",
+          "btn-oval"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "KindergartenK",
+        "placeholder": null,
+        "visible": true,
+        "x": 190,
+        "y": 300,
+        "width": 144,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "grade-filter",
+          "btn",
+          "rhythm-button",
+          "btn-oval"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Grade1",
+        "placeholder": null,
+        "visible": true,
+        "x": 346,
+        "y": 300,
+        "width": 92,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "grade-filter",
+          "btn",
+          "rhythm-button",
+          "btn-oval"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Grade2",
+        "placeholder": null,
+        "visible": true,
+        "x": 451,
+        "y": 300,
+        "width": 92,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "grade-filter",
+          "btn",
+          "rhythm-button",
+          "btn-oval"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Grade3",
+        "placeholder": null,
+        "visible": true,
+        "x": 555,
+        "y": 300,
+        "width": 92,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "grade-filter",
+          "btn",
+          "rhythm-button",
+          "btn-oval"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Grade4",
+        "placeholder": null,
+        "visible": true,
+        "x": 660,
+        "y": 300,
+        "width": 92,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "grade-filter",
+          "btn",
+          "rhythm-button",
+          "btn-oval"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Grade5",
+        "placeholder": null,
+        "visible": true,
+        "x": 764,
+        "y": 300,
+        "width": 92,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "grade-filter",
+          "btn",
+          "rhythm-button",
+          "btn-oval"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Grade6",
+        "placeholder": null,
+        "visible": true,
+        "x": 869,
+        "y": 300,
+        "width": 92,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "grade-filter",
+          "btn",
+          "rhythm-button",
+          "btn-oval"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Grade7",
+        "placeholder": null,
+        "visible": true,
+        "x": 973,
+        "y": 300,
+        "width": 92,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "grade-filter",
+          "btn",
+          "rhythm-button",
+          "btn-oval"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Grade8",
+        "placeholder": null,
+        "visible": true,
+        "x": 1078,
+        "y": 300,
+        "width": 92,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "grade-filter",
+          "btn",
+          "rhythm-button",
+          "btn-oval"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Grade9+",
+        "placeholder": null,
+        "visible": true,
+        "x": 1183,
+        "y": 300,
+        "width": 100,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "subject-filter",
+          "btn",
+          "rhythm-button",
+          "btn-oval",
+          "math"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Math",
+        "placeholder": null,
+        "visible": true,
+        "x": 56,
+        "y": 352,
+        "width": 401,
+        "height": 80,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgb(178, 237, 221)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "subject-filter",
+          "btn",
+          "rhythm-button",
+          "btn-oval",
+          "literacy"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Literacy",
+        "placeholder": null,
+        "visible": true,
+        "x": 469,
+        "y": 352,
+        "width": 401,
+        "height": 80,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgb(251, 230, 169)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "search-28164d76-f217-4a4b-a6f9-fd3db4a12cb2",
+        "classes": [
+          "form-control",
+          "amplify-search__input"
+        ],
+        "role": "combobox",
+        "aria": {
+          "label": "Search for...",
+          "hidden": null
+        },
+        "name": "search",
+        "type": "search",
+        "href": null,
+        "text": null,
+        "placeholder": "Search",
+        "visible": true,
+        "x": 56,
+        "y": 224,
+        "width": 1227,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 465,
+        "y": 603,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.3875px",
+          "fontFamily": "Symbola",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 590,
+        "y": 603,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.3875px",
+          "fontFamily": "Symbola",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 773,
+        "y": 603,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.3875px",
+          "fontFamily": "Symbola",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 867,
+        "y": 603,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.3875px",
+          "fontFamily": "Symbola",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 547,
+        "y": 1799,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.3875px",
+          "fontFamily": "Symbola",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 598,
+        "y": 1799,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.3875px",
+          "fontFamily": "Symbola",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 686,
+        "y": 1799,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.3875px",
+          "fontFamily": "Symbola",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 481,
+        "y": 1922,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.3875px",
+          "fontFamily": "Symbola",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 513,
+        "y": 1922,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.3875px",
+          "fontFamily": "Symbola",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 682,
+        "y": 1922,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16.3875px",
+          "fontFamily": "Symbola",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 33,
+    "imagesWithoutAlt": 33,
+    "layout": {
+      "totalElements": 1370,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 6
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 4356,
+      "wordCount": 662
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Website Privacy Policy"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-secondary",
+          "rhythm-button"
+        ],
+        "text": "OK"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "keyboard-nav-item",
+          "btn",
+          "rhythm-button"
+        ],
+        "text": "Open Keyboard Shortcuts (CTRL + ALT + /)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "keyboard-nav-item",
+          "btn",
+          "rhythm-button"
+        ],
+        "text": "Skip to Main Content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "amp-nav-logo",
+          "logged-out-navigation__logo"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "language-settings__button"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "logged-out-navigation__log-in-button"
+        ],
+        "text": "Log in"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "logged-out-navigation__sign-up-button"
+        ],
+        "text": "Sign up for free"
+      },
+      {
+        "tag": "DIV",
+        "id": "jumptocontent",
+        "classes": [
+          "teacher-page-content"
+        ],
+        "text": "Welcome to Amplify ClassroomExplore our "
+      },
+      {
+        "tag": "INPUT",
+        "id": "search-28164d76-f217-4a4b-a6f9-fd3db4a12cb2",
+        "classes": [
+          "form-control",
+          "amplify-search__input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-blue",
+          "btn-search"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-clear-search"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "grade-filter",
+          "btn",
+          "rhythm-button"
+        ],
+        "text": "PreK/TKPK"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "grade-filter",
+          "btn",
+          "rhythm-button"
+        ],
+        "text": "KindergartenK"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "grade-filter",
+          "btn",
+          "rhythm-button"
+        ],
+        "text": "Grade1"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "grade-filter",
+          "btn",
+          "rhythm-button"
+        ],
+        "text": "Grade2"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "grade-filter",
+          "btn",
+          "rhythm-button"
+        ],
+        "text": "Grade3"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "grade-filter",
+          "btn",
+          "rhythm-button"
+        ],
+        "text": "Grade4"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "grade-filter",
+          "btn",
+          "rhythm-button"
+        ],
+        "text": "Grade5"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "grade-filter",
+          "btn",
+          "rhythm-button"
+        ],
+        "text": "Grade6"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "grade-filter",
+          "btn",
+          "rhythm-button"
+        ],
+        "text": "Grade7"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "grade-filter",
+          "btn",
+          "rhythm-button"
+        ],
+        "text": "Grade8"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "grade-filter",
+          "btn",
+          "rhythm-button"
+        ],
+        "text": "Grade9+"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "subject-filter",
+          "btn",
+          "rhythm-button"
+        ],
+        "text": "Math"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "subject-filter",
+          "btn",
+          "rhythm-button"
+        ],
+        "text": "Literacy"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "subject-filter",
+          "btn",
+          "rhythm-button"
+        ],
+        "text": "Science"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-secondary",
+          "btn-oval"
+        ],
+        "text": "View All"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-background"
+        ],
+        "text": "Try It!Leaping Lily Pads!By Amplify45-60"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "collections-bg-orange"
+        ],
+        "text": "Grade 1 Math Lessons"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "book-collections-bg-yellow"
+        ],
+        "text": "Adding, Subtracting, and Working With Da"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "rich-text-view",
+          "rich-text-view--readonly"
+        ],
+        "text": "Students make connections between subtra"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-icon-ghost",
+          "anchor-container"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": "options-dropdown-138",
+        "classes": [
+          "anchor-container",
+          "btn",
+          "btn-icon-ghost"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-background"
+        ],
+        "text": "Marbleslides: ParabolasBy Desmos Classro"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "collections-bg-blue"
+        ],
+        "text": "Marbleslides"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "collections-bg-teal"
+        ],
+        "text": "Algebra 1"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "collections-bg-coral"
+        ],
+        "text": "Desmos Classics"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "rich-text-view",
+          "rich-text-view--readonly"
+        ],
+        "text": "In this delightful and challenging activ"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-icon-ghost",
+          "anchor-container"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": "options-dropdown-39",
+        "classes": [
+          "anchor-container",
+          "btn",
+          "btn-icon-ghost"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-background"
+        ],
+        "text": "Try It!Hamster HomesBy Amplify45-60 minu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "collections-bg-blue"
+        ],
+        "text": "Grade 4 Math Lessons"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "book-collections-bg-yellow"
+        ],
+        "text": "Factors and Multiples"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "rich-text-view",
+          "rich-text-view--readonly"
+        ],
+        "text": "Students solve real-world problems that "
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-icon-ghost",
+          "anchor-container"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": "options-dropdown-127",
+        "classes": [
+          "anchor-container",
+          "btn",
+          "btn-icon-ghost"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-background"
+        ],
+        "text": "Try It!Floats and AnchorsBy AmplifyLesso"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "collections-bg-purple"
+        ],
+        "text": "Grade 7 Math Lessons"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "rich-text-view",
+          "rich-text-view--readonly"
+        ],
+        "text": "Students develop a model for adding and "
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-icon-ghost",
+          "anchor-container"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": "options-dropdown-116",
+        "classes": [
+          "anchor-container",
+          "btn",
+          "btn-icon-ghost"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-background"
+        ],
+        "text": "Try It!Scaling RobotsBy AmplifyLessonGra"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "collections-bg-purple"
+        ],
+        "text": "Grade 7 Math Lessons"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "book-collections-bg-blue"
+        ],
+        "text": "8.2 Differentiation"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "book-collections-bg-yellow"
+        ],
+        "text": "Scale Drawings"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "rich-text-view",
+          "rich-text-view--readonly"
+        ],
+        "text": "Students scale figures by applying a sca"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-icon-ghost",
+          "anchor-container"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": "options-dropdown-105",
+        "classes": [
+          "anchor-container",
+          "btn",
+          "btn-icon-ghost"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-primary",
+          "btn-oval"
+        ],
+        "text": "Explore Polypad"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-background"
+        ],
+        "text": "Snowflake StudioBy AmplifyRecently Relea"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "collections-bg-green"
+        ],
+        "text": "Recently Released Activities"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "collections-bg-blue"
+        ],
+        "text": "Wonderful Winter Lessons for Grades K–8"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "rich-text-view",
+          "rich-text-view--readonly"
+        ],
+        "text": "In this short activity, students will le"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-icon-ghost",
+          "anchor-container"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": "options-dropdown-50",
+        "classes": [
+          "anchor-container",
+          "btn",
+          "btn-icon-ghost"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-background"
+        ],
+        "text": "Marbleslides: Winter ChallengeBy Amplify"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "collections-bg-blue"
+        ],
+        "text": "Marbleslides"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "collections-bg-green"
+        ],
+        "text": "Recently Released Activities"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "collections-bg-blue"
+        ],
+        "text": "Wonderful Winter Lessons for Grades K–8"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "collections-bg-teal"
+        ],
+        "text": "Algebra 1"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "collections-bg-blue"
+        ],
+        "text": "Grade 8 Math Lessons"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "rich-text-view",
+          "rich-text-view--readonly"
+        ],
+        "text": "Your students might get brain freeze wit"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-icon-ghost",
+          "anchor-container"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": "options-dropdown-61",
+        "classes": [
+          "anchor-container",
+          "btn",
+          "btn-icon-ghost"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-background"
+        ],
+        "text": "Try It!Skiing AdventureBy Amplify45-60 m"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "collections-bg-blue"
+        ],
+        "text": "Wonderful Winter Lessons for Grades K–8"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "collections-bg-blue"
+        ],
+        "text": "Grade 4 Math Lessons"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "book-collections-bg-red"
+        ],
+        "text": "From Hundredths to Hundred Thousands"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "rich-text-view",
+          "rich-text-view--readonly"
+        ],
+        "text": "Students round multi-digit numbers to th"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-icon-ghost",
+          "anchor-container"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": "options-dropdown-94",
+        "classes": [
+          "anchor-container",
+          "btn",
+          "btn-icon-ghost"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-background"
+        ],
+        "text": "Hockey JerseysBy Amplify45-60 minutesLes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "collections-bg-green"
+        ],
+        "text": "Recently Released Activities"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "collections-bg-blue"
+        ],
+        "text": "Wonderful Winter Lessons for Grades K–8"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "collections-bg-coral"
+        ],
+        "text": "Kindergarten Math Lessons"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "rich-text-view",
+          "rich-text-view--readonly"
+        ],
+        "text": "Students match written numerals with qua"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-icon-ghost",
+          "anchor-container"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": "options-dropdown-72",
+        "classes": [
+          "anchor-container",
+          "btn",
+          "btn-icon-ghost"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "card-background"
+        ],
+        "text": "Try It!Which Way Down the Mountain? By A"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "collections-bg-blue"
+        ],
+        "text": "Wonderful Winter Lessons for Grades K–8"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-tag",
+          "collections-bg-purple"
+        ],
+        "text": "Grade 5 Math Lessons"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "rich-text-view",
+          "rich-text-view--readonly"
+        ],
+        "text": "Students round decimals to the nearest w"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-icon-ghost",
+          "anchor-container"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": "options-dropdown-83",
+        "classes": [
+          "anchor-container",
+          "btn",
+          "btn-icon-ghost"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-secondary",
+          "btn-oval"
+        ],
+        "text": "View All"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-card",
+          "group-activity-card"
+        ],
+        "text": "Starter ScreensBy Amplify8 activitiesThe"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "rich-text-view",
+          "rich-text-view--readonly"
+        ],
+        "text": "These activities offer starter screens t"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-card",
+          "group-activity-card"
+        ],
+        "text": "Grades PreK–5 CollectionsBy Amplify19 co"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "rich-text-view",
+          "rich-text-view--readonly"
+        ],
+        "text": "Explore these free engaging PreK–5 lesso"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-card",
+          "group-activity-card"
+        ],
+        "text": "Fluency Practice for All GradesBy Amplif"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "rich-text-view",
+          "rich-text-view--readonly"
+        ],
+        "text": "Use Fluency Practice activities to stren"
+      },
+      {
+        "tag": "A",
+        "id": "DiscoverBanner20",
+        "classes": [
+          "discover-banner",
+          "adm",
+          "width-md3"
+        ],
+        "text": "Explore our K‑12 math program"
+      },
+      {
+        "tag": "A",
+        "id": "DiscoverBanner21",
+        "classes": [
+          "discover-banner",
+          "ckla",
+          "width-md3"
+        ],
+        "text": "Explore our K‑5 literacy program"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "email",
+          "social-text",
+          "amp-link"
+        ],
+        "text": "Contact our support team"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link",
+          "amp-link",
+          "link-secondary"
+        ],
+        "text": "Help Center"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link",
+          "amp-link",
+          "link-secondary"
+        ],
+        "text": "Accessibility"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link",
+          "amp-link",
+          "link-secondary"
+        ],
+        "text": "Newsletter"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "legal-text",
+          "amp-link",
+          "link-secondary"
+        ],
+        "text": "Customer Privacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "legal-text",
+          "amp-link",
+          "link-secondary"
+        ],
+        "text": "Free and Commercial Use Guidelines"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "legal-text",
+          "amp-link",
+          "link-secondary"
+        ],
+        "text": "Website Terms of Use"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "legal-text",
+          "amp-link",
+          "link-secondary"
+        ],
+        "text": "Acceptable Use Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "legal-text",
+          "amp-link",
+          "link-secondary"
+        ],
+        "text": "Website Privacy Policy"
+      }
+    ],
+    "domStructureHash": "U0VDVElPTmNvb2tpZS1jb25zZW50LXRl"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(248,248,248)",
+      "rgb(129,152,169)",
+      "rgb(202,215,218)",
+      "rgb(241,209,156)"
+    ],
+    "whitespace_ratio": 0.9564257274823679
+  },
+  "ui_events": []
+}

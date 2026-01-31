@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_125534",
+  "capture_id": "20260131-125626_002_auto",
+  "timestamp": "2026-01-31T12:56:35.553711",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.476)",
+  "sequence": 2,
+  "page": {
+    "url": "https://disneytermsofuse.com/english/",
+    "title": "English – Disney Terms of Use – United States – Disney Terms Of Use",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2026-01-31T07:26:29.239Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(227,226,227)",
+      "rgb(240,239,240)",
+      "rgb(181,45,45)",
+      "rgb(254,254,254)"
+    ],
+    "whitespace_ratio": 0.9238517629201533
+  },
+  "ui_events": []
+}

@@ -1,0 +1,139 @@
+{
+  "nodes": {
+    "https://www.scholastic.co.in/": {
+      "first_seen": "2026-01-31T15:03:01.418001",
+      "title": "Scholastic Books and Education Resources"
+    },
+    "https://www.scholastic.co.in/education": {
+      "first_seen": "2026-01-31T15:04:22.666470",
+      "title": "Scholastic India Education Programs | Enhancing Learning Experiences"
+    },
+    "https://www.scholastic.co.in/bookfairs-clubs": {
+      "first_seen": "2026-01-31T15:05:15.569099",
+      "title": "Scholastic India Book Fairs & Clubs | Fun Reading for Kids"
+    },
+    "https://www.scholastic.co.in/writers-academy": {
+      "first_seen": "2026-01-31T15:05:43.570607",
+      "title": "Scholastic Writers Academy | Nurturing Young Writing Talent"
+    },
+    "https://www.scholastic.co.in/books": {
+      "first_seen": "2026-01-31T15:06:09.104620",
+      "title": "Explore Scholastic India's Booklists| Children's Books & Educational Resources"
+    },
+    "https://www.scholastic.co.in/aboutus": {
+      "first_seen": "2026-01-31T15:09:52.569970",
+      "title": "About Scholastic India | Committed to Children's Education"
+    },
+    "https://www.scholastic.co.in/trade": {
+      "first_seen": "2026-01-31T15:11:12.626270",
+      "title": "Scholastic India Trade Books | Fiction, Non-Fiction & More"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://www.scholastic.co.in/",
+      "to": "https://www.scholastic.co.in/",
+      "action": "auto",
+      "capture_id": "20260131-150301_001_auto",
+      "ts": "2026-01-31T15:03:06.374413"
+    },
+    {
+      "from": "https://www.scholastic.co.in/",
+      "to": "https://www.scholastic.co.in/education",
+      "action": "auto",
+      "capture_id": "20260131-150417_002_auto",
+      "ts": "2026-01-31T15:04:22.666470"
+    },
+    {
+      "from": "https://www.scholastic.co.in/education",
+      "to": "https://www.scholastic.co.in/bookfairs-clubs",
+      "action": "auto",
+      "capture_id": "20260131-150510_003_auto",
+      "ts": "2026-01-31T15:05:15.569099"
+    },
+    {
+      "from": "https://www.scholastic.co.in/bookfairs-clubs",
+      "to": "https://www.scholastic.co.in/writers-academy",
+      "action": "auto",
+      "capture_id": "20260131-150541_004_auto",
+      "ts": "2026-01-31T15:05:43.570607"
+    },
+    {
+      "from": "https://www.scholastic.co.in/writers-academy",
+      "to": "https://www.scholastic.co.in/books",
+      "action": "auto",
+      "capture_id": "20260131-150603_005_auto",
+      "ts": "2026-01-31T15:06:09.104620"
+    },
+    {
+      "from": "https://www.scholastic.co.in/books",
+      "to": "https://www.scholastic.co.in/books",
+      "action": "auto_click_0",
+      "capture_id": "20260131-150611_006_auto_click_0",
+      "ts": "2026-01-31T15:06:14.378508"
+    },
+    {
+      "from": "https://www.scholastic.co.in/books",
+      "to": "https://www.scholastic.co.in/writers-academy",
+      "action": "auto_click_3",
+      "capture_id": "20260131-150815_007_auto_click_3",
+      "ts": "2026-01-31T15:08:21.140274"
+    },
+    {
+      "from": "https://www.scholastic.co.in/writers-academy",
+      "to": "https://www.scholastic.co.in/writers-academy",
+      "action": "auto",
+      "capture_id": "20260131-150814_007_auto",
+      "ts": "2026-01-31T15:08:21.151944"
+    },
+    {
+      "from": "https://www.scholastic.co.in/writers-academy",
+      "to": "https://www.scholastic.co.in/education",
+      "action": "auto",
+      "capture_id": "20260131-150841_009_auto",
+      "ts": "2026-01-31T15:08:45.574951"
+    },
+    {
+      "from": "https://www.scholastic.co.in/education",
+      "to": "https://www.scholastic.co.in/aboutus",
+      "action": "auto_click_2",
+      "capture_id": "20260131-150947_010_auto_click_2",
+      "ts": "2026-01-31T15:09:52.569970"
+    },
+    {
+      "from": "https://www.scholastic.co.in/aboutus",
+      "to": "https://www.scholastic.co.in/aboutus",
+      "action": "auto",
+      "capture_id": "20260131-150945_010_auto",
+      "ts": "2026-01-31T15:09:52.583037"
+    },
+    {
+      "from": "https://www.scholastic.co.in/aboutus",
+      "to": "https://www.scholastic.co.in/writers-academy",
+      "action": "auto",
+      "capture_id": "20260131-151011_012_auto",
+      "ts": "2026-01-31T15:10:14.504812"
+    },
+    {
+      "from": "https://www.scholastic.co.in/writers-academy",
+      "to": "https://www.scholastic.co.in/trade",
+      "action": "auto",
+      "capture_id": "20260131-151109_013_auto",
+      "ts": "2026-01-31T15:11:12.626270"
+    },
+    {
+      "from": "https://www.scholastic.co.in/trade",
+      "to": "https://www.scholastic.co.in/writers-academy",
+      "action": "auto",
+      "capture_id": "20260131-151131_014_auto",
+      "ts": "2026-01-31T15:11:40.408635"
+    },
+    {
+      "from": "https://www.scholastic.co.in/writers-academy",
+      "to": "https://www.scholastic.co.in/writers-academy",
+      "action": "auto_click_0",
+      "capture_id": "20260131-151137_014_auto_click_0",
+      "ts": "2026-01-31T15:11:40.420620"
+    }
+  ]
+}

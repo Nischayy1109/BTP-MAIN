@@ -1,0 +1,334 @@
+{
+  "nodes": {
+    "https://kahoot.com/": {
+      "first_seen": "2026-01-31T18:12:21.709663",
+      "title": "Kahoot! | Learning games | Make learning awesome!"
+    },
+    "https://kahoot.com/jobs/": {
+      "first_seen": "2026-01-31T18:12:42.721015",
+      "title": "Jobs at Kahoot! | Join our team"
+    },
+    "https://kahoot.com/open-positions/": {
+      "first_seen": "2026-01-31T18:13:09.906203",
+      "title": "Jobs page - Open positions | Kahoot!"
+    },
+    "https://kahoot.it/": {
+      "first_seen": "2026-01-31T18:14:13.003144",
+      "title": "Enter Game PIN - Kahoot!"
+    },
+    "https://create.kahoot.it/discover": {
+      "first_seen": "2026-01-31T18:14:26.216492",
+      "title": "Kahoot Discover | Ready-to-Use Quizzes & Templates"
+    },
+    "https://create.kahoot.it/discover?language=en": {
+      "first_seen": "2026-01-31T18:14:31.833809",
+      "title": "Kahoot Discover | Ready-to-Use Quizzes & Templates"
+    },
+    "https://create.kahoot.it/page/learn": {
+      "first_seen": "2026-01-31T18:14:47.546998",
+      "title": "Discover-for-all-EN - Kahoot!"
+    },
+    "https://create.kahoot.it/page/en/learn": {
+      "first_seen": "2026-01-31T18:14:51.207379",
+      "title": "Learn - Kahoot!"
+    },
+    "https://create.kahoot.it/auth/register?next=%2Fpage%2Fen%2Flearn": {
+      "first_seen": "2026-01-31T18:14:55.034510",
+      "title": "Choose what's most relevant to you. - Kahoot!"
+    },
+    "https://kahoot.com/kahoot-study/": {
+      "first_seen": "2026-01-31T18:16:22.687640",
+      "title": "Best Online Study Tools for Students | Interactive Resources by Kahoot!"
+    },
+    "https://kahoot.com/library/": {
+      "first_seen": "2026-01-31T18:16:45.566096",
+      "title": "Kahoot! templates, guides and other resources"
+    },
+    "https://kahoot.com/webinars/schools/": {
+      "first_seen": "2026-01-31T18:18:56.906755",
+      "title": "Free Kahoot! webinars for education"
+    },
+    "https://kahoot.com/webinars/schools/engaging-lectures-with-ai/": {
+      "first_seen": "2026-01-31T18:19:09.506404",
+      "title": "Free webinar: Engaging presentations powered by AI"
+    },
+    "https://trust.kahoot.com/terms-and-conditions/": {
+      "first_seen": "2026-01-31T18:20:25.962143",
+      "title": "Terms and Conditions | Kahoot! Trust Center"
+    },
+    "https://kahoot.com/gift-cards/": {
+      "first_seen": "2026-01-31T18:22:16.835142",
+      "title": "Give the gift of Kahoot! | Kahoot!"
+    },
+    "https://kahoot.com/business/": {
+      "first_seen": "2026-01-31T18:22:51.177707",
+      "title": "Business meeting | Kahoot! at work"
+    },
+    "https://support.kahoot.com/hc/en-us": {
+      "first_seen": "2026-01-31T18:23:22.504002",
+      "title": "Kahoot! Help & Resource Center"
+    },
+    "https://kahoot.com/blog/2024/06/26/edtech-top-40/": {
+      "first_seen": "2026-01-31T18:23:53.227476",
+      "title": "Kahoot! ranked as top classroom tool by EdTech Top 40"
+    },
+    "https://trust.kahoot.com/cookie-notice/": {
+      "first_seen": "2026-01-31T18:24:21.667904",
+      "title": "Cookie Notice | Kahoot! Trust Center"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://kahoot.com/",
+      "to": "https://kahoot.com/jobs/",
+      "action": "auto",
+      "capture_id": "20260131-181236_001_auto",
+      "ts": "2026-01-31T18:12:42.721015"
+    },
+    {
+      "from": "https://kahoot.com/jobs/",
+      "to": "https://kahoot.com/open-positions/",
+      "action": "auto",
+      "capture_id": "20260131-181301_002_auto",
+      "ts": "2026-01-31T18:13:09.906203"
+    },
+    {
+      "from": "https://kahoot.com/open-positions/",
+      "to": "https://kahoot.com/jobs/",
+      "action": "auto",
+      "capture_id": "20260131-181352_003_auto",
+      "ts": "2026-01-31T18:13:57.431849"
+    },
+    {
+      "from": "https://kahoot.com/jobs/",
+      "to": "https://kahoot.com/",
+      "action": "auto",
+      "capture_id": "20260131-181359_004_auto",
+      "ts": "2026-01-31T18:14:05.826282"
+    },
+    {
+      "from": "https://kahoot.com/",
+      "to": "https://kahoot.it/",
+      "action": "auto",
+      "capture_id": "20260131-181408_005_auto",
+      "ts": "2026-01-31T18:14:13.003144"
+    },
+    {
+      "from": "https://kahoot.it/",
+      "to": "https://create.kahoot.it/discover",
+      "action": "auto",
+      "capture_id": "20260131-181420_006_auto",
+      "ts": "2026-01-31T18:14:26.216492"
+    },
+    {
+      "from": "https://create.kahoot.it/discover",
+      "to": "https://create.kahoot.it/discover",
+      "action": "auto_click_1",
+      "capture_id": "20260131-181423_006_auto_click_1",
+      "ts": "2026-01-31T18:14:26.222503"
+    },
+    {
+      "from": "https://create.kahoot.it/discover",
+      "to": "https://create.kahoot.it/discover?language=en",
+      "action": "auto",
+      "capture_id": "20260131-181428_008_auto",
+      "ts": "2026-01-31T18:14:31.833809"
+    },
+    {
+      "from": "https://create.kahoot.it/discover?language=en",
+      "to": "https://create.kahoot.it/page/learn",
+      "action": "auto",
+      "capture_id": "20260131-181444_009_auto",
+      "ts": "2026-01-31T18:14:47.546998"
+    },
+    {
+      "from": "https://create.kahoot.it/page/learn",
+      "to": "https://create.kahoot.it/page/en/learn",
+      "action": "auto_click_1",
+      "capture_id": "20260131-181450_010_auto_click_1",
+      "ts": "2026-01-31T18:14:51.207379"
+    },
+    {
+      "from": "https://create.kahoot.it/page/en/learn",
+      "to": "https://create.kahoot.it/auth/register?next=%2Fpage%2Fen%2Flearn",
+      "action": "auto",
+      "capture_id": "20260131-181450_010_auto",
+      "ts": "2026-01-31T18:14:55.034510"
+    },
+    {
+      "from": "https://create.kahoot.it/auth/register?next=%2Fpage%2Fen%2Flearn",
+      "to": "https://create.kahoot.it/page/en/learn",
+      "action": "auto",
+      "capture_id": "20260131-181521_012_auto",
+      "ts": "2026-01-31T18:15:23.928072"
+    },
+    {
+      "from": "https://create.kahoot.it/page/en/learn",
+      "to": "https://create.kahoot.it/discover?language=en",
+      "action": "auto",
+      "capture_id": "20260131-181536_013_auto",
+      "ts": "2026-01-31T18:15:40.031879"
+    },
+    {
+      "from": "https://create.kahoot.it/discover?language=en",
+      "to": "https://create.kahoot.it/discover?language=en",
+      "action": "auto_click_0",
+      "capture_id": "20260131-181538_013_auto_click_0",
+      "ts": "2026-01-31T18:15:40.044600"
+    },
+    {
+      "from": "https://create.kahoot.it/discover?language=en",
+      "to": "https://kahoot.com/",
+      "action": "auto",
+      "capture_id": "20260131-181549_015_auto",
+      "ts": "2026-01-31T18:15:57.485780"
+    },
+    {
+      "from": "https://kahoot.com/",
+      "to": "https://kahoot.com/kahoot-study/",
+      "action": "auto",
+      "capture_id": "20260131-181615_016_auto",
+      "ts": "2026-01-31T18:16:22.687640"
+    },
+    {
+      "from": "https://kahoot.com/kahoot-study/",
+      "to": "https://kahoot.com/kahoot-study/",
+      "action": "auto",
+      "capture_id": "20260131-181625_017_auto",
+      "ts": "2026-01-31T18:16:34.454281"
+    },
+    {
+      "from": "https://kahoot.com/kahoot-study/",
+      "to": "https://kahoot.com/library/",
+      "action": "auto",
+      "capture_id": "20260131-181636_018_auto",
+      "ts": "2026-01-31T18:16:45.566096"
+    },
+    {
+      "from": "https://kahoot.com/library/",
+      "to": "https://kahoot.com/library/",
+      "action": "auto",
+      "capture_id": "20260131-181656_019_auto",
+      "ts": "2026-01-31T18:17:02.428889"
+    },
+    {
+      "from": "https://kahoot.com/library/",
+      "to": "https://kahoot.com/webinars/schools/",
+      "action": "auto",
+      "capture_id": "20260131-181820_020_auto",
+      "ts": "2026-01-31T18:18:56.906755"
+    },
+    {
+      "from": "https://kahoot.com/webinars/schools/",
+      "to": "https://kahoot.com/webinars/schools/engaging-lectures-with-ai/",
+      "action": "auto",
+      "capture_id": "20260131-181859_021_auto",
+      "ts": "2026-01-31T18:19:09.506404"
+    },
+    {
+      "from": "https://kahoot.com/webinars/schools/engaging-lectures-with-ai/",
+      "to": "https://trust.kahoot.com/terms-and-conditions/",
+      "action": "auto",
+      "capture_id": "20260131-182011_022_auto",
+      "ts": "2026-01-31T18:20:25.962143"
+    },
+    {
+      "from": "https://trust.kahoot.com/terms-and-conditions/",
+      "to": "https://kahoot.com/webinars/schools/engaging-lectures-with-ai/",
+      "action": "auto_click_0",
+      "capture_id": "20260131-182109_023_auto_click_0",
+      "ts": "2026-01-31T18:21:17.946993"
+    },
+    {
+      "from": "https://kahoot.com/webinars/schools/engaging-lectures-with-ai/",
+      "to": "https://kahoot.com/library/",
+      "action": "auto",
+      "capture_id": "20260131-182138_024_auto",
+      "ts": "2026-01-31T18:21:43.252515"
+    },
+    {
+      "from": "https://kahoot.com/library/",
+      "to": "https://kahoot.com/library/",
+      "action": "auto",
+      "capture_id": "20260131-182153_025_auto",
+      "ts": "2026-01-31T18:22:00.243836"
+    },
+    {
+      "from": "https://kahoot.com/library/",
+      "to": "https://kahoot.com/library/",
+      "action": "auto",
+      "capture_id": "20260131-182202_026_auto",
+      "ts": "2026-01-31T18:22:08.889054"
+    },
+    {
+      "from": "https://kahoot.com/library/",
+      "to": "https://kahoot.com/gift-cards/",
+      "action": "auto",
+      "capture_id": "20260131-182211_027_auto",
+      "ts": "2026-01-31T18:22:16.835142"
+    },
+    {
+      "from": "https://kahoot.com/gift-cards/",
+      "to": "https://kahoot.com/gift-cards/",
+      "action": "auto",
+      "capture_id": "20260131-182233_028_auto",
+      "ts": "2026-01-31T18:22:39.102986"
+    },
+    {
+      "from": "https://kahoot.com/gift-cards/",
+      "to": "https://kahoot.com/business/",
+      "action": "auto",
+      "capture_id": "20260131-182241_029_auto",
+      "ts": "2026-01-31T18:22:51.177707"
+    },
+    {
+      "from": "https://kahoot.com/business/",
+      "to": "https://kahoot.com/business/",
+      "action": "auto_click_1",
+      "capture_id": "20260131-182243_029_auto_click_1",
+      "ts": "2026-01-31T18:22:51.203275"
+    },
+    {
+      "from": "https://kahoot.com/business/",
+      "to": "https://kahoot.com/business/",
+      "action": "auto",
+      "capture_id": "20260131-182303_031_auto",
+      "ts": "2026-01-31T18:23:12.175243"
+    },
+    {
+      "from": "https://kahoot.com/business/",
+      "to": "https://support.kahoot.com/hc/en-us",
+      "action": "auto",
+      "capture_id": "20260131-182314_032_auto",
+      "ts": "2026-01-31T18:23:22.504002"
+    },
+    {
+      "from": "https://support.kahoot.com/hc/en-us",
+      "to": "https://support.kahoot.com/hc/en-us",
+      "action": "auto",
+      "capture_id": "20260131-182325_033_auto",
+      "ts": "2026-01-31T18:23:28.735584"
+    },
+    {
+      "from": "https://support.kahoot.com/hc/en-us",
+      "to": "https://kahoot.com/library/",
+      "action": "auto",
+      "capture_id": "20260131-182340_034_auto",
+      "ts": "2026-01-31T18:23:45.277079"
+    },
+    {
+      "from": "https://kahoot.com/library/",
+      "to": "https://kahoot.com/blog/2024/06/26/edtech-top-40/",
+      "action": "auto",
+      "capture_id": "20260131-182347_035_auto",
+      "ts": "2026-01-31T18:23:53.227476"
+    },
+    {
+      "from": "https://kahoot.com/blog/2024/06/26/edtech-top-40/",
+      "to": "https://trust.kahoot.com/cookie-notice/",
+      "action": "auto",
+      "capture_id": "20260131-182416_036_auto",
+      "ts": "2026-01-31T18:24:21.667904"
+    }
+  ]
+}

@@ -1,0 +1,2896 @@
+{
+  "session_id": "session_20260131_160756",
+  "capture_id": "20260131-161803_010_auto",
+  "timestamp": "2026-01-31T16:18:06.436484",
+  "label": "auto",
+  "manual": false,
+  "reason": "Visual changed (sim=0.696)",
+  "sequence": 10,
+  "page": {
+    "url": "https://www.kaggle.com/benchmarks",
+    "title": "Find Benchmarks | Kaggle",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "TkFWc2MtYmp6TVBTaVpSVU9xTkFWc2Mt",
+  "dom": {
+    "timestamp": "2026-01-31T10:48:05.641Z",
+    "url": "https://www.kaggle.com/benchmarks",
+    "title": "Find Benchmarks | Kaggle",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Benchmarks",
+        "fontSize": "36px"
+      },
+      {
+        "tag": "H2",
+        "text": "Featured Benchmarks",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H2",
+        "text": "Introducing Community Benchmarks",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "Explore Game Arena",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "Community Benchmarks",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H2",
+        "text": "Multilinguality",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H2",
+        "text": "Reasoning",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H2",
+        "text": "Coding",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H2",
+        "text": "Factuality",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H2",
+        "text": "Math",
+        "fontSize": "20px"
+      }
+    ],
+    "interactive_count": 43,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-JQDoe",
+          "iXfHEZ"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#site-content",
+        "text": "Skip tocontent",
+        "placeholder": null,
+        "visible": true,
+        "x": -9999,
+        "y": 12,
+        "width": 57,
+        "height": 39,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Return to Kaggle home page",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 68,
+        "y": 35,
+        "width": 82,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Home",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": "exploreHome",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 134,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Competitions",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/competitions",
+        "text": "emoji_eventsCompetitions",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 178,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Datasets",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/datasets",
+        "text": "table_chartDatasets",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 222,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Models",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/models",
+        "text": "tenancyModels",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 266,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Benchmarks",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/benchmarks",
+        "text": "leaderboardBenchmarks",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 310,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Game Arena",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/game-arena",
+        "text": "smart_toyGame Arena",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 354,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Code",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/code",
+        "text": "codeCode",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 398,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Discussions",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/discussions",
+        "text": "commentDiscussions",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 442,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Kaggle Learn",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/learn",
+        "text": "schoolLearn",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 486,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "More on Kaggle",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": "expand_moreMore",
+        "placeholder": null,
+        "visible": true,
+        "x": 8,
+        "y": 530,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-JQDoe",
+          "iXfHEZ"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#site-content",
+        "text": "Skip tocontent",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Return to Kaggle home page",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/account/login?phase=startSignInTab&returnUrl=%2Fbenchmarks",
+        "text": "Sign In",
+        "placeholder": null,
+        "visible": true,
+        "x": 1079,
+        "y": 22,
+        "width": 94,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/account/login?phase=startRegisterTab&returnUrl=%2Fbenchmarks",
+        "text": "Register",
+        "placeholder": null,
+        "visible": true,
+        "x": 1190,
+        "y": 22,
+        "width": 105,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-dTvVRJ",
+          "gSHFhQ"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/cookies",
+        "text": "Learn more",
+        "placeholder": null,
+        "visible": true,
+        "x": 1176,
+        "y": 865,
+        "width": 97,
+        "height": 23,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "role": null,
+        "aria": {
+          "label": "View Benchmarks Documentation",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/docs/benchmarks",
+        "text": "Documentation",
+        "placeholder": null,
+        "visible": true,
+        "x": 396,
+        "y": 215,
+        "width": 115,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "role": null,
+        "aria": {
+          "label": "View Benchmarks SDK Documentation opens in new window",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://github.com/Kaggle/kaggle-benchmarks",
+        "text": "Benchmarks SDK",
+        "placeholder": null,
+        "visible": true,
+        "x": 535,
+        "y": 215,
+        "width": 131,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-RSjv",
+          "bdPwKd"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/benchmarks/ibm-research/enterprise-ops",
+        "text": "Enterprise Operations BenchIBM ResearchEvaluates LLMs against real world, domain",
+        "placeholder": null,
+        "visible": true,
+        "x": 305,
+        "y": 638,
+        "width": 232,
+        "height": 176,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols",
+          "notranslate"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Navigation menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "menu",
+        "placeholder": null,
+        "visible": true,
+        "x": 12,
+        "y": 8,
+        "width": 48,
+        "height": 48,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "\"Google Symbols\"",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-fgnnHK",
+          "PKjEX"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Create",
+        "placeholder": null,
+        "visible": true,
+        "x": 6,
+        "y": 75,
+        "width": 135,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-gNmOuq",
+          "fWLfxc"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "auto_awesome_motionView Active Events",
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": 848,
+        "width": 256,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols",
+          "notranslate"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Navigation menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "menu",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "\"Google Symbols\"",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "druOFB"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Sign In",
+        "placeholder": null,
+        "visible": true,
+        "x": 1079,
+        "y": 14,
+        "width": 94,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dWiDzy"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Register",
+        "placeholder": null,
+        "visible": true,
+        "x": 1190,
+        "y": 14,
+        "width": 105,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(32, 33, 36)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "eWiRij"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "addCreate",
+        "placeholder": null,
+        "visible": true,
+        "x": 304,
+        "y": 260,
+        "width": 100,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(32, 33, 36)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary",
+          "Mui-selected",
+          "sc-gzDksD"
+        ],
+        "role": "tab",
+        "aria": {
+          "label": "Benchmarks, 1 of 2",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Benchmarks",
+        "placeholder": null,
+        "visible": true,
+        "x": 316,
+        "y": 320,
+        "width": 94,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 190, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary",
+          "sc-gzDksD",
+          "dWZiMZ"
+        ],
+        "role": "tab",
+        "aria": {
+          "label": "Tasks, 2 of 2",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Tasks",
+        "placeholder": null,
+        "visible": true,
+        "x": 434,
+        "y": 320,
+        "width": 44,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgba(0, 0, 0, 0.6)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau",
+          "sc-gunkLB",
+          "bgJgXR"
+        ],
+        "role": "checkbox",
+        "aria": {
+          "label": "All Benchmarks",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "All Benchmarks",
+        "placeholder": null,
+        "visible": true,
+        "x": 304,
+        "y": 465,
+        "width": 129,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau"
+        ],
+        "role": "checkbox",
+        "aria": {
+          "label": "Research",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Research",
+        "placeholder": null,
+        "visible": true,
+        "x": 441,
+        "y": 465,
+        "width": 87,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau"
+        ],
+        "role": "checkbox",
+        "aria": {
+          "label": "Community",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Community",
+        "placeholder": null,
+        "visible": true,
+        "x": 536,
+        "y": 465,
+        "width": 101,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau"
+        ],
+        "role": "checkbox",
+        "aria": {
+          "label": "Game Arena",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Game Arena",
+        "placeholder": null,
+        "visible": true,
+        "x": 645,
+        "y": 465,
+        "width": 107,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau"
+        ],
+        "role": "combobox",
+        "aria": {
+          "label": "Task",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "taskTaskexpand_more",
+        "placeholder": null,
+        "visible": true,
+        "x": 761,
+        "y": 465,
+        "width": 109,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau"
+        ],
+        "role": "combobox",
+        "aria": {
+          "label": "Creator",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "peopleCreatorexpand_more",
+        "placeholder": null,
+        "visible": true,
+        "x": 877,
+        "y": 465,
+        "width": 127,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "jwTgeH"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "View Community Benchmarks",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "groupView Community Benchmarks",
+        "placeholder": null,
+        "visible": true,
+        "x": 464,
+        "y": 1130,
+        "width": 262,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "jwTgeH"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "checkChess",
+        "placeholder": null,
+        "visible": true,
+        "x": 1184,
+        "y": 1130,
+        "width": 99,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "crOOnL",
+          "disabled"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "schedulePoker",
+        "placeholder": null,
+        "visible": true,
+        "x": 1291,
+        "y": 1130,
+        "width": 95,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "crOOnL",
+          "disabled"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "scheduleConnect X",
+        "placeholder": null,
+        "visible": true,
+        "x": 1394,
+        "y": 1130,
+        "width": 127,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "crOOnL",
+          "disabled"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "scheduleWerewolf",
+        "placeholder": null,
+        "visible": true,
+        "x": 1529,
+        "y": 1130,
+        "width": 121,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r2:",
+        "classes": [
+          "MuiInputBase-input",
+          "MuiOutlinedInput-input",
+          "MuiInputBase-inputAdornedStart",
+          "css-r1vfnz"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search",
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r3:",
+        "classes": [
+          "MuiInputBase-input",
+          "MuiOutlinedInput-input",
+          "MuiInputBase-inputAdornedStart",
+          "css-r1vfnz"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search",
+        "visible": true,
+        "x": 359,
+        "y": 5,
+        "width": 690,
+        "height": 53,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r1u:",
+        "classes": [
+          "MuiInputBase-input",
+          "MuiOutlinedInput-input",
+          "MuiInputBase-inputAdornedStart",
+          "css-r1vfnz"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search Benchmarks",
+        "visible": true,
+        "x": 360,
+        "y": 390,
+        "width": 944,
+        "height": 53,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 89,
+    "imagesWithoutAlt": 2,
+    "layout": {
+      "totalElements": 2478,
+      "flexContainers": 2,
+      "gridContainers": 0,
+      "fixedElements": 3
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 6447,
+      "wordCount": 963
+    },
+    "focusable": [
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols"
+        ],
+        "text": "menu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-JQDoe",
+          "iXfHEZ"
+        ],
+        "text": "Skip tocontent"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-fgnnHK",
+          "PKjEX"
+        ],
+        "text": "Create"
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r2:",
+        "classes": [
+          "MuiInputBase-input",
+          "MuiOutlinedInput-input",
+          "MuiInputBase-inputAdornedStart"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "exploreHome"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "emoji_eventsCompetitions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "table_chartDatasets"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "tenancyModels"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "leaderboardBenchmarks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "smart_toyGame Arena"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "codeCode"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "commentDiscussions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "schoolLearn"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "expand_moreMore"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-gNmOuq",
+          "fWLfxc"
+        ],
+        "text": "auto_awesome_motionView Active Events"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols"
+        ],
+        "text": "menu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-JQDoe",
+          "iXfHEZ"
+        ],
+        "text": "Skip tocontent"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r3:",
+        "classes": [
+          "MuiInputBase-input",
+          "MuiOutlinedInput-input",
+          "MuiInputBase-inputAdornedStart"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "Sign In"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "druOFB"
+        ],
+        "text": "Sign In"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "Register"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dWiDzy"
+        ],
+        "text": "Register"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-dTvVRJ",
+          "gSHFhQ"
+        ],
+        "text": "Learn more"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Documentation"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Benchmarks SDK"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "eWiRij"
+        ],
+        "text": "addCreate"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary"
+        ],
+        "text": "Benchmarks"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "MuiButtonBase-root",
+          "MuiTab-root",
+          "MuiTab-textColorPrimary"
+        ],
+        "text": "Tasks"
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r1u:",
+        "classes": [
+          "MuiInputBase-input",
+          "MuiOutlinedInput-input",
+          "MuiInputBase-inputAdornedStart"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau",
+          "sc-gunkLB"
+        ],
+        "text": "All Benchmarks"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau"
+        ],
+        "text": "Research"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau"
+        ],
+        "text": "Community"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau"
+        ],
+        "text": "Game Arena"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau"
+        ],
+        "text": "taskTaskexpand_more"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jCJzcv",
+          "ifwnau"
+        ],
+        "text": "peopleCreatorexpand_more"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-RSjv"
+        ],
+        "text": "Enterprise Operations BenchIBM ResearchE"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-ejbpaZ",
+          "jWvSkQ"
+        ],
+        "text": "CURRENT TOP 3 (OF 13)63%59%59%"
+      },
+      {
+        "tag": "svg",
+        "id": null,
+        "classes": [
+          "recharts-surface"
+        ],
+        "text": "63%59%59%"
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": "63%59%59%"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-RSjv"
+        ],
+        "text": "FACTS Benchmark SuiteGoogleA novel bench"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-ejbpaZ",
+          "jWvSkQ"
+        ],
+        "text": "CURRENT TOP 3 (OF 34)68%62%61%"
+      },
+      {
+        "tag": "svg",
+        "id": null,
+        "classes": [
+          "recharts-surface"
+        ],
+        "text": "68%62%61%"
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": "68%62%61%"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-RSjv"
+        ],
+        "text": "Kaggle's Task TuesdayKaggleCelebrating t"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-ejbpaZ",
+          "jWvSkQ"
+        ],
+        "text": "CURRENT TOP 3 (OF 8)74%72%68%"
+      },
+      {
+        "tag": "svg",
+        "id": null,
+        "classes": [
+          "recharts-surface"
+        ],
+        "text": "74%72%68%"
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": "74%72%68%"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-RSjv"
+        ],
+        "text": "ChessKaggleKaggle Game Arena benchmark d"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-ejbpaZ",
+          "jWvSkQ"
+        ],
+        "text": "CURRENT TOP 3 (OF 12)139711121061"
+      },
+      {
+        "tag": "svg",
+        "id": null,
+        "classes": [
+          "recharts-surface"
+        ],
+        "text": "139711121061"
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": "139711121061"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "our new SDK."
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "groupView Community Benchmarks"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "jwTgeH"
+        ],
+        "text": "groupView Community Benchmarks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Game Arena"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "checkChess"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "jwTgeH"
+        ],
+        "text": "checkChess"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "crOOnL",
+          "disabled"
+        ],
+        "text": "schedulePoker"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "crOOnL",
+          "disabled"
+        ],
+        "text": "scheduleConnect X"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "crOOnL",
+          "disabled"
+        ],
+        "text": "scheduleWerewolf"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "See All"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "druOFB"
+        ],
+        "text": "See All"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "druOFB"
+        ],
+        "text": "See All"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-RSjv"
+        ],
+        "text": "Lemonasso🍋An Hoang VoA benchmark for ev"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-ejbpaZ",
+          "jWvSkQ"
+        ],
+        "text": "CURRENT TOP 3 (OF 9)70%66%62%"
+      },
+      {
+        "tag": "svg",
+        "id": null,
+        "classes": [
+          "recharts-surface"
+        ],
+        "text": "70%66%62%"
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": "70%66%62%"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-RSjv"
+        ],
+        "text": "NeurIPS 2025 ExpertsKaggleTask leaderboa"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-ejbpaZ",
+          "jWvSkQ"
+        ],
+        "text": "CURRENT TOP 3 (OF 10)73%73%73%"
+      },
+      {
+        "tag": "svg",
+        "id": null,
+        "classes": [
+          "recharts-surface"
+        ],
+        "text": "73%73%73%"
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": "73%73%73%"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-RSjv"
+        ],
+        "text": "WWTP Engineering BenchmarkMehmet ISIKEva"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-ejbpaZ",
+          "jWvSkQ"
+        ],
+        "text": "CURRENT TOP 3 (OF 18)85%85%77%"
+      },
+      {
+        "tag": "svg",
+        "id": null,
+        "classes": [
+          "recharts-surface"
+        ],
+        "text": "85%85%77%"
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": "85%85%77%"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-RSjv"
+        ],
+        "text": "Cryptanalysis BenchmarkHanif Noer RofiqS"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-ejbpaZ",
+          "jWvSkQ"
+        ],
+        "text": "CURRENT TOP 3 (OF 22)91%82%73%"
+      },
+      {
+        "tag": "svg",
+        "id": null,
+        "classes": [
+          "recharts-surface"
+        ],
+        "text": "91%82%73%"
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": "91%82%73%"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "druOFB"
+        ],
+        "text": "See All"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-RSjv"
+        ],
+        "text": "ECLeKTicGoogleEvaluate Cross-Lingual Kno"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-ejbpaZ",
+          "jWvSkQ"
+        ],
+        "text": "CURRENT TOP 3 (OF 35)43%38%36%"
+      },
+      {
+        "tag": "svg",
+        "id": null,
+        "classes": [
+          "recharts-surface"
+        ],
+        "text": "43%38%36%"
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "g",
+        "id": null,
+        "classes": [],
+        "text": null
+      }
+    ],
+    "domStructureHash": "TkFWc2MtYmp6TVBTaVpSVU9xTkFWc2Mt"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,254)",
+      "rgb(52,195,254)",
+      "rgb(81,83,85)",
+      "rgb(192,194,194)"
+    ],
+    "whitespace_ratio": 0.9709053196681308
+  },
+  "ui_events": []
+}

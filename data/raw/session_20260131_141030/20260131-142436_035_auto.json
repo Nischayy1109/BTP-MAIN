@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_141030",
+  "capture_id": "20260131-142436_035_auto",
+  "timestamp": "2026-01-31T14:24:39.525531",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.581)",
+  "sequence": 35,
+  "page": {
+    "url": "https://www.sparknotes.com/help/#sn-plus-about",
+    "title": "SparkNotes: Help",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2026-01-31T08:54:37.336Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(249,248,250)",
+      "rgb(7,58,135)",
+      "rgb(175,182,190)",
+      "rgb(9,124,202)"
+    ],
+    "whitespace_ratio": 0.9722217787975611
+  },
+  "ui_events": []
+}

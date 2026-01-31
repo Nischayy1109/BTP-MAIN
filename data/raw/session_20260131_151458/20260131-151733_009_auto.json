@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_151458",
+  "capture_id": "20260131-151733_009_auto",
+  "timestamp": "2026-01-31T15:17:35.808524",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.547)",
+  "sequence": 9,
+  "page": {
+    "url": "https://help.pluralsight.com/hc/en-us",
+    "title": "Pluralsight Help Center",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2026-01-31T09:47:34.291Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(253,254,254)",
+      "rgb(19,15,37)",
+      "rgb(102,106,111)",
+      "rgb(178,176,184)"
+    ],
+    "whitespace_ratio": 0.9821300952040634
+  },
+  "ui_events": []
+}

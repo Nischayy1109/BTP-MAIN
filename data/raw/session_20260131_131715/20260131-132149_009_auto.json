@@ -1,0 +1,434 @@
+{
+  "session_id": "session_20260131_131715",
+  "capture_id": "20260131-132149_009_auto",
+  "timestamp": "2026-01-31T13:22:23.609971",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.785)",
+  "sequence": 9,
+  "page": {
+    "url": "https://educator.brilliant.org/apply",
+    "title": "Application | Brilliant for Educators",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SDFtdC00bWItN3RleHQtMnhsSDN0ZXh0",
+  "dom": {
+    "timestamp": "2026-01-31T07:51:50.983Z",
+    "url": "https://educator.brilliant.org/apply",
+    "title": "Application | Brilliant for Educators",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Application",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "Please select your primary teaching environment",
+        "fontSize": "24px"
+      }
+    ],
+    "interactive_count": 8,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "flex",
+          "items-center"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 59,
+        "y": 21,
+        "width": 127,
+        "height": 30,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "ui-sans-serif",
+          "color": "rgb(10, 10, 10)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "inline-flex",
+          "items-center",
+          "justify-center",
+          "whitespace-nowrap",
+          "rounded-[54px]"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": "Exit",
+        "placeholder": null,
+        "visible": true,
+        "x": 149,
+        "y": 186,
+        "width": 43,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "ui-sans-serif",
+          "color": "rgb(69, 109, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "inline-flex",
+          "justify-center",
+          "ring-offset-background",
+          "transition-colors",
+          "focus-visible:outline-none"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/apply/k-12",
+        "text": "K-12 School or District",
+        "placeholder": null,
+        "visible": true,
+        "x": 783,
+        "y": 358,
+        "width": 423,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "ui-sans-serif",
+          "color": "rgb(10, 10, 10)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "inline-flex",
+          "justify-center",
+          "ring-offset-background",
+          "transition-colors",
+          "focus-visible:outline-none"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/apply/camp-after-school-club-non-profit",
+        "text": "Camp, After-School Club, or Non-Profit Organization",
+        "placeholder": null,
+        "visible": true,
+        "x": 783,
+        "y": 419,
+        "width": 423,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "ui-sans-serif",
+          "color": "rgb(10, 10, 10)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "inline-flex",
+          "justify-center",
+          "ring-offset-background",
+          "transition-colors",
+          "focus-visible:outline-none"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/apply/home-school-and-tutors",
+        "text": "Private Tutoring",
+        "placeholder": null,
+        "visible": true,
+        "x": 783,
+        "y": 481,
+        "width": 423,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "ui-sans-serif",
+          "color": "rgb(10, 10, 10)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "inline-flex",
+          "justify-center",
+          "ring-offset-background",
+          "transition-colors",
+          "focus-visible:outline-none"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/apply/home-school-and-tutors",
+        "text": "Home School",
+        "placeholder": null,
+        "visible": true,
+        "x": 783,
+        "y": 543,
+        "width": 423,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "ui-sans-serif",
+          "color": "rgb(10, 10, 10)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "inline-flex",
+          "justify-center",
+          "ring-offset-background",
+          "transition-colors",
+          "focus-visible:outline-none"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/apply/university",
+        "text": "College or University",
+        "placeholder": null,
+        "visible": true,
+        "x": 783,
+        "y": 604,
+        "width": 423,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "ui-sans-serif",
+          "color": "rgb(10, 10, 10)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "inline-flex",
+          "justify-center",
+          "ring-offset-background",
+          "transition-colors",
+          "focus-visible:outline-none"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/apply/student",
+        "text": "I am a student",
+        "placeholder": null,
+        "visible": true,
+        "x": 783,
+        "y": 666,
+        "width": 423,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "ui-sans-serif",
+          "color": "rgb(10, 10, 10)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 2,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 224,
+      "flexContainers": 21,
+      "gridContainers": 1,
+      "fixedElements": 3
+    },
+    "accessibility": {
+      "linksWithoutText": 1
+    },
+    "textDensity": {
+      "totalTextLength": 339,
+      "wordCount": 51
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "flex",
+          "items-center"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "inline-flex",
+          "items-center",
+          "justify-center"
+        ],
+        "text": "Exit"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "inline-flex",
+          "justify-center",
+          "ring-offset-background"
+        ],
+        "text": "K-12 School or District"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "inline-flex",
+          "justify-center",
+          "ring-offset-background"
+        ],
+        "text": "Camp, After-School Club, or Non-Profit O"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "inline-flex",
+          "justify-center",
+          "ring-offset-background"
+        ],
+        "text": "Private Tutoring"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "inline-flex",
+          "justify-center",
+          "ring-offset-background"
+        ],
+        "text": "Home School"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "inline-flex",
+          "justify-center",
+          "ring-offset-background"
+        ],
+        "text": "College or University"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "inline-flex",
+          "justify-center",
+          "ring-offset-background"
+        ],
+        "text": "I am a student"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "OL",
+        "id": null,
+        "classes": [
+          "fixed",
+          "top-0",
+          "z-[100]"
+        ],
+        "text": null
+      }
+    ],
+    "domStructureHash": "SDFtdC00bWItN3RleHQtMnhsSDN0ZXh0"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(252,252,252)",
+      "rgb(28,28,28)",
+      "rgb(118,127,132)",
+      "rgb(202,200,197)"
+    ],
+    "whitespace_ratio": 0.9826939970717423
+  },
+  "ui_events": []
+}

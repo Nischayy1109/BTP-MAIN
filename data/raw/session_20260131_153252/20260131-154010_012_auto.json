@@ -1,0 +1,766 @@
+{
+  "session_id": "session_20260131_153252",
+  "capture_id": "20260131-154010_012_auto",
+  "timestamp": "2026-01-31T15:40:14.674698",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.643)",
+  "sequence": 12,
+  "page": {
+    "url": "https://uproer.com/book-an-intro/",
+    "title": "Book An Intro | Uproer",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSc2l0ZS1oZWFkZXJzaXRlLWhl",
+  "dom": {
+    "timestamp": "2026-01-31T10:10:12.300Z",
+    "url": "https://uproer.com/book-an-intro/",
+    "title": "Book An Intro | Uproer",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Uproer",
+        "fontSize": "55px"
+      },
+      {
+        "tag": "H4",
+        "text": "Book An Intro",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H4",
+        "text": "Where great companies go to get found.",
+        "fontSize": "20px"
+      }
+    ],
+    "interactive_count": 19,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "skip-link",
+          "screen-reader-text"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#content",
+        "text": "Skip to content",
+        "placeholder": null,
+        "visible": true,
+        "x": -1,
+        "y": -160001,
+        "width": 1,
+        "height": 1,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Gilroy",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://uproer.com/",
+        "text": "Uproer",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Gilroy",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://uproer.com/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 92,
+        "y": 155,
+        "width": 160,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Gilroy",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "elementor-button",
+          "elementor-button-link",
+          "elementor-size-sm",
+          "elementor-animation-grow"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://uproer.com/",
+        "text": "Go Back",
+        "placeholder": null,
+        "visible": true,
+        "x": 304,
+        "y": 733,
+        "width": 75,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Gilroy",
+          "color": "rgb(46, 83, 204)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "elementor-button",
+          "elementor-size-md"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "submit",
+        "href": null,
+        "text": "Submit",
+        "placeholder": null,
+        "visible": true,
+        "x": 92,
+        "y": 666,
+        "width": 500,
+        "height": 47,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Gilroy",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(206, 44, 44)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "post_id",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Gilroy",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "form_id",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Gilroy",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "referer_title",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Gilroy",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "queried_id",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Gilroy",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "form-field-name",
+        "classes": [
+          "elementor-field",
+          "elementor-size-sm",
+          "elementor-field-textual"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "form_fields[name]",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 92,
+        "y": 366,
+        "width": 243,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Gilroy",
+          "color": "rgb(38, 38, 38)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "form-field-field_55ed8cf",
+        "classes": [
+          "elementor-field",
+          "elementor-size-sm",
+          "elementor-field-textual"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "form_fields[field_55ed8cf]",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 349,
+        "y": 366,
+        "width": 243,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Gilroy",
+          "color": "rgb(38, 38, 38)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "form-field-field_c08c85c",
+        "classes": [
+          "elementor-field",
+          "elementor-size-sm",
+          "elementor-field-textual"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "form_fields[field_c08c85c]",
+        "type": "email",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 92,
+        "y": 446,
+        "width": 500,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Gilroy",
+          "color": "rgb(38, 38, 38)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "form-field-field_e0690dd",
+        "classes": [
+          "elementor-field",
+          "elementor-size-sm",
+          "elementor-field-textual"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "form_fields[field_e0690dd]",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 92,
+        "y": 526,
+        "width": 500,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Gilroy",
+          "color": "rgb(38, 38, 38)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "form-field-field_ef5937a",
+        "classes": [
+          "elementor-field-textual",
+          "elementor-size-sm"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "form_fields[field_ef5937a]",
+        "type": null,
+        "href": null,
+        "text": "I can be flexible Weekday mornings Weekday mid-day Weekday afternoons",
+        "placeholder": null,
+        "visible": true,
+        "x": 92,
+        "y": 606,
+        "width": 500,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Gilroy",
+          "color": "rgb(38, 38, 38)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "elementor-field-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "First Name",
+        "placeholder": null,
+        "visible": true,
+        "x": 92,
+        "y": 346,
+        "width": 69,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Gilroy",
+          "color": "rgb(38, 38, 38)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "elementor-field-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Last Name",
+        "placeholder": null,
+        "visible": true,
+        "x": 349,
+        "y": 346,
+        "width": 69,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Gilroy",
+          "color": "rgb(38, 38, 38)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "elementor-field-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Work Email",
+        "placeholder": null,
+        "visible": true,
+        "x": 92,
+        "y": 426,
+        "width": 72,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Gilroy",
+          "color": "rgb(38, 38, 38)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "elementor-field-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Phone Number",
+        "placeholder": null,
+        "visible": true,
+        "x": 92,
+        "y": 506,
+        "width": 96,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Gilroy",
+          "color": "rgb(38, 38, 38)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "elementor-field-label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "When do you prefer to chat?",
+        "placeholder": null,
+        "visible": true,
+        "x": 92,
+        "y": 586,
+        "width": 186,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Gilroy",
+          "color": "rgb(38, 38, 38)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": null,
+        "method": "post",
+        "input_count": 9
+      }
+    ],
+    "images_count": 4,
+    "imagesWithoutAlt": 2,
+    "layout": {
+      "totalElements": 198,
+      "flexContainers": 4,
+      "gridContainers": 0,
+      "fixedElements": 0
+    },
+    "accessibility": {
+      "linksWithoutText": 1
+    },
+    "textDensity": {
+      "totalTextLength": 741,
+      "wordCount": 124
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "skip-link",
+          "screen-reader-text"
+        ],
+        "text": "Skip to content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Uproer"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "form-field-name",
+        "classes": [
+          "elementor-field",
+          "elementor-size-sm",
+          "elementor-field-textual"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "form-field-field_55ed8cf",
+        "classes": [
+          "elementor-field",
+          "elementor-size-sm",
+          "elementor-field-textual"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "form-field-field_c08c85c",
+        "classes": [
+          "elementor-field",
+          "elementor-size-sm",
+          "elementor-field-textual"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "form-field-field_e0690dd",
+        "classes": [
+          "elementor-field",
+          "elementor-size-sm",
+          "elementor-field-textual"
+        ],
+        "text": null
+      },
+      {
+        "tag": "SELECT",
+        "id": "form-field-field_ef5937a",
+        "classes": [
+          "elementor-field-textual",
+          "elementor-size-sm"
+        ],
+        "text": "I can be flexible Weekday mornings Weekd"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "elementor-button",
+          "elementor-size-md"
+        ],
+        "text": "Submit"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "elementor-button",
+          "elementor-button-link",
+          "elementor-size-sm"
+        ],
+        "text": "Go Back"
+      }
+    ],
+    "domStructureHash": "SEVBREVSc2l0ZS1oZWFkZXJzaXRlLWhl"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(62,88,173)",
+      "rgb(251,251,251)",
+      "rgb(41,51,83)",
+      "rgb(206,59,58)"
+    ],
+    "whitespace_ratio": 0.9720302586627623
+  },
+  "ui_events": []
+}

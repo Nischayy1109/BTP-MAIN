@@ -1,0 +1,3143 @@
+{
+  "session_id": "session_20260131_141030",
+  "capture_id": "20260131-141055_001_auto",
+  "timestamp": "2026-01-31T14:10:59.712962",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.562)",
+  "sequence": 1,
+  "page": {
+    "url": "https://www.sparknotes.com/blog/8-classic-novel-retellings-written-by-black-authors/",
+    "title": "8 Classic Novel Retellings Written by Black Authors | The SparkNotes Blog",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSZ2xvYmFsLWhlYWRlck5BVm5h",
+  "dom": {
+    "timestamp": "2026-01-31T08:40:57.186Z",
+    "url": "https://www.sparknotes.com/blog/8-classic-novel-retellings-written-by-black-authors/",
+    "title": "8 Classic Novel Retellings Written by Black Authors | The SparkNotes Blog",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "The SparkNotes Blog",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H1",
+        "text": "Please Enter Your Date of Birth",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H1",
+        "text": "8 Classic Novel Retellings Written by Black Authors",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "More Posts Like This",
+        "fontSize": "21px"
+      },
+      {
+        "tag": "H3",
+        "text": "Take a Quiz!",
+        "fontSize": "21px"
+      },
+      {
+        "tag": "H4",
+        "text": "QUIZ: Which Jane Austen Novel Do You Belong In?",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H4",
+        "text": "QUIZ: Which Pride and Prejudice Character Matches Your Personality?",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H4",
+        "text": "QUIZ: Is This a Sufjan Stevens Lyric or a Quote from A Christmas Carol by Charles Dickens?",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H4",
+        "text": "QUIZ: Is This an Ariana Grande Lyric or a Quote by Jane Austen?",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H4",
+        "text": "QUIZ: Would You Be Asked to Dance in a Jane Austen Novel?",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H2",
+        "text": "SparkNotes—the stress-free way to a better GPA",
+        "fontSize": "24px"
+      }
+    ],
+    "interactive_count": 54,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/plus/?inHouse=plus",
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 676,
+        "y": 36,
+        "width": 0,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(33, 124, 181)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-header__new-home-logo"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "ralewayMedium",
+          "color": "rgb(33, 124, 181)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-header__logo",
+          "signout-logo",
+          "redesign-sparknotes-icon"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 94,
+        "y": 96,
+        "width": 230,
+        "height": 61,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "ralewayMedium",
+          "color": "rgb(33, 124, 181)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-header__logo",
+          "signedin-logo",
+          "redesign-sparknotes-icon"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "ralewayMedium",
+          "color": "rgb(33, 124, 181)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Literature",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/lit/",
+        "text": "Literature",
+        "placeholder": null,
+        "visible": true,
+        "x": 324,
+        "y": 96,
+        "width": 95,
+        "height": 61,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "ralewaySemiBold",
+          "color": "rgb(72, 72, 72)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Shakespeare",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/shakespeare/",
+        "text": "Shakespeare",
+        "placeholder": null,
+        "visible": true,
+        "x": 418,
+        "y": 96,
+        "width": 116,
+        "height": 61,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "ralewaySemiBold",
+          "color": "rgb(72, 72, 72)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Other Subject Study Guides",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/othersubjects/",
+        "text": "Other Subjects",
+        "placeholder": null,
+        "visible": true,
+        "x": 534,
+        "y": 96,
+        "width": 128,
+        "height": 61,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "ralewaySemiBold",
+          "color": "rgb(72, 72, 72)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "aptest"
+        ],
+        "role": null,
+        "aria": {
+          "label": "AP test prep",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/test-prep/",
+        "text": "AP® Test Prep PLUS",
+        "placeholder": null,
+        "visible": true,
+        "x": 662,
+        "y": 96,
+        "width": 160,
+        "height": 61,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "ralewaySemiBold",
+          "color": "rgb(72, 72, 72)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "apenglit"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/test-prep/ap-english-lit/",
+        "text": "AP® English Literature",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "ralewaySemiBold",
+          "color": "rgb(0, 122, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "apenglang"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/test-prep/ap-english-lang/",
+        "text": "AP® English Language",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "ralewaySemiBold",
+          "color": "rgb(0, 122, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "apushistory"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/test-prep/ap-us-history/",
+        "text": "AP® US History",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "ralewaySemiBold",
+          "color": "rgb(0, 122, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "aplesson"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/test-prep/lessons/",
+        "text": "Test Prep Lessons",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "ralewaySemiBold",
+          "color": "rgb(0, 122, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Teacher Study Guides",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/teacher/",
+        "text": "Teacher",
+        "placeholder": null,
+        "visible": true,
+        "x": 823,
+        "y": 96,
+        "width": 83,
+        "height": 61,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "ralewaySemiBold",
+          "color": "rgb(72, 72, 72)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/teacher/",
+        "text": "SparkTeach",
+        "placeholder": null,
+        "visible": true,
+        "x": 823,
+        "y": 171,
+        "width": 167,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "ralewaySemiBold",
+          "color": "rgb(0, 122, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/teachers-handbook/",
+        "text": "Teacher's Handbook",
+        "placeholder": null,
+        "visible": true,
+        "x": 823,
+        "y": 206,
+        "width": 167,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "ralewaySemiBold",
+          "color": "rgb(0, 122, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Blog",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/blog/",
+        "text": "Blog",
+        "placeholder": null,
+        "visible": true,
+        "x": 906,
+        "y": 96,
+        "width": 61,
+        "height": 61,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "ralewaySemiBold",
+          "color": "rgb(72, 72, 72)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-header__button",
+          "dashboard-btn"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/plus/dashboard",
+        "text": "My PLUS Dashboard",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "ralewaySemiBold",
+          "color": "rgb(0, 74, 62)",
+          "backgroundColor": "rgb(225, 250, 239)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "account-menu-link",
+          "account-link",
+          "nav-link--secondary"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/plus/my-account",
+        "text": "Account Details",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "ralewayMedium",
+          "color": "rgb(118, 118, 118)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "account-menu-link",
+          "account-link",
+          "nav-link--secondary"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/plus/my-account/#billing-details",
+        "text": "Subscription & Billing",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "ralewayMedium",
+          "color": "rgb(118, 118, 118)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "account-menu-link-mobile",
+          "account-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/plus/my-account",
+        "text": "Account Details",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "ralewayRegular",
+          "color": "rgb(72, 72, 72)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "close-modal-button",
+          "js-search-overlay-close",
+          "modal-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Close search",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "sans-serif",
+          "color": "rgba(0, 0, 0, 0.8)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "searchbar__button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "submit",
+        "href": null,
+        "text": "Search",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "ralewayMedium",
+          "color": "rgba(0, 0, 0, 0.8)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mobile-menu-reveal",
+          "js-mobile-nav-open"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "sans-serif",
+          "color": "rgba(0, 0, 0, 0.8)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mobile-search-reveal",
+          "js-search-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Open search panel",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "sans-serif",
+          "color": "rgba(0, 0, 0, 0.8)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "global-header__newMobileGlobalNav__button-signup",
+          "signup-account-btn"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Start free trial",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "ralewayRegular",
+          "color": "rgb(0, 74, 62)",
+          "backgroundColor": "rgb(65, 255, 170)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "global-header__newMobileGlobalNav__button-sigin",
+          "js--showSignIn"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Log in",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "ralewayRegular",
+          "color": "rgb(72, 72, 72)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-link--button",
+          "nav-link--icon-and-text",
+          "js-search-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Open search panel",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 972,
+        "y": 106,
+        "width": 52,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "ralewaySemiBold",
+          "color": "rgba(0, 0, 0, 0.8)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "global-header__button",
+          "js--showSignIn",
+          "account-sign-in-btn"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Log in",
+        "placeholder": null,
+        "visible": true,
+        "x": 1024,
+        "y": 111,
+        "width": 76,
+        "height": 30,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "ralewaySemiBold",
+          "color": "rgb(0, 74, 62)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "global-header__button",
+          "signup-account-btn",
+          "account-signin-box"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Sign Up for PLUS",
+        "placeholder": null,
+        "visible": true,
+        "x": 1113,
+        "y": 111,
+        "width": 145,
+        "height": 30,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "ralewaySemiBold",
+          "color": "rgb(0, 74, 62)",
+          "backgroundColor": "rgb(65, 255, 170)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "global-header__button",
+          "js--signOut",
+          "account-link",
+          "account-menu-link",
+          "nav-link--secondary"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Sign Out",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "ralewayMedium",
+          "color": "rgb(118, 118, 118)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "global-nav-mobile-panel__close",
+          "js-mobile-nav-close",
+          "close-button",
+          "cross-close-btn"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Close mobile menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "sans-serif",
+          "color": "rgba(0, 0, 0, 0.8)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "searchbar__button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "submit",
+        "href": null,
+        "text": "Search",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "ralewayMedium",
+          "color": "rgba(0, 0, 0, 0.8)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "global-header__button",
+          "user-login-mobile",
+          "js--showSignIn",
+          "hide-test-prep"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Log in",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "global-header__button",
+          "account-menu",
+          "account-signin",
+          "account-signin__mobile",
+          "signup-account-btn"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Sign Up for PLUS",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "ralewayRegular",
+          "color": "rgb(0, 74, 62)",
+          "backgroundColor": "rgb(65, 255, 170)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "global-header__button",
+          "js--signOut",
+          "account-link",
+          "account-menu-link-mobile",
+          "account-signout-color"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Sign Out",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "ralewayRegular",
+          "color": "rgb(0, 122, 205)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "new-mobileglobalav-signout-cta",
+          "js--signOut"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Sign Out",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "ralewayRegular",
+          "color": "rgb(0, 102, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "searchbar__button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "submit",
+        "href": null,
+        "text": "Search",
+        "placeholder": null,
+        "visible": true,
+        "x": 1206,
+        "y": 391,
+        "width": 52,
+        "height": 56,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "ralewayMedium",
+          "color": "rgba(0, 0, 0, 0.8)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "searchbar__suggestions__item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Crime and Punishment",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(72, 72, 72)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "searchbar__suggestions__item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Heart of Darkness",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(72, 72, 72)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "searchbar__suggestions__item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "The Great Gatsby",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(72, 72, 72)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "overlay-search-input",
+        "classes": [
+          "searchbar__input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search title, author, subject, and more",
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "ralewaySemiBold",
+          "color": "rgb(72, 72, 72)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "mobileSearch",
+        "classes": [
+          "searchbar__input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search title, author, and more",
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "ralewaySemiBold",
+          "color": "rgb(72, 72, 72)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "heroSearch",
+        "classes": [
+          "searchbar__input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search title, author, subject, and more",
+        "visible": true,
+        "x": 94,
+        "y": 391,
+        "width": 1112,
+        "height": 56,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "ralewaySemiBold",
+          "color": "rgb(72, 72, 72)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "footer_secret_token",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "_csrftoken",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(64, 64, 64)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "footer_csrf_secret_token",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "_csrftoken_secrete",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(64, 64, 64)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "signupFname",
+        "classes": [
+          "sparkteach-homepage__stay-updated__form__input",
+          "js-footer-firstname__input",
+          "js-signup-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "signupFname",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 656,
+        "y": 1878,
+        "width": 234,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "signupLname",
+        "classes": [
+          "sparkteach-homepage__stay-updated__form__input",
+          "js-footer-lastname__input",
+          "js-signup-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "signupLname",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 916,
+        "y": 1878,
+        "width": 234,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "footer-signup-coming-soon",
+        "classes": [
+          "sparkteach-homepage__stay-updated__form__input",
+          "js-footer-email__input",
+          "js-signup-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "footer-signup-coming-soon",
+        "type": "email",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 656,
+        "y": 1970,
+        "width": 375,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "searchbar__label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Search all of SparkNotes",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "ralewayMedium",
+          "color": "rgb(64, 64, 64)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "searchbar__label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Search all of SparkNotes",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "ralewayMedium",
+          "color": "rgb(64, 64, 64)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "searchbar__label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Search all of SparkNotes",
+        "placeholder": null,
+        "visible": true,
+        "x": 93,
+        "y": 390,
+        "width": 1,
+        "height": 1,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "ralewayMedium",
+          "color": "rgb(64, 64, 64)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "sparkteach-homepage__stay-updated__form__field"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "First Name",
+        "placeholder": null,
+        "visible": true,
+        "x": 642,
+        "y": 1871,
+        "width": 248,
+        "height": 47,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(64, 64, 64)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "grid"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "sparkteach-homepage__stay-updated__form__field"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Last Name",
+        "placeholder": null,
+        "visible": true,
+        "x": 902,
+        "y": 1871,
+        "width": 248,
+        "height": 47,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(64, 64, 64)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "grid"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "sparkteach-homepage__stay-updated__form__field"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Email",
+        "placeholder": null,
+        "visible": true,
+        "x": 642,
+        "y": 1963,
+        "width": 389,
+        "height": 47,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "sans-serif",
+          "color": "rgb(64, 64, 64)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "grid"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": null,
+        "method": "get",
+        "input_count": 1
+      },
+      {
+        "action": null,
+        "method": "get",
+        "input_count": 1
+      },
+      {
+        "action": null,
+        "method": "get",
+        "input_count": 1
+      },
+      {
+        "action": null,
+        "method": "get",
+        "input_count": 5
+      }
+    ],
+    "images_count": 36,
+    "imagesWithoutAlt": 14,
+    "layout": {
+      "totalElements": 1319,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 2
+    },
+    "accessibility": {
+      "linksWithoutText": 14
+    },
+    "textDensity": {
+      "totalTextLength": 2155,
+      "wordCount": 370
+    },
+    "focusable": [
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "close-modal-button",
+          "js-search-overlay-close",
+          "modal-button"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "INPUT",
+        "id": "overlay-search-input",
+        "classes": [
+          "searchbar__input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "searchbar__button"
+        ],
+        "text": "Search"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mobile-menu-reveal",
+          "js-mobile-nav-open"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-header__new-home-logo"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-header__logo",
+          "signout-logo",
+          "redesign-sparknotes-icon"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-header__logo",
+          "signedin-logo",
+          "redesign-sparknotes-icon"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mobile-search-reveal",
+          "js-search-link"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "global-header__newMobileGlobalNav__button-signup",
+          "signup-account-btn"
+        ],
+        "text": "Start free trial"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "global-header__newMobileGlobalNav__button-sigin",
+          "js--showSignIn"
+        ],
+        "text": "Log in"
+      },
+      {
+        "tag": "P",
+        "id": null,
+        "classes": [
+          "global-header__newMobileGlobalNav__button-myPlus"
+        ],
+        "text": "My PLUS"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "Literature"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "Shakespeare"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "Other Subjects"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "aptest"
+        ],
+        "text": "AP® Test Prep PLUS"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "apenglit"
+        ],
+        "text": "AP® English Literature"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "apenglang"
+        ],
+        "text": "AP® English Language"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "apushistory"
+        ],
+        "text": "AP® US History"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "aplesson"
+        ],
+        "text": "Test Prep Lessons"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "Teacher"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "SparkTeach"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Teacher's Handbook"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "Blog"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-link--button",
+          "nav-link--icon-and-text",
+          "js-search-link"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "global-header__button",
+          "js--showSignIn",
+          "account-sign-in-btn"
+        ],
+        "text": "Log in"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "global-header__button",
+          "signup-account-btn",
+          "account-signin-box"
+        ],
+        "text": "Sign Up for PLUS"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-header__button",
+          "dashboard-btn"
+        ],
+        "text": "My PLUS Dashboard"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "drop-btn"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "account-menu-link",
+          "account-link",
+          "nav-link--secondary"
+        ],
+        "text": "Account Details"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "account-menu-link",
+          "account-link",
+          "nav-link--secondary"
+        ],
+        "text": "Subscription & Billing"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "global-header__button",
+          "js--signOut",
+          "account-link"
+        ],
+        "text": "Sign Out"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "global-nav-mobile-panel__close",
+          "js-mobile-nav-close",
+          "close-button"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "INPUT",
+        "id": "mobileSearch",
+        "classes": [
+          "searchbar__input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "searchbar__button"
+        ],
+        "text": "Search"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "global-header__button",
+          "user-login-mobile",
+          "js--showSignIn"
+        ],
+        "text": "Log in"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "global-header__button",
+          "account-menu",
+          "account-signin"
+        ],
+        "text": "Sign Up for PLUS"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "drop-btn-mobile"
+        ],
+        "text": "My Account"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "account-menu-link-mobile",
+          "account-link"
+        ],
+        "text": "Account Details"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "account-menu-link-mobile",
+          "account-link"
+        ],
+        "text": "Subscription & Billing"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "global-header__button",
+          "js--signOut",
+          "account-link"
+        ],
+        "text": "Sign Out"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-header__button",
+          "dashboard-btn",
+          "dashboard-btn-mobile"
+        ],
+        "text": "My PLUS Dashboard"
+      },
+      {
+        "tag": "A",
+        "id": "Literature-blog",
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "Literature"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link",
+          "no-fear-shakespeare"
+        ],
+        "text": "No Fear Shakespeare Translations"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link",
+          "study-guide-shakespeare"
+        ],
+        "text": "Shakespeare Study Guides"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "Shakespeare Life & Times"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "Glossary of Shakespeare Terms"
+      },
+      {
+        "tag": "A",
+        "id": "Nofearshakespeare-blog",
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "Shakespeare"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link",
+          "no-fear-lit"
+        ],
+        "text": "No Fear Literature Translations"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link",
+          "study-guide-lit"
+        ],
+        "text": "Literature Study Guides"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "Glossary of Literary Terms"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "How to Write Literary Analysis"
+      },
+      {
+        "tag": "A",
+        "id": "other-subjects-blog",
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "Other Subjects"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "Biography"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "Biology"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "Chemistry"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "Computer Science"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "Drama"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "Economics"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "Film"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "Health"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "History"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "Math"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "Philosophy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "Physics"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "Poetry"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "Psychology"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "Short Stories"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "Sociology"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "US Government and Politics"
+      },
+      {
+        "tag": "A",
+        "id": "test-prep-blog",
+        "classes": [
+          "global-nav-mobile__link",
+          "global-nav-mobile__notlink",
+          "aptest"
+        ],
+        "text": "AP® Test Prep PLUS"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [
+          "mobile-arrow",
+          "test-prep-arrow",
+          "hide-test-prep"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link",
+          "apenglit"
+        ],
+        "text": "AP® English Literature"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link",
+          "apenglang"
+        ],
+        "text": "AP® English Language"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link",
+          "apushistory"
+        ],
+        "text": "AP® US History"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link",
+          "aplesson"
+        ],
+        "text": "Test Prep Lessons"
+      },
+      {
+        "tag": "SPAN",
+        "id": "teacher-blog",
+        "classes": [
+          "global-nav-mobile__link",
+          "global-nav-mobile__notlink"
+        ],
+        "text": "Teacher"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "SparkTeach"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "Teacher's Handbook"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "Help"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "My PLUS Activity"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [
+          "myplus-expand-icon"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "new-plus-link"
+        ],
+        "text": "Notes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "new-plus-link"
+        ],
+        "text": "Bookmarks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "new-plus-link"
+        ],
+        "text": "AP® Test Prep PLUS"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "new-plus-link"
+        ],
+        "text": "No Fear Translations & Audio"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "new-plus-link"
+        ],
+        "text": "Mastery Quizzes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "new-plus-link"
+        ],
+        "text": "Flashcards"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "new-plus-link"
+        ],
+        "text": "Infographics"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "new-plus-link"
+        ],
+        "text": "No Fear Graphic Novels"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link"
+        ],
+        "text": "Account Details"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link",
+          "new-mobileglobalnav-padding"
+        ],
+        "text": "Subscription and Billing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "global-nav-mobile__link",
+          "new-mobileglobalnav-padding"
+        ],
+        "text": "Manage Group Discount"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "new-mobileglobalav-signout-cta",
+          "js--signOut"
+        ],
+        "text": "Sign Out"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hub-home-text"
+        ],
+        "text": "The SparkNotes Blog"
+      },
+      {
+        "tag": "INPUT",
+        "id": "heroSearch",
+        "classes": [
+          "searchbar__input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "searchbar__button"
+        ],
+        "text": "Search"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "searchbar__suggestions__item"
+        ],
+        "text": "Crime and Punishment"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "searchbar__suggestions__item"
+        ],
+        "text": "Heart of Darkness"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "searchbar__suggestions__item"
+        ],
+        "text": "The Great Gatsby"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "searchbar__suggestions__item"
+        ],
+        "text": "Things Fall Apart"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "searchbar__suggestions__item"
+        ],
+        "text": "Twelfth Night"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "coppa-container__birthDay__firstContainer"
+        ],
+        "text": "Month Month January February March April"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "coppa-container__birthDay__secondContainer"
+        ],
+        "text": "Day Day 01 02 03 04 05 06 07 08 09 10 11"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "coppa-container__birthDay__thirdContainer"
+        ],
+        "text": "Year Year 2026 2025 2024 2023 2022 2021 "
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "coppa-container__submit__btn"
+        ],
+        "text": "Submit"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "coppa-container__terms__text__link"
+        ],
+        "text": "terms"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "coppa-container__terms__text__link"
+        ],
+        "text": "privacy policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "classic lit"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "facebook-icon"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "twitter-icon"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "8 Classic Novel Retellings Written by Bl"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "January 28, 2026"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "url",
+          "fn",
+          "n"
+        ],
+        "text": "Elodie"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "get-slideshow"
+        ],
+        "text": "Start the slide show"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "classic lit"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "If Classic Authors Had Tinder"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "classic lit"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "7 Books by Black Authors That Should Be "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "classic lit"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "If Classic Authors Had the Internet"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "owl-prev",
+          "disabled"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "owl-next",
+          "disabled"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "QUIZ: Which Jane Austen Novel Do You Bel"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "QUIZ: Which Pride and Prejudice Characte"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "QUIZ: Is This a Sufjan Stevens Lyric or "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "QUIZ: Is This an Ariana Grande Lyric or "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "QUIZ: Would You Be Asked to Dance in a J"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "view-more-quiz"
+        ],
+        "text": "View More Quizzes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer__signup__container__text__link"
+        ],
+        "text": "Privacy Policy here"
+      },
+      {
+        "tag": "INPUT",
+        "id": "footer_secret_token",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "footer_csrf_secret_token",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "signupFname",
+        "classes": [
+          "sparkteach-homepage__stay-updated__form__input",
+          "js-footer-firstname__input",
+          "js-signup-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "signupLname",
+        "classes": [
+          "sparkteach-homepage__stay-updated__form__input",
+          "js-footer-lastname__input",
+          "js-signup-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "footer-signup-coming-soon",
+        "classes": [
+          "sparkteach-homepage__stay-updated__form__input",
+          "js-footer-email__input",
+          "js-signup-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sparkteach-homepage__stay-updated__form__button",
+          "js-footer-email__button",
+          "custom_footer_email_button"
+        ],
+        "text": "Sign Up"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Literature"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Shakespeare"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Other Subjects"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "AP® Test Prep PLUS"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Teacher’s Handbook"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "SparkNotes PLUS"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "PLUS Help"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Verträge Hier Kündigen"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "How to Cite SparkNotes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "How to Write Literary Analysis"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "William Shakespeare's Life & Times"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Glossary of Shakespeare Terms"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Glossary of Literary Terms"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Help"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "About"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Contact Us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms of Use"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Cookie Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Do Not Sell My Personal Information"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "icon",
+          "twitter"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "icon",
+          "instagram"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "icon",
+          "facebook"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "icon",
+          "tiktok"
+        ],
+        "text": ""
+      }
+    ],
+    "domStructureHash": "SEVBREVSZ2xvYmFsLWhlYWRlck5BVm5h"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(24,75,146)",
+      "rgb(247,247,247)",
+      "rgb(189,100,134)",
+      "rgb(12,29,42)"
+    ],
+    "whitespace_ratio": 0.948807726199288
+  },
+  "ui_events": []
+}

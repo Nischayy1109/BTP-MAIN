@@ -1,0 +1,2047 @@
+{
+  "session_id": "session_20260131_192550",
+  "capture_id": "20260131-192734_004_auto",
+  "timestamp": "2026-01-31T19:27:57.623010",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.531)",
+  "sequence": 4,
+  "page": {
+    "url": "https://www.hackerrank.com/blog/",
+    "title": "HackerRank Blog | Insights on Tech Skills, Hiring, and AI",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSbWFzdGhlYWRocl9fc2l0ZS1o",
+  "dom": {
+    "timestamp": "2026-01-31T13:57:36.857Z",
+    "url": "https://www.hackerrank.com/blog/",
+    "title": "HackerRank Blog | Insights on Tech Skills, Hiring, and AI",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H2",
+        "text": "Featured posts",
+        "fontSize": "40.001px"
+      },
+      {
+        "tag": "H3",
+        "text": "The Productivity Paradox of AI: Why Smarter Tools Are Creating More Developers, Not Fewer",
+        "fontSize": "36px"
+      },
+      {
+        "tag": "H3",
+        "text": "The Great Engineering Hiring Dilemma: Double Down on Seniors or Bet Big on AI-Native Talent?",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "The Hidden Architects of the AI Boom: Inside the Rise of the AI Infrastructure Engineer",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "The Great Return to Work: Hybrid Roles & New Normal of Silicon Valley Startupland",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "The AI Researcher Arms Race: Inside Tech’s Priciest Talent War",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "What We Learned from Hundreds of Developers Building AI Coding Agents [September Hackathon Recap]",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "From Palo Alto to the Pentagon: Why Every Company Suddenly Wants AI Engineers",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Tech Talent Summit London 2025: AI, skills, and the future of work",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Spotting the next-gen developer",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "5 ways tech hiring frustrates developers",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "The state of frontier models across the SDLC",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Why System Design is surging in the age of AI",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Senior hiring is surging. Will early-career talent catch up?",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H3",
+        "text": "Why do developers bail on assessments?",
+        "fontSize": "20px"
+      },
+      {
+        "tag": "H2",
+        "text": "Featured Content",
+        "fontSize": "36px"
+      },
+      {
+        "tag": "H3",
+        "text": "Read the Report",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H3",
+        "text": "Download the eBook",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H3",
+        "text": "Read the Blog",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H3",
+        "text": "Download the eBook",
+        "fontSize": "18px"
+      }
+    ],
+    "interactive_count": 22,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "screen-reader-shortcut"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#main",
+        "text": "Skip to content",
+        "placeholder": null,
+        "visible": true,
+        "x": 6,
+        "y": -14000,
+        "width": 147,
+        "height": 46,
+        "zIndex": "100000",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(34, 113, 177)",
+          "backgroundColor": "rgb(240, 240, 241)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.hackerrank.com/research/ai-skills-report/2024?utm_campaign=ai-skills-2024&utm_source=web-promo-popup&utm_medium=web",
+        "text": "Read now",
+        "placeholder": null,
+        "visible": true,
+        "x": 750,
+        "y": 7,
+        "width": 88,
+        "height": 27,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.hackerrank.com/lp/next-gen-hiring-wp/?utm_campaign=next-gen-hiring-whitepaper&utm_source=web-promo-popup&utm_medium=web",
+        "text": "Read now",
+        "placeholder": null,
+        "visible": true,
+        "x": 734,
+        "y": 7,
+        "width": 88,
+        "height": 27,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 67,
+        "y": 4,
+        "width": 32,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1253,
+        "y": 4,
+        "width": 32,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "custom-logo-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.hackerrank.com/",
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 106,
+        "y": 80,
+        "width": 0,
+        "height": 5,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(57, 66, 78)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-back"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": "Back",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(57, 66, 78)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-hamburger_container"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(57, 66, 78)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/products/screen/",
+        "text": "Screen",
+        "placeholder": null,
+        "visible": true,
+        "x": 220,
+        "y": 204,
+        "width": 260,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(14, 20, 30)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/products/interview/",
+        "text": "Interview",
+        "placeholder": null,
+        "visible": true,
+        "x": 220,
+        "y": 261,
+        "width": 260,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(14, 20, 30)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.hackerrank.com/products/engage/",
+        "text": "Engage",
+        "placeholder": null,
+        "visible": true,
+        "x": 220,
+        "y": 319,
+        "width": 260,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(14, 20, 30)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.hackerrank.com/products/skillup/",
+        "text": "SkillUp",
+        "placeholder": null,
+        "visible": true,
+        "x": 220,
+        "y": 376,
+        "width": 260,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(14, 20, 30)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/features/certified-assessments/",
+        "text": "Certified Assessments",
+        "placeholder": null,
+        "visible": true,
+        "x": 480,
+        "y": 204,
+        "width": 250,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(14, 20, 30)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/features/plagiarism-detection/",
+        "text": "Plagiarism Detection",
+        "placeholder": null,
+        "visible": true,
+        "x": 480,
+        "y": 281,
+        "width": 250,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(14, 20, 30)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.hackerrank.com/features/real-world-questions/",
+        "text": "Real World Questions",
+        "placeholder": null,
+        "visible": true,
+        "x": 480,
+        "y": 359,
+        "width": 250,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(14, 20, 30)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.hackerrank.com/integrations/",
+        "text": "Integrations",
+        "placeholder": null,
+        "visible": true,
+        "x": 480,
+        "y": 436,
+        "width": 250,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(14, 20, 30)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.hackerrank.com/solutions/skills-strategy/",
+        "text": "Set Up Your Skills Strategy",
+        "placeholder": null,
+        "visible": true,
+        "x": 425,
+        "y": 204,
+        "width": 186,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(14, 20, 30)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.hackerrank.com/solutions/talent-brand/",
+        "text": "Showcase Your Tech Brand",
+        "placeholder": null,
+        "visible": true,
+        "x": 425,
+        "y": 236,
+        "width": 186,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(14, 20, 30)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.hackerrank.com/solutions/optimize-hiring/",
+        "text": "Optimize Your Hiring Process",
+        "placeholder": null,
+        "visible": true,
+        "x": 425,
+        "y": 269,
+        "width": 186,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(14, 20, 30)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.hackerrank.com/solutions/internal-mobility/",
+        "text": "Mobilize Your Internal Talent",
+        "placeholder": null,
+        "visible": true,
+        "x": 425,
+        "y": 301,
+        "width": 186,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(14, 20, 30)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "s",
+        "classes": [
+          "hr__input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "s",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search",
+        "visible": true,
+        "x": 966,
+        "y": 123,
+        "width": 280,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.001px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(14, 20, 30)",
+          "backgroundColor": "rgb(243, 247, 247)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "searchsubmit",
+        "classes": [
+          "submit"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "submit",
+        "type": "submit",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "\"Open Sans\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(240, 240, 240)",
+          "display": "none"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": "https://www.hackerrank.com/blog/",
+        "method": "get",
+        "input_count": 2
+      }
+    ],
+    "images_count": 15,
+    "imagesWithoutAlt": 14,
+    "layout": {
+      "totalElements": 655,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 0
+    },
+    "accessibility": {
+      "linksWithoutText": 19
+    },
+    "textDensity": {
+      "totalTextLength": 4186,
+      "wordCount": 603
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "screen-reader-shortcut"
+        ],
+        "text": "Skip to content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Read now"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Read now"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "custom-logo-link"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-back"
+        ],
+        "text": "Back"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "text": "Screen"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "text": "Interview"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "text": "Engage"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "text": "SkillUp"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "text": "Certified Assessments"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "text": "Plagiarism Detection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "text": "Real World Questions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "text": "Integrations"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "text": "Set Up Your Skills Strategy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "text": "Showcase Your Tech Brand"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "text": "Optimize Your Hiring Process"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "text": "Mobilize Your Internal Talent"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "text": "Remote Hiring"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "text": "University Hiring"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "text": "Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "text": "Roles Directory"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "text": "Resource Library"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "text": "Customer Stories"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "text": "Developer Skills Report"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "text": "What's New"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "text": "Partners"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "text": "Support"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "text": "Pricing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "text": "For candidates"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-item"
+        ],
+        "text": "Contact Us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Contact us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Log in"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "For developers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Log in"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Request demo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Sign up"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Tech Roles"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Artificial Intelligence"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Cloud"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Cybersecurity"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Engineering"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Science & Analytics"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Mobile Development"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Quality Assurance"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Software Engineering"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Web Development"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Tech Skills"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Programming Frameworks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Programming Languages"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Technology Deep Dives"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Hiring Tech Talent"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Candidate Experience"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Diversity, Equity and Inclusion"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Early Talent Hiring"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Hiring Best Practices"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Remote Hiring"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Talent Sourcing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Career Growth"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Leadership Advice"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Managing Developers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Skills Improvement"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Solutions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Set Up Your Skills Strategy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Showcase Your Talent Brand"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Optimize Your Hiring Process"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Mobilize Your Internal Talent"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Embrace AI"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Updates"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Customer Stories"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Events"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Industry Reports"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Partnerships"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Product Updates"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Thought Leadership"
+      },
+      {
+        "tag": "INPUT",
+        "id": "s",
+        "classes": [
+          "hr__input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "searchsubmit",
+        "classes": [
+          "submit"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-content"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-category"
+        ],
+        "text": "Engineering Insights"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-content"
+        ],
+        "text": "The Productivity Paradox of AI: Why Smar"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-content"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-category"
+        ],
+        "text": "Hiring Best Practices"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-content"
+        ],
+        "text": "The Great Engineering Hiring Dilemma: Do"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-content"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-category"
+        ],
+        "text": "Engineering Insights"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-content"
+        ],
+        "text": "The Hidden Architects of the AI Boom: In"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-content"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-category"
+        ],
+        "text": "Career Growth"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-content"
+        ],
+        "text": "The Great Return to Work: Hybrid Roles &"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-content"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-category"
+        ],
+        "text": "Engineering Insights"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-content"
+        ],
+        "text": "The AI Researcher Arms Race: Inside Tech"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-content"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-category"
+        ],
+        "text": "Career Growth"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-content"
+        ],
+        "text": "What We Learned from Hundreds of Develop"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-content"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-category"
+        ],
+        "text": "Engineering Insights"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-content"
+        ],
+        "text": "From Palo Alto to the Pentagon: Why Ever"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-content"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-category"
+        ],
+        "text": "Events"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-content"
+        ],
+        "text": "Tech Talent Summit London 2025: AI, skil"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-content"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-category"
+        ],
+        "text": "Embrace AI"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-content"
+        ],
+        "text": "Spotting the next-gen developer"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-content"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-category"
+        ],
+        "text": "Hiring Best Practices"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-content"
+        ],
+        "text": "5 ways tech hiring frustrates developers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-content"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-category"
+        ],
+        "text": "Embrace AI"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-content"
+        ],
+        "text": "The state of frontier models across the "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-content"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-category"
+        ],
+        "text": "Skills Improvement"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-content"
+        ],
+        "text": "Why System Design is surging in the age "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-content"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-category"
+        ],
+        "text": "Career Growth"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-content"
+        ],
+        "text": "Senior hiring is surging. Will early-car"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-content"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-category"
+        ],
+        "text": "Hiring Best Practices"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "hr_post-content"
+        ],
+        "text": "Why do developers bail on assessments?"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "page-numbers"
+        ],
+        "text": "2"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "page-numbers"
+        ],
+        "text": "61"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "page-numbers"
+        ],
+        "text": "62"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "next",
+          "page-numbers"
+        ],
+        "text": ">>"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "other_content_item-content"
+        ],
+        "text": "Read the Report"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "other_content_item-content"
+        ],
+        "text": "Download the eBook"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "other_content_item-content"
+        ],
+        "text": "Read the Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "other_content_item-content"
+        ],
+        "text": "Download the eBook"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Products"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Screen"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Interview"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Engage"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "SkillUp"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Certified Assessments"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Plagiarism Detection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Real World Questions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Solutions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Set Up a Skills Strategy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Showcase Your Talent Brand"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Optimize Your Hiring Process"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Mobilize Your Internal Talent"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Resources"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Customer Stories"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Roles Directory"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Partners"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Integrations"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "What’s New"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "About Us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Our Team"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Newsroom"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Status"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Trust"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Social Links"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "HackerRank"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Facebook"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "LinkedIn"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Twitter"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Instagram"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Copyright © 2026 HackerRank"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Get Started"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Pricing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Free Trial"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Request Demo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Product Support"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "For Developers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Social Links"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "HackerRank"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Facebook"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "LinkedIn"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Twitter"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Instagram"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Copyright © 2026 HackerRank"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy Policy"
+      }
+    ],
+    "domStructureHash": "SEVBREVSbWFzdGhlYWRocl9fc2l0ZS1o"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(84,77,71)",
+      "rgb(251,252,252)",
+      "rgb(203,182,149)",
+      "rgb(19,23,36)"
+    ],
+    "whitespace_ratio": 0.9725069464128766
+  },
+  "ui_events": []
+}

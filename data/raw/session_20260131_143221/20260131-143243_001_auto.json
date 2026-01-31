@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_143221",
+  "capture_id": "20260131-143243_001_auto",
+  "timestamp": "2026-01-31T14:32:46.143203",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.513)",
+  "sequence": 1,
+  "page": {
+    "url": "https://home.oxfordowl.co.uk/bookshop/read-with-oxford/",
+    "title": "Read with Oxford - Oxford Owl for Home",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2026-01-31T09:02:43.792Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(250,249,246)",
+      "rgb(151,167,179)",
+      "rgb(84,86,93)",
+      "rgb(219,214,216)"
+    ],
+    "whitespace_ratio": 0.9623614952048227
+  },
+  "ui_events": []
+}

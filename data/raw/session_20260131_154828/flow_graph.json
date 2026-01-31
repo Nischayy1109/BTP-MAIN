@@ -1,0 +1,39 @@
+{
+  "nodes": {
+    "https://www.pluralsight.com/cloud-guru": {
+      "first_seen": "2026-01-31T15:48:42.064703",
+      "title": "A Cloud Guru - Get Cloud Certified"
+    },
+    "https://www.pluralsight.com/about": {
+      "first_seen": "2026-01-31T15:49:08.366369",
+      "title": "About us | Pluralsight"
+    },
+    "about:blank": {
+      "first_seen": "2026-01-31T15:49:35.521038",
+      "title": ""
+    }
+  },
+  "edges": [
+    {
+      "from": "https://www.pluralsight.com/cloud-guru",
+      "to": "https://www.pluralsight.com/about",
+      "action": "auto",
+      "capture_id": "20260131-154901_001_auto",
+      "ts": "2026-01-31T15:49:08.366369"
+    },
+    {
+      "from": "https://www.pluralsight.com/about",
+      "to": "https://www.pluralsight.com/about",
+      "action": "auto",
+      "capture_id": "20260131-154910_002_auto",
+      "ts": "2026-01-31T15:49:17.135764"
+    },
+    {
+      "from": "https://www.pluralsight.com/about",
+      "to": "about:blank",
+      "action": "auto",
+      "capture_id": "20260131-154927_003_auto",
+      "ts": "2026-01-31T15:49:35.521038"
+    }
+  ]
+}

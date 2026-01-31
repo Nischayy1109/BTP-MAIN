@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_170741",
+  "capture_id": "20260131-170839_006_auto",
+  "timestamp": "2026-01-31T17:08:44.851918",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.598)",
+  "sequence": 6,
+  "page": {
+    "url": "https://learn.saylor.org/login/index.php?loginredirect=1",
+    "title": "",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2026-01-31T11:38:42.928Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(245,249,253)",
+      "rgb(245,249,253)",
+      "rgb(245,249,253)",
+      "rgb(245,249,253)"
+    ],
+    "whitespace_ratio": 1.0
+  },
+  "ui_events": []
+}

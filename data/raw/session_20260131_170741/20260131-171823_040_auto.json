@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_170741",
+  "capture_id": "20260131-171823_040_auto",
+  "timestamp": "2026-01-31T17:18:26.079848",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.696)",
+  "sequence": 40,
+  "page": {
+    "url": "https://learn.saylor.org/course/view.php?id=704",
+    "title": "PHIL304: Existentialism | Saylor Academy | Saylor Academy",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2026-01-31T11:48:23.672Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(249,251,252)",
+      "rgb(24,50,65)",
+      "rgb(97,105,111)",
+      "rgb(202,202,205)"
+    ],
+    "whitespace_ratio": 0.9878513098427647
+  },
+  "ui_events": []
+}

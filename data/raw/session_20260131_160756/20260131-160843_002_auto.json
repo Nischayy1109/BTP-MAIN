@@ -1,0 +1,2670 @@
+{
+  "session_id": "session_20260131_160756",
+  "capture_id": "20260131-160843_002_auto",
+  "timestamp": "2026-01-31T16:08:46.673679",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.690)",
+  "sequence": 2,
+  "page": {
+    "url": "https://www.kaggle.com/",
+    "title": "Kaggle: Your Machine Learning and Data Science Community",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "TkFWc2MtZlN3S0lNc2MtY0FuSXZLYnRr",
+  "dom": {
+    "timestamp": "2026-01-31T10:38:45.742Z",
+    "url": "https://www.kaggle.com/",
+    "title": "Kaggle: Your Machine Learning and Data Science Community",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Level up with the largest AI & ML community",
+        "fontSize": "44px"
+      },
+      {
+        "tag": "H2",
+        "text": "Who's on Kaggle?",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "New and Exciting",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "Tackle your next project with Kaggle",
+        "fontSize": "36px"
+      },
+      {
+        "tag": "H3",
+        "text": "Datasets",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "Notebooks",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "Models",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "Learn cutting edge techniques in Kaggle competitions & courses",
+        "fontSize": "36px"
+      },
+      {
+        "tag": "H3",
+        "text": "Competitions",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "Solution write-ups",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "Courses",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H4",
+        "text": "Build your ML skills in a supportive and helpful community",
+        "fontSize": "36px"
+      },
+      {
+        "tag": "H3",
+        "text": "Who are Kagglers?",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H4",
+        "text": "A global community",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H4",
+        "text": "A place to discuss ML",
+        "fontSize": "24px"
+      }
+    ],
+    "interactive_count": 42,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-JQDoe",
+          "iXfHEZ"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#site-content",
+        "text": "Skip tocontent",
+        "placeholder": null,
+        "visible": true,
+        "x": -9916,
+        "y": 14,
+        "width": 57,
+        "height": 39,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Return to Kaggle home page",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 83,
+        "y": 37,
+        "width": 82,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eHqVIu",
+          "cKPDds"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/competitions",
+        "text": "Competitions",
+        "placeholder": null,
+        "visible": true,
+        "x": 189,
+        "y": 24,
+        "width": 112,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(95, 99, 104)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eHqVIu",
+          "cKPDds"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/datasets",
+        "text": "Datasets",
+        "placeholder": null,
+        "visible": true,
+        "x": 301,
+        "y": 24,
+        "width": 82,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(95, 99, 104)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eHqVIu",
+          "cKPDds"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/models",
+        "text": "Models",
+        "placeholder": null,
+        "visible": true,
+        "x": 383,
+        "y": 24,
+        "width": 73,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(95, 99, 104)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eHqVIu",
+          "cKPDds"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/benchmarks",
+        "text": "Benchmarks",
+        "placeholder": null,
+        "visible": true,
+        "x": 455,
+        "y": 24,
+        "width": 107,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(95, 99, 104)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eHqVIu",
+          "cKPDds"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/code",
+        "text": "Code",
+        "placeholder": null,
+        "visible": true,
+        "x": 562,
+        "y": 24,
+        "width": 59,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(95, 99, 104)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eHqVIu",
+          "cKPDds"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/discussions",
+        "text": "Discussions",
+        "placeholder": null,
+        "visible": true,
+        "x": 621,
+        "y": 24,
+        "width": 103,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(95, 99, 104)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eHqVIu",
+          "cKPDds"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/blog",
+        "text": "Blog",
+        "placeholder": null,
+        "visible": true,
+        "x": 725,
+        "y": 24,
+        "width": 54,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(95, 99, 104)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/account/login?phase=startSignInTab&returnUrl=%2F",
+        "text": "Sign In",
+        "placeholder": null,
+        "visible": true,
+        "x": 1052,
+        "y": 22,
+        "width": 94,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/account/login?phase=startRegisterTab&returnUrl=%2F",
+        "text": "Register",
+        "placeholder": null,
+        "visible": true,
+        "x": 1162,
+        "y": 22,
+        "width": 105,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-JQDoe",
+          "iXfHEZ"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#site-content",
+        "text": "Skip tocontent",
+        "placeholder": null,
+        "visible": true,
+        "x": -10269,
+        "y": 12,
+        "width": 57,
+        "height": 39,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Return to Kaggle home page",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": -202,
+        "y": 35,
+        "width": 82,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Home",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": "exploreHome",
+        "placeholder": null,
+        "visible": true,
+        "x": -262,
+        "y": 134,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Competitions",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/competitions",
+        "text": "emoji_eventsCompetitions",
+        "placeholder": null,
+        "visible": true,
+        "x": -262,
+        "y": 178,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Datasets",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/datasets",
+        "text": "table_chartDatasets",
+        "placeholder": null,
+        "visible": true,
+        "x": -262,
+        "y": 222,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Models",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/models",
+        "text": "tenancyModels",
+        "placeholder": null,
+        "visible": true,
+        "x": -262,
+        "y": 266,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Benchmarks",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/benchmarks",
+        "text": "leaderboardBenchmarks",
+        "placeholder": null,
+        "visible": true,
+        "x": -262,
+        "y": 310,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Game Arena",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/game-arena",
+        "text": "smart_toyGame Arena",
+        "placeholder": null,
+        "visible": true,
+        "x": -262,
+        "y": 354,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "role": "link",
+        "aria": {
+          "label": "Code",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/code",
+        "text": "codeCode",
+        "placeholder": null,
+        "visible": true,
+        "x": -262,
+        "y": 398,
+        "width": 248,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols",
+          "notranslate"
+        ],
+        "role": null,
+        "aria": {
+          "label": "More to explore on Kaggle",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "more_horiz",
+        "placeholder": null,
+        "visible": true,
+        "x": 778,
+        "y": 11,
+        "width": 48,
+        "height": 48,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "\"Google Symbols\"",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "druOFB"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Sign In",
+        "placeholder": null,
+        "visible": true,
+        "x": 1052,
+        "y": 14,
+        "width": 94,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dWiDzy"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Register",
+        "placeholder": null,
+        "visible": true,
+        "x": 1162,
+        "y": 14,
+        "width": 105,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(32, 33, 36)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols",
+          "notranslate"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Navigation menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "menu",
+        "placeholder": null,
+        "visible": true,
+        "x": -258,
+        "y": 8,
+        "width": 48,
+        "height": 48,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "\"Google Symbols\"",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-fgnnHK",
+          "PKjEX"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Create",
+        "placeholder": null,
+        "visible": true,
+        "x": -264,
+        "y": 75,
+        "width": 135,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jKCWkB",
+          "ildQhb"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "auto_awesome_motionView Active Events",
+        "placeholder": null,
+        "visible": true,
+        "x": -270,
+        "y": 848,
+        "width": 256,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "jwTgeH"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Register with Google",
+        "placeholder": null,
+        "visible": true,
+        "x": 79,
+        "y": 426,
+        "width": 197,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "druOFB"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Register with Email",
+        "placeholder": null,
+        "visible": true,
+        "x": 285,
+        "y": 426,
+        "width": 178,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jyKlzS",
+          "fBxNkM"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "LearnersDive into Kaggle courses, competitions & forums.",
+        "placeholder": null,
+        "visible": true,
+        "x": 79,
+        "y": 700,
+        "width": 384,
+        "height": 100,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jyKlzS",
+          "fBxNkM"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "DevelopersLeverage Kaggle's models, notebooks & datasets.",
+        "placeholder": null,
+        "visible": true,
+        "x": 487,
+        "y": 700,
+        "width": 384,
+        "height": 100,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jyKlzS",
+          "fBxNkM"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "ResearchersAdvance ML with our pre-trained model hub & competitions.",
+        "placeholder": null,
+        "visible": true,
+        "x": 895,
+        "y": 700,
+        "width": 384,
+        "height": 100,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "jwTgeH"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "expand_moreSee more",
+        "placeholder": null,
+        "visible": true,
+        "x": 79,
+        "y": 832,
+        "width": 120,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-eLNgzL",
+          "cvUrXK"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "chevron_left",
+        "placeholder": null,
+        "visible": true,
+        "x": 916,
+        "y": 1870,
+        "width": 24,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgba(16, 16, 16, 0.3)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-eLNgzL",
+          "cRxgNN"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "chevron_right",
+        "placeholder": null,
+        "visible": true,
+        "x": 948,
+        "y": 1870,
+        "width": 24,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dUDCus"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "View all Datasets",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "arrow_right_altView all",
+        "placeholder": null,
+        "visible": true,
+        "x": 1172,
+        "y": 1982,
+        "width": 107,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dUDCus"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "View all Notebooks",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "arrow_right_altView all",
+        "placeholder": null,
+        "visible": true,
+        "x": 1172,
+        "y": 2315,
+        "width": 107,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dUDCus"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "View all Models",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "arrow_right_altView all",
+        "placeholder": null,
+        "visible": true,
+        "x": 1172,
+        "y": 2649,
+        "width": 107,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-eLNgzL",
+          "cvUrXK"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "chevron_left",
+        "placeholder": null,
+        "visible": true,
+        "x": 916,
+        "y": 3534,
+        "width": 24,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgba(16, 16, 16, 0.3)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-eLNgzL",
+          "cRxgNN"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "chevron_right",
+        "placeholder": null,
+        "visible": true,
+        "x": 948,
+        "y": 3534,
+        "width": 24,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dUDCus"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "View all Competitions",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "arrow_right_altView all",
+        "placeholder": null,
+        "visible": true,
+        "x": 1172,
+        "y": 3646,
+        "width": 107,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r1d:",
+        "classes": [
+          "MuiInputBase-input",
+          "MuiOutlinedInput-input",
+          "MuiInputBase-inputAdornedStart",
+          "css-r1vfnz"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search",
+        "visible": true,
+        "x": 896,
+        "y": 5,
+        "width": 150,
+        "height": 53,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r1e:",
+        "classes": [
+          "MuiInputBase-input",
+          "MuiOutlinedInput-input",
+          "MuiInputBase-inputAdornedStart",
+          "css-r1vfnz"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search",
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(32, 33, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 38,
+    "imagesWithoutAlt": 36,
+    "layout": {
+      "totalElements": 847,
+      "flexContainers": 13,
+      "gridContainers": 0,
+      "fixedElements": 4
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 7137,
+      "wordCount": 1035
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-JQDoe",
+          "iXfHEZ"
+        ],
+        "text": "Skip tocontent"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eHqVIu",
+          "cKPDds"
+        ],
+        "text": "Competitions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eHqVIu",
+          "cKPDds"
+        ],
+        "text": "Datasets"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eHqVIu",
+          "cKPDds"
+        ],
+        "text": "Models"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eHqVIu",
+          "cKPDds"
+        ],
+        "text": "Benchmarks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eHqVIu",
+          "cKPDds"
+        ],
+        "text": "Code"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eHqVIu",
+          "cKPDds"
+        ],
+        "text": "Discussions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eHqVIu",
+          "cKPDds"
+        ],
+        "text": "Blog"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols"
+        ],
+        "text": "more_horiz"
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r1d:",
+        "classes": [
+          "MuiInputBase-input",
+          "MuiOutlinedInput-input",
+          "MuiInputBase-inputAdornedStart"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "Sign In"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "druOFB"
+        ],
+        "text": "Sign In"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "Register"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dWiDzy"
+        ],
+        "text": "Register"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "bYJwBT",
+          "google-symbols"
+        ],
+        "text": "menu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-JQDoe",
+          "iXfHEZ"
+        ],
+        "text": "Skip tocontent"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-fgnnHK",
+          "PKjEX"
+        ],
+        "text": "Create"
+      },
+      {
+        "tag": "INPUT",
+        "id": ":r1e:",
+        "classes": [
+          "MuiInputBase-input",
+          "MuiOutlinedInput-input",
+          "MuiInputBase-inputAdornedStart"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "exploreHome"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "emoji_eventsCompetitions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "table_chartDatasets"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "tenancyModels"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "leaderboardBenchmarks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "smart_toyGame Arena"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "codeCode"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "commentDiscussions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "schoolLearn"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-fpikKz",
+          "brCOKE"
+        ],
+        "text": "expand_moreMore"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jKCWkB",
+          "ildQhb"
+        ],
+        "text": "auto_awesome_motionView Active Events"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-dTvVRJ",
+          "gSHFhQ"
+        ],
+        "text": "Learn more"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "Register with Google"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "jwTgeH"
+        ],
+        "text": "Register with Google"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "Register with Email"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "druOFB"
+        ],
+        "text": "Register with Email"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jyKlzS",
+          "fBxNkM"
+        ],
+        "text": "LearnersDive into Kaggle courses, compet"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jyKlzS",
+          "fBxNkM"
+        ],
+        "text": "DevelopersLeverage Kaggle's models, note"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-jyKlzS",
+          "fBxNkM"
+        ],
+        "text": "ResearchersAdvance ML with our pre-train"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "jwTgeH"
+        ],
+        "text": "expand_moreSee more"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-kIRICj"
+        ],
+        "text": "Introducing Community BenchmarksAnnounce"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-kIRICj"
+        ],
+        "text": "The MedGemma Impact ChallengeHackathonBu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-kIRICj"
+        ],
+        "text": "Stanford RNA 3D Folding Part 2Competitio"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-kIRICj"
+        ],
+        "text": "Course Overview: 5-Day AI Agents Intensi"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-dCdoYn",
+          "cyysHr"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-eLNgzL",
+          "cvUrXK"
+        ],
+        "text": "chevron_left"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-eLNgzL",
+          "cRxgNN"
+        ],
+        "text": "chevron_right"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "arrow_right_altView all"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dUDCus"
+        ],
+        "text": "arrow_right_altView all"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-kIRICj"
+        ],
+        "text": "Bitcoin Historical DataUsability 10.0 · "
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": "Usability 10.0"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-kIRICj"
+        ],
+        "text": "Fruits-360 datasetUsability 8.8 · 5 GBA "
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": "Usability 8.8"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-kIRICj"
+        ],
+        "text": "International football results from 1872"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": "Usability 10.0"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-kIRICj"
+        ],
+        "text": "arXiv DatasetUsability 8.8 · 2 GBarXiv d"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [],
+        "text": "Usability 8.8"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "arrow_right_altView all"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dUDCus"
+        ],
+        "text": "arrow_right_altView all"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-kIRICj"
+        ],
+        "text": "Day 1a - From Prompt to ActionPython1055"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-kIRICj"
+        ],
+        "text": "How to use Kaggle Notebooks¶Python2198 u"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-kIRICj"
+        ],
+        "text": "Santa 2025 - Getting StartedPython2014 u"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Santa 2025 - Christmas Tree Packing Chal"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-kIRICj"
+        ],
+        "text": "Hull Starter NotebookPython1703 upvotes "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "fDGKWq"
+        ],
+        "text": "Hull Tactical - Market Prediction"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "arrow_right_altView all"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dUDCus"
+        ],
+        "text": "arrow_right_altView all"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-kIRICj"
+        ],
+        "text": "GemmaGoogleGemma is a family of lightwei"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-kIRICj"
+        ],
+        "text": "GemmaKerasKeras implementation of the Ge"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-kIRICj"
+        ],
+        "text": "DeepSeek R1DeepSeekWe introduce our firs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-kIRICj"
+        ],
+        "text": "Llama 2MetaLlama 2 is a collection of pr"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-dCdoYn",
+          "cyysHr"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-eLNgzL",
+          "cvUrXK"
+        ],
+        "text": "chevron_left"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-eLNgzL",
+          "cRxgNN"
+        ],
+        "text": "chevron_right"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "arrow_right_altView all"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dUDCus"
+        ],
+        "text": "arrow_right_altView all"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-kIRICj"
+        ],
+        "text": "AI Mathematical Olympiad - Progress Priz"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-kIRICj"
+        ],
+        "text": "Vesuvius Challenge - Surface Detection$2"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-kIRICj"
+        ],
+        "text": "The MedGemma Impact Challenge$100,000 · "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-kIRICj"
+        ],
+        "text": "Stanford RNA 3D Folding Part 2$75,000 · "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "arrow_right_altView all"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dUDCus"
+        ],
+        "text": "arrow_right_altView all"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-kIRICj"
+        ],
+        "text": "Quora Question Pairs1st Place Solution ·"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-kIRICj"
+        ],
+        "text": "Web Traffic Time Series Forecasting1st P"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-kIRICj"
+        ],
+        "text": "Porto Seguro’s Safe Driver Prediction1st"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-kIRICj"
+        ],
+        "text": "Mercari Price Suggestion Challenge1st Pl"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-lehtBJ",
+          "bcdcCJ"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "arrow_right_altView all"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dUDCus"
+        ],
+        "text": "arrow_right_altView all"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-kIRICj"
+        ],
+        "text": "Intro to Programming5 hours to completeG"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-kIRICj"
+        ],
+        "text": "Python5 hours to completeLearn the most "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-kIRICj"
+        ],
+        "text": "Intro to Machine Learning3 hours to comp"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-clQurS",
+          "ihQgty",
+          "sc-kIRICj"
+        ],
+        "text": "Pandas4 hours to completeSolve short han"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-dCdoYn",
+          "cyysHr"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-eLNgzL",
+          "cvUrXK"
+        ],
+        "text": "chevron_left"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-eLNgzL",
+          "cRxgNN"
+        ],
+        "text": "chevron_right"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "Data Visualization"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "cfktCu"
+        ],
+        "text": "Data Visualization"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "Neural Networks"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "cfktCu"
+        ],
+        "text": "Neural Networks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "Computer Vision"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "cfktCu"
+        ],
+        "text": "Computer Vision"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "NLP"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "cfktCu"
+        ],
+        "text": "NLP"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-eknHtZ",
+          "bwgtIq"
+        ],
+        "text": "arrow_right_altSee All"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-pYNGo",
+          "dUDCus"
+        ],
+        "text": "arrow_right_altSee All"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kdyqor",
+          "google-symbols"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kdyqor",
+          "google-symbols"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-koBvLg",
+          "kdyqor",
+          "google-symbols"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "lbcTwP",
+          "sc-fijtjz"
+        ],
+        "text": "Benchmarks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "lbcTwP",
+          "sc-fijtjz"
+        ],
+        "text": "Competitions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "lbcTwP",
+          "sc-fijtjz"
+        ],
+        "text": "Datasets"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "lbcTwP",
+          "sc-fijtjz"
+        ],
+        "text": "Models"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "lbcTwP",
+          "sc-fijtjz"
+        ],
+        "text": "Notebooks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "lbcTwP",
+          "sc-fijtjz"
+        ],
+        "text": "Learn"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "lbcTwP",
+          "sc-fijtjz"
+        ],
+        "text": "Discussions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "lbcTwP",
+          "sc-fijtjz"
+        ],
+        "text": "Competitions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "lbcTwP",
+          "sc-fijtjz"
+        ],
+        "text": "Datasets"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "lbcTwP",
+          "sc-fijtjz"
+        ],
+        "text": "Models"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "lbcTwP",
+          "sc-fijtjz"
+        ],
+        "text": "Notebooks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "lbcTwP",
+          "sc-fijtjz"
+        ],
+        "text": "Public API"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "lbcTwP",
+          "sc-fijtjz"
+        ],
+        "text": "Our Team"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "lbcTwP",
+          "sc-fijtjz"
+        ],
+        "text": "Contact Us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "lbcTwP",
+          "sc-fijtjz"
+        ],
+        "text": "Host a Competition"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "lbcTwP",
+          "sc-fijtjz"
+        ],
+        "text": "Terms"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sc-kjwdDK",
+          "lbcTwP",
+          "sc-fijtjz"
+        ],
+        "text": "Privacy Policy"
+      }
+    ],
+    "domStructureHash": "TkFWc2MtZlN3S0lNc2MtY0FuSXZLYnRr"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(253,253,253)",
+      "rgb(121,142,152)",
+      "rgb(205,204,187)",
+      "rgb(51,52,55)"
+    ],
+    "whitespace_ratio": 0.9650723930372539
+  },
+  "ui_events": []
+}

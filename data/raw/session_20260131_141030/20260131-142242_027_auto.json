@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_141030",
+  "capture_id": "20260131-142242_027_auto",
+  "timestamp": "2026-01-31T14:22:47.436149",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.733)",
+  "sequence": 27,
+  "page": {
+    "url": "https://www.sparknotes.com/chemistry/kinetics/intro/",
+    "title": "Introduction to Reaction Kinetics: Study Guide | SparkNotes",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+    "timestamp": "2026-01-31T14:22:44.988097",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(134,187,218)",
+      "rgb(254,254,254)",
+      "rgb(209,145,87)",
+      "rgb(40,42,48)"
+    ],
+    "whitespace_ratio": 0.9884146738246299
+  },
+  "ui_events": []
+}

@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_141030",
+  "capture_id": "20260131-142828_047_auto",
+  "timestamp": "2026-01-31T14:28:33.973045",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.623)",
+  "sequence": 47,
+  "page": {
+    "url": "https://www.sparknotes.com/blog/tag/classic-lit/",
+    "title": "classic lit | The SparkNotes Blog",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2026-01-31T08:58:30.412Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(5,25,39)",
+      "rgb(250,250,250)",
+      "rgb(200,98,145)",
+      "rgb(42,63,125)"
+    ],
+    "whitespace_ratio": 0.9731532494843853
+  },
+  "ui_events": []
+}

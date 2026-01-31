@@ -1,0 +1,1109 @@
+{
+  "session_id": "session_20260131_170741",
+  "capture_id": "20260131-170814_003_auto",
+  "timestamp": "2026-01-31T17:08:17.200650",
+  "label": "auto",
+  "manual": false,
+  "reason": "Visual changed (sim=0.631)",
+  "sequence": 3,
+  "page": {
+    "url": "https://learn.saylor.org/login/index.php?utm_source=nb&utm_medium=p&utm_campaign=Log%in",
+    "title": "",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "U0VDVElPTnJlZ2lvbi1tYWluY29sLTEy",
+  "dom": {
+    "timestamp": "2026-01-31T11:38:16.164Z",
+    "url": "https://learn.saylor.org/login/index.php?utm_source=nb&utm_medium=p&utm_campaign=Log%in",
+    "title": "",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H2",
+        "text": "Hi, Welcome to Saylor Academy",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "Or login using your account",
+        "fontSize": "13px"
+      },
+      {
+        "tag": "H2",
+        "text": "First time using this site",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H2",
+        "text": "Some courses may allow guest access",
+        "fontSize": "14px"
+      }
+    ],
+    "interactive_count": 27,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sr-only",
+          "sr-only-focusable"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#maincontent",
+        "text": "Skip to main content",
+        "placeholder": null,
+        "visible": true,
+        "x": -1,
+        "y": -1,
+        "width": 1,
+        "height": 1,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(4, 89, 196)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sr-only"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/login/signup.php",
+        "text": "Skip to create new account",
+        "placeholder": null,
+        "visible": true,
+        "x": 503,
+        "y": 64,
+        "width": 1,
+        "height": 1,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(4, 89, 196)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/login/forgot_password.php",
+        "text": "Forgot your password?",
+        "placeholder": null,
+        "visible": true,
+        "x": 729,
+        "y": 397,
+        "width": 133,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Inter",
+          "color": "rgb(4, 89, 196)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "login-identityprovider-btn",
+          "border-0"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/auth/oauth2/login.php?id=10&wantsurl=%2F&sesskey=bxnfYKACWz",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 623,
+        "y": 562,
+        "width": 24,
+        "height": 25,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(4, 89, 196)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "login-identityprovider-btn",
+          "border-0"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/auth/oauth2/login.php?id=9&wantsurl=%2F&sesskey=bxnfYKACWz",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 671,
+        "y": 562,
+        "width": 24,
+        "height": 25,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(4, 89, 196)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "login-identityprovider-btn",
+          "border-0"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/auth/oauth2/login.php?id=11&wantsurl=%2F&sesskey=bxnfYKACWz",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 719,
+        "y": 562,
+        "width": 24,
+        "height": 25,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(4, 89, 196)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-secondary",
+          "btn-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/login/signup.php",
+        "text": "Create new account",
+        "placeholder": null,
+        "visible": true,
+        "x": 504,
+        "y": 735,
+        "width": 358,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Inter",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(232, 72, 6)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "text-link-semibold"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": "Cookies notice",
+        "placeholder": null,
+        "visible": true,
+        "x": 633,
+        "y": 926,
+        "width": 101,
+        "height": 17,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(4, 89, 196)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "asw-menu-btn"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://accessibility-widget.pages.dev",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 1304,
+        "y": 838,
+        "width": 48,
+        "height": 48,
+        "zIndex": "500000",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(4, 89, 196)",
+          "backgroundColor": "rgb(52, 58, 64)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://support.saylor.org/hc/en-us/requests/new",
+        "text": "Contact site support",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(4, 89, 196)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/admin/tool/policy/viewall.php?returnurl=https%3A%2F%2Flearn.saylor.org%2Flogin%2Findex.php",
+        "text": "Policies",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(4, 89, 196)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mobilelink"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.saylor.org/mobile",
+        "text": "Get the mobile app",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(4, 89, 196)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://moodle.com",
+        "text": "Moodle",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(4, 89, 196)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "loginbtn",
+        "classes": [
+          "btn",
+          "btn-primary",
+          "btn-lg",
+          "btn-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "submit",
+        "href": null,
+        "text": "Log in",
+        "placeholder": null,
+        "visible": true,
+        "x": 504,
+        "y": 438,
+        "width": 358,
+        "height": 45,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(2, 62, 138)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "loginguestbtn",
+        "classes": [
+          "btn",
+          "btn-secondary",
+          "btn-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "submit",
+        "href": null,
+        "text": "Access as a guest",
+        "placeholder": null,
+        "visible": true,
+        "x": 504,
+        "y": 828,
+        "width": 358,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Inter",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(232, 72, 6)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "gotop",
+        "classes": [
+          "btn",
+          "btn-primary",
+          "btn-floating",
+          "d-none"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "Go top",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Go top",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Inter",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(2, 62, 138)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-primary",
+          "btn-floating",
+          "d-none",
+          "d-md-flex"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Show footer",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Moodle Help",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Inter",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(2, 62, 138)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "logintoken",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "username",
+        "classes": [
+          "form-control",
+          "form-control-lg"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "username",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Username or email",
+        "visible": true,
+        "x": 504,
+        "y": 223,
+        "width": 358,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(76, 90, 115)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "password",
+        "classes": [
+          "form-control",
+          "form-control-lg"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "password",
+        "type": "password",
+        "href": null,
+        "text": null,
+        "placeholder": "Password",
+        "visible": true,
+        "x": 504,
+        "y": 324,
+        "width": 358,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(76, 90, 115)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "logintoken",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "username",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "password",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "sr-only"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Username or email",
+        "placeholder": null,
+        "visible": true,
+        "x": 503,
+        "y": 193,
+        "width": 1,
+        "height": 1,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(76, 90, 115)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "text-link-semibold",
+          "form-label-color"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Username or email",
+        "placeholder": null,
+        "visible": true,
+        "x": 504,
+        "y": 198,
+        "width": 127,
+        "height": 17,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(76, 90, 115)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "sr-only"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Password",
+        "placeholder": null,
+        "visible": true,
+        "x": 503,
+        "y": 294,
+        "width": 1,
+        "height": 1,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(76, 90, 115)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "text-link-semibold",
+          "form-label-color"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Password",
+        "placeholder": null,
+        "visible": true,
+        "x": 504,
+        "y": 299,
+        "width": 66,
+        "height": 17,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(76, 90, 115)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": "https://learn.saylor.org/login/index.php",
+        "method": "post",
+        "input_count": 3
+      },
+      {
+        "action": "https://learn.saylor.org/login/index.php",
+        "method": "post",
+        "input_count": 3
+      }
+    ],
+    "images_count": 3,
+    "imagesWithoutAlt": 3,
+    "layout": {
+      "totalElements": 148,
+      "flexContainers": 6,
+      "gridContainers": 0,
+      "fixedElements": 2
+    },
+    "accessibility": {
+      "linksWithoutText": 4
+    },
+    "textDensity": {
+      "totalTextLength": 441,
+      "wordCount": 74
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sr-only",
+          "sr-only-focusable"
+        ],
+        "text": "Skip to main content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sr-only"
+        ],
+        "text": "Skip to create new account"
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "text-link-semibold",
+          "form-label-color"
+        ],
+        "text": "Username or email"
+      },
+      {
+        "tag": "INPUT",
+        "id": "username",
+        "classes": [
+          "form-control",
+          "form-control-lg"
+        ],
+        "text": null
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "text-link-semibold",
+          "form-label-color"
+        ],
+        "text": "Password"
+      },
+      {
+        "tag": "INPUT",
+        "id": "password",
+        "classes": [
+          "form-control",
+          "form-control-lg"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Forgot your password?"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "loginbtn",
+        "classes": [
+          "btn",
+          "btn-primary",
+          "btn-lg"
+        ],
+        "text": "Log in"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "login-identityprovider-btn",
+          "border-0"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "login-identityprovider-btn",
+          "border-0"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "login-identityprovider-btn",
+          "border-0"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-secondary",
+          "btn-block"
+        ],
+        "text": "Create new account"
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "loginguestbtn",
+        "classes": [
+          "btn",
+          "btn-secondary",
+          "btn-block"
+        ],
+        "text": "Access as a guest"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "text-link-semibold"
+        ],
+        "text": "Cookies notice"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "gotop",
+        "classes": [
+          "btn",
+          "btn-primary",
+          "btn-floating"
+        ],
+        "text": "Go top"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "asw-menu-btn"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-primary",
+          "btn-floating"
+        ],
+        "text": "Moodle Help"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Contact site support"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Policies"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mobilelink"
+        ],
+        "text": "Get the mobile app"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Moodle"
+      }
+    ],
+    "domStructureHash": "U0VDVElPTnJlZ2lvbi1tYWluY29sLTEy"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(109,133,152)",
+      "rgb(238,240,243)",
+      "rgb(13,40,68)",
+      "rgb(232,88,28)"
+    ],
+    "whitespace_ratio": 0.9496885552518217
+  },
+  "ui_events": []
+}

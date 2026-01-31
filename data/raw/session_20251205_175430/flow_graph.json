@@ -1,0 +1,241 @@
+{
+  "nodes": {
+    "https://oeru.org/": {
+      "first_seen": "2025-12-05T17:54:48.541120",
+      "title": "OERu - Free Online Courses For Students Worldwide"
+    },
+    "https://oeru.org/history/": {
+      "first_seen": "2025-12-05T17:55:22.393203",
+      "title": ""
+    },
+    "https://oeru.org/organisation-faqs/": {
+      "first_seen": "2025-12-05T17:55:33.857684",
+      "title": "Organisation FAQs | OERu"
+    },
+    "https://oeru.org/stay-connected": {
+      "first_seen": "2025-12-05T17:56:37.532857",
+      "title": ""
+    },
+    "https://oeru.org/invite/": {
+      "first_seen": "2025-12-05T17:57:32.907848",
+      "title": "Join the OERu Institutional Partnership Programme | OERu"
+    },
+    "https://oeru.org/privacy": {
+      "first_seen": "2025-12-05T17:58:21.573982",
+      "title": "Privacy Policy | OERu"
+    },
+    "https://creativecommons.org/licenses/by-sa/4.0/": {
+      "first_seen": "2025-12-05T17:58:47.468826",
+      "title": "Deed - Attribution-ShareAlike 4.0 International - Creative Commons"
+    },
+    "https://creativecommons.org/blog/": {
+      "first_seen": "2025-12-05T17:59:22.310716",
+      "title": "Blog - Creative Commons"
+    },
+    "https://creativecommons.org/category/open-culture/open-heritage/": {
+      "first_seen": "2025-12-05T17:59:45.885693",
+      "title": "Open Heritage Archives - Creative Commons"
+    },
+    "https://oeru.org/oeru-partners/the-islamia-university-of-bahawalpur/": {
+      "first_seen": "2025-12-05T18:00:48.897779",
+      "title": "The Islamia University of Bahawalpur | OERu | OERu partner"
+    },
+    "https://oeru.org/prospective-partners/": {
+      "first_seen": "2025-12-05T18:01:31.212433",
+      "title": "Prospective Partners | OERu"
+    },
+    "https://oeru.org/certhe-business/": {
+      "first_seen": "2025-12-05T18:01:48.756569",
+      "title": "Certificate Higher Education Business (OERu) | Online Study"
+    },
+    "https://oeru.org/oeru-partners/oer-foundation/creating-effective-business-presentations/": {
+      "first_seen": "2025-12-05T18:02:01.892259",
+      "title": "Creating Effective Business Presentations | Study Online | OERu"
+    },
+    "https://oeru.org/oeru-partners/": {
+      "first_seen": "2025-12-05T18:03:03.068685",
+      "title": "OERu Partners | OERu"
+    },
+    "https://oeru.org/oeru-partners/oer-foundation/writing-for-business-success/": {
+      "first_seen": "2025-12-05T18:04:18.152436",
+      "title": "Writing For Business Success | Free Online Course | OERu"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://oeru.org/",
+      "to": "https://oeru.org/history/",
+      "action": "auto",
+      "capture_id": "20251205-175518_001_auto",
+      "ts": "2025-12-05T17:55:22.393203"
+    },
+    {
+      "from": "https://oeru.org/history/",
+      "to": "https://oeru.org/organisation-faqs/",
+      "action": "auto",
+      "capture_id": "20251205-175530_002_auto",
+      "ts": "2025-12-05T17:55:33.857684"
+    },
+    {
+      "from": "https://oeru.org/organisation-faqs/",
+      "to": "https://oeru.org/organisation-faqs/",
+      "action": "auto",
+      "capture_id": "20251205-175558_003_auto",
+      "ts": "2025-12-05T17:56:01.377141"
+    },
+    {
+      "from": "https://oeru.org/organisation-faqs/",
+      "to": "https://oeru.org/organisation-faqs/",
+      "action": "auto",
+      "capture_id": "20251205-175603_004_auto",
+      "ts": "2025-12-05T17:56:07.448163"
+    },
+    {
+      "from": "https://oeru.org/organisation-faqs/",
+      "to": "https://oeru.org/organisation-faqs/",
+      "action": "auto",
+      "capture_id": "20251205-175609_005_auto",
+      "ts": "2025-12-05T17:56:13.818856"
+    },
+    {
+      "from": "https://oeru.org/organisation-faqs/",
+      "to": "https://oeru.org/stay-connected",
+      "action": "auto",
+      "capture_id": "20251205-175634_006_auto",
+      "ts": "2025-12-05T17:56:37.532857"
+    },
+    {
+      "from": "https://oeru.org/stay-connected",
+      "to": "https://oeru.org/organisation-faqs/",
+      "action": "auto",
+      "capture_id": "20251205-175650_007_auto",
+      "ts": "2025-12-05T17:56:53.788987"
+    },
+    {
+      "from": "https://oeru.org/organisation-faqs/",
+      "to": "https://oeru.org/organisation-faqs/",
+      "action": "auto",
+      "capture_id": "20251205-175723_008_auto",
+      "ts": "2025-12-05T17:57:26.858639"
+    },
+    {
+      "from": "https://oeru.org/organisation-faqs/",
+      "to": "https://oeru.org/invite/",
+      "action": "auto",
+      "capture_id": "20251205-175729_009_auto",
+      "ts": "2025-12-05T17:57:32.907848"
+    },
+    {
+      "from": "https://oeru.org/invite/",
+      "to": "https://oeru.org/stay-connected",
+      "action": "auto",
+      "capture_id": "20251205-175756_010_auto",
+      "ts": "2025-12-05T17:58:00.123355"
+    },
+    {
+      "from": "https://oeru.org/stay-connected",
+      "to": "https://oeru.org/privacy",
+      "action": "auto",
+      "capture_id": "20251205-175817_011_auto",
+      "ts": "2025-12-05T17:58:21.573982"
+    },
+    {
+      "from": "https://oeru.org/privacy",
+      "to": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "action": "auto",
+      "capture_id": "20251205-175840_012_auto",
+      "ts": "2025-12-05T17:58:47.468826"
+    },
+    {
+      "from": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "to": "https://creativecommons.org/blog/",
+      "action": "auto_click_1",
+      "capture_id": "20251205-175919_013_auto_click_1",
+      "ts": "2025-12-05T17:59:22.310716"
+    },
+    {
+      "from": "https://creativecommons.org/blog/",
+      "to": "https://creativecommons.org/category/open-culture/open-heritage/",
+      "action": "auto",
+      "capture_id": "20251205-175939_014_auto",
+      "ts": "2025-12-05T17:59:45.885693"
+    },
+    {
+      "from": "https://creativecommons.org/category/open-culture/open-heritage/",
+      "to": "https://oeru.org/",
+      "action": "auto",
+      "capture_id": "20251205-180029_015_auto",
+      "ts": "2025-12-05T18:00:36.824965"
+    },
+    {
+      "from": "https://oeru.org/",
+      "to": "https://oeru.org/oeru-partners/the-islamia-university-of-bahawalpur/",
+      "action": "auto",
+      "capture_id": "20251205-180045_016_auto",
+      "ts": "2025-12-05T18:00:48.897779"
+    },
+    {
+      "from": "https://oeru.org/oeru-partners/the-islamia-university-of-bahawalpur/",
+      "to": "https://oeru.org/prospective-partners/",
+      "action": "auto",
+      "capture_id": "20251205-180128_017_auto",
+      "ts": "2025-12-05T18:01:31.212433"
+    },
+    {
+      "from": "https://oeru.org/prospective-partners/",
+      "to": "https://oeru.org/",
+      "action": "auto",
+      "capture_id": "20251205-180139_018_auto",
+      "ts": "2025-12-05T18:01:42.987006"
+    },
+    {
+      "from": "https://oeru.org/",
+      "to": "https://oeru.org/certhe-business/",
+      "action": "auto",
+      "capture_id": "20251205-180145_019_auto",
+      "ts": "2025-12-05T18:01:48.756569"
+    },
+    {
+      "from": "https://oeru.org/certhe-business/",
+      "to": "https://oeru.org/oeru-partners/oer-foundation/creating-effective-business-presentations/",
+      "action": "auto",
+      "capture_id": "20251205-180157_020_auto",
+      "ts": "2025-12-05T18:02:01.892259"
+    },
+    {
+      "from": "https://oeru.org/oeru-partners/oer-foundation/creating-effective-business-presentations/",
+      "to": "https://oeru.org/certhe-business/",
+      "action": "auto",
+      "capture_id": "20251205-180222_021_auto",
+      "ts": "2025-12-05T18:02:25.640183"
+    },
+    {
+      "from": "https://oeru.org/certhe-business/",
+      "to": "https://oeru.org/invite/",
+      "action": "auto",
+      "capture_id": "20251205-180234_022_auto",
+      "ts": "2025-12-05T18:02:38.202516"
+    },
+    {
+      "from": "https://oeru.org/invite/",
+      "to": "https://oeru.org/oeru-partners/",
+      "action": "auto_click_0",
+      "capture_id": "20251205-180301_023_auto_click_0",
+      "ts": "2025-12-05T18:03:03.068685"
+    },
+    {
+      "from": "https://oeru.org/oeru-partners/",
+      "to": "https://oeru.org/privacy",
+      "action": "auto",
+      "capture_id": "20251205-180339_024_auto",
+      "ts": "2025-12-05T18:03:44.862865"
+    },
+    {
+      "from": "https://oeru.org/privacy",
+      "to": "https://oeru.org/oeru-partners/oer-foundation/writing-for-business-success/",
+      "action": "auto",
+      "capture_id": "20251205-180357_025_auto",
+      "ts": "2025-12-05T18:04:18.152436"
+    }
+  ]
+}

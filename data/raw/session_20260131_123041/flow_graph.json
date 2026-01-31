@@ -1,0 +1,157 @@
+{
+  "nodes": {
+    "https://edabit.com/": {
+      "first_seen": "2026-01-31T12:31:00.927679",
+      "title": "Edabit // Learn to Code with 10,000+ Interactive Challenges"
+    },
+    "https://edabit.com/challenges/swift": {
+      "first_seen": "2026-01-31T12:31:15.473528",
+      "title": "350+ Swift Practice Challenges // Edabit"
+    },
+    "https://edabit.com/docs/privacy": {
+      "first_seen": "2026-01-31T12:32:11.705267",
+      "title": "Privacy Policy // Edabit"
+    },
+    "https://edabit.com/affiliates": {
+      "first_seen": "2026-01-31T12:32:21.970870",
+      "title": "Referral Program // Edabit"
+    },
+    "https://edabit.com/shuffle": {
+      "first_seen": "2026-01-31T12:33:12.024277",
+      "title": "Shuffle // Edabit"
+    },
+    "https://edabit.com/challenges": {
+      "first_seen": "2026-01-31T12:33:42.037874",
+      "title": "10,000+ Coding Practice Challenges // Edabit"
+    },
+    "https://edabit.com/tutorial/javascript": {
+      "first_seen": "2026-01-31T12:35:38.321766",
+      "title": "The #1 JavaScript Tutorial for Beginners // Edabit"
+    },
+    "https://edabit.com/tutorial/python": {
+      "first_seen": "2026-01-31T12:41:14.317212",
+      "title": "The #1 Python Tutorial for Beginners // Edabit"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://edabit.com/",
+      "to": "https://edabit.com/challenges/swift",
+      "action": "auto",
+      "capture_id": "20260131-123111_001_auto",
+      "ts": "2026-01-31T12:31:15.473528"
+    },
+    {
+      "from": "https://edabit.com/challenges/swift",
+      "to": "https://edabit.com/docs/privacy",
+      "action": "auto",
+      "capture_id": "20260131-123205_002_auto",
+      "ts": "2026-01-31T12:32:11.705267"
+    },
+    {
+      "from": "https://edabit.com/docs/privacy",
+      "to": "https://edabit.com/docs/privacy",
+      "action": "auto_click_0",
+      "capture_id": "20260131-123207_002_auto_click_0",
+      "ts": "2026-01-31T12:32:11.717596"
+    },
+    {
+      "from": "https://edabit.com/docs/privacy",
+      "to": "https://edabit.com/affiliates",
+      "action": "auto_click_1",
+      "capture_id": "20260131-123215_004_auto_click_1",
+      "ts": "2026-01-31T12:32:21.970870"
+    },
+    {
+      "from": "https://edabit.com/affiliates",
+      "to": "https://edabit.com/affiliates",
+      "action": "auto",
+      "capture_id": "20260131-123214_004_auto",
+      "ts": "2026-01-31T12:32:21.985006"
+    },
+    {
+      "from": "https://edabit.com/affiliates",
+      "to": "https://edabit.com/shuffle",
+      "action": "auto",
+      "capture_id": "20260131-123308_006_auto",
+      "ts": "2026-01-31T12:33:12.024277"
+    },
+    {
+      "from": "https://edabit.com/shuffle",
+      "to": "https://edabit.com/shuffle",
+      "action": "auto",
+      "capture_id": "20260131-123314_007_auto",
+      "ts": "2026-01-31T12:33:17.172276"
+    },
+    {
+      "from": "https://edabit.com/shuffle",
+      "to": "https://edabit.com/challenges",
+      "action": "auto_click_2",
+      "capture_id": "20260131-123340_008_auto_click_2",
+      "ts": "2026-01-31T12:33:42.037874"
+    },
+    {
+      "from": "https://edabit.com/challenges",
+      "to": "https://edabit.com/challenges",
+      "action": "auto",
+      "capture_id": "20260131-123351_009_auto",
+      "ts": "2026-01-31T12:33:55.385245"
+    },
+    {
+      "from": "https://edabit.com/challenges",
+      "to": "https://edabit.com/challenges",
+      "action": "auto",
+      "capture_id": "20260131-123357_010_auto",
+      "ts": "2026-01-31T12:34:01.857014"
+    },
+    {
+      "from": "https://edabit.com/challenges",
+      "to": "https://edabit.com/challenges",
+      "action": "auto",
+      "capture_id": "20260131-123404_011_auto",
+      "ts": "2026-01-31T12:34:08.403189"
+    },
+    {
+      "from": "https://edabit.com/challenges",
+      "to": "https://edabit.com/affiliates",
+      "action": "auto",
+      "capture_id": "20260131-123416_012_auto",
+      "ts": "2026-01-31T12:34:20.698083"
+    },
+    {
+      "from": "https://edabit.com/affiliates",
+      "to": "https://edabit.com/docs/privacy",
+      "action": "auto",
+      "capture_id": "20260131-123441_013_auto",
+      "ts": "2026-01-31T12:34:46.604509"
+    },
+    {
+      "from": "https://edabit.com/docs/privacy",
+      "to": "https://edabit.com/affiliates",
+      "action": "auto",
+      "capture_id": "20260131-123449_014_auto",
+      "ts": "2026-01-31T12:34:55.551885"
+    },
+    {
+      "from": "https://edabit.com/affiliates",
+      "to": "https://edabit.com/tutorial/javascript",
+      "action": "auto_click_3",
+      "capture_id": "20260131-123534_015_auto_click_3",
+      "ts": "2026-01-31T12:35:38.321766"
+    },
+    {
+      "from": "https://edabit.com/tutorial/javascript",
+      "to": "https://edabit.com/tutorial/python",
+      "action": "auto_click_1",
+      "capture_id": "20260131-124109_016_auto_click_1",
+      "ts": "2026-01-31T12:41:14.317212"
+    },
+    {
+      "from": "https://edabit.com/tutorial/python",
+      "to": "https://edabit.com/tutorial/python",
+      "action": "auto",
+      "capture_id": "20260131-124114_016_auto",
+      "ts": "2026-01-31T12:41:18.609317"
+    }
+  ]
+}

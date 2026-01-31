@@ -1,0 +1,101 @@
+{
+  "nodes": {
+    "https://www.skillshare.com/en/": {
+      "first_seen": "2025-12-05T18:22:23.532930",
+      "title": "Online Classes for Creatives | Skillshare"
+    },
+    "https://www.skillshare.com/en/browse/creative-career?via=footer": {
+      "first_seen": "2025-12-05T18:23:23.106025",
+      "title": "Creative Career Classes Online | Skillshare"
+    },
+    "https://www.skillshare.com/en/careers": {
+      "first_seen": "2025-12-05T18:23:50.843332",
+      "title": "Careers at Skillshare"
+    },
+    "https://www.skillshare.com/en/community?via=tooltip": {
+      "first_seen": "2025-12-05T18:24:20.862994",
+      "title": "Community Feed | Skillshare"
+    },
+    "https://www.skillshare.com/en/one-on-one-sessions": {
+      "first_seen": "2025-12-05T18:25:02.133732",
+      "title": "1-on-1 Sessions | Skillshare"
+    },
+    "https://www.skillshare.com/en/about": {
+      "first_seen": "2025-12-05T18:25:13.598514",
+      "title": "Skillshare"
+    },
+    "https://www.skillshare.com/en/browse/ai-innovation?via=header": {
+      "first_seen": "2025-12-05T18:25:25.065859",
+      "title": "Just a moment..."
+    },
+    "https://www.skillshare.com/en/membership/checkout?via=header": {
+      "first_seen": "2025-12-05T18:26:08.925644",
+      "title": "Just a moment..."
+    }
+  },
+  "edges": [
+    {
+      "from": "https://www.skillshare.com/en/",
+      "to": "https://www.skillshare.com/en/browse/creative-career?via=footer",
+      "action": "auto",
+      "capture_id": "20251205-182310_001_auto",
+      "ts": "2025-12-05T18:23:23.106025"
+    },
+    {
+      "from": "https://www.skillshare.com/en/browse/creative-career?via=footer",
+      "to": "https://www.skillshare.com/en/browse/creative-career?via=footer",
+      "action": "auto_click_2",
+      "capture_id": "20251205-182326_002_auto_click_2",
+      "ts": "2025-12-05T18:23:28.300122"
+    },
+    {
+      "from": "https://www.skillshare.com/en/browse/creative-career?via=footer",
+      "to": "https://www.skillshare.com/en/careers",
+      "action": "auto",
+      "capture_id": "20251205-182345_003_auto",
+      "ts": "2025-12-05T18:23:50.843332"
+    },
+    {
+      "from": "https://www.skillshare.com/en/careers",
+      "to": "https://www.skillshare.com/en/community?via=tooltip",
+      "action": "auto",
+      "capture_id": "20251205-182414_004_auto",
+      "ts": "2025-12-05T18:24:20.862994"
+    },
+    {
+      "from": "https://www.skillshare.com/en/community?via=tooltip",
+      "to": "https://www.skillshare.com/en/one-on-one-sessions",
+      "action": "auto",
+      "capture_id": "20251205-182439_005_auto",
+      "ts": "2025-12-05T18:25:02.133732"
+    },
+    {
+      "from": "https://www.skillshare.com/en/one-on-one-sessions",
+      "to": "https://www.skillshare.com/en/about",
+      "action": "auto",
+      "capture_id": "20251205-182509_006_auto",
+      "ts": "2025-12-05T18:25:13.598514"
+    },
+    {
+      "from": "https://www.skillshare.com/en/about",
+      "to": "https://www.skillshare.com/en/browse/ai-innovation?via=header",
+      "action": "auto",
+      "capture_id": "20251205-182522_007_auto",
+      "ts": "2025-12-05T18:25:25.065859"
+    },
+    {
+      "from": "https://www.skillshare.com/en/browse/ai-innovation?via=header",
+      "to": "https://www.skillshare.com/en/about",
+      "action": "auto",
+      "capture_id": "20251205-182555_008_auto",
+      "ts": "2025-12-05T18:25:59.214270"
+    },
+    {
+      "from": "https://www.skillshare.com/en/about",
+      "to": "https://www.skillshare.com/en/membership/checkout?via=header",
+      "action": "auto",
+      "capture_id": "20251205-182601_009_auto",
+      "ts": "2025-12-05T18:26:08.925644"
+    }
+  ]
+}

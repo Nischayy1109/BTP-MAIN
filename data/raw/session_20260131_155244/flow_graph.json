@@ -1,0 +1,35 @@
+{
+  "nodes": {
+    "https://www.datacamp.com/": {
+      "first_seen": "2026-01-31T15:52:53.267182",
+      "title": "Learn Data Science and AI Online | DataCamp"
+    },
+    "https://www.datacamp.com/affiliates": {
+      "first_seen": "2026-01-31T15:53:21.326828",
+      "title": "Affiliate Program | DataCamp"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://www.datacamp.com/",
+      "to": "https://www.datacamp.com/affiliates",
+      "action": "auto",
+      "capture_id": "20260131-155315_001_auto",
+      "ts": "2026-01-31T15:53:21.326828"
+    },
+    {
+      "from": "https://www.datacamp.com/affiliates",
+      "to": "https://www.datacamp.com/affiliates",
+      "action": "auto",
+      "capture_id": "20260131-155345_002_auto",
+      "ts": "2026-01-31T15:53:54.707797"
+    },
+    {
+      "from": "https://www.datacamp.com/affiliates",
+      "to": "https://www.datacamp.com/affiliates",
+      "action": "auto_click_0",
+      "capture_id": "20260131-155349_002_auto_click_0",
+      "ts": "2026-01-31T15:53:54.718626"
+    }
+  ]
+}

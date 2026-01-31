@@ -1,0 +1,423 @@
+{
+  "nodes": {
+    "https://www.funbrain.com/": {
+      "first_seen": "2026-01-31T13:29:31.318784",
+      "title": "Games, Videos, and Books for Kids - Funbrain"
+    },
+    "https://www.funbrain.com/games/desert-dive": {
+      "first_seen": "2026-01-31T13:29:48.374520",
+      "title": "Desert Dive - a game on Funbrain"
+    },
+    "https://www.funbrain.com/books": {
+      "first_seen": "2026-01-31T13:30:21.335905",
+      "title": "Online Books for Kids - Funbrain"
+    },
+    "https://www.funbrain.com/terms-of-use": {
+      "first_seen": "2026-01-31T13:30:28.527283",
+      "title": "Terms of Use - Funbrain"
+    },
+    "https://www.funbrain.com/grade/2": {
+      "first_seen": "2026-01-31T13:30:48.131229",
+      "title": "Games, Books, and Videos for Kids in Grade 2 - Funbrain"
+    },
+    "https://www.funbrain.com/books/eugenia-lincoln-and-the-unexpected-package/page/1": {
+      "first_seen": "2026-01-31T13:30:54.015042",
+      "title": "Eugenia Lincoln and the Unexpected Package - a book on Funbrain"
+    },
+    "https://www.funbrain.com/privacy-policy": {
+      "first_seen": "2026-01-31T13:31:06.815384",
+      "title": "Privacy Policy - Funbrain"
+    },
+    "https://www.funbrain.com/games": {
+      "first_seen": "2026-01-31T13:33:30.991012",
+      "title": "Online Games for Kids - Funbrain"
+    },
+    "https://www.funbrain.com/about": {
+      "first_seen": "2026-01-31T13:34:04.530905",
+      "title": "About Funbrain - Funbrain"
+    },
+    "https://www.funbrain.com/grade/5": {
+      "first_seen": "2026-01-31T13:34:10.042682",
+      "title": "Games, Books, and Videos for Kids in Grade 5 - Funbrain"
+    },
+    "https://www.funbrain.com/games/when-pigs-fly": {
+      "first_seen": "2026-01-31T13:35:01.547347",
+      "title": "When Pigs Fly - a game on Funbrain"
+    },
+    "https://www.funbrain.com/grade/8": {
+      "first_seen": "2026-01-31T13:35:12.834841",
+      "title": "Games, Books, and Videos for Kids in Grade 8 - Funbrain"
+    },
+    "https://www.funbrain.com/books/diary-of-a-wimpy-kid/page/1": {
+      "first_seen": "2026-01-31T13:35:23.566142",
+      "title": "Diary of a Wimpy Kid - a book on Funbrain"
+    },
+    "https://www.funbrain.com/grade/3": {
+      "first_seen": "2026-01-31T13:36:21.213634",
+      "title": "Games, Books, and Videos for Kids in Grade 2 - Funbrain"
+    },
+    "https://www.funbrain.com/videos": {
+      "first_seen": "2026-01-31T13:37:22.165081",
+      "title": "Online Videos for Kids - Funbrain"
+    },
+    "https://www.funbrain.com/videos/highlights-every-day/did-you-know-jupiter-and-saturn": {
+      "first_seen": "2026-01-31T13:37:56.599674",
+      "title": "Highlights Kids: Did You Know: Jupiter and Saturn - a video on Funbrain"
+    },
+    "https://www.funbrain.com/videos/highlights-every-day/brain-play--smell-and-memory": {
+      "first_seen": "2026-01-31T13:38:30.395040",
+      "title": "Highlights Kids: Brain Play: Smell and Memory - a video on Funbrain"
+    },
+    "https://www.funbrain.com/videos/miraculous-tales-of-ladybug--cat-noir/marinette-and-adrien": {
+      "first_seen": "2026-01-31T13:38:57.108630",
+      "title": "Miraculous: Tales of Ladybug & Cat Noir: Marinette and Adrien - a video on Funbrain"
+    },
+    "https://www.funbrain.com/videos/problem-solved/how-to-get-a-higher-allowance": {
+      "first_seen": "2026-01-31T13:39:27.267748",
+      "title": "Problem Solved: How To Get A Higher Allowance - a video on Funbrain"
+    },
+    "https://www.funbrain.com/videos/problem-solved/getting-called-on-in-class": {
+      "first_seen": "2026-01-31T13:40:02.105589",
+      "title": "Problem Solved: Getting Called On In Class - a video on Funbrain"
+    },
+    "https://www.funbrain.com/videos/kidz-bop/behind-the-scenes-with-ashlynn": {
+      "first_seen": "2026-01-31T13:41:05.582165",
+      "title": "Kidz Bop: Behind The Scenes with Ashlynn - a video on Funbrain"
+    },
+    "https://www.funbrain.com/videos/best-bugs-forever/armour-plated-louse_mqJ0": {
+      "first_seen": "2026-01-31T13:41:57.422544",
+      "title": "Best Bugs Forever: Armour Plated Louse - a video on Funbrain"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://www.funbrain.com/",
+      "to": "https://www.funbrain.com/games/desert-dive",
+      "action": "auto",
+      "capture_id": "20260131-132943_001_auto",
+      "ts": "2026-01-31T13:29:48.374520"
+    },
+    {
+      "from": "https://www.funbrain.com/games/desert-dive",
+      "to": "https://www.funbrain.com/games/desert-dive",
+      "action": "auto_click_0",
+      "capture_id": "20260131-132945_001_auto_click_0",
+      "ts": "2026-01-31T13:29:48.388026"
+    },
+    {
+      "from": "https://www.funbrain.com/games/desert-dive",
+      "to": "https://www.funbrain.com/books",
+      "action": "auto",
+      "capture_id": "20260131-133018_003_auto",
+      "ts": "2026-01-31T13:30:21.335905"
+    },
+    {
+      "from": "https://www.funbrain.com/books",
+      "to": "https://www.funbrain.com/terms-of-use",
+      "action": "auto",
+      "capture_id": "20260131-133023_004_auto",
+      "ts": "2026-01-31T13:30:28.527283"
+    },
+    {
+      "from": "https://www.funbrain.com/terms-of-use",
+      "to": "https://www.funbrain.com/grade/2",
+      "action": "auto",
+      "capture_id": "20260131-133041_005_auto",
+      "ts": "2026-01-31T13:30:48.131229"
+    },
+    {
+      "from": "https://www.funbrain.com/grade/2",
+      "to": "https://www.funbrain.com/books/eugenia-lincoln-and-the-unexpected-package/page/1",
+      "action": "auto",
+      "capture_id": "20260131-133050_006_auto",
+      "ts": "2026-01-31T13:30:54.015042"
+    },
+    {
+      "from": "https://www.funbrain.com/books/eugenia-lincoln-and-the-unexpected-package/page/1",
+      "to": "https://www.funbrain.com/privacy-policy",
+      "action": "auto",
+      "capture_id": "20260131-133056_007_auto",
+      "ts": "2026-01-31T13:31:06.815384"
+    },
+    {
+      "from": "https://www.funbrain.com/privacy-policy",
+      "to": "https://www.funbrain.com/books",
+      "action": "auto_click_0",
+      "capture_id": "20260131-133210_008_auto_click_0",
+      "ts": "2026-01-31T13:32:16.981860"
+    },
+    {
+      "from": "https://www.funbrain.com/books",
+      "to": "https://www.funbrain.com/books",
+      "action": "auto_click_2",
+      "capture_id": "20260131-133221_009_auto_click_2",
+      "ts": "2026-01-31T13:32:30.236355"
+    },
+    {
+      "from": "https://www.funbrain.com/books",
+      "to": "https://www.funbrain.com/games",
+      "action": "auto",
+      "capture_id": "20260131-133322_010_auto",
+      "ts": "2026-01-31T13:33:30.991012"
+    },
+    {
+      "from": "https://www.funbrain.com/games",
+      "to": "https://www.funbrain.com/about",
+      "action": "auto",
+      "capture_id": "20260131-133401_011_auto",
+      "ts": "2026-01-31T13:34:04.530905"
+    },
+    {
+      "from": "https://www.funbrain.com/about",
+      "to": "https://www.funbrain.com/grade/5",
+      "action": "auto",
+      "capture_id": "20260131-133407_012_auto",
+      "ts": "2026-01-31T13:34:10.042682"
+    },
+    {
+      "from": "https://www.funbrain.com/grade/5",
+      "to": "https://www.funbrain.com/privacy-policy",
+      "action": "auto",
+      "capture_id": "20260131-133429_013_auto",
+      "ts": "2026-01-31T13:34:39.659659"
+    },
+    {
+      "from": "https://www.funbrain.com/privacy-policy",
+      "to": "https://www.funbrain.com/games/when-pigs-fly",
+      "action": "auto",
+      "capture_id": "20260131-133452_014_auto",
+      "ts": "2026-01-31T13:35:01.547347"
+    },
+    {
+      "from": "https://www.funbrain.com/games/when-pigs-fly",
+      "to": "https://www.funbrain.com/grade/2",
+      "action": "auto",
+      "capture_id": "20260131-133504_015_auto",
+      "ts": "2026-01-31T13:35:07.192360"
+    },
+    {
+      "from": "https://www.funbrain.com/grade/2",
+      "to": "https://www.funbrain.com/grade/8",
+      "action": "auto",
+      "capture_id": "20260131-133509_016_auto",
+      "ts": "2026-01-31T13:35:12.834841"
+    },
+    {
+      "from": "https://www.funbrain.com/grade/8",
+      "to": "https://www.funbrain.com/grade/8",
+      "action": "auto_click_2",
+      "capture_id": "20260131-133515_017_auto_click_2",
+      "ts": "2026-01-31T13:35:16.493595"
+    },
+    {
+      "from": "https://www.funbrain.com/grade/8",
+      "to": "https://www.funbrain.com/books/diary-of-a-wimpy-kid/page/1",
+      "action": "auto",
+      "capture_id": "20260131-133520_018_auto",
+      "ts": "2026-01-31T13:35:23.566142"
+    },
+    {
+      "from": "https://www.funbrain.com/books/diary-of-a-wimpy-kid/page/1",
+      "to": "https://www.funbrain.com/terms-of-use",
+      "action": "auto",
+      "capture_id": "20260131-133537_019_auto",
+      "ts": "2026-01-31T13:35:42.750921"
+    },
+    {
+      "from": "https://www.funbrain.com/terms-of-use",
+      "to": "https://www.funbrain.com/books/diary-of-a-wimpy-kid/page/1",
+      "action": "auto",
+      "capture_id": "20260131-133545_020_auto",
+      "ts": "2026-01-31T13:35:52.001080"
+    },
+    {
+      "from": "https://www.funbrain.com/books/diary-of-a-wimpy-kid/page/1",
+      "to": "https://www.funbrain.com/grade/3",
+      "action": "auto",
+      "capture_id": "20260131-133617_021_auto",
+      "ts": "2026-01-31T13:36:21.213634"
+    },
+    {
+      "from": "https://www.funbrain.com/grade/3",
+      "to": "https://www.funbrain.com/grade/3",
+      "action": "auto_click_3",
+      "capture_id": "20260131-133625_022_auto_click_3",
+      "ts": "2026-01-31T13:36:26.325178"
+    },
+    {
+      "from": "https://www.funbrain.com/grade/3",
+      "to": "https://www.funbrain.com/games/when-pigs-fly",
+      "action": "auto",
+      "capture_id": "20260131-133708_023_auto",
+      "ts": "2026-01-31T13:37:11.256371"
+    },
+    {
+      "from": "https://www.funbrain.com/games/when-pigs-fly",
+      "to": "https://www.funbrain.com/videos",
+      "action": "auto",
+      "capture_id": "20260131-133719_024_auto",
+      "ts": "2026-01-31T13:37:22.165081"
+    },
+    {
+      "from": "https://www.funbrain.com/videos",
+      "to": "https://www.funbrain.com/videos",
+      "action": "auto_click_3",
+      "capture_id": "20260131-133725_025_auto_click_3",
+      "ts": "2026-01-31T13:37:26.845968"
+    },
+    {
+      "from": "https://www.funbrain.com/videos",
+      "to": "https://www.funbrain.com/videos/highlights-every-day/did-you-know-jupiter-and-saturn",
+      "action": "auto",
+      "capture_id": "20260131-133752_026_auto",
+      "ts": "2026-01-31T13:37:56.599674"
+    },
+    {
+      "from": "https://www.funbrain.com/videos/highlights-every-day/did-you-know-jupiter-and-saturn",
+      "to": "https://www.funbrain.com/videos/highlights-every-day/brain-play--smell-and-memory",
+      "action": "auto",
+      "capture_id": "20260131-133826_027_auto",
+      "ts": "2026-01-31T13:38:30.395040"
+    },
+    {
+      "from": "https://www.funbrain.com/videos/highlights-every-day/brain-play--smell-and-memory",
+      "to": "https://www.funbrain.com/videos/highlights-every-day/brain-play--smell-and-memory",
+      "action": "auto",
+      "capture_id": "20260131-133832_028_auto",
+      "ts": "2026-01-31T13:38:36.481789"
+    },
+    {
+      "from": "https://www.funbrain.com/videos/highlights-every-day/brain-play--smell-and-memory",
+      "to": "https://www.funbrain.com/videos/highlights-every-day/brain-play--smell-and-memory",
+      "action": "auto",
+      "capture_id": "20260131-133838_029_auto",
+      "ts": "2026-01-31T13:38:43.576152"
+    },
+    {
+      "from": "https://www.funbrain.com/videos/highlights-every-day/brain-play--smell-and-memory",
+      "to": "https://www.funbrain.com/videos/miraculous-tales-of-ladybug--cat-noir/marinette-and-adrien",
+      "action": "auto",
+      "capture_id": "20260131-133852_030_auto",
+      "ts": "2026-01-31T13:38:57.108630"
+    },
+    {
+      "from": "https://www.funbrain.com/videos/miraculous-tales-of-ladybug--cat-noir/marinette-and-adrien",
+      "to": "https://www.funbrain.com/videos/problem-solved/how-to-get-a-higher-allowance",
+      "action": "auto_click_0",
+      "capture_id": "20260131-133924_031_auto_click_0",
+      "ts": "2026-01-31T13:39:27.267748"
+    },
+    {
+      "from": "https://www.funbrain.com/videos/problem-solved/how-to-get-a-higher-allowance",
+      "to": "https://www.funbrain.com/videos/problem-solved/how-to-get-a-higher-allowance",
+      "action": "auto_click_1",
+      "capture_id": "20260131-133931_032_auto_click_1",
+      "ts": "2026-01-31T13:39:34.187793"
+    },
+    {
+      "from": "https://www.funbrain.com/videos/problem-solved/how-to-get-a-higher-allowance",
+      "to": "https://www.funbrain.com/videos/problem-solved/getting-called-on-in-class",
+      "action": "auto",
+      "capture_id": "20260131-133957_033_auto",
+      "ts": "2026-01-31T13:40:02.105589"
+    },
+    {
+      "from": "https://www.funbrain.com/videos/problem-solved/getting-called-on-in-class",
+      "to": "https://www.funbrain.com/videos/problem-solved/getting-called-on-in-class",
+      "action": "auto",
+      "capture_id": "20260131-134004_034_auto",
+      "ts": "2026-01-31T13:40:08.610052"
+    },
+    {
+      "from": "https://www.funbrain.com/videos/problem-solved/getting-called-on-in-class",
+      "to": "https://www.funbrain.com/videos/miraculous-tales-of-ladybug--cat-noir/marinette-and-adrien",
+      "action": "auto",
+      "capture_id": "20260131-134030_035_auto",
+      "ts": "2026-01-31T13:40:33.972034"
+    },
+    {
+      "from": "https://www.funbrain.com/videos/miraculous-tales-of-ladybug--cat-noir/marinette-and-adrien",
+      "to": "https://www.funbrain.com/videos/miraculous-tales-of-ladybug--cat-noir/marinette-and-adrien",
+      "action": "auto",
+      "capture_id": "20260131-134036_036_auto",
+      "ts": "2026-01-31T13:40:39.806122"
+    },
+    {
+      "from": "https://www.funbrain.com/videos/miraculous-tales-of-ladybug--cat-noir/marinette-and-adrien",
+      "to": "https://www.funbrain.com/videos/kidz-bop/behind-the-scenes-with-ashlynn",
+      "action": "auto",
+      "capture_id": "20260131-134101_037_auto",
+      "ts": "2026-01-31T13:41:05.582165"
+    },
+    {
+      "from": "https://www.funbrain.com/videos/kidz-bop/behind-the-scenes-with-ashlynn",
+      "to": "https://www.funbrain.com/videos/kidz-bop/behind-the-scenes-with-ashlynn",
+      "action": "auto",
+      "capture_id": "20260131-134114_038_auto",
+      "ts": "2026-01-31T13:41:18.342675"
+    },
+    {
+      "from": "https://www.funbrain.com/videos/kidz-bop/behind-the-scenes-with-ashlynn",
+      "to": "https://www.funbrain.com/videos/miraculous-tales-of-ladybug--cat-noir/marinette-and-adrien",
+      "action": "auto",
+      "capture_id": "20260131-134120_039_auto",
+      "ts": "2026-01-31T13:41:24.268283"
+    },
+    {
+      "from": "https://www.funbrain.com/videos/miraculous-tales-of-ladybug--cat-noir/marinette-and-adrien",
+      "to": "https://www.funbrain.com/videos/miraculous-tales-of-ladybug--cat-noir/marinette-and-adrien",
+      "action": "auto_click_0",
+      "capture_id": "20260131-134127_040_auto_click_0",
+      "ts": "2026-01-31T13:41:28.557191"
+    },
+    {
+      "from": "https://www.funbrain.com/videos/miraculous-tales-of-ladybug--cat-noir/marinette-and-adrien",
+      "to": "https://www.funbrain.com/videos/miraculous-tales-of-ladybug--cat-noir/marinette-and-adrien",
+      "action": "auto",
+      "capture_id": "20260131-134132_041_auto",
+      "ts": "2026-01-31T13:41:36.987233"
+    },
+    {
+      "from": "https://www.funbrain.com/videos/miraculous-tales-of-ladybug--cat-noir/marinette-and-adrien",
+      "to": "https://www.funbrain.com/videos/miraculous-tales-of-ladybug--cat-noir/marinette-and-adrien",
+      "action": "auto",
+      "capture_id": "20260131-134146_042_auto",
+      "ts": "2026-01-31T13:41:50.329650"
+    },
+    {
+      "from": "https://www.funbrain.com/videos/miraculous-tales-of-ladybug--cat-noir/marinette-and-adrien",
+      "to": "https://www.funbrain.com/videos/best-bugs-forever/armour-plated-louse_mqJ0",
+      "action": "auto",
+      "capture_id": "20260131-134152_043_auto",
+      "ts": "2026-01-31T13:41:57.422544"
+    },
+    {
+      "from": "https://www.funbrain.com/videos/best-bugs-forever/armour-plated-louse_mqJ0",
+      "to": "https://www.funbrain.com/videos/best-bugs-forever/armour-plated-louse_mqJ0",
+      "action": "auto_click_2",
+      "capture_id": "20260131-134205_044_auto_click_2",
+      "ts": "2026-01-31T13:42:09.063564"
+    },
+    {
+      "from": "https://www.funbrain.com/videos/best-bugs-forever/armour-plated-louse_mqJ0",
+      "to": "https://www.funbrain.com/games",
+      "action": "auto_click_3",
+      "capture_id": "20260131-134214_045_auto_click_3",
+      "ts": "2026-01-31T13:42:17.082771"
+    },
+    {
+      "from": "https://www.funbrain.com/games",
+      "to": "https://www.funbrain.com/videos/best-bugs-forever/armour-plated-louse_mqJ0",
+      "action": "auto",
+      "capture_id": "20260131-134225_046_auto",
+      "ts": "2026-01-31T13:42:30.017475"
+    },
+    {
+      "from": "https://www.funbrain.com/videos/best-bugs-forever/armour-plated-louse_mqJ0",
+      "to": "https://www.funbrain.com/videos/best-bugs-forever/armour-plated-louse_mqJ0",
+      "action": "auto",
+      "capture_id": "20260131-134241_047_auto",
+      "ts": "2026-01-31T13:42:46.427934"
+    }
+  ]
+}

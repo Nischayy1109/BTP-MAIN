@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_170741",
+  "capture_id": "20260131-173249_078_auto",
+  "timestamp": "2026-01-31T17:32:56.001045",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.684)",
+  "sequence": 78,
+  "page": {
+    "url": "https://learn.saylor.org/mod/page/view.php?id=98351",
+    "title": "ENGL101: Pathos | Saylor Academy | Saylor Academy",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+    "timestamp": "2026-01-31T17:32:52.184644",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(250,251,252)",
+      "rgb(24,49,64)",
+      "rgb(218,220,223)",
+      "rgb(67,88,100)"
+    ],
+    "whitespace_ratio": 0.9614085294453525
+  },
+  "ui_events": []
+}

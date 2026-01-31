@@ -1,0 +1,39 @@
+{
+  "nodes": {
+    "https://www.linkedin.com/learning": {
+      "first_seen": "2025-12-05T18:46:47.892787",
+      "title": "LinkedIn Learning: Online Training Courses & Skill Building"
+    },
+    "https://www.linkedin.com/learning/topics/generative-ai?upsellOrderOrigin=default_guest_learning&trk=homepage-learning": {
+      "first_seen": "2025-12-05T18:47:10.636679",
+      "title": "Generative AI Online Training Courses | LinkedIn Learning, formerly Lynda.com"
+    },
+    "https://www.linkedin.com/legal/user-agreement?trk=content_footer-user-agreement": {
+      "first_seen": "2025-12-05T18:55:39.684368",
+      "title": "User Agreement | LinkedIn"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://www.linkedin.com/learning",
+      "to": "https://www.linkedin.com/learning",
+      "action": "auto",
+      "capture_id": "20251205-184655_001_auto",
+      "ts": "2025-12-05T18:47:02.452724"
+    },
+    {
+      "from": "https://www.linkedin.com/learning",
+      "to": "https://www.linkedin.com/learning/topics/generative-ai?upsellOrderOrigin=default_guest_learning&trk=homepage-learning",
+      "action": "auto",
+      "capture_id": "20251205-184704_002_auto",
+      "ts": "2025-12-05T18:47:10.636679"
+    },
+    {
+      "from": "https://www.linkedin.com/learning/topics/generative-ai?upsellOrderOrigin=default_guest_learning&trk=homepage-learning",
+      "to": "https://www.linkedin.com/legal/user-agreement?trk=content_footer-user-agreement",
+      "action": "auto",
+      "capture_id": "20251205-185457_003_auto",
+      "ts": "2025-12-05T18:55:39.684368"
+    }
+  ]
+}

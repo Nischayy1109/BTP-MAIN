@@ -1,0 +1,1339 @@
+{
+  "session_id": "session_20260131_132921",
+  "capture_id": "20260131-133041_005_auto",
+  "timestamp": "2026-01-31T13:30:48.126506",
+  "label": "auto",
+  "manual": false,
+  "reason": "Visual changed (sim=0.601)",
+  "sequence": 5,
+  "page": {
+    "url": "https://www.funbrain.com/grade/2",
+    "title": "Games, Books, and Videos for Kids in Grade 2 - Funbrain",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSU2l0ZUhlYWRlckgxU2l0ZUhl",
+  "dom": {
+    "timestamp": "2026-01-31T08:00:43.349Z",
+    "url": "https://www.funbrain.com/grade/2",
+    "title": "Games, Books, and Videos for Kids in Grade 2 - Funbrain",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 360
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "FunbrainFunbrain Logo",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Word Derby",
+        "fontSize": "26px"
+      }
+    ],
+    "interactive_count": 29,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": "FunbrainFunbrain Logo",
+        "placeholder": null,
+        "visible": true,
+        "x": 18,
+        "y": 42,
+        "width": 300,
+        "height": 45,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "32px",
+          "fontFamily": "Poppins",
+          "color": "rgb(33, 119, 114)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "SiteNav__link",
+          "for-games"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/games",
+        "text": "Game Controller IconGames",
+        "placeholder": null,
+        "visible": true,
+        "x": 668,
+        "y": 21,
+        "width": 62,
+        "height": 46,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(122, 179, 178)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "SiteNav__link",
+          "for-books"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/books",
+        "text": "Book IconReading",
+        "placeholder": null,
+        "visible": true,
+        "x": 762,
+        "y": 21,
+        "width": 78,
+        "height": 46,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(244, 143, 74)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "SiteNav__link",
+          "for-videos"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/videos",
+        "text": "Video IconVideos",
+        "placeholder": null,
+        "visible": true,
+        "x": 872,
+        "y": 21,
+        "width": 65,
+        "height": 46,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(171, 136, 191)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "SiteNav__link",
+          "for-pre-k-and-k-playground"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/pre-k-and-k-playground",
+        "text": "Playground IconPlayground",
+        "placeholder": null,
+        "visible": true,
+        "x": 969,
+        "y": 21,
+        "width": 120,
+        "height": 46,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(170, 190, 83)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "SiteNav__link",
+          "for-math-zone"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/math-zone",
+        "text": "Math IconMath Zone",
+        "placeholder": null,
+        "visible": true,
+        "x": 1122,
+        "y": 21,
+        "width": 103,
+        "height": 46,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(102, 162, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "SiteNav__link",
+          "for-search"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/search",
+        "text": "Search Icon .search-0{clip-path:url(#SVGID_2_);fill:#D0D2D3;} .search-1{clip-pat",
+        "placeholder": null,
+        "visible": true,
+        "x": 1257,
+        "y": 21,
+        "width": 71,
+        "height": 46,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(208, 210, 211)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button",
+          "Button--with-action",
+          "Button--hero",
+          "GradeHero__button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/games/word-derby",
+        "text": "Game controller iconPlay NowArrow icon",
+        "placeholder": null,
+        "visible": true,
+        "x": 363,
+        "y": -65,
+        "width": 181,
+        "height": 48,
+        "zIndex": "1000",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(31, 28, 26)",
+          "backgroundColor": "rgb(70, 204, 197)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/books/eugenia-lincoln-and-the-unexpected-package",
+        "text": "1–4Eugenia Lincoln and the Unexpected Package",
+        "placeholder": null,
+        "visible": true,
+        "x": 52,
+        "y": 116,
+        "width": 184,
+        "height": 186,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(33, 119, 114)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/books/eugenia-lincoln-and-the-unexpected-package",
+        "text": "Book iconRead",
+        "placeholder": null,
+        "visible": true,
+        "x": 151,
+        "y": 302,
+        "width": 74,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Poppins",
+          "color": "rgb(31, 28, 26)",
+          "backgroundColor": "rgb(70, 204, 197)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/games/math-baseball",
+        "text": "1–5Math Baseball",
+        "placeholder": null,
+        "visible": true,
+        "x": 255,
+        "y": 116,
+        "width": 184,
+        "height": 186,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(33, 119, 114)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/games/math-baseball",
+        "text": "Game controller iconPlay",
+        "placeholder": null,
+        "visible": true,
+        "x": 355,
+        "y": 302,
+        "width": 72,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Poppins",
+          "color": "rgb(31, 28, 26)",
+          "backgroundColor": "rgb(70, 204, 197)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/games/word-derby",
+        "text": "1–3Word Derby",
+        "placeholder": null,
+        "visible": true,
+        "x": 458,
+        "y": 116,
+        "width": 184,
+        "height": 186,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(33, 119, 114)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/games/word-derby",
+        "text": "Game controller iconPlay",
+        "placeholder": null,
+        "visible": true,
+        "x": 558,
+        "y": 302,
+        "width": 72,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Poppins",
+          "color": "rgb(31, 28, 26)",
+          "backgroundColor": "rgb(70, 204, 197)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/videos/papa-cloudy/papa-cloudys-laundromat",
+        "text": "Video Play IconAll GradesPapa Cloudy's Laundromat",
+        "placeholder": null,
+        "visible": true,
+        "x": 661,
+        "y": 116,
+        "width": 184,
+        "height": 186,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(33, 119, 114)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/videos/papa-cloudy/papa-cloudys-laundromat",
+        "text": "Video iconWatch",
+        "placeholder": null,
+        "visible": true,
+        "x": 744,
+        "y": 302,
+        "width": 88,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Poppins",
+          "color": "rgb(31, 28, 26)",
+          "backgroundColor": "rgb(70, 204, 197)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/books/fowl-play",
+        "text": "K–3Fowl Play",
+        "placeholder": null,
+        "visible": true,
+        "x": 52,
+        "y": 398,
+        "width": 184,
+        "height": 186,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(33, 119, 114)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/books/fowl-play",
+        "text": "Book iconRead",
+        "placeholder": null,
+        "visible": true,
+        "x": 151,
+        "y": 584,
+        "width": 74,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Poppins",
+          "color": "rgb(31, 28, 26)",
+          "backgroundColor": "rgb(70, 204, 197)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/books/soccer-school-season-1-where-soccer-explains-rules-the-world",
+        "text": "2–5Soccer School Season 1: Where Soccer Explains…",
+        "placeholder": null,
+        "visible": true,
+        "x": 255,
+        "y": 398,
+        "width": 184,
+        "height": 186,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(33, 119, 114)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/books/soccer-school-season-1-where-soccer-explains-rules-the-world",
+        "text": "Book iconRead",
+        "placeholder": null,
+        "visible": true,
+        "x": 353,
+        "y": 584,
+        "width": 74,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Poppins",
+          "color": "rgb(31, 28, 26)",
+          "backgroundColor": "rgb(70, 204, 197)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button",
+          "Button--menu"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Menu",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(31, 28, 26)",
+          "backgroundColor": "rgb(70, 204, 197)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "LoadMore"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Down ArrowLoad MoreDown Arrow",
+        "placeholder": null,
+        "visible": true,
+        "x": 52,
+        "y": 1134,
+        "width": 922,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(31, 28, 26)",
+          "backgroundColor": "rgb(244, 143, 74)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Games",
+        "placeholder": null,
+        "visible": true,
+        "x": 668,
+        "y": 49,
+        "width": 62,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(122, 179, 178)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Reading",
+        "placeholder": null,
+        "visible": true,
+        "x": 762,
+        "y": 49,
+        "width": 78,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(244, 143, 74)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Videos",
+        "placeholder": null,
+        "visible": true,
+        "x": 872,
+        "y": 49,
+        "width": 65,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(171, 136, 191)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Playground",
+        "placeholder": null,
+        "visible": true,
+        "x": 969,
+        "y": 49,
+        "width": 120,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(170, 190, 83)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Math Zone",
+        "placeholder": null,
+        "visible": true,
+        "x": 1122,
+        "y": 49,
+        "width": 103,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(102, 162, 204)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Search",
+        "placeholder": null,
+        "visible": true,
+        "x": 1257,
+        "y": 49,
+        "width": 71,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(208, 210, 211)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "LoadMore__label"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Load More",
+        "placeholder": null,
+        "visible": true,
+        "x": 452,
+        "y": 1150,
+        "width": 122,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Poppins",
+          "color": "rgb(31, 28, 26)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 16,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 671,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 2
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 1042,
+      "wordCount": 178
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "FunbrainFunbrain Logo"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "Button",
+          "Button--menu"
+        ],
+        "text": "Menu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "SiteNav__link",
+          "for-games"
+        ],
+        "text": "Game Controller IconGames"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "SiteNav__link",
+          "for-books"
+        ],
+        "text": "Book IconReading"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "SiteNav__link",
+          "for-videos"
+        ],
+        "text": "Video IconVideos"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "SiteNav__link",
+          "for-pre-k-and-k-playground"
+        ],
+        "text": "Playground IconPlayground"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "SiteNav__link",
+          "for-math-zone"
+        ],
+        "text": "Math IconMath Zone"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "SiteNav__link",
+          "for-search"
+        ],
+        "text": "Search Icon .search-0{clip-path:url(#SVG"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button",
+          "Button--with-action",
+          "Button--hero"
+        ],
+        "text": "Game controller iconPlay NowArrow icon"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "1–4Eugenia Lincoln and the Unexpected Pa"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button"
+        ],
+        "text": "Book iconRead"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "1–5Math Baseball"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button"
+        ],
+        "text": "Game controller iconPlay"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "1–3Word Derby"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button"
+        ],
+        "text": "Game controller iconPlay"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Video Play IconAll GradesPapa Cloudy's L"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button"
+        ],
+        "text": "Video iconWatch"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "K–3Fowl Play"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button"
+        ],
+        "text": "Book iconRead"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "2–5Soccer School Season 1: Where Soccer "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button"
+        ],
+        "text": "Book iconRead"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "1–4Stink and the Incredible Super-Galact"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button"
+        ],
+        "text": "Book iconRead"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "K–3Owl & The Pussycat"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button"
+        ],
+        "text": "Book iconRead"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "2–5Julius Zebra: Rumble with the Romans!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button"
+        ],
+        "text": "Book iconRead"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "2–5Soccer School Season 2: Where Soccer "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button"
+        ],
+        "text": "Book iconRead"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "1–4Francine Poulet Meets the Ghost Racco"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button"
+        ],
+        "text": "Book iconRead"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "1–4Leroy Ninker Saddles Up"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button"
+        ],
+        "text": "Book iconRead"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "2–5Julius Zebra: Bundle with the Britons"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button"
+        ],
+        "text": "Book iconRead"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "1–4Stink and the World's Worst Super-Sti"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button"
+        ],
+        "text": "Book iconRead"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "2–5Smashie McPerter and the Mystery of R"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button"
+        ],
+        "text": "Book iconRead"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "1–4Stink and the Great Guinea Pig Expres"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "Button"
+        ],
+        "text": "Book iconRead"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "LoadMore"
+        ],
+        "text": "Down ArrowLoad MoreDown Arrow"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Pre-K & Kindergarten"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "1st Grade"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "active"
+        ],
+        "text": "2nd Grade"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "3rd Grade"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "4th Grade"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "5th Grade"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "6th Grade"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "7th Grade"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "8th Grade"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "All Games"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "All Videos"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "All Books"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Teachers & Parents"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Advertise With Us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "About"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms of Use"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy Policy"
+      }
+    ],
+    "domStructureHash": "SEVBREVSU2l0ZUhlYWRlckgxU2l0ZUhl"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(47,46,45)",
+      "rgb(98,153,182)",
+      "rgb(239,239,235)",
+      "rgb(215,153,85)"
+    ],
+    "whitespace_ratio": 0.9623154961466451
+  },
+  "ui_events": []
+}

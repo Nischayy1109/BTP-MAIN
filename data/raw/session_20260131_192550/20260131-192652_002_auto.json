@@ -1,0 +1,3008 @@
+{
+  "session_id": "session_20260131_192550",
+  "capture_id": "20260131-192652_002_auto",
+  "timestamp": "2026-01-31T19:27:01.077609",
+  "label": "auto",
+  "manual": false,
+  "reason": "Visual changed (sim=0.681)",
+  "sequence": 2,
+  "page": {
+    "url": "https://www.hackerrank.com/features/real-world-questions",
+    "title": "Real World Coding Questions - HackerRank",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "U0VDVElPTkxhbmRpbmdIZWFkZXJOYXZu",
+  "dom": {
+    "timestamp": "2026-01-31T13:56:53.986Z",
+    "url": "https://www.hackerrank.com/features/real-world-questions",
+    "title": "Real World Coding Questions - HackerRank",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 3916
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Work isn't multiple choice. Your hiring shouldn’t be either.",
+        "fontSize": "56px"
+      },
+      {
+        "tag": "H2",
+        "text": "Hire the right developers for your unique environment",
+        "fontSize": "56px"
+      },
+      {
+        "tag": "H4",
+        "text": "Your tech stack",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H4",
+        "text": "Best in class IDE",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H4",
+        "text": "Superior dev experience",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H1",
+        "text": "Give devs the tools to do their best work",
+        "fontSize": "48px"
+      },
+      {
+        "tag": "H2",
+        "text": "Test skills in real scenarios",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Assess developers in your environment",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H3",
+        "text": "Resources",
+        "fontSize": "48px"
+      },
+      {
+        "tag": "H2",
+        "text": "See HackerRank In action",
+        "fontSize": "48px"
+      }
+    ],
+    "interactive_count": 62,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": "PageNav-logo-sm",
+        "classes": [
+          "pagenav_logosm",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(25, 170, 89)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "PageNav-logo-lg",
+        "classes": [
+          "pagenav_logolg",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 34,
+        "y": 24,
+        "width": 153,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(25, 170, 89)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/products/screen/",
+        "text": "ScreenSave time and accelerate your hiring",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/products/interview/",
+        "text": "InterviewConduct stellar technical interviews",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/products/engage/",
+        "text": "EngagePromote your tech brand",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/products/skillup/",
+        "text": "SkillUpMobilize your tech talent",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/features/certified-assessments/",
+        "text": "Certified AssessmentsLaunch standardized, role-based tests in minutes",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/features/plagiarism-detection/",
+        "text": "Plagiarism DetectionEnsure fairness with AI-powered plagiarism detection",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/features/real-world-questions/",
+        "text": "Real-World QuestionsAssess technical hires with real-world coding questions",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/integrations/",
+        "text": "IntegrationsSeamlessly connect with your favorite tools",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/features/hiring/ai-add-on",
+        "text": "AI Add-onRedefine hiring with integrity, depth and speed.",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/solutions/skills-strategy/",
+        "text": "Set Up Your Skills Strategy",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/solutions/talent-brand/",
+        "text": "Showcase Your Tech Brand",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/solutions/optimize-hiring/",
+        "text": "Optimize Your Hiring Process",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/solutions/internal-mobility/",
+        "text": "Mobilize Your Internal Talent",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/ai/services",
+        "text": "AI Data Services",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/solutions/remote-hiring/",
+        "text": "Remote Hiring",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/solutions/university-hiring/",
+        "text": "University Hiring",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.hackerrank.com/blog/",
+        "text": "BlogHiring best practices and industry insights",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.hackerrank.com/roles-directory/",
+        "text": "Roles DirectoryExplore the definitive directory of tech roles",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(106, 109, 113)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "email-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "email",
+        "type": "email",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 376,
+        "y": 366,
+        "width": 600,
+        "height": 39,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(15, 20, 28)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "firstname-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "firstname",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 376,
+        "y": 454,
+        "width": 292,
+        "height": 39,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(15, 20, 28)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "lastname-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "lastname",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 684,
+        "y": 454,
+        "width": 292,
+        "height": 39,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(15, 20, 28)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "company-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "company",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 376,
+        "y": 542,
+        "width": 292,
+        "height": 39,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(15, 20, 28)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "jobtitle-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "jobtitle",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 684,
+        "y": 542,
+        "width": 292,
+        "height": 39,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(15, 20, 28)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "utm_adid-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "utm_adid",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(15, 20, 28)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "utm_adgroup-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "utm_adgroup",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(15, 20, 28)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "utm_matchtype-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "utm_matchtype",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(15, 20, 28)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "utm_keyword-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "utm_keyword",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(15, 20, 28)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "utm_content-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "utm_content",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(15, 20, 28)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "utm_source-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "utm_source",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(15, 20, 28)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "utm_partner-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "utm_partner",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(15, 20, 28)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "utm_medium-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "utm_medium",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(15, 20, 28)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "utm_campaign-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "utm_campaign",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(15, 20, 28)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "utm_term-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "utm_term",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(15, 20, 28)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "hq_address_country__c-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "hq_address_country__c",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(15, 20, 28)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "neverbounce_status-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "neverbounce_status",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(15, 20, 28)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "hs-button",
+          "primary",
+          "large"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "submit",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 376,
+        "y": 951,
+        "width": 600,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(25, 170, 89)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "hs_context",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "company_size__c-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input",
+          "is-placeholder"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "company_size__c",
+        "type": null,
+        "href": null,
+        "text": "Please Select1-1011-100101-5001001-5000501-10005001-1000010001-2000020000+",
+        "placeholder": null,
+        "visible": true,
+        "x": 376,
+        "y": 630,
+        "width": 600,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(15, 20, 28)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "country_-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input",
+          "is-placeholder"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "country_",
+        "type": null,
+        "href": null,
+        "text": "Please SelectUnited StatesAfghanistanÅland IslandsAlbaniaAlgeriaAmerican SamoaAn",
+        "placeholder": null,
+        "visible": true,
+        "x": 376,
+        "y": 721,
+        "width": 600,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(15, 20, 28)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "contact_request_type_product__c-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input",
+          "is-placeholder"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "contact_request_type_product__c",
+        "type": null,
+        "href": null,
+        "text": "Please SelectHiring solutions for my organizationUpskilling solutions for my org",
+        "placeholder": null,
+        "visible": true,
+        "x": 376,
+        "y": 812,
+        "width": 600,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(15, 20, 28)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "label-email-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Business Email*",
+        "placeholder": null,
+        "visible": true,
+        "x": 376,
+        "y": 337,
+        "width": 600,
+        "height": 21,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "label-firstname-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "First Name*",
+        "placeholder": null,
+        "visible": true,
+        "x": 376,
+        "y": 425,
+        "width": 292,
+        "height": 21,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "label-lastname-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Last Name*",
+        "placeholder": null,
+        "visible": true,
+        "x": 684,
+        "y": 425,
+        "width": 292,
+        "height": 21,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "label-company-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Company Name*",
+        "placeholder": null,
+        "visible": true,
+        "x": 376,
+        "y": 513,
+        "width": 292,
+        "height": 21,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "label-jobtitle-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Job Title*",
+        "placeholder": null,
+        "visible": true,
+        "x": 684,
+        "y": 513,
+        "width": 292,
+        "height": 21,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "label-company_size__c-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Company Size*",
+        "placeholder": null,
+        "visible": true,
+        "x": 376,
+        "y": 601,
+        "width": 600,
+        "height": 21,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "label-country_-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Country*",
+        "placeholder": null,
+        "visible": true,
+        "x": 376,
+        "y": 692,
+        "width": 600,
+        "height": 21,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "label-contact_request_type_product__c-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Which HackerRank products are you interested in?*",
+        "placeholder": null,
+        "visible": true,
+        "x": 376,
+        "y": 783,
+        "width": 600,
+        "height": 21,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "label-utm_adid-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "UTM ADID",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "label-utm_adgroup-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "UTM Adgroup",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "label-utm_matchtype-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "UTM Matchtype",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "label-utm_keyword-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "UTM Keyword",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "label-utm_content-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "UTM Content",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "label-utm_source-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "UTM Source",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "label-utm_partner-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "UTM Partner",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "label-utm_medium-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "UTM Medium",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "label-utm_campaign-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "UTM Campaign",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "label-utm_term-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "UTM Term",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "label-hq_address_country__c-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "HQ Address Country",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "label-neverbounce_status-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "neverbounce status",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": "https://forms.hsforms.com/submissions/v3/public/submit/formsnext/multipart/48231621/614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "method": "post",
+        "input_count": 22
+      }
+    ],
+    "images_count": 78,
+    "imagesWithoutAlt": 38,
+    "layout": {
+      "totalElements": 1004,
+      "flexContainers": 1,
+      "gridContainers": 0,
+      "fixedElements": 1
+    },
+    "accessibility": {
+      "linksWithoutText": 7
+    },
+    "textDensity": {
+      "totalTextLength": 5865,
+      "wordCount": 828
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": "PageNav-logo-sm",
+        "classes": [
+          "pagenav_logosm",
+          "w-inline-block"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": "PageNav-logo-lg",
+        "classes": [
+          "pagenav_logolg",
+          "w-inline-block"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "ScreenSave time and accelerate your hiri"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "InterviewConduct stellar technical inter"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "EngagePromote your tech brand"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "SkillUpMobilize your tech talent"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Certified AssessmentsLaunch standardized"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Plagiarism DetectionEnsure fairness with"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Real-World QuestionsAssess technical hir"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "IntegrationsSeamlessly connect with your"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "AI Add-onRedefine hiring with integrity,"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Set Up Your Skills Strategy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Showcase Your Tech Brand"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Optimize Your Hiring Process"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Mobilize Your Internal Talent"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "AI Data Services"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Remote Hiring"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "University Hiring"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "BlogHiring best practices and industry i"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Roles DirectoryExplore the definitive di"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Resource LibraryGuides, datasheets, and "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Customer StoriesHow leading companies us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Developer Skills ReportKey trends and fo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "What's NewGet the latest product news an"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "PartnersLearn more about the HackerRank "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "SupportEverything you need to know to ge"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_linktext",
+          "w-inline-block"
+        ],
+        "text": "Pricing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_linktext",
+          "w-inline-block"
+        ],
+        "text": "Human Data"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "button",
+          "button-text",
+          "button-small"
+        ],
+        "text": "Log In"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "button",
+          "button-secondary",
+          "button-small"
+        ],
+        "text": "Request Demo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "button",
+          "button-primary",
+          "button-small"
+        ],
+        "text": "Create a free account"
+      },
+      {
+        "tag": "DIV",
+        "id": "w-dropdown-toggle-0",
+        "classes": [
+          "menu-button",
+          "w-dropdown-toggle"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": "w-dropdown-toggle-1",
+        "classes": [
+          "pagenav_narrowtriggertext",
+          "w-dropdown-toggle"
+        ],
+        "text": "Products"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "ScreenSave time and accelerate your hiri"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "InterviewConduct stellar technical inter"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "EngagePromote your tech brand"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "SkillUpMobilize your tech talent"
+      },
+      {
+        "tag": "DIV",
+        "id": "w-dropdown-toggle-2",
+        "classes": [
+          "pagenav_narrowtriggertext",
+          "w-dropdown-toggle"
+        ],
+        "text": "Solutions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Showcase Your Tech Brand"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Set Up Your Skills Strategy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Optimize Your Hiring Process"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Mobilize Your Internal Talent"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Remote Hiring"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "University Hiring"
+      },
+      {
+        "tag": "DIV",
+        "id": "w-dropdown-toggle-3",
+        "classes": [
+          "pagenav_narrowtriggertext",
+          "w-dropdown-toggle"
+        ],
+        "text": "Resources"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "BlogHiring best practices and industry i"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Roles DirectoryExplore the definitive di"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Resource LibraryGuides, datasheets, and "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Customer StoriesHow leading companies us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Developer Skills ReportKey trends and fo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "Responsible AILearn more about how we wo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "What's NewGet the latest product news an"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "PartnersLearn more about the HackerRank "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_link",
+          "w-inline-block"
+        ],
+        "text": "SupportEverything you need to know to ge"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "pagenav_narrowtriggertext",
+          "w-inline-block"
+        ],
+        "text": "Pricing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "button",
+          "button-text",
+          "button-small"
+        ],
+        "text": "Log in"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "button",
+          "button-primary",
+          "button-small"
+        ],
+        "text": "Request Demo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "button",
+          "button-primary",
+          "button-small"
+        ],
+        "text": "Create a Free Account"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "button",
+          "button-primary",
+          "a-fadeinup"
+        ],
+        "text": "Try for free"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "button",
+          "button-secondary",
+          "a-fadeinup"
+        ],
+        "text": "Request a demo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "resources-callout_link",
+          "a-fadeinup",
+          "w-variant-1ae4dace-3b42-dfac-1ed1-a8e0ae264c94"
+        ],
+        "text": "This is some text inside of a div block."
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "resources-callout_link",
+          "a-fadeinup",
+          "w-variant-1ae4dace-3b42-dfac-1ed1-a8e0ae264c94"
+        ],
+        "text": "This is some text inside of a div block."
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "resources-callout_link",
+          "a-fadeinup",
+          "w-variant-1ae4dace-3b42-dfac-1ed1-a8e0ae264c94"
+        ],
+        "text": "This is some text inside of a div block."
+      },
+      {
+        "tag": "INPUT",
+        "id": "email-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "firstname-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "lastname-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "company-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "jobtitle-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "SELECT",
+        "id": "company_size__c-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input",
+          "is-placeholder"
+        ],
+        "text": "Please Select1-1011-100101-5001001-50005"
+      },
+      {
+        "tag": "SELECT",
+        "id": "country_-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input",
+          "is-placeholder"
+        ],
+        "text": "Please SelectUnited StatesAfghanistanÅla"
+      },
+      {
+        "tag": "SELECT",
+        "id": "contact_request_type_product__c-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input",
+          "is-placeholder"
+        ],
+        "text": "Please SelectHiring solutions for my org"
+      },
+      {
+        "tag": "INPUT",
+        "id": "utm_adid-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "utm_adgroup-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "utm_matchtype-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "utm_keyword-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "utm_content-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "utm_source-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "utm_partner-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "utm_medium-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "utm_campaign-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "utm_term-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "hq_address_country__c-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "neverbounce_status-614ae351-fe3b-4913-983d-22abe32ef7d9",
+        "classes": [
+          "hs-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "hs-button",
+          "primary",
+          "large"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_header"
+        ],
+        "text": "Products"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Screen"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Interview"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Engage"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "SkillUp"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Certified assessments"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Plagiarism detection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link",
+          "w--current"
+        ],
+        "text": "Real-world questions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_header"
+        ],
+        "text": "Solutions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Set up your skills strategy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Showcase your tech brand"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Optimize your hiring process"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Mobilize your internal talent"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Customer stories"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Roles directory"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Partners"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Integrations"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "What's new"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Writing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Status"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Trust"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Pricing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Free Trial"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Request a demo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "Product support"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_link"
+        ],
+        "text": "For developers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "homefooter_brand",
+          "w-inline-block"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "social",
+          "w-inline-block"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "social",
+          "w-inline-block"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "social",
+          "w-inline-block"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "social",
+          "w-inline-block"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "subfooter_link"
+        ],
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "subfooter_link"
+        ],
+        "text": "Terms of Service"
+      }
+    ],
+    "domStructureHash": "U0VDVElPTkxhbmRpbmdIZWFkZXJOYXZu"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(248,250,250)",
+      "rgb(5,11,22)",
+      "rgb(122,187,162)",
+      "rgb(36,72,78)"
+    ],
+    "whitespace_ratio": 0.9786165159004109
+  },
+  "ui_events": []
+}

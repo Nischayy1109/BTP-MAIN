@@ -1,0 +1,2523 @@
+{
+  "session_id": "session_20260131_170741",
+  "capture_id": "20260131-172219_047_auto",
+  "timestamp": "2026-01-31T17:22:23.705690",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.453)",
+  "sequence": 47,
+  "page": {
+    "url": "https://learn.saylor.org/course/index.php?categoryid=82",
+    "title": "All courses | Saylor Academy",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "TkFWbmF2YmFyZml4ZWQtdG9wbmF2YmFy",
+  "dom": {
+    "timestamp": "2026-01-31T11:52:21.032Z",
+    "url": "https://learn.saylor.org/course/view.php?id=704",
+    "title": "PHIL304: Existentialism | Saylor Academy | Saylor Academy",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "PHIL304: Existentialism",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "Topic outline",
+        "fontSize": "34px"
+      },
+      {
+        "tag": "H3",
+        "text": "Course Introduction",
+        "fontSize": "24px"
+      }
+    ],
+    "interactive_count": 41,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sr-only",
+          "sr-only-focusable"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#maincontent",
+        "text": "Skip to main content",
+        "placeholder": null,
+        "visible": true,
+        "x": -1,
+        "y": -1,
+        "width": 1,
+        "height": 1,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(4, 89, 196)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "navbar-brand",
+          "d-none",
+          "d-md-flex",
+          "align-items-center",
+          "m-0"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Saylor Academy - Brand Name",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": 0,
+        "width": 32,
+        "height": 80,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "20px",
+          "fontFamily": "Inter",
+          "color": "rgb(4, 89, 196)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "drop-down-697decf06fed4",
+        "classes": [
+          "dropdown-toggle",
+          "nav-link",
+          "catselector-menu"
+        ],
+        "role": "menuitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": "Course Catalog",
+        "placeholder": null,
+        "visible": true,
+        "x": 56,
+        "y": 16,
+        "width": 140,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(200, 200, 200)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/course/index.php?categoryid=all",
+        "text": "All categories",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(47, 56, 71)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "flow-root"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/course/index.php?categoryid=82",
+        "text": "Arts and Humanities",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(47, 56, 71)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "flow-root"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/course/index.php?categoryid=21",
+        "text": "Art History",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(47, 56, 71)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "flow-root"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/course/index.php?categoryid=8",
+        "text": "Communication",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(47, 56, 71)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "flow-root"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/course/index.php?categoryid=11",
+        "text": "English",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(47, 56, 71)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "flow-root"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/course/index.php?categoryid=14",
+        "text": "Philosophy",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(47, 56, 71)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "flow-root"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/course/index.php?categoryid=6",
+        "text": "Business Administration",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(47, 56, 71)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "flow-root"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/course/index.php?categoryid=9",
+        "text": "Computer Science",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(47, 56, 71)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "flow-root"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/course/index.php?categoryid=29",
+        "text": "English as a Second Language",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(47, 56, 71)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "flow-root"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/course/index.php?categoryid=19",
+        "text": "Professional Development",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(47, 56, 71)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "flow-root"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/course/index.php?categoryid=87",
+        "text": "Business and Communication",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(47, 56, 71)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "flow-root"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/course/index.php?categoryid=86",
+        "text": "College Success",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(47, 56, 71)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "flow-root"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/course/index.php?categoryid=88",
+        "text": "Computer and Information Technology",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(47, 56, 71)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "flow-root"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/course/index.php?categoryid=76",
+        "text": "General Knowledge for Teachers",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(47, 56, 71)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "flow-root"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/course/index.php?categoryid=89",
+        "text": "Writing and Soft Skills",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(47, 56, 71)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "flow-root"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/course/index.php?categoryid=84",
+        "text": "Science and Mathematics",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(47, 56, 71)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "flow-root"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.saylor.org/course/index.php?categoryid=5",
+        "text": "Biology",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(47, 56, 71)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "flow-root"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "navbar-toggler",
+          "aabtn",
+          "d-block",
+          "d-lg-none",
+          "border-0"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Side panel",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "20px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-submit"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "submit",
+        "href": null,
+        "text": "Search",
+        "placeholder": null,
+        "visible": true,
+        "x": 691,
+        "y": 28,
+        "width": 24,
+        "height": 24,
+        "zIndex": "2",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Inter",
+          "color": "rgb(91, 104, 128)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-submit"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "submit",
+        "href": null,
+        "text": "Search",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "2",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Inter",
+          "color": "rgb(91, 104, 128)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "drawertoggle",
+          "icon-no-margin",
+          "hidden",
+          "d-flex"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": -58,
+        "y": 108,
+        "width": 24,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Inter",
+          "color": "rgb(47, 56, 71)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "drawertoggle",
+          "icon-no-margin",
+          "hidden",
+          "d-flex"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 24,
+        "y": 90,
+        "width": 24,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Inter",
+          "color": "rgb(47, 56, 71)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-icon",
+          "rounded-circle"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(47, 56, 71)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-primary",
+          "icon-no-margin",
+          "p-0"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Open course index",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Inter",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(2, 62, 138)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "gotop",
+        "classes": [
+          "btn",
+          "btn-primary",
+          "btn-floating",
+          "d-none"
+        ],
+        "role": "button",
+        "aria": {
+          "label": "Go top",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Go top",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Inter",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(2, 62, 138)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-primary",
+          "btn-floating",
+          "d-none",
+          "d-md-flex"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Show footer",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Moodle Help",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "Inter",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(2, 62, 138)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "context",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "searchinput-697decf07a747697decf05e0cf4",
+        "classes": [
+          "form-control",
+          "withclear",
+          "navigation-text"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Search",
+          "hidden": null
+        },
+        "name": "q",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search",
+        "visible": true,
+        "x": 722,
+        "y": 28,
+        "width": 131,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(99, 113, 140)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "context",
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "searchinput-697decf07a747697decf05e0cf4",
+        "classes": [
+          "form-control",
+          "withclear",
+          "navigation-text"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Search",
+          "hidden": null
+        },
+        "name": "q",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search",
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Inter",
+          "color": "rgb(99, 113, 140)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "filter_generico_amdopts_fg_17698603367809",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "cmCheckbox90445",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "filter_generico_amdopts_fg_176986033611721",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "cmCheckbox88711",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Search",
+        "placeholder": null,
+        "visible": false,
+        "x": 691,
+        "y": 28,
+        "width": 0,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(47, 56, 71)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Search",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(47, 56, 71)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "sr-only"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Select activity Enroll me in this course",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(47, 56, 71)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "sr-only"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Select activity Course Syllabus",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Inter",
+          "color": "rgb(47, 56, 71)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": "https://learn.saylor.org/search/index.php",
+        "method": "get",
+        "input_count": 2
+      },
+      {
+        "action": "https://learn.saylor.org/search/index.php",
+        "method": "get",
+        "input_count": 2
+      }
+    ],
+    "images_count": 9,
+    "imagesWithoutAlt": 8,
+    "layout": {
+      "totalElements": 814,
+      "flexContainers": 97,
+      "gridContainers": 2,
+      "fixedElements": 7
+    },
+    "accessibility": {
+      "linksWithoutText": 9
+    },
+    "textDensity": {
+      "totalTextLength": 766,
+      "wordCount": 104
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sr-only",
+          "sr-only-focusable"
+        ],
+        "text": "Skip to main content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "navbar-brand",
+          "d-none",
+          "d-md-flex"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "navbar-toggler",
+          "aabtn",
+          "d-block"
+        ],
+        "text": "Side panel"
+      },
+      {
+        "tag": "A",
+        "id": "drop-down-697decf06fed4",
+        "classes": [
+          "dropdown-toggle",
+          "nav-link",
+          "catselector-menu"
+        ],
+        "text": "Course Catalog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis"
+        ],
+        "text": "All categories"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Arts and Humanities"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Art History"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Communication"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "English"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Philosophy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Business Administration"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Computer Science"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "English as a Second Language"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Professional Development"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Business and Communication"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "College Success"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Computer and Information Technology"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "General Knowledge for Teachers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Writing and Soft Skills"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Science and Mathematics"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Biology"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Chemistry"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Mathematics"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Physics"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Social Science"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Economics"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Geography"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "History"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Political Science"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Psychology"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Sociology"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "Home"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "Calendar"
+      },
+      {
+        "tag": "A",
+        "id": "drop-down-697decf06fae1",
+        "classes": [
+          "dropdown-toggle",
+          "nav-link"
+        ],
+        "text": "Programs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "text": "Specialization Programs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "text": "Degree Programs"
+      },
+      {
+        "tag": "A",
+        "id": "drop-down-697decf06fd6e",
+        "classes": [
+          "dropdown-toggle",
+          "nav-link"
+        ],
+        "text": "Help"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "text": "Getting Started"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "text": "Help Center & FAQ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "text": "Translation"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "text": "Verify Certificate"
+      },
+      {
+        "tag": "A",
+        "id": "moremenu-dropdown-697decf06fed4",
+        "classes": [
+          "dropdown-toggle",
+          "nav-link"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-submit"
+        ],
+        "text": "Search"
+      },
+      {
+        "tag": "INPUT",
+        "id": "searchinput-697decf07a747697decf05e0cf4",
+        "classes": [
+          "form-control",
+          "withclear",
+          "navigation-text"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-submit"
+        ],
+        "text": "Search"
+      },
+      {
+        "tag": "INPUT",
+        "id": "searchinput-697decf07a747697decf05e0cf4",
+        "classes": [
+          "form-control",
+          "withclear",
+          "navigation-text"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-close"
+        ],
+        "text": "Close"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-open",
+          "rounded-0"
+        ],
+        "text": "Toggle search input"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Log in"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "navbar-brand",
+          "align-items-center",
+          "m-0"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "drawertoggle",
+          "icon-no-margin"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": "drop-down-catselector-menu",
+        "classes": [
+          "list-group-item",
+          "list-group-item-action",
+          "icons-collapse-expand"
+        ],
+        "text": "Course Catalog Collapse Expand"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis"
+        ],
+        "text": "All categories"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Arts and Humanities"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Art History"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Communication"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "English"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Philosophy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Business Administration"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Computer Science"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "English as a Second Language"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Professional Development"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Business and Communication"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "College Success"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Computer and Information Technology"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "General Knowledge for Teachers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Writing and Soft Skills"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Science and Mathematics"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Biology"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Chemistry"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Mathematics"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Physics"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Social Science"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Economics"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Geography"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "History"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Political Science"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Psychology"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "category-link",
+          "ellipsis",
+          "catvisibility-1"
+        ],
+        "text": "Sociology"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "list-group-item",
+          "list-group-item-action",
+          "home"
+        ],
+        "text": "Home"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "list-group-item",
+          "list-group-item-action",
+          "calendar"
+        ],
+        "text": "Calendar"
+      },
+      {
+        "tag": "A",
+        "id": "drop-down-1",
+        "classes": [
+          "list-group-item",
+          "list-group-item-action",
+          "icons-collapse-expand"
+        ],
+        "text": "Programs Collapse Expand"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "list-group-item",
+          "list-group-item-action"
+        ],
+        "text": "Specialization Programs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "list-group-item",
+          "list-group-item-action"
+        ],
+        "text": "Degree Programs"
+      },
+      {
+        "tag": "A",
+        "id": "drop-down-4",
+        "classes": [
+          "list-group-item",
+          "list-group-item-action",
+          "icons-collapse-expand"
+        ],
+        "text": "Help Collapse Expand"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "list-group-item",
+          "list-group-item-action"
+        ],
+        "text": "Getting Started"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "list-group-item",
+          "list-group-item-action"
+        ],
+        "text": "Help Center & FAQ"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "list-group-item",
+          "list-group-item-action"
+        ],
+        "text": "Translation"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "list-group-item",
+          "list-group-item-action"
+        ],
+        "text": "Verify Certificate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "navbar-brand",
+          "align-items-center",
+          "m-0"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "drawertoggle",
+          "icon-no-margin"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-icon",
+          "rounded-circle"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "text": "Expand all"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "text": "Collapse all"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-primary",
+          "icon-no-margin"
+        ],
+        "text": "Open course index"
+      },
+      {
+        "tag": "A",
+        "id": "collapssesection0",
+        "classes": [
+          "btn",
+          "btn-icon",
+          "mr-1"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": "collapsesections",
+        "classes": [
+          "section-collapsemenu"
+        ],
+        "text": "Collapse all Expand all"
+      },
+      {
+        "tag": "INPUT",
+        "id": "filter_generico_amdopts_fg_17698603367809",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "cmCheckbox90445",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "filter_generico_amdopts_fg_176986033611721",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-sm",
+          "btn-secondary"
+        ],
+        "text": "Enroll Me in This Course"
+      },
+      {
+        "tag": "INPUT",
+        "id": "cmCheckbox88711",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "aalink",
+          "stretched-link"
+        ],
+        "text": "Course Syllabus Page"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "gotop",
+        "classes": [
+          "btn",
+          "btn-primary",
+          "btn-floating"
+        ],
+        "text": "Go top"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "asw-menu-btn"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-primary",
+          "btn-floating"
+        ],
+        "text": "Moodle Help"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Contact site support"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Log in"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Policies"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mobilelink"
+        ],
+        "text": "Get the mobile app"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Moodle"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Creative Commons Attribution 3.0 Unporte"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "detailed licensing information"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "social-facebook",
+          "text-decoration-none"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "social-twitter",
+          "text-decoration-none"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "social-linkedin",
+          "text-decoration-none"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "social-youtube",
+          "text-decoration-none"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "social-instagram",
+          "text-decoration-none"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "navbar-brand",
+          "d-flex",
+          "m-0"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "navbar-brand",
+          "d-flex",
+          "m-0"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-privacy-policy",
+          "d-block"
+        ],
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-terms-and-conditions",
+          "d-block"
+        ],
+        "text": "Terms & Conditions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-bottomtext"
+        ],
+        "text": null
+      },
+      {
+        "tag": "IFRAME",
+        "id": null,
+        "classes": [],
+        "text": null
+      }
+    ],
+    "domStructureHash": "TkFWbmF2YmFyZml4ZWQtdG9wbmF2YmFy"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(255,255,255)",
+      "rgb(255,255,255)",
+      "rgb(255,255,255)",
+      "rgb(255,255,255)"
+    ],
+    "whitespace_ratio": 1.0
+  },
+  "ui_events": []
+}

@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_150241",
+  "capture_id": "20260131-150603_005_auto",
+  "timestamp": "2026-01-31T15:06:09.103411",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.634)",
+  "sequence": 5,
+  "page": {
+    "url": "https://www.scholastic.co.in/books",
+    "title": "Explore Scholastic India's Booklists| Children's Books & Educational Resources",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+    "timestamp": "2026-01-31T15:06:06.054272",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(251,251,251)",
+      "rgb(77,76,75)",
+      "rgb(194,187,192)",
+      "rgb(214,56,47)"
+    ],
+    "whitespace_ratio": 0.9580291178186667
+  },
+  "ui_events": []
+}

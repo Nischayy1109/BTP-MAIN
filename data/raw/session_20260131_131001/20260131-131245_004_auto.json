@@ -1,0 +1,2302 @@
+{
+  "session_id": "session_20260131_131001",
+  "capture_id": "20260131-131245_004_auto",
+  "timestamp": "2026-01-31T13:12:51.301566",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed",
+  "sequence": 4,
+  "page": {
+    "url": "https://brilliant.org/careers/",
+    "title": "Careers | Brilliant",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SDFjaGFrcmEtaGVhZGluZ2Nzcy1kbzJp",
+  "dom": {
+    "timestamp": "2026-01-31T07:42:47.551Z",
+    "url": "https://brilliant.org/careers/",
+    "title": "Careers | Brilliant",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Careers at Brilliant",
+        "fontSize": "60px"
+      },
+      {
+        "tag": "H3",
+        "text": "Top-tier talent, anchored in SF + NYC",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "Changing how the world learns",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "High impact, low ego",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H1",
+        "text": "About Brilliant",
+        "fontSize": "48px"
+      },
+      {
+        "tag": "H1",
+        "text": "What's the vibe like?",
+        "fontSize": "48px"
+      },
+      {
+        "tag": "H3",
+        "text": "Our vibe is more like this:",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "...and less like this:",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H1",
+        "text": "What kinds of people work at Brilliant?",
+        "fontSize": "48px"
+      },
+      {
+        "tag": "H3",
+        "text": "Individuals at Brilliant have:",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H1",
+        "text": "Open Roles",
+        "fontSize": "48px"
+      },
+      {
+        "tag": "H3",
+        "text": "Content",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "Engineering",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "Content",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H3",
+        "text": "Engineering",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "Privacy Preference Center",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H3",
+        "text": null,
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H4",
+        "text": "Strictly Necessary Cookies",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H4",
+        "text": "Targeting Cookies",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H4",
+        "text": "Functional Cookies",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H4",
+        "text": "Performance Cookies",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H3",
+        "text": "Cookie List",
+        "fontSize": "16px"
+      }
+    ],
+    "interactive_count": 54,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-vjiau2"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 68,
+        "y": 16,
+        "width": 114,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/login/?next=%252Fcareers%252F",
+        "text": "Sign in",
+        "placeholder": null,
+        "visible": true,
+        "x": 1071,
+        "y": 8,
+        "width": 104,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/welcome/",
+        "text": "Sign up",
+        "placeholder": null,
+        "visible": true,
+        "x": 1182,
+        "y": 8,
+        "width": 101,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-vjiau2"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 68,
+        "y": -49,
+        "width": 114,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/login/?next=%252Fcareers%252F",
+        "text": "Sign in",
+        "placeholder": null,
+        "visible": true,
+        "x": 1071,
+        "y": -57,
+        "width": 104,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/welcome/",
+        "text": "Sign up",
+        "placeholder": null,
+        "visible": true,
+        "x": 1182,
+        "y": -57,
+        "width": 101,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-s1wn1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/about/",
+        "text": "visit our About page",
+        "placeholder": null,
+        "visible": true,
+        "x": 424,
+        "y": 1506,
+        "width": 150,
+        "height": 21,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(69, 109, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-s1wn1"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "mailto:jobs@brilliant.org",
+        "text": "jobs@brilliant.org",
+        "placeholder": null,
+        "visible": true,
+        "x": 715,
+        "y": 4092,
+        "width": 131,
+        "height": 21,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(69, 109, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-4wgs9z"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://jobs.lever.co/brilliant/b0b97281-179b-4b47-b5d6-a0cfaad3f425",
+        "text": "Math Learning Designer",
+        "placeholder": null,
+        "visible": true,
+        "x": 676,
+        "y": 4285,
+        "width": 350,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "30px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(69, 109, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-4wgs9z"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://jobs.lever.co/brilliant/ba676c91-8923-43b3-9a1e-91c2c9dbee51",
+        "text": "CS Learning Designer",
+        "placeholder": null,
+        "visible": true,
+        "x": 676,
+        "y": 4380,
+        "width": 317,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "30px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(69, 109, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-4wgs9z"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://jobs.lever.co/brilliant/641b4544-757b-4701-866c-d8c2b262d42e",
+        "text": "Future Engineer",
+        "placeholder": null,
+        "visible": true,
+        "x": 676,
+        "y": 4524,
+        "width": 235,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "30px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(69, 109, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-4wgs9z"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://jobs.lever.co/brilliant/b0b97281-179b-4b47-b5d6-a0cfaad3f425",
+        "text": "Math Learning Designer",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "30px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(69, 109, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-4wgs9z"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://jobs.lever.co/brilliant/ba676c91-8923-43b3-9a1e-91c2c9dbee51",
+        "text": "CS Learning Designer",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "30px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(69, 109, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-4wgs9z"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://jobs.lever.co/brilliant/641b4544-757b-4701-866c-d8c2b262d42e",
+        "text": "Future Engineer",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "30px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(69, 109, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-m4cs7c"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 68,
+        "y": 5127,
+        "width": 486,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(69, 109, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-k7i2di"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/courses/",
+        "text": "Courses",
+        "placeholder": null,
+        "visible": true,
+        "x": 554,
+        "y": 5168,
+        "width": 62,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-k7i2di"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/subscribe/",
+        "text": "Pricing",
+        "placeholder": null,
+        "visible": true,
+        "x": 554,
+        "y": 5204,
+        "width": 52,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-k7i2di"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/gift-premium/",
+        "text": "Gift Brilliant",
+        "placeholder": null,
+        "visible": true,
+        "x": 554,
+        "y": 5240,
+        "width": 90,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-k7i2di"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/help/",
+        "text": "Help",
+        "placeholder": null,
+        "visible": true,
+        "x": 554,
+        "y": 5276,
+        "width": 35,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-k7i2di"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/about/",
+        "text": "About us",
+        "placeholder": null,
+        "visible": true,
+        "x": 744,
+        "y": 5168,
+        "width": 68,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "chakra-button",
+          "css-rzwj9n"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Sign in",
+        "placeholder": null,
+        "visible": true,
+        "x": 1071,
+        "y": 8,
+        "width": 104,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "chakra-button",
+          "css-1mqw80t"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Sign up",
+        "placeholder": null,
+        "visible": true,
+        "x": 1182,
+        "y": 8,
+        "width": 101,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(41, 204, 87)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "chakra-button",
+          "css-rzwj9n"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Sign in",
+        "placeholder": null,
+        "visible": true,
+        "x": 1071,
+        "y": -57,
+        "width": 104,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "chakra-button",
+          "css-1mqw80t"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Sign up",
+        "placeholder": null,
+        "visible": true,
+        "x": 1182,
+        "y": -57,
+        "width": 101,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(41, 204, 87)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "accordion-button-:R1ldalda5scm:",
+        "classes": [
+          "chakra-accordion__button",
+          "css-1apjdyv"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Content",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "accordion-button-:R2ldalda5scm:",
+        "classes": [
+          "chakra-accordion__button",
+          "css-1apjdyv"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Engineering",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "chakra-text",
+          "css-4opvjh"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Do not sell my personal information",
+        "placeholder": null,
+        "visible": true,
+        "x": 268,
+        "y": 5547,
+        "width": 198,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(153, 153, 153)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "close-pc-btn-handler",
+        "classes": [
+          "ot-close-icon"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Close preference center",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ot-link-btn",
+          "back-btn-handler"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Back",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Back Button",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-btn-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Filter",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Filter Icon",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(85, 85, 85)",
+          "backgroundColor": "rgb(56, 96, 190)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "clear-filters-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Clear",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-apply-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Apply",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-cancel-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Cancel",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14.4px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "save-preference-btn-handler",
+          "onetrust-close-btn-handler"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Save Preferences",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0.01)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0004",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "role": "switch",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "ot-group-id-C0004",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0003",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "role": "switch",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "ot-group-id-C0003",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0002",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "role": "switch",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "ot-group-id-C0002",
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "vendor-search-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Cookie list search",
+          "hidden": null
+        },
+        "name": "vendor-search-handler",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search…",
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12.8px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "chkbox-id",
+        "classes": [
+          "category-filter-handler"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-hosts-groups-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-vendor-groups-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-vendor-leg-handler",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "g-recaptcha-response-100000",
+        "classes": [
+          "g-recaptcha-response"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "g-recaptcha-response",
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "ot-switch"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Targeting Cookies",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "ot-switch"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Functional Cookies",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "ot-switch"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Performance Cookies",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "checkbox label",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "checkbox label",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "checkbox label",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "checkbox label",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"CoFo Brilliant\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 36,
+    "imagesWithoutAlt": 2,
+    "layout": {
+      "totalElements": 706,
+      "flexContainers": 6,
+      "gridContainers": 0,
+      "fixedElements": 10
+    },
+    "accessibility": {
+      "linksWithoutText": 7
+    },
+    "textDensity": {
+      "totalTextLength": 5458,
+      "wordCount": 844
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-vjiau2"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Sign in"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "chakra-button",
+          "css-rzwj9n"
+        ],
+        "text": "Sign in"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Sign up"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "chakra-button",
+          "css-1mqw80t"
+        ],
+        "text": "Sign up"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-vjiau2"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Sign in"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "chakra-button",
+          "css-rzwj9n"
+        ],
+        "text": "Sign in"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Sign up"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "chakra-button",
+          "css-1mqw80t"
+        ],
+        "text": "Sign up"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-s1wn1"
+        ],
+        "text": "visit our About page"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-s1wn1"
+        ],
+        "text": "jobs@brilliant.org"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-4wgs9z"
+        ],
+        "text": "Math Learning Designer"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-4wgs9z"
+        ],
+        "text": "CS Learning Designer"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-4wgs9z"
+        ],
+        "text": "Future Engineer"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "accordion-button-:R1ldalda5scm:",
+        "classes": [
+          "chakra-accordion__button",
+          "css-1apjdyv"
+        ],
+        "text": "Content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-4wgs9z"
+        ],
+        "text": "Math Learning Designer"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-4wgs9z"
+        ],
+        "text": "CS Learning Designer"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "accordion-button-:R2ldalda5scm:",
+        "classes": [
+          "chakra-accordion__button",
+          "css-1apjdyv"
+        ],
+        "text": "Engineering"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-4wgs9z"
+        ],
+        "text": "Future Engineer"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-m4cs7c"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-k7i2di"
+        ],
+        "text": "Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-k7i2di"
+        ],
+        "text": "Pricing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-k7i2di"
+        ],
+        "text": "Gift Brilliant"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-k7i2di"
+        ],
+        "text": "Help"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-k7i2di"
+        ],
+        "text": "About us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-k7i2di"
+        ],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-k7i2di"
+        ],
+        "text": "Educators"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-k7i2di"
+        ],
+        "text": "AI at Brilliant"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-k7i2di"
+        ],
+        "text": "AI Evals for Learning Games"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-k7i2di"
+        ],
+        "text": "Solving Equations"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-k7i2di"
+        ],
+        "text": "Thinking in Code"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-k7i2di"
+        ],
+        "text": "Visual Algebra"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-k7i2di"
+        ],
+        "text": "Decomposition and Abstraction"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-1b6b82"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-1b6b82"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-1b6b82"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-1b6b82"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-bxwc6d"
+        ],
+        "text": "Terms of service"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-bxwc6d"
+        ],
+        "text": "Privacy policy"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "chakra-text",
+          "css-4opvjh"
+        ],
+        "text": "Do not sell my personal information"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-bxwc6d"
+        ],
+        "text": "California privacy policy"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "close-pc-btn-handler",
+        "classes": [
+          "ot-close-icon"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "privacy-notice-link"
+        ],
+        "text": "Cookie Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ot-link-btn",
+          "ot-imprint-handler"
+        ],
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0004",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0003",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "ot-group-id-C0002",
+        "classes": [
+          "category-switch-handler"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ot-link-btn",
+          "back-btn-handler"
+        ],
+        "text": "Back Button"
+      },
+      {
+        "tag": "INPUT",
+        "id": "vendor-search-handler",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-btn-handler",
+        "classes": [],
+        "text": "Filter Icon"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "clear-filters-handler",
+        "classes": [],
+        "text": "Clear"
+      },
+      {
+        "tag": "INPUT",
+        "id": "chkbox-id",
+        "classes": [
+          "category-filter-handler"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-apply-handler",
+        "classes": [],
+        "text": "Apply"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "filter-cancel-handler",
+        "classes": [],
+        "text": "Cancel"
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-hosts-groups-handler",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-vendor-groups-handler",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "select-all-vendor-leg-handler",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "save-preference-btn-handler",
+          "onetrust-close-btn-handler"
+        ],
+        "text": "Save Preferences"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "g-recaptcha-response-100000",
+        "classes": [
+          "g-recaptcha-response"
+        ],
+        "text": null
+      }
+    ],
+    "domStructureHash": "SDFjaGFrcmEtaGVhZGluZ2Nzcy1kbzJp"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(253,253,253)",
+      "rgb(6,6,6)",
+      "rgb(221,219,218)",
+      "rgb(130,121,103)"
+    ],
+    "whitespace_ratio": 0.9615820977782952
+  },
+  "ui_events": []
+}

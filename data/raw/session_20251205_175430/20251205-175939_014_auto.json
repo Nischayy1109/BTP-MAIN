@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_175430",
+  "capture_id": "20251205-175939_014_auto",
+  "timestamp": "2025-12-05T17:59:45.884624",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.604)",
+  "sequence": 14,
+  "page": {
+    "url": "https://creativecommons.org/category/open-culture/open-heritage/",
+    "title": "Open Heritage Archives - Creative Commons",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-12-05T12:29:42.497Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,254)",
+      "rgb(9,10,9)",
+      "rgb(225,225,221)",
+      "rgb(185,178,169)"
+    ],
+    "whitespace_ratio": 0.9729143420227473
+  },
+  "ui_events": []
+}

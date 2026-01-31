@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_151458",
+  "capture_id": "20260131-151843_017_auto",
+  "timestamp": "2026-01-31T15:18:52.898373",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.705)",
+  "sequence": 17,
+  "page": {
+    "url": "https://www.pluralsight.com/labs/quickLabs/vertex-ai-tabular-data-qwik-start",
+    "title": "Vertex AI Tabular Data: Qwik Start",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2026-01-31T09:48:47.006Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(255,255,255)",
+      "rgb(255,255,255)",
+      "rgb(255,255,255)",
+      "rgb(255,255,255)"
+    ],
+    "whitespace_ratio": 1.0
+  },
+  "ui_events": []
+}

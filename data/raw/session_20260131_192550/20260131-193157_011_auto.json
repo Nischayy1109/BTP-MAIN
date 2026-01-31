@@ -1,0 +1,746 @@
+{
+  "session_id": "session_20260131_192550",
+  "capture_id": "20260131-193157_011_auto",
+  "timestamp": "2026-01-31T19:32:05.808880",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.447)",
+  "sequence": 11,
+  "page": {
+    "url": "https://www.hackerrank.com/auth/signup",
+    "title": "HackerRank",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SDNoci1oZWFkaW5nLTAzSDFoci1oZWFk",
+  "dom": {
+    "timestamp": "2026-01-31T14:01:59.541Z",
+    "url": "https://www.hackerrank.com/auth/signup",
+    "title": "HackerRank",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 56
+    },
+    "headings": [
+      {
+        "tag": "H3",
+        "text": "Welcome to",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H1",
+        "text": "HackerRank Community",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H4",
+        "text": "Home to 26 Million developers worldwide",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H2",
+        "text": "Join us",
+        "fontSize": "28px"
+      },
+      {
+        "tag": "H2",
+        "text": "Create a HackerRank account",
+        "fontSize": "28px"
+      },
+      {
+        "tag": "H4",
+        "text": "Be part of a 26 million-strong community of developers",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H3",
+        "text": "Cookie support is required to access HackerRank",
+        "fontSize": "16px"
+      }
+    ],
+    "interactive_count": 16,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cookie-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/privacy#cookies",
+        "text": "cookie policy",
+        "placeholder": null,
+        "visible": true,
+        "x": 649,
+        "y": -36,
+        "width": 80,
+        "height": 17,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "c-lmpoFR",
+          "c-lmpoFR-kcIYeK-variant-medium",
+          "c-lmpoFR-bRcXDr-underline-hover",
+          "c-lmpoFR-ijfCDXL-css",
+          "know-more"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.hackerrank.com/about-us",
+        "text": "Know more",
+        "placeholder": null,
+        "visible": true,
+        "x": 161,
+        "y": 701,
+        "width": 70,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(41, 214, 87)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "text-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/terms-of-service",
+        "text": "Terms of Service",
+        "placeholder": null,
+        "visible": true,
+        "x": 1035,
+        "y": 426,
+        "width": 101,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(53, 104, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "text-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/privacy",
+        "text": "Privacy Policy",
+        "placeholder": null,
+        "visible": true,
+        "x": 1167,
+        "y": 426,
+        "width": 83,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(53, 104, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "c-lmpoFR",
+          "c-lmpoFR-bRcXDr-underline-hover",
+          "c-lmpoFR-ijfCDXL-css"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": "Log in",
+        "placeholder": null,
+        "visible": true,
+        "x": 1149,
+        "y": 767,
+        "width": 43,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(35, 88, 219)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui-btn",
+          "ui-btn-normal",
+          "ui-btn-secondary",
+          "ui-btn-styled"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Ok",
+        "placeholder": null,
+        "visible": true,
+        "x": 1247,
+        "y": -46,
+        "width": 44,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(18, 20, 24)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "accept-tos",
+        "classes": [
+          "c-cOXWEf",
+          "c-cOXWEf-ctZMXv-backgroundColor-default",
+          "hr-flex",
+          "hr-align-center",
+          "hr-justify-center"
+        ],
+        "role": "checkbox",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 857,
+        "y": 424,
+        "width": 22,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "SourceCodePro",
+          "color": "rgb(18, 20, 24)",
+          "backgroundColor": "rgb(247, 248, 253)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "c-cUYkx",
+          "c-cUYkx-dshqME-variant-primary",
+          "c-cUYkx-fGHEql-isFullWidth-true",
+          "c-cUYkx-ABeol-size-large",
+          "hr-inline-flex"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "submit",
+        "href": null,
+        "text": "Sign up",
+        "placeholder": null,
+        "visible": true,
+        "x": 857,
+        "y": 462,
+        "width": 442,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(193, 194, 214)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "c-cUYkx",
+          "c-cUYkx-cddMLR-variant-secondary",
+          "c-cUYkx-fGHEql-isFullWidth-true",
+          "c-cUYkx-ABeol-size-large",
+          "hr-inline-flex"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Continue with Google",
+        "placeholder": null,
+        "visible": true,
+        "x": 853,
+        "y": 607,
+        "width": 450,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(18, 20, 24)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "c-cUYkx",
+          "c-cUYkx-cddMLR-variant-secondary",
+          "c-cUYkx-fGHEql-isFullWidth-true",
+          "c-cUYkx-ABeol-size-large",
+          "hr-inline-flex"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "LinkedIn",
+        "placeholder": null,
+        "visible": true,
+        "x": 853,
+        "y": 671,
+        "width": 217,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(18, 20, 24)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "c-cUYkx",
+          "c-cUYkx-cddMLR-variant-secondary",
+          "c-cUYkx-fGHEql-isFullWidth-true",
+          "c-cUYkx-ABeol-size-large",
+          "hr-inline-flex"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "GitHub",
+        "placeholder": null,
+        "visible": true,
+        "x": 1086,
+        "y": 671,
+        "width": 217,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(18, 20, 24)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "react-aria1681667052-47115",
+        "classes": [
+          "c-imKhVI"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "name",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Full Name",
+        "visible": true,
+        "x": 857,
+        "y": 254,
+        "width": 442,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(31, 32, 42)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "react-aria1681667052-47119",
+        "classes": [
+          "c-imKhVI"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "email",
+        "type": "email",
+        "href": null,
+        "text": null,
+        "placeholder": "Email",
+        "visible": true,
+        "x": 857,
+        "y": 311,
+        "width": 442,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(31, 32, 42)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "react-aria1681667052-47123",
+        "classes": [
+          "c-imKhVI"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "password",
+        "type": "password",
+        "href": null,
+        "text": null,
+        "placeholder": "Your password",
+        "visible": true,
+        "x": 857,
+        "y": 367,
+        "width": 442,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(31, 32, 42)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": "accept-tos-label",
+        "classes": [
+          "c-bHwhJJ",
+          "c-bHwhJJ-gsmDXe-isClickable-true",
+          "c-iYqHGX",
+          "c-iYqHGX-szynG-size-medium",
+          "hr-m-0"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "I agree to HackerRank's Terms of Service and Privacy Policy.",
+        "placeholder": null,
+        "visible": true,
+        "x": 879,
+        "y": 425,
+        "width": 375,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(74, 75, 83)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": null,
+        "method": "post",
+        "input_count": 4
+      }
+    ],
+    "images_count": 1,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 206,
+      "flexContainers": 17,
+      "gridContainers": 0,
+      "fixedElements": 0
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 474,
+      "wordCount": 79
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cookie-link"
+        ],
+        "text": "cookie policy"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui-btn",
+          "ui-btn-normal",
+          "ui-btn-secondary"
+        ],
+        "text": "Ok"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "c-lmpoFR",
+          "c-lmpoFR-kcIYeK-variant-medium",
+          "c-lmpoFR-bRcXDr-underline-hover"
+        ],
+        "text": "Know more"
+      },
+      {
+        "tag": "INPUT",
+        "id": "react-aria1681667052-47115",
+        "classes": [
+          "c-imKhVI"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "react-aria1681667052-47119",
+        "classes": [
+          "c-imKhVI"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "react-aria1681667052-47123",
+        "classes": [
+          "c-imKhVI"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "accept-tos",
+        "classes": [
+          "c-cOXWEf",
+          "c-cOXWEf-ctZMXv-backgroundColor-default",
+          "hr-flex"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "text-link"
+        ],
+        "text": "Terms of Service"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "text-link"
+        ],
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "c-cUYkx",
+          "c-cUYkx-dshqME-variant-primary",
+          "c-cUYkx-fGHEql-isFullWidth-true"
+        ],
+        "text": "Sign up"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "c-cUYkx",
+          "c-cUYkx-cddMLR-variant-secondary",
+          "c-cUYkx-fGHEql-isFullWidth-true"
+        ],
+        "text": "Continue with Google"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "c-cUYkx",
+          "c-cUYkx-cddMLR-variant-secondary",
+          "c-cUYkx-fGHEql-isFullWidth-true"
+        ],
+        "text": "LinkedIn"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "c-cUYkx",
+          "c-cUYkx-cddMLR-variant-secondary",
+          "c-cUYkx-fGHEql-isFullWidth-true"
+        ],
+        "text": "GitHub"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "c-lmpoFR",
+          "c-lmpoFR-bRcXDr-underline-hover",
+          "c-lmpoFR-ijfCDXL-css"
+        ],
+        "text": "Log in"
+      }
+    ],
+    "domStructureHash": "SDNoci1oZWFkaW5nLTAzSDFoci1oZWFk"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(253,253,253)",
+      "rgb(92,93,92)",
+      "rgb(187,193,199)",
+      "rgb(21,129,59)"
+    ],
+    "whitespace_ratio": 0.9774899423640941
+  },
+  "ui_events": []
+}

@@ -1,0 +1,133 @@
+{
+  "nodes": {
+    "https://www.hackerrank.com/": {
+      "first_seen": "2026-01-31T19:26:13.964527",
+      "title": "HackerRank - Online Coding Tests and Technical Interviews"
+    },
+    "https://www.hackerrank.com/features/real-world-questions": {
+      "first_seen": "2026-01-31T19:26:49.555121",
+      "title": "Real World Coding Questions - HackerRank"
+    },
+    "https://www.hackerrank.com/products/developer-skills-platform": {
+      "first_seen": "2026-01-31T19:27:18.201496",
+      "title": "For business"
+    },
+    "https://www.hackerrank.com/blog/": {
+      "first_seen": "2026-01-31T19:27:57.648284",
+      "title": "HackerRank Blog | Insights on Tech Skills, Hiring, and AI"
+    },
+    "https://www.hackerrank.com/blog/why-system-design-is-surging-in-the-age-of-ai/": {
+      "first_seen": "2026-01-31T19:29:00.518852",
+      "title": "Why System Design is surging in the age of AI - HackerRank Blog"
+    },
+    "https://www.hackerrank.com/get-started": {
+      "first_seen": "2026-01-31T19:29:47.662508",
+      "title": "Get Started"
+    },
+    "https://www.hackerrank.com/features/certified-assessments": {
+      "first_seen": "2026-01-31T19:30:54.732083",
+      "title": "HackerRank Certified Assessments - Standardize Your Hiring"
+    },
+    "https://www.hackerrank.com/auth/signup": {
+      "first_seen": "2026-01-31T19:32:05.815442",
+      "title": "HackerRank"
+    },
+    "https://www.hackerrank.com/auth/login": {
+      "first_seen": "2026-01-31T19:33:33.668578",
+      "title": "HackerRank"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://www.hackerrank.com/",
+      "to": "https://www.hackerrank.com/features/real-world-questions",
+      "action": "auto",
+      "capture_id": "20260131-192639_001_auto",
+      "ts": "2026-01-31T19:26:49.555121"
+    },
+    {
+      "from": "https://www.hackerrank.com/features/real-world-questions",
+      "to": "https://www.hackerrank.com/features/real-world-questions",
+      "action": "auto",
+      "capture_id": "20260131-192652_002_auto",
+      "ts": "2026-01-31T19:27:01.109500"
+    },
+    {
+      "from": "https://www.hackerrank.com/features/real-world-questions",
+      "to": "https://www.hackerrank.com/products/developer-skills-platform",
+      "action": "auto",
+      "capture_id": "20260131-192703_003_auto",
+      "ts": "2026-01-31T19:27:18.201496"
+    },
+    {
+      "from": "https://www.hackerrank.com/products/developer-skills-platform",
+      "to": "https://www.hackerrank.com/blog/",
+      "action": "auto",
+      "capture_id": "20260131-192734_004_auto",
+      "ts": "2026-01-31T19:27:57.648284"
+    },
+    {
+      "from": "https://www.hackerrank.com/blog/",
+      "to": "https://www.hackerrank.com/blog/why-system-design-is-surging-in-the-age-of-ai/",
+      "action": "auto",
+      "capture_id": "20260131-192848_005_auto",
+      "ts": "2026-01-31T19:29:00.518852"
+    },
+    {
+      "from": "https://www.hackerrank.com/blog/why-system-design-is-surging-in-the-age-of-ai/",
+      "to": "https://www.hackerrank.com/get-started",
+      "action": "auto",
+      "capture_id": "20260131-192932_006_auto",
+      "ts": "2026-01-31T19:29:47.662508"
+    },
+    {
+      "from": "https://www.hackerrank.com/get-started",
+      "to": "https://www.hackerrank.com/get-started",
+      "action": "auto_click_0",
+      "capture_id": "20260131-192934_006_auto_click_0",
+      "ts": "2026-01-31T19:29:47.678406"
+    },
+    {
+      "from": "https://www.hackerrank.com/get-started",
+      "to": "https://www.hackerrank.com/",
+      "action": "auto",
+      "capture_id": "20260131-193006_008_auto",
+      "ts": "2026-01-31T19:30:34.134897"
+    },
+    {
+      "from": "https://www.hackerrank.com/",
+      "to": "https://www.hackerrank.com/features/certified-assessments",
+      "action": "auto",
+      "capture_id": "20260131-193036_009_auto",
+      "ts": "2026-01-31T19:30:54.732083"
+    },
+    {
+      "from": "https://www.hackerrank.com/features/certified-assessments",
+      "to": "https://www.hackerrank.com/",
+      "action": "auto",
+      "capture_id": "20260131-193109_010_auto",
+      "ts": "2026-01-31T19:31:23.237835"
+    },
+    {
+      "from": "https://www.hackerrank.com/",
+      "to": "https://www.hackerrank.com/auth/signup",
+      "action": "auto",
+      "capture_id": "20260131-193157_011_auto",
+      "ts": "2026-01-31T19:32:05.815442"
+    },
+    {
+      "from": "https://www.hackerrank.com/auth/signup",
+      "to": "https://www.hackerrank.com/",
+      "action": "auto_click_3",
+      "capture_id": "20260131-193317_012_auto_click_3",
+      "ts": "2026-01-31T19:33:21.172167"
+    },
+    {
+      "from": "https://www.hackerrank.com/",
+      "to": "https://www.hackerrank.com/auth/login",
+      "action": "auto",
+      "capture_id": "20260131-193325_013_auto",
+      "ts": "2026-01-31T19:33:33.668578"
+    }
+  ]
+}

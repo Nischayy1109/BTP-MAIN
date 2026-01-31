@@ -1,0 +1,1472 @@
+{
+  "session_id": "session_20260131_150241",
+  "capture_id": "20260131-150611_006_auto_click_0",
+  "timestamp": "2026-01-31T15:06:14.370954",
+  "label": "auto_click_0",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.627)",
+  "sequence": 6,
+  "page": {
+    "url": "https://www.scholastic.co.in/books",
+    "title": "Explore Scholastic India's Booklists| Children's Books & Educational Resources",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "TkFWbmF2YmFybmF2YmFyLWV4cGFuZC1t",
+  "dom": {
+    "timestamp": "2026-01-31T09:36:11.372Z",
+    "url": "https://www.scholastic.co.in/books",
+    "title": "Explore Scholastic India's Booklists| Children's Books & Educational Resources",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H2",
+        "text": "Need More Information?",
+        "fontSize": "44px"
+      }
+    ],
+    "interactive_count": 25,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "navbar-brand-export"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 40,
+        "y": 23,
+        "width": 200,
+        "height": 25,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 123, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://homelearning.scholastic.co.in/",
+        "text": "SHOP",
+        "placeholder": null,
+        "visible": true,
+        "x": 250,
+        "y": 15,
+        "width": 80,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "MuseoSans-900",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "is-active"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/books",
+        "text": "Books",
+        "placeholder": null,
+        "visible": true,
+        "x": 481,
+        "y": 14,
+        "width": 89,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "MuseoSans-700",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/education",
+        "text": "Education",
+        "placeholder": null,
+        "visible": true,
+        "x": 570,
+        "y": 14,
+        "width": 124,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "MuseoSans-700",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/bookfairs-clubs",
+        "text": "Book Fairs & Clubs",
+        "placeholder": null,
+        "visible": true,
+        "x": 694,
+        "y": 14,
+        "width": 188,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "MuseoSans-700",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/trade",
+        "text": "Trade",
+        "placeholder": null,
+        "visible": true,
+        "x": 882,
+        "y": 14,
+        "width": 86,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "MuseoSans-700",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/writers-academy",
+        "text": "Writers Academy",
+        "placeholder": null,
+        "visible": true,
+        "x": 968,
+        "y": 14,
+        "width": 174,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "MuseoSans-700",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "navbarDropdownMenuLink",
+        "classes": [
+          "nav-link",
+          "dropdown-toggle"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": "About Us",
+        "placeholder": null,
+        "visible": true,
+        "x": 1142,
+        "y": 14,
+        "width": 128,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "MuseoSans-700",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item",
+          "first-dropdown-item-export"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "javscript:void(0)",
+        "text": "About Us",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "MuseoSans-500",
+          "color": "rgb(232, 17, 17)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/aboutus",
+        "text": "About Scholastic",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "MuseoSans-500",
+          "color": "rgb(88, 89, 86)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/csr-policy",
+        "text": "CSR Policy",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "MuseoSans-500",
+          "color": "rgb(88, 89, 86)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/manuscriptguidelines",
+        "text": "Submit Manuscript",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "MuseoSans-500",
+          "color": "rgb(88, 89, 86)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/aboutus#contact-info",
+        "text": "Contact",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "MuseoSans-500",
+          "color": "rgb(88, 89, 86)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": 70,
+        "width": 1352,
+        "height": 465,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 123, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 535,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 123, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://homelearning.scholastic.co.in/products/SearchText%3Dbestseller%28bestseller%29",
+        "text": "View More",
+        "placeholder": null,
+        "visible": true,
+        "x": 40,
+        "y": 747,
+        "width": 157,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "MuseoSans-700",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(232, 17, 17)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://homelearning.scholastic.co.in/products/view-product/4736",
+        "text": "Sunrise on the Reaping",
+        "placeholder": null,
+        "visible": true,
+        "x": -451,
+        "y": 620,
+        "width": 150,
+        "height": 281,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 123, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://homelearning.scholastic.co.in/products/view-product/4197",
+        "text": "The Bad Guys #20: One Last Thing",
+        "placeholder": null,
+        "visible": true,
+        "x": -277,
+        "y": 620,
+        "width": 150,
+        "height": 281,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 123, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://homelearning.scholastic.co.in/products/view-product/4631",
+        "text": "Thea Stilton #37: The Ghost of the Woods",
+        "placeholder": null,
+        "visible": true,
+        "x": -103,
+        "y": 620,
+        "width": 150,
+        "height": 299,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 123, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://homelearning.scholastic.co.in/products/view-product/4747",
+        "text": "Tom Gates #22: Book of Everything",
+        "placeholder": null,
+        "visible": true,
+        "x": 71,
+        "y": 620,
+        "width": 150,
+        "height": 281,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 123, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "navbar-toggler"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Toggle navigation",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "20px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "slick-slide-control00",
+        "classes": [],
+        "role": "tab",
+        "aria": {
+          "label": "1 of 1",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "1",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "0px",
+          "fontFamily": "-apple-system",
+          "color": "rgba(0, 0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "edit-keys",
+        "classes": [
+          "search-input-new",
+          "form-control"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "keys",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search",
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "MuseoSans-300",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(51, 51, 51)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "edit-submit",
+        "classes": [
+          "button",
+          "js-form-submit",
+          "form-submit",
+          "btn",
+          "btn-primary"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "submit",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "MuseoSans-300",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(51, 51, 51)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "visually-hidden"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Search",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "-apple-system",
+          "color": "rgb(33, 37, 41)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": "/search/results",
+        "method": "get",
+        "input_count": 2
+      }
+    ],
+    "images_count": 76,
+    "imagesWithoutAlt": 10,
+    "layout": {
+      "totalElements": 541,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 0
+    },
+    "accessibility": {
+      "linksWithoutText": 11
+    },
+    "textDensity": {
+      "totalTextLength": 1872,
+      "wordCount": 311
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "navbar-brand-export"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "navbar-toggler"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "SHOP"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "is-active"
+        ],
+        "text": "Books"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "Education"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "Book Fairs & Clubs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "Trade"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "Writers Academy"
+      },
+      {
+        "tag": "A",
+        "id": "navbarDropdownMenuLink",
+        "classes": [
+          "nav-link",
+          "dropdown-toggle"
+        ],
+        "text": "About Us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item",
+          "first-dropdown-item-export"
+        ],
+        "text": "About Us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "text": "About Scholastic"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "text": "CSR Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "text": "Submit Manuscript"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dropdown-item"
+        ],
+        "text": "Contact"
+      },
+      {
+        "tag": "INPUT",
+        "id": "edit-keys",
+        "classes": [
+          "search-input-new",
+          "form-control"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "edit-submit",
+        "classes": [
+          "button",
+          "js-form-submit",
+          "form-submit"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": "slick-slide00",
+        "classes": [
+          "slider-1",
+          "slick-slide",
+          "slick-current"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "id": "slick-slide-control00",
+        "classes": [],
+        "text": "1"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "View More"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Sunrise on the Reaping"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "The Bad Guys #20: One Last Thing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Thea Stilton #37: The Ghost of the Woods"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Tom Gates #22: Book of Everything"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Wings of Fire #8: Escaping Peril"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Dog Man #13: Big Jim Begins"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Geronimo Stilton #84: Blast from the Pas"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Ikigai for Teens"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Refugee"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Smile"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Sunrise on the Reaping"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "The Bad Guys #20: One Last Thing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Thea Stilton #37: The Ghost of the Woods"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Tom Gates #22: Book of Everything"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Wings of Fire #8: Escaping Peril"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Dog Man #13: Big Jim Begins"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Geronimo Stilton #84: Blast from the Pas"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Ikigai for Teens"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Refugee"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Smile"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "swiper-button-prev",
+          "swiper-button-prev-catalog-product-slider"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "swiper-button-next",
+          "swiper-button-next-catalog-product-slider"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "View More"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Dog Man"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "The Bad Guys"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Cat Kid Comic Club"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Tom Gates"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Wings of Fire"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "swiper-button-prev",
+          "swiper-button-prev-catalog-product-slider",
+          "swiper-button-disabled"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "swiper-button-next",
+          "swiper-button-next-catalog-product-slider",
+          "swiper-button-disabled"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "View More"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Scholastic Book of Boons and Curses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Young Ram and the Weapon of the Sun"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "The Mystery of the Missing Geometry Boxe"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Kushti Kid"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Yearbook 2025"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Focused Minds!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Frank Goes to the Market"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Mules That Fall from the Sky"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Tara's Elephant"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Regional Stories of India - Part 2"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Scholastic Book of Boons and Curses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Young Ram and the Weapon of the Sun"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "The Mystery of the Missing Geometry Boxe"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Kushti Kid"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Yearbook 2025"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Focused Minds!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Frank Goes to the Market"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Mules That Fall from the Sky"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Tara's Elephant"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Regional Stories of India - Part 2"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "swiper-button-prev",
+          "swiper-button-prev-catalog-product-slider"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "swiper-button-next",
+          "swiper-button-next-catalog-product-slider"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Non-fiction"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Early Learning & Picture Books"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "swiper-button-prev",
+          "swiper-button-prev-trade-bestseller-slider",
+          "swiper-button-disabled"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "swiper-button-next",
+          "swiper-button-next-trade-bestseller-slider",
+          "swiper-button-disabled"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Acorn"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Branches"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Graphix"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "swiper-button-prev",
+          "swiper-button-prev-trade-bestseller-slider",
+          "swiper-button-disabled"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "swiper-button-next",
+          "swiper-button-next-trade-bestseller-slider",
+          "swiper-button-disabled"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Browse Our Collection"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "more-info-section"
+        ],
+        "text": "Info_in@scholastic.asia"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cmp-fatFooter__socialLink",
+          "cmp-fatFooter__socialLinks--facebook"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cmp-fatFooter__socialLink",
+          "cmp-fatFooter__socialLinks--instagram"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "cmp-fatFooter__socialLink",
+          "cmp-fatFooter__socialLinks--twitter"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms of Use"
+      }
+    ],
+    "domStructureHash": "TkFWbmF2YmFybmF2YmFyLWV4cGFuZC1t"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(251,251,251)",
+      "rgb(79,78,78)",
+      "rgb(188,187,192)",
+      "rgb(213,78,55)"
+    ],
+    "whitespace_ratio": 0.9531226311612103
+  },
+  "ui_events": []
+}

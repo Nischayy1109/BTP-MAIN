@@ -1,0 +1,57 @@
+{
+  "nodes": {
+    "https://creativecommons.org/": {
+      "first_seen": "2026-01-31T17:56:10.267847",
+      "title": "Homepage - Creative Commons"
+    },
+    "https://creativecommons.org/licenses/by/2.0/": {
+      "first_seen": "2026-01-31T17:56:28.552233",
+      "title": "Deed - Attribution 2.0 Generic - Creative Commons"
+    },
+    "https://creativecommons.org/licenses/by/2.0/#ref-exception-or-limitation": {
+      "first_seen": "2026-01-31T17:57:16.237151",
+      "title": "Deed - Attribution 2.0 Generic - Creative Commons"
+    },
+    "https://wiki.creativecommons.org/wiki/Considerations_for_licensors_and_licensees": {
+      "first_seen": "2026-01-31T17:57:42.978737",
+      "title": "Considerations for licensors and licensees - Creative Commons"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://creativecommons.org/",
+      "to": "https://creativecommons.org/licenses/by/2.0/",
+      "action": "auto",
+      "capture_id": "20260131-175623_001_auto",
+      "ts": "2026-01-31T17:56:28.552233"
+    },
+    {
+      "from": "https://creativecommons.org/licenses/by/2.0/",
+      "to": "https://creativecommons.org/licenses/by/2.0/#ref-exception-or-limitation",
+      "action": "auto",
+      "capture_id": "20260131-175703_002_auto",
+      "ts": "2026-01-31T17:57:16.237151"
+    },
+    {
+      "from": "https://creativecommons.org/licenses/by/2.0/#ref-exception-or-limitation",
+      "to": "https://creativecommons.org/licenses/by/2.0/#ref-exception-or-limitation",
+      "action": "auto",
+      "capture_id": "20260131-175718_003_auto",
+      "ts": "2026-01-31T17:57:26.518296"
+    },
+    {
+      "from": "https://creativecommons.org/licenses/by/2.0/#ref-exception-or-limitation",
+      "to": "https://wiki.creativecommons.org/wiki/Considerations_for_licensors_and_licensees",
+      "action": "auto",
+      "capture_id": "20260131-175735_004_auto",
+      "ts": "2026-01-31T17:57:42.978737"
+    },
+    {
+      "from": "https://wiki.creativecommons.org/wiki/Considerations_for_licensors_and_licensees",
+      "to": "https://creativecommons.org/licenses/by/2.0/#ref-exception-or-limitation",
+      "action": "auto",
+      "capture_id": "20260131-175751_005_auto",
+      "ts": "2026-01-31T17:57:56.245520"
+    }
+  ]
+}

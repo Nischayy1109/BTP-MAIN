@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20251205_175430",
+  "capture_id": "20251205-180145_019_auto",
+  "timestamp": "2025-12-05T18:01:48.755345",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.678)",
+  "sequence": 19,
+  "page": {
+    "url": "https://oeru.org/certhe-business/",
+    "title": "Certificate Higher Education Business (OERu) | Online Study",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2025-12-05T12:31:45.595Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(68,74,78)",
+      "rgb(246,245,241)",
+      "rgb(118,169,54)",
+      "rgb(2,3,3)"
+    ],
+    "whitespace_ratio": 0.9545294158364525
+  },
+  "ui_events": []
+}

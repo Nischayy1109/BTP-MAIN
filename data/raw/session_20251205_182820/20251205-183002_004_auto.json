@@ -1,0 +1,2017 @@
+{
+  "session_id": "session_20251205_182820",
+  "capture_id": "20251205-183002_004_auto",
+  "timestamp": "2025-12-05T18:30:07.109571",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.481)",
+  "sequence": 4,
+  "page": {
+    "url": "https://www.skillshare.com/en/press",
+    "title": "Skillshare - Press",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SDFIMg==",
+  "dom": {
+    "timestamp": "2025-12-05T13:00:04.278Z",
+    "url": "https://www.skillshare.com/en/press",
+    "title": "Skillshare - Press",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Press & Media",
+        "fontSize": "36px"
+      },
+      {
+        "tag": "H2",
+        "text": "Skillshare in the News",
+        "fontSize": "26px"
+      },
+      {
+        "tag": "H4",
+        "text": "Company",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H4",
+        "text": "Work With Us",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H4",
+        "text": "Teach with Us",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H4",
+        "text": "Shop",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H4",
+        "text": "Mobile",
+        "fontSize": "18px"
+      }
+    ],
+    "interactive_count": 28,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Home",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/en/?via=header",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 20,
+        "y": 27,
+        "width": 128,
+        "height": 27,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-relative",
+          "sk-inline-flex",
+          "sk-items-center",
+          "sk-text-text-primary",
+          "sk-font-sans"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Browse",
+        "placeholder": null,
+        "visible": true,
+        "x": 172,
+        "y": 30,
+        "width": 92,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-relative",
+          "sk-inline-flex",
+          "sk-items-center",
+          "sk-text-text-primary",
+          "sk-font-sans"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Sign In",
+        "placeholder": null,
+        "visible": true,
+        "x": 1149,
+        "y": 30,
+        "width": 49,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": "Home",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/en/?via=header",
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-relative",
+          "sk-inline-flex",
+          "sk-items-center",
+          "sk-text-text-primary",
+          "sk-font-sans"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Sign In",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-relative",
+          "sk-inline-flex",
+          "sk-items-center",
+          "sk-text-text-primary",
+          "sk-font-sans"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/en/signup",
+        "text": "Sign Up",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "button",
+          "large",
+          "contact-us"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "mailto:press@skillshare.com",
+        "text": "Contact Us",
+        "placeholder": null,
+        "visible": true,
+        "x": 72,
+        "y": 308,
+        "width": 138,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(11, 18, 21)",
+          "backgroundColor": "rgb(85, 218, 155)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://theeverygirl.com/career-and-finance-summer-slump/",
+        "text": "In a Summer Slump? Here’s How to Get Your Career and Finances Back on Track",
+        "placeholder": null,
+        "visible": true,
+        "x": 72,
+        "y": 615,
+        "width": 569,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(11, 18, 21)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://theceoforumgroup.com/matt-cooper-ceo-skillshare/",
+        "text": "Matt Cooper CEO of Skillshare",
+        "placeholder": null,
+        "visible": true,
+        "x": 72,
+        "y": 703,
+        "width": 220,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(11, 18, 21)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://skift.com/2023/07/04/in-flight-entertainment-advances-provide-boost-to-airlines/",
+        "text": "In-Flight Entertainment Advances Provide Boost to Airlines",
+        "placeholder": null,
+        "visible": true,
+        "x": 72,
+        "y": 791,
+        "width": 419,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(11, 18, 21)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://whatstrending.com/smitesh-mistry-and-mimi-chao-are-teaching-a-new-generation-with-skillshare/",
+        "text": "Smitesh Mistry and Mimi Chao Are Teaching A New Generation With Skillshare",
+        "placeholder": null,
+        "visible": true,
+        "x": 72,
+        "y": 879,
+        "width": 562,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(11, 18, 21)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://theeverygirl.com/how-to-find-hobbies-as-an-adult/",
+        "text": "How to Find Hobbies as an Adult (And Actually Make Time for Them)",
+        "placeholder": null,
+        "visible": true,
+        "x": 72,
+        "y": 967,
+        "width": 483,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(11, 18, 21)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://app.criticalmention.com/app/#/clip/public/fbd05652-cfc1-4e81-b777-5698188e579f",
+        "text": "Vidcon Anaheim",
+        "placeholder": null,
+        "visible": true,
+        "x": 72,
+        "y": 1055,
+        "width": 116,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(11, 18, 21)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.forbes.com/sites/ginnyhogan/2023/06/15/6-ways-independent-contractors-can-invest-in-professional-development/?sh=98a91c411c28",
+        "text": "4 Ways Independent Contractors Can Invest In Professional Development",
+        "placeholder": null,
+        "visible": true,
+        "x": 72,
+        "y": 1143,
+        "width": 527,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(11, 18, 21)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://afrotech.com/dom-mclennon-skillshare-digital-music-production?item=6",
+        "text": "Brockhampton's Dom McLennon Partners With Skillshare To Help The Next Generation",
+        "placeholder": null,
+        "visible": true,
+        "x": 72,
+        "y": 1231,
+        "width": 759,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(11, 18, 21)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.bhg.com/plant-kween-summer-plant-tips-7510602",
+        "text": "How to Set Your Plants Up for Success This Summer, According to Plant Kween",
+        "placeholder": null,
+        "visible": true,
+        "x": 72,
+        "y": 1343,
+        "width": 557,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(11, 18, 21)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.thespruce.com/plant-kween-summer-houseplant-tips-7510456",
+        "text": "How to Keep Houseplants Happy in Summer, According to Plant Kween",
+        "placeholder": null,
+        "visible": true,
+        "x": 72,
+        "y": 1431,
+        "width": 505,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(11, 18, 21)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.prnewswire.com/news-releases/skillshare-and-musical-artist-dom-mclennon-team-up-to-launch-new-series-of-classes-on-digital-music-production-301843803.html?tc=eml_cleartime",
+        "text": "Skillshare and Musical Artist Dom McLennon Team Up to Launch New Series of Class",
+        "placeholder": null,
+        "visible": true,
+        "x": 72,
+        "y": 1519,
+        "width": 737,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(11, 18, 21)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://reviewed.usatoday.com/gift-guides/features/fathers-day-2023-experience-gifts",
+        "text": "10 Father's Day experience gifts for dads who don't want anything",
+        "placeholder": null,
+        "visible": true,
+        "x": 72,
+        "y": 1631,
+        "width": 477,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(11, 18, 21)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://triblive.com/news/wire-stories/master-business-skills-without-paying-for-an-mba/",
+        "text": "Master business skills without paying for an MBA",
+        "placeholder": null,
+        "visible": true,
+        "x": 72,
+        "y": 1719,
+        "width": 351,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(11, 18, 21)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-gEvEer",
+          "hTgeqY",
+          "button",
+          "large",
+          "trigger"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Sign Up",
+        "placeholder": null,
+        "visible": true,
+        "x": 1215,
+        "y": 20,
+        "width": 107,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(11, 18, 21)",
+          "backgroundColor": "rgb(85, 218, 155)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-gEvEer",
+          "hTgeqY",
+          "button",
+          "large",
+          "!sk-h-[36px]"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Sign Up",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(11, 18, 21)",
+          "backgroundColor": "rgb(85, 218, 155)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "fb-id",
+        "classes": [
+          "initialized"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(11, 18, 21)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "search-box",
+        "classes": [
+          "rbt-input-main",
+          "form-control",
+          "rbt-input",
+          "jss23",
+          "initialized"
+        ],
+        "role": "combobox",
+        "aria": {
+          "label": "Search box",
+          "hidden": null
+        },
+        "name": "1764939601587",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search classes, digital products, teachers, and more",
+        "visible": true,
+        "x": 280,
+        "y": 20,
+        "width": 500,
+        "height": 40,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "rbt-input-hint",
+          "initialized"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 280,
+        "y": 20,
+        "width": 578,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgba(0, 0, 0, 0.54)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "search-box",
+        "classes": [
+          "rbt-input-main",
+          "form-control",
+          "rbt-input",
+          "jss23",
+          "initialized"
+        ],
+        "role": "combobox",
+        "aria": {
+          "label": "Search box",
+          "hidden": null
+        },
+        "name": "1764939601591",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search classes, digital products, teachers, and more",
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "1",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "rbt-input-hint",
+          "initialized"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgba(0, 0, 0, 0.54)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "user-status",
+        "classes": [
+          "initialized"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "hidden",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "\"GT Walsheim Pro\"",
+          "color": "rgb(11, 18, 21)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 0,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 1242,
+      "flexContainers": 18,
+      "gridContainers": 2,
+      "fixedElements": 3
+    },
+    "accessibility": {
+      "linksWithoutText": 4
+    },
+    "textDensity": {
+      "totalTextLength": 9891,
+      "wordCount": 1668
+    },
+    "focusable": [
+      {
+        "tag": "INPUT",
+        "id": "fb-id",
+        "classes": [
+          "initialized"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "rbt",
+          "jss24"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "search-box",
+        "classes": [
+          "rbt-input-main",
+          "form-control",
+          "rbt-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "rbt-input-hint",
+          "initialized"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-gEvEer",
+          "hTgeqY",
+          "button"
+        ],
+        "text": "Sign Up"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-relative",
+          "sk-inline-flex",
+          "sk-items-center"
+        ],
+        "text": "Sign Up"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "sc-gEvEer",
+          "hTgeqY",
+          "button"
+        ],
+        "text": "Sign Up"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "rbt",
+          "jss24"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "search-box",
+        "classes": [
+          "rbt-input-main",
+          "form-control",
+          "rbt-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "rbt-input-hint",
+          "initialized"
+        ],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "user-status",
+        "classes": [
+          "initialized"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "button",
+          "large",
+          "contact-us"
+        ],
+        "text": "Contact Us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "In a Summer Slump? Here’s How to Get You"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Matt Cooper CEO of Skillshare"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "In-Flight Entertainment Advances Provide"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Smitesh Mistry and Mimi Chao Are Teachin"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "How to Find Hobbies as an Adult (And Act"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Vidcon Anaheim"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "4 Ways Independent Contractors Can Inves"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Brockhampton's Dom McLennon Partners Wit"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "How to Set Your Plants Up for Success Th"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "How to Keep Houseplants Happy in Summer,"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Skillshare and Musical Artist Dom McLenn"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "10 Father's Day experience gifts for dad"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Master business skills without paying fo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "What to Know Before Flying American Airl"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Learn From the Experts: How to Take Guit"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "These 12 Sites Offer the Best Online Cla"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "The 10 Best Places to Sign Up for Online"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "I’m Personal Development Obsessed—These "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "The best apps and services for new gradu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "1 big meal: Skillshare CEO Matt Cooper"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Office Hours #497 with Matt Cooper"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Boosting Mental Health Through The Power"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "5 side hustles you can start today with "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Finding A Fashionable Creative Outlet Wi"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Delighting In Colorful And Creative Busi"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Creative Mindfulness In Business With Mi"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Upgrade Your Skills with Latest Online L"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "ChatGPT course instruction is the newest"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "The best sales to shop today: Tushy, Kit"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "14 best online cooking classes of 2023 f"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "5 Hobbies That Can Make You Money"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "How To Make an Extra $1,000 a Month"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Passive income: 5 low-effort ways to mak"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "16 frequently asked questions answered t"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Sharing Real, Vulnerable Stories With Ar"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "How to leverage your skills to land jobs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "How to look after your mental health wit"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "The 10 Best Online Drawing Classes Acros"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Is ChatGPT Replacing Creativity? Or Can "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Can This 50-Day Challenge Change My Life"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "What Killed Penmanship?"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Your Week of Free: 14 Free Trials to Sig"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Joy Cho"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Top 10 Innovative Brands And Individuals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Skillshare Unveils New Product Features "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Skillshare CEO Matt Cooper Shares Survey"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "How to win a promotion in a recession"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Design Education is Ready for a Revoluti"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Learn to master ChatGPT with these onlin"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "7 Online Culinary Classes to Help You Im"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "She Left A Law Career To Pursue Illustra"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "The 10 Highest-Paying IT Certifications "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "5 Essential Soft Skills to Develop in An"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "10 best online cooking classes of 2023 f"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "How generative AI is creating custom con"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Passive income ideas: Here are 5 ways to"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Resources and Tools for Remote Workers C"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Why online learning platform Skillshare "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "77 Date Ideas That Are Far From Boring"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Best Online Learning Platforms: Top E-Le"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "I've made $408,000 in 5 years running on"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Learn to Code With These 5 Online Coding"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Skillshare is 50% off for first-time mem"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "10 Indoor Hobbies to Get You Through the"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Looking For A Side Hustle This Year? Her"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Joy Cho Teams Up with Skillshare To Laun"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "The businesswoman behind Pinterest's top"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Skillshare Taps Veteran Tech Dealmaker S"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "‘We Cannot Control’ the Social Platforms"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Top creator economy CEOs, agents, and bu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "‘Career cushioning’ could help you bounc"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "TikTok Class Is in Session"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Skillshare Names Lauren Tropeano Chief P"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Help indoor plants thrive this fall with"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "The 3-stage growth model that tells you "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Skillshare Raises $66 Million as E-Learn"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "With a renewed focus on creative skills,"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Coronavirus Lockdowns Spark Boom in Onli"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "What it Takes to Be a Lettering Artist f"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Skillshare CEO on e-Learning Space"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "13 Best Skillshare Classes for Designers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "7 New Yorkers Explain What Makes NYC the"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Learn Writing with Your Favorite Authors"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "This New Program Aims to Train the Growi"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Skillshare Announces $28 Million Series "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Lifelong Learning in a Connected World"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Skillshare Announces Multiple Growth Mil"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Some Say Nebraska’s Flag Stinks—And They"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Online Contest Puts Pop Culture Spin on "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "How Peggy Dean Turned Her Craft Into Cas"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Business Matters"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Five Apps To Help You Develop New Skills"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "8 apps to make anywhere your home office"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Skillshare Needs Your Help To Track Down"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "9 Apps To Download for a DIY-Filled Week"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Skillshare books $12 million to take its"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "How This Visionary Entrepreneur Is Shatt"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Skillshare is Making DIY Education a Rea"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Anyone Can Be a Teacher at Skillshare"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Skillshare: Redesigning Education for th"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "17 Business Models Shaking Up the Market"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "How Skillshare’s CEO Cultivates And Appl"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Skillshare debuts new Spotify-like membe"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "“In The Studio,” Skillshare’s Michael Ka"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "How Skillshare Is Transforming Education"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Skillshare Raises $3.1 Million to Turn E"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": "About"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": "Press"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": "Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": "Affiliate Program"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": "Partnerships"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": "Become a Teacher"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": "Teacher Help Center"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": "Teacher Rules & Requirements"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": "Gift Memberships"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": "Digital Products"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": "1-on-1 Sessions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": "Live Sessions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-text-text-small",
+          "sk-mb-[12px]",
+          "sk-block"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Help"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Your Privacy Choices"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Notice to CA Residents"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Instagram"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "LinkedIn"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "YouTube"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Pinterest.group { transform: scale(0.94)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "TikTok.group { transform: scale(0.94) tr"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-block",
+          "sk-h-[40px]"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-block",
+          "sk-h-[40px]"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Instagram"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "LinkedIn"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "YouTube"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Pinterest.group { transform: scale(0.94)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "TikTok.group { transform: scale(0.94) tr"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "About"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Help"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Your Privacy Choices"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Notice to CA Residents"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "sk-rounded-[3px]",
+          "sk-hidden",
+          "sk-p-4"
+        ],
+        "text": "Download the iOS App"
+      },
+      {
+        "tag": "IFRAME",
+        "id": null,
+        "classes": [],
+        "text": null
+      }
+    ],
+    "domStructureHash": "SDFIMg=="
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(243,243,243)",
+      "rgb(30,27,24)",
+      "rgb(222,222,223)",
+      "rgb(139,122,109)"
+    ],
+    "whitespace_ratio": 0.9778593583920239
+  },
+  "ui_events": []
+}

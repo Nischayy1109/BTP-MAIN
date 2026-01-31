@@ -1,0 +1,210 @@
+{
+  "session_id": "session_20260131_192550",
+  "capture_id": "20260131-192932_006_auto",
+  "timestamp": "2026-01-31T19:29:47.644522",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.598)",
+  "sequence": 6,
+  "page": {
+    "url": "https://www.hackerrank.com/get-started",
+    "title": "Get Started",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "U0VDVElPTmdldC1zdGFydGVkX3NlY3Rp",
+  "dom": {
+    "timestamp": "2026-01-31T13:59:34.619Z",
+    "url": "https://www.hackerrank.com/get-started",
+    "title": "Get Started",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "How do you want to use HackerRank?",
+        "fontSize": "48px"
+      }
+    ],
+    "interactive_count": 4,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "w-nav-brand"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://hackerrank.com",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 80,
+        "y": 24,
+        "width": 48,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "get-started-hire_tab-link",
+          "w-inline-block",
+          "w-tab-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "I'm here to hire tech talentEvaluate tech skills at scaleFree trial",
+        "placeholder": null,
+        "visible": true,
+        "x": 80,
+        "y": 399,
+        "width": 483,
+        "height": 96,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(34, 34, 34)",
+          "backgroundColor": "rgb(251, 251, 251)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "get-started-hire_tab-link",
+          "w-inline-block",
+          "w-tab-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "I'm here to practice and prepareSolve problems and learn new skills",
+        "placeholder": null,
+        "visible": true,
+        "x": 80,
+        "y": 519,
+        "width": 483,
+        "height": 96,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(34, 34, 34)",
+          "backgroundColor": "rgb(251, 251, 251)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "submit-button",
+        "classes": [
+          "button",
+          "button-primary",
+          "is-green",
+          "w-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": "Create account",
+        "placeholder": null,
+        "visible": true,
+        "x": 80,
+        "y": 655,
+        "width": 169,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Satoshi",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(16, 132, 62)",
+          "display": "flex"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 5,
+    "imagesWithoutAlt": 5,
+    "layout": {
+      "totalElements": 56,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 0
+    },
+    "accessibility": {
+      "linksWithoutText": 1
+    },
+    "textDensity": {
+      "totalTextLength": 241,
+      "wordCount": 40
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "w-nav-brand"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": "submit-button",
+        "classes": [
+          "button",
+          "button-primary",
+          "is-green"
+        ],
+        "text": "Create account"
+      }
+    ],
+    "domStructureHash": "U0VDVElPTmdldC1zdGFydGVkX3NlY3Rp"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(22,22,22)",
+      "rgb(254,254,254)",
+      "rgb(181,188,186)",
+      "rgb(54,118,83)"
+    ],
+    "whitespace_ratio": 0.9905262729786888
+  },
+  "ui_events": []
+}

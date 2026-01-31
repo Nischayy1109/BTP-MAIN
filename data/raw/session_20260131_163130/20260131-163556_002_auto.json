@@ -1,0 +1,2053 @@
+{
+  "session_id": "session_20260131_163130",
+  "capture_id": "20260131-163556_002_auto",
+  "timestamp": "2026-01-31T16:36:00.205263",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.624)",
+  "sequence": 2,
+  "page": {
+    "url": "https://www.freecodecamp.org/learn/?messages=success%5B0%5D%3Dflash.signin-success",
+    "title": "Learn to Code — For Free — Coding Courses for Busy People",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSc2l0ZS1oZWFkZXJOQVZ1bml2",
+  "dom": {
+    "timestamp": "2026-01-31T11:05:58.822Z",
+    "url": "https://www.freecodecamp.org/learn/?messages=success%5B0%5D%3Dflash.signin-success",
+    "title": "Learn to Code — For Free — Coding Courses for Busy People",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 540
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Welcome to freeCodeCamp.org",
+        "fontSize": "27px"
+      },
+      {
+        "tag": "H2",
+        "text": "Recommended curriculum (still in beta):",
+        "fontSize": "22.5px"
+      },
+      {
+        "tag": "H2",
+        "text": "Try the coding challenge of the day:",
+        "fontSize": "22.5px"
+      },
+      {
+        "tag": "H2",
+        "text": "Learn English for Developers:",
+        "fontSize": "22.5px"
+      },
+      {
+        "tag": "H2",
+        "text": "Learn Professional Spanish:",
+        "fontSize": "22.5px"
+      },
+      {
+        "tag": "H2",
+        "text": "Learn Professional Chinese:",
+        "fontSize": "22.5px"
+      },
+      {
+        "tag": "H2",
+        "text": "Prepare for the developer interview job search:",
+        "fontSize": "22.5px"
+      },
+      {
+        "tag": "H2",
+        "text": "Professional certifications:",
+        "fontSize": "22.5px"
+      },
+      {
+        "tag": "H2",
+        "text": "Trending Guides",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H2",
+        "text": "Mobile App",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H2",
+        "text": "Our Charity",
+        "fontSize": "16px"
+      }
+    ],
+    "interactive_count": 38,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "skip-to-content-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#content-start",
+        "text": "Skip to content",
+        "placeholder": null,
+        "visible": true,
+        "x": -1000,
+        "y": 48,
+        "width": 176,
+        "height": 62,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(27, 27, 50)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "universal-nav-logo",
+        "classes": [
+          "universal-nav-logo"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/learn",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 571,
+        "y": 7,
+        "width": 210,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-link-flex",
+          "nav-link-header",
+          "false"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/donate",
+        "text": "Donate",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(10, 10, 35)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/learn",
+        "text": "Curriculum",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(10, 10, 35)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/fcc-0e3ab157-e755-4d00-8e08-f8d701b47f43",
+        "text": "Profile",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(10, 10, 35)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/settings",
+        "text": "Settings",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(10, 10, 35)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-link-flex"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://forum.freecodecamp.org/",
+        "text": "Forum, Opens in new window",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(10, 10, 35)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-link-flex"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://freecodecamp.org/news/",
+        "text": "News, Opens in new window",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(10, 10, 35)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-link-flex"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://coderadio.freecodecamp.org",
+        "text": "Radio, Opens in new window",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(10, 10, 35)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-link-flex"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://contribute.freecodecamp.org/#/",
+        "text": "Contribute, Opens in new window",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(10, 10, 35)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-link-flex"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://freecodecamp.libsyn.com/",
+        "text": "Podcast, Opens in new window",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(10, 10, 35)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "avatar-nav-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/fcc-0e3ab157-e755-4d00-8e08-f8d701b47f43",
+        "text": "ProfileDefault AvatarAn avatar coding with a laptop",
+        "placeholder": null,
+        "visible": true,
+        "x": 1308,
+        "y": 5,
+        "width": 28,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "donate-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/donate",
+        "text": "Donate",
+        "placeholder": null,
+        "visible": true,
+        "x": 631,
+        "y": -106,
+        "width": 88,
+        "height": 43,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(49, 112, 143)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-block",
+          "btn-lg",
+          "map-superblock-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/learn/responsive-web-design-v9/",
+        "text": "Responsive Web Design Certification",
+        "placeholder": null,
+        "visible": true,
+        "x": 300,
+        "y": 143,
+        "width": 750,
+        "height": 80,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "19.8px",
+          "fontFamily": "Lato",
+          "color": "rgb(27, 27, 50)",
+          "backgroundColor": "rgb(208, 208, 213)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-block",
+          "btn-lg",
+          "map-superblock-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/learn/javascript-v9/",
+        "text": "JavaScript Certification",
+        "placeholder": null,
+        "visible": true,
+        "x": 300,
+        "y": 233,
+        "width": 750,
+        "height": 82,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "19.8px",
+          "fontFamily": "Lato",
+          "color": "rgb(27, 27, 50)",
+          "backgroundColor": "rgb(208, 208, 213)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-block",
+          "btn-lg",
+          "map-superblock-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/learn/front-end-development-libraries-v9/",
+        "text": "Front End Development Libraries Certification",
+        "placeholder": null,
+        "visible": true,
+        "x": 300,
+        "y": 326,
+        "width": 750,
+        "height": 80,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "19.8px",
+          "fontFamily": "Lato",
+          "color": "rgb(27, 27, 50)",
+          "backgroundColor": "rgb(208, 208, 213)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-block",
+          "btn-lg",
+          "map-superblock-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/learn/python-v9/",
+        "text": "Python Certification",
+        "placeholder": null,
+        "visible": true,
+        "x": 300,
+        "y": 416,
+        "width": 750,
+        "height": 82,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "19.8px",
+          "fontFamily": "Lato",
+          "color": "rgb(245, 246, 247)",
+          "backgroundColor": "rgb(27, 27, 50)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-block",
+          "btn-lg",
+          "map-superblock-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/learn/relational-databases-v9/",
+        "text": "Relational Databases Certification",
+        "placeholder": null,
+        "visible": true,
+        "x": 300,
+        "y": 508,
+        "width": 750,
+        "height": 82,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "19.8px",
+          "fontFamily": "Lato",
+          "color": "rgb(27, 27, 50)",
+          "backgroundColor": "rgb(208, 208, 213)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-block",
+          "btn-lg",
+          "map-superblock-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/learn/back-end-development-and-apis-v9/",
+        "text": "Back End Development and APIs Certification",
+        "placeholder": null,
+        "visible": true,
+        "x": 300,
+        "y": 600,
+        "width": 750,
+        "height": 80,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "19.8px",
+          "fontFamily": "Lato",
+          "color": "rgb(27, 27, 50)",
+          "backgroundColor": "rgb(208, 208, 213)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-block",
+          "btn-lg",
+          "map-superblock-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/learn/full-stack-developer-v9/",
+        "text": "Certified Full Stack Developer Curriculum",
+        "placeholder": null,
+        "visible": true,
+        "x": 300,
+        "y": 690,
+        "width": 750,
+        "height": 80,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "19.8px",
+          "fontFamily": "Lato",
+          "color": "rgb(27, 27, 50)",
+          "backgroundColor": "rgb(208, 208, 213)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ais-SearchBox-submit"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "submit",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 15,
+        "y": 5,
+        "width": 26,
+        "height": 28,
+        "zIndex": "100",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(58, 69, 112)",
+          "backgroundColor": "rgb(59, 59, 79)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ais-SearchBox-reset"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "reset",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "100",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(58, 69, 112)",
+          "backgroundColor": "rgb(59, 59, 79)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "toggle-lang-button",
+        "classes": [
+          "lang-button-nav"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Change Language",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1183,
+        "y": 5,
+        "width": 34,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(10, 10, 35)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-lang-list-option"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "English",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(10, 10, 35)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-lang-list-option"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Español",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(10, 10, 35)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-lang-list-option"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "中文（简体字）",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(10, 10, 35)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-lang-list-option"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "中文（繁體字）",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(10, 10, 35)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-lang-list-option"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Italiano",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(10, 10, 35)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-lang-list-option"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Português",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(10, 10, 35)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-lang-list-option"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Українська",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(10, 10, 35)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-lang-list-option"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "日本語",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(10, 10, 35)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-lang-list-option"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Deutsch",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(10, 10, 35)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-lang-list-option"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Swahili",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(10, 10, 35)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": "toggle-button-nav",
+        "classes": [
+          "exposed-button-nav"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "MenuMenu",
+        "placeholder": null,
+        "visible": true,
+        "x": 1227,
+        "y": 5,
+        "width": 72,
+        "height": 28,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(10, 10, 35)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-link-flex"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Night Mode",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(10, 10, 35)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-link-signout"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Sign out",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(10, 10, 35)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "bg-transparent",
+          "border-none",
+          "text-lg",
+          "font-bold",
+          "text-foreground-primary"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Close×",
+        "placeholder": null,
+        "visible": true,
+        "x": 1102,
+        "y": 42,
+        "width": 24,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "28px",
+          "fontFamily": "Lato",
+          "color": "rgb(25, 86, 42)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "ais-SearchBox-input"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Search",
+          "hidden": null
+        },
+        "name": null,
+        "type": "search",
+        "href": null,
+        "text": null,
+        "placeholder": "Search 12,300+ news articles, tutorials, and books",
+        "visible": true,
+        "x": 46,
+        "y": 5,
+        "width": 429,
+        "height": 28,
+        "zIndex": "100",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(59, 59, 79)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": null,
+        "method": "get",
+        "input_count": 1
+      }
+    ],
+    "images_count": 2,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 518,
+      "flexContainers": 24,
+      "gridContainers": 0,
+      "fixedElements": 4
+    },
+    "accessibility": {
+      "linksWithoutText": 3
+    },
+    "textDensity": {
+      "totalTextLength": 2622,
+      "wordCount": 377
+    },
+    "focusable": [
+      {
+        "tag": "DIV",
+        "id": "gatsby-focus-wrapper",
+        "classes": [],
+        "text": "Skip to contentEnglishEspañol中文（简体字）中文（繁"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "skip-to-content-button"
+        ],
+        "text": "Skip to content"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "ais-SearchBox-input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ais-SearchBox-submit"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ais-SearchBox-reset"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": "universal-nav-logo",
+        "classes": [
+          "universal-nav-logo"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": "toggle-lang-button",
+        "classes": [
+          "lang-button-nav"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-lang-list-option"
+        ],
+        "text": "English"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-lang-list-option"
+        ],
+        "text": "Español"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-lang-list-option"
+        ],
+        "text": "中文（简体字）"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-lang-list-option"
+        ],
+        "text": "中文（繁體字）"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-lang-list-option"
+        ],
+        "text": "Italiano"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-lang-list-option"
+        ],
+        "text": "Português"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-lang-list-option"
+        ],
+        "text": "Українська"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-lang-list-option"
+        ],
+        "text": "日本語"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-lang-list-option"
+        ],
+        "text": "Deutsch"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-lang-list-option"
+        ],
+        "text": "Swahili"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "toggle-button-nav",
+        "classes": [
+          "exposed-button-nav"
+        ],
+        "text": "MenuMenu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-link-flex",
+          "nav-link-header"
+        ],
+        "text": "Donate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "Curriculum"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "Profile"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "Settings"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-link-flex"
+        ],
+        "text": "Forum, Opens in new window"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-link-flex"
+        ],
+        "text": "News, Opens in new window"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-link-flex"
+        ],
+        "text": "Radio, Opens in new window"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-link-flex"
+        ],
+        "text": "Contribute, Opens in new window"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-link-flex"
+        ],
+        "text": "Podcast, Opens in new window"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-link-flex"
+        ],
+        "text": "Night Mode"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "nav-link-signout"
+        ],
+        "text": "Sign out"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "avatar-nav-link"
+        ],
+        "text": "ProfileDefault AvatarAn avatar coding wi"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "bg-transparent",
+          "border-none",
+          "text-lg"
+        ],
+        "text": "Close×"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "donate-button"
+        ],
+        "text": "Donate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-block",
+          "btn-lg"
+        ],
+        "text": "Responsive Web Design Certification"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-block",
+          "btn-lg"
+        ],
+        "text": "JavaScript Certification"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-block",
+          "btn-lg"
+        ],
+        "text": "Front End Development Libraries Certific"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-block",
+          "btn-lg"
+        ],
+        "text": "Python Certification"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-block",
+          "btn-lg"
+        ],
+        "text": "Relational Databases Certification"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-block",
+          "btn-lg"
+        ],
+        "text": "Back End Development and APIs Certificat"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-block",
+          "btn-lg"
+        ],
+        "text": "Certified Full Stack Developer Curriculu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-block",
+          "btn-lg"
+        ],
+        "text": "Go to Today's Challenge"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-block",
+          "btn-lg"
+        ],
+        "text": "Go to Daily Coding Challenge Archive"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-block",
+          "btn-lg"
+        ],
+        "text": "A2ENA2 English for Developers Certificat"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-block",
+          "btn-lg"
+        ],
+        "text": "B1ENB1 English for Developers Certificat"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-block",
+          "btn-lg"
+        ],
+        "text": "A1ESA1 Professional Spanish Certificatio"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-block",
+          "btn-lg"
+        ],
+        "text": "A1ZHA1 Professional Chinese Certificatio"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-block",
+          "btn-lg"
+        ],
+        "text": "The Odin Project - freeCodeCamp Remix"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-block",
+          "btn-lg"
+        ],
+        "text": "Coding Interview Prep"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-block",
+          "btn-lg"
+        ],
+        "text": "Project Euler"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-block",
+          "btn-lg"
+        ],
+        "text": "Rosetta Code"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-block",
+          "btn-lg"
+        ],
+        "text": "Free Foundational C# with Microsoft Cert"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "our archive page"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "inline"
+        ],
+        "text": "make a tax-deductible donation here"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "REST APIs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Clean Code"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "TypeScript"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "JavaScript"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "AI Chatbots"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Command Line"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "GraphQL APIs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "CSS Transforms"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Access Control"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "REST API Design"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "PHP"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Java"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Linux"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "React"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "CI/CD"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Docker"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Golang"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Node.js"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Todo APIs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "JavaScript Classes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Front-End Libraries"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Express and Node.js"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Python Code Examples"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Clustering in Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Software Architecture"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Programming Fundamentals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Coding Career Preparation"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Full-Stack Developer Guide"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Python for JavaScript Devs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "About"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Alumni Network"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Open Source"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Shop"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Support"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Sponsors"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Academic Honesty"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Code of Conduct"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms of Service"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Copyright Policy"
+      },
+      {
+        "tag": "IFRAME",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "IFRAME",
+        "id": null,
+        "classes": [],
+        "text": null
+      }
+    ],
+    "domStructureHash": "SEVBREVSc2l0ZS1oZWFkZXJOQVZ1bml2"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(244,245,246)",
+      "rgb(187,187,194)",
+      "rgb(65,65,81)",
+      "rgb(216,216,220)"
+    ],
+    "whitespace_ratio": 0.9688324333454215
+  },
+  "ui_events": []
+}

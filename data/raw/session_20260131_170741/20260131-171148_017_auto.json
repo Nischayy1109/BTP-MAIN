@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_170741",
+  "capture_id": "20260131-171148_017_auto",
+  "timestamp": "2026-01-31T17:11:50.982813",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.330)",
+  "sequence": 17,
+  "page": {
+    "url": "https://degrees.saylor.org/admin/tool/policy/view.php?versionid=6&returnurl=https%3A%2F%2Fdegrees.saylor.org%2Fadmin%2Ftool%2Fpolicy%2Findex.php&numpolicy=1&totalpolicies=1",
+    "title": "",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2026-01-31T11:41:48.721Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(7,54,113)",
+      "rgb(248,249,251)",
+      "rgb(123,144,167)",
+      "rgb(207,224,230)"
+    ],
+    "whitespace_ratio": 0.9579017023909466
+  },
+  "ui_events": []
+}

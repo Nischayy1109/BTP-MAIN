@@ -1,0 +1,71 @@
+{
+  "nodes": {
+    "https://www.skillshare.com/en/": {
+      "first_seen": "2025-12-05T18:18:43.578419",
+      "title": "Online Classes for Creatives | Skillshare"
+    },
+    "https://www.facebook.com/skillshare": {
+      "first_seen": "2025-12-05T18:19:11.298873",
+      "title": "Skillshare | Facebook"
+    },
+    "https://www.skillshare.com/en/browse?via=footer": {
+      "first_seen": "2025-12-05T18:20:02.533393",
+      "title": "Browse Online Classes for Creatives | Skillshare"
+    },
+    "https://www.skillshare.com/en/press": {
+      "first_seen": "2025-12-05T18:20:31.775202",
+      "title": "Skillshare - Press"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://www.skillshare.com/en/",
+      "to": "https://www.facebook.com/skillshare",
+      "action": "auto",
+      "capture_id": "20251205-181905_001_auto",
+      "ts": "2025-12-05T18:19:11.298873"
+    },
+    {
+      "from": "https://www.facebook.com/skillshare",
+      "to": "https://www.skillshare.com/en/",
+      "action": "auto",
+      "capture_id": "20251205-181938_002_auto",
+      "ts": "2025-12-05T18:19:43.471238"
+    },
+    {
+      "from": "https://www.skillshare.com/en/",
+      "to": "https://www.skillshare.com/en/",
+      "action": "auto",
+      "capture_id": "20251205-181945_003_auto",
+      "ts": "2025-12-05T18:19:54.678237"
+    },
+    {
+      "from": "https://www.skillshare.com/en/",
+      "to": "https://www.skillshare.com/en/browse?via=footer",
+      "action": "auto",
+      "capture_id": "20251205-181957_004_auto",
+      "ts": "2025-12-05T18:20:02.533393"
+    },
+    {
+      "from": "https://www.skillshare.com/en/browse?via=footer",
+      "to": "https://www.skillshare.com/en/browse?via=footer",
+      "action": "auto_click_0",
+      "capture_id": "20251205-182005_005_auto_click_0",
+      "ts": "2025-12-05T18:20:08.098362"
+    },
+    {
+      "from": "https://www.skillshare.com/en/browse?via=footer",
+      "to": "https://www.skillshare.com/en/press",
+      "action": "auto",
+      "capture_id": "20251205-182025_006_auto",
+      "ts": "2025-12-05T18:20:31.775202"
+    },
+    {
+      "from": "https://www.skillshare.com/en/press",
+      "to": "https://www.skillshare.com/en/browse?via=footer",
+      "action": "auto",
+      "capture_id": "20251205-182126_007_auto",
+      "ts": "2025-12-05T18:21:34.491960"
+    }
+  ]
+}

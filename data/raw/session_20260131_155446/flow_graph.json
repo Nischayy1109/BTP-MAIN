@@ -1,0 +1,104 @@
+{
+  "nodes": {
+    "https://www.datacamp.com/": {
+      "first_seen": "2026-01-31T15:54:56.272752",
+      "title": "Learn Data Science and AI Online | DataCamp"
+    },
+    "https://www.datacamp.com/tracks/career": {
+      "first_seen": "2026-01-31T15:55:24.242104",
+      "title": "Career-building data science learning paths | DataCamp"
+    },
+    "https://www.datacamp.com/tutorial": {
+      "first_seen": "2026-01-31T15:56:32.156353",
+      "title": "Data Science Tutorials | DataCamp Blogs | DataCamp"
+    },
+    "https://www.datacamp.com/certification/data-engineer": {
+      "first_seen": "2026-01-31T15:56:43.498428",
+      "title": "Data Engineer Career Certification | DataCamp"
+    },
+    "https://www.datacamp.com/business/data-unlimited": {
+      "first_seen": "2026-01-31T15:57:15.170016",
+      "title": "Simplify access to data and AI learning with DataCamp Unlimited | DataCamp"
+    },
+    "https://www.datacamp.com/webinars": {
+      "first_seen": "2026-01-31T15:57:45.469524",
+      "title": "Upcoming Events | DataCamp"
+    },
+    "https://www.datacamp.com/blog/how-to-learn-ai": {
+      "first_seen": "2026-01-31T15:58:20.803954",
+      "title": "Just a moment..."
+    }
+  },
+  "edges": [
+    {
+      "from": "https://www.datacamp.com/",
+      "to": "https://www.datacamp.com/tracks/career",
+      "action": "auto",
+      "capture_id": "20260131-155517_001_auto",
+      "ts": "2026-01-31T15:55:24.242104"
+    },
+    {
+      "from": "https://www.datacamp.com/tracks/career",
+      "to": "https://www.datacamp.com/tracks/career",
+      "action": "auto_click_0",
+      "capture_id": "20260131-155527_002_auto_click_0",
+      "ts": "2026-01-31T15:55:31.634725"
+    },
+    {
+      "from": "https://www.datacamp.com/tracks/career",
+      "to": "https://www.datacamp.com/",
+      "action": "auto",
+      "capture_id": "20260131-155605_003_auto",
+      "ts": "2026-01-31T15:56:19.839040"
+    },
+    {
+      "from": "https://www.datacamp.com/",
+      "to": "https://www.datacamp.com/tutorial",
+      "action": "auto",
+      "capture_id": "20260131-155622_004_auto",
+      "ts": "2026-01-31T15:56:32.156353"
+    },
+    {
+      "from": "https://www.datacamp.com/tutorial",
+      "to": "https://www.datacamp.com/certification/data-engineer",
+      "action": "auto",
+      "capture_id": "20260131-155634_005_auto",
+      "ts": "2026-01-31T15:56:43.498428"
+    },
+    {
+      "from": "https://www.datacamp.com/certification/data-engineer",
+      "to": "https://www.datacamp.com/certification/data-engineer",
+      "action": "auto_click_0",
+      "capture_id": "20260131-155637_005_auto_click_0",
+      "ts": "2026-01-31T15:56:43.519988"
+    },
+    {
+      "from": "https://www.datacamp.com/certification/data-engineer",
+      "to": "https://www.datacamp.com/business/data-unlimited",
+      "action": "auto",
+      "capture_id": "20260131-155706_007_auto",
+      "ts": "2026-01-31T15:57:15.170016"
+    },
+    {
+      "from": "https://www.datacamp.com/business/data-unlimited",
+      "to": "https://www.datacamp.com/business/data-unlimited",
+      "action": "auto_click_0",
+      "capture_id": "20260131-155717_008_auto_click_0",
+      "ts": "2026-01-31T15:57:21.029262"
+    },
+    {
+      "from": "https://www.datacamp.com/business/data-unlimited",
+      "to": "https://www.datacamp.com/webinars",
+      "action": "auto",
+      "capture_id": "20260131-155739_009_auto",
+      "ts": "2026-01-31T15:57:45.469524"
+    },
+    {
+      "from": "https://www.datacamp.com/webinars",
+      "to": "https://www.datacamp.com/blog/how-to-learn-ai",
+      "action": "auto",
+      "capture_id": "20260131-155813_010_auto",
+      "ts": "2026-01-31T15:58:20.803954"
+    }
+  ]
+}

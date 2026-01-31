@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_165814",
+  "capture_id": "20260131-170534_023_auto_click_0",
+  "timestamp": "2026-01-31T17:05:38.019143",
+  "label": "auto_click_0",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.688)",
+  "sequence": 23,
+  "page": {
+    "url": "https://www.merlot.org/merlot/members.htm",
+    "title": "Member Search Results",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2026-01-31T11:35:34.647Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(232,235,237)",
+      "rgb(63,43,48)",
+      "rgb(254,254,254)",
+      "rgb(205,209,212)"
+    ],
+    "whitespace_ratio": 0.9632865927349843
+  },
+  "ui_events": []
+}

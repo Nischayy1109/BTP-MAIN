@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_150241",
+  "capture_id": "20260131-150947_010_auto_click_2",
+  "timestamp": "2026-01-31T15:09:52.567623",
+  "label": "auto_click_2",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.628)",
+  "sequence": 10,
+  "page": {
+    "url": "https://www.scholastic.co.in/aboutus",
+    "title": "About Scholastic India | Committed to Children's Education",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+    "timestamp": "2026-01-31T15:09:47.603223",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(242,246,247)",
+      "rgb(74,74,74)",
+      "rgb(192,193,198)",
+      "rgb(229,33,32)"
+    ],
+    "whitespace_ratio": 0.9623887742728003
+  },
+  "ui_events": []
+}

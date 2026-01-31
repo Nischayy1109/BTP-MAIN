@@ -1,0 +1,1385 @@
+{
+  "session_id": "session_20260131_175846",
+  "capture_id": "20260131-180730_009_auto_click_0",
+  "timestamp": "2026-01-31T18:07:45.726976",
+  "label": "auto_click_0",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.750)",
+  "sequence": 9,
+  "page": {
+    "url": "https://classroom.amplify.com/collection/6650a6bf104164c7e8b0b129?collections=651ca31cf69ee59aa9e3818a%2C68da94e0a0a96c33d5677a4f",
+    "title": "Kindergarten Math Lessons • Kindergarten Activities by Amplify Classroom",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "TkFWYW1wLW5hdi12MmFtcC1uYXYtdjJI",
+  "dom": {
+    "timestamp": "2026-01-31T12:37:30.904Z",
+    "url": "https://classroom.amplify.com/collection/6650a6bf104164c7e8b0b129?collections=651ca31cf69ee59aa9e3818a%2C68da94e0a0a96c33d5677a4f",
+    "title": "Kindergarten Math Lessons • Kindergarten Activities by Amplify Classroom",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Kindergarten Math Lessons",
+        "fontSize": "25px"
+      }
+    ],
+    "interactive_count": 26,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "keyboard-nav-item",
+          "btn",
+          "rhythm-button",
+          "type-scale-minus-1",
+          "btn-secondary"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#jumptocontent",
+        "text": "Skip to Main Content",
+        "placeholder": null,
+        "visible": true,
+        "x": 580,
+        "y": 5,
+        "width": 191,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "amp-nav-logo",
+          "logged-out-navigation__logo"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Amplify Logo",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://classroom.amplify.com",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 50,
+        "y": 14,
+        "width": 148,
+        "height": 33,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "22px",
+          "fontFamily": "Amplify",
+          "color": "rgb(243, 115, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "breadcrumb-item",
+          "breadcrumb-item--page-title"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/651ca31cf69ee59aa9e3818a?collections=651ca31cf69ee59aa9e3818a%2C68da94e0a0a96c33d5677a4f",
+        "text": "Featured Collections",
+        "placeholder": null,
+        "visible": true,
+        "x": 218,
+        "y": 14,
+        "width": 196,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "20px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "breadcrumb-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/68da94e0a0a96c33d5677a4f?collections=651ca31cf69ee59aa9e3818a%2C68da94e0a0a96c33d5677a4f",
+        "text": "Math Lessons",
+        "placeholder": null,
+        "visible": true,
+        "x": 451,
+        "y": 17,
+        "width": 102,
+        "height": 26,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "breadcrumb-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/6650a6bf104164c7e8b0b129?collections=651ca31cf69ee59aa9e3818a%2C68da94e0a0a96c33d5677a4f",
+        "text": "Kindergarten Math Lessons",
+        "placeholder": null,
+        "visible": true,
+        "x": 590,
+        "y": 17,
+        "width": 203,
+        "height": 26,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "active",
+          "with-chevron",
+          "is-selected"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/6650a6bf104164c7e8b0b129?collections=651ca31cf69ee59aa9e3818a,68da94e0a0a96c33d5677a4f",
+        "text": "Kindergarten Math Lessons",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 159,
+        "width": 294,
+        "height": 72,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(156, 13, 99)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/6650b7d7f0405248404ff80b?collections=651ca31cf69ee59aa9e3818a,68da94e0a0a96c33d5677a4f",
+        "text": "Grade 1 Math Lessons",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 231,
+        "width": 294,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/6650c20267f3e72e56ab173d?collections=651ca31cf69ee59aa9e3818a,68da94e0a0a96c33d5677a4f",
+        "text": "Grade 2 Math Lessons",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 279,
+        "width": 294,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/6650c4ffd1d65ce8f4027377?collections=651ca31cf69ee59aa9e3818a,68da94e0a0a96c33d5677a4f",
+        "text": "Grade 3 Math Lessons",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 327,
+        "width": 294,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/6650c4a6fa7cdf4f86a94106?collections=651ca31cf69ee59aa9e3818a,68da94e0a0a96c33d5677a4f",
+        "text": "Grade 4 Math Lessons",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 375,
+        "width": 294,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/662fc232821850a9f9963c83?collections=651ca31cf69ee59aa9e3818a,68da94e0a0a96c33d5677a4f",
+        "text": "Grade 5 Math Lessons",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 423,
+        "width": 294,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/667dc6f032b2d40b2df2f276?collections=651ca31cf69ee59aa9e3818a,68da94e0a0a96c33d5677a4f",
+        "text": "K–5 Centers",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 471,
+        "width": 294,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/64fa3e6ad8263613c3bd0c67?collections=651ca31cf69ee59aa9e3818a,68da94e0a0a96c33d5677a4f",
+        "text": "K–5 Math Routines",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 519,
+        "width": 294,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/66b4c62e155d52b47da2ca0e?collections=651ca31cf69ee59aa9e3818a,68da94e0a0a96c33d5677a4f",
+        "text": "Fluency Practice for All Grades",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 567,
+        "width": 294,
+        "height": 72,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/655cea587755229b6385da85?collections=651ca31cf69ee59aa9e3818a,68da94e0a0a96c33d5677a4f",
+        "text": "Polypad Virtual Manipulatives",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 639,
+        "width": 294,
+        "height": 72,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/5e72b4b9feeb100f56bcac4f?collections=651ca31cf69ee59aa9e3818a,68da94e0a0a96c33d5677a4f",
+        "text": "Grade 6 Math Lessons",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 771,
+        "width": 294,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/5e72d28669f1f80f4025bcc1?collections=651ca31cf69ee59aa9e3818a,68da94e0a0a96c33d5677a4f",
+        "text": "Grade 7 Math Lessons",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 819,
+        "width": 294,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/5e6fe60ba5ff3e0aca46ba6a?collections=651ca31cf69ee59aa9e3818a,68da94e0a0a96c33d5677a4f",
+        "text": "Middle School Geometry",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 867,
+        "width": 294,
+        "height": 72,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/5da8a6474d5c010a4455b470?collections=651ca31cf69ee59aa9e3818a,68da94e0a0a96c33d5677a4f",
+        "text": "Middle School Statistics",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 939,
+        "width": 294,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/68263e6a698c70b9a3b5264e?collections=651ca31cf69ee59aa9e3818a,68da94e0a0a96c33d5677a4f",
+        "text": "Desmos Classics",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 987,
+        "width": 294,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "keyboard-nav-item",
+          "btn",
+          "rhythm-button",
+          "type-scale-minus-1",
+          "btn-secondary"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Open Keyboard Shortcuts (CTRL + ALT + /)",
+        "placeholder": null,
+        "visible": true,
+        "x": 498,
+        "y": 5,
+        "width": 355,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "language-settings__button"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Select language",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1008,
+        "y": 846,
+        "width": 38,
+        "height": 38,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "logged-out-navigation__log-in-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Log in",
+        "placeholder": null,
+        "visible": true,
+        "x": 1083,
+        "y": 845,
+        "width": 66,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "logged-out-navigation__sign-up-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Sign up for free",
+        "placeholder": null,
+        "visible": true,
+        "x": 1162,
+        "y": 845,
+        "width": 139,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(32, 36, 47)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-icon-ghost",
+          "anchor-container",
+          "add-to-collection-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1235,
+        "y": 226,
+        "width": 40,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "amp-nav-search__input"
+        ],
+        "role": "combobox",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search",
+        "visible": true,
+        "x": 1051,
+        "y": 13,
+        "width": 250,
+        "height": 34,
+        "zIndex": "2",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 1,
+    "imagesWithoutAlt": 1,
+    "layout": {
+      "totalElements": 551,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 5
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 1280,
+      "wordCount": 191
+    },
+    "focusable": [
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "keyboard-nav-item",
+          "btn",
+          "rhythm-button"
+        ],
+        "text": "Open Keyboard Shortcuts (CTRL + ALT + /)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "keyboard-nav-item",
+          "btn",
+          "rhythm-button"
+        ],
+        "text": "Skip to Main Content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "amp-nav-logo",
+          "logged-out-navigation__logo"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "breadcrumb-item",
+          "breadcrumb-item--page-title"
+        ],
+        "text": "Featured Collections"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "breadcrumb-item"
+        ],
+        "text": "Math Lessons"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "breadcrumb-item"
+        ],
+        "text": "Kindergarten Math Lessons"
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "amp-nav-search__input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "language-settings__button"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "logged-out-navigation__log-in-button"
+        ],
+        "text": "Log in"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "logged-out-navigation__sign-up-button"
+        ],
+        "text": "Sign up for free"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "nav-item",
+          "nav-item-lvl-1"
+        ],
+        "text": "K-5 Math LessonsKindergarten Math Lesson"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "active",
+          "with-chevron"
+        ],
+        "text": "Kindergarten Math Lessons"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "text": "Grade 1 Math Lessons"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "text": "Grade 2 Math Lessons"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "text": "Grade 3 Math Lessons"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "text": "Grade 4 Math Lessons"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "text": "Grade 5 Math Lessons"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "text": "K–5 Centers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "text": "K–5 Math Routines"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "text": "Fluency Practice for All Grades"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "text": "Polypad Virtual Manipulatives"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "nav-item",
+          "nav-item-lvl-1"
+        ],
+        "text": "6-8 Math LessonsGrade 6 Math LessonsGrad"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "text": "Grade 6 Math Lessons"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "text": "Grade 7 Math Lessons"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "text": "Middle School Geometry"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "text": "Middle School Statistics"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "text": "Desmos Classics"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "nav-item",
+          "nav-item-lvl-1"
+        ],
+        "text": "9-12 Math LessonsAlgebra 1High School Ge"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "text": "Algebra 1"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "text": "High School Geometry"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "text": "Algebra 2"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "text": "Linear Functions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "text": "Linear Systems"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "text": "Exponential Functions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "text": "Functions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "text": "Modeling"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "text": "Conics"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "text": "Calculus"
+      },
+      {
+        "tag": "DIV",
+        "id": "jumptocontent",
+        "classes": [
+          "teacher-page-content",
+          "dcg-hovered"
+        ],
+        "text": "Kindergarten Math LessonsBy AmplifyGrade"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-collection-tag"
+        ],
+        "text": "Grades PreK–5 Collections"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-collection-tag"
+        ],
+        "text": "Math Lessons"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "rich-text-view",
+          "rich-text-view--readonly"
+        ],
+        "text": "Our hands-on math lessons help learners "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "amp-link",
+          "link-secondary"
+        ],
+        "text": "Amplify Desmos Math"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-icon-ghost",
+          "anchor-container"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": "options-dropdown-251",
+        "classes": [
+          "anchor-container",
+          "btn",
+          "btn-icon-ghost"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "email",
+          "social-text",
+          "amp-link"
+        ],
+        "text": "Contact our support team"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link",
+          "amp-link",
+          "link-secondary"
+        ],
+        "text": "Help Center"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link",
+          "amp-link",
+          "link-secondary"
+        ],
+        "text": "Accessibility"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link",
+          "amp-link",
+          "link-secondary"
+        ],
+        "text": "Newsletter"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "legal-text",
+          "amp-link",
+          "link-secondary"
+        ],
+        "text": "Customer Privacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "legal-text",
+          "amp-link",
+          "link-secondary"
+        ],
+        "text": "Free and Commercial Use Guidelines"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "legal-text",
+          "amp-link",
+          "link-secondary"
+        ],
+        "text": "Website Terms of Use"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "legal-text",
+          "amp-link",
+          "link-secondary"
+        ],
+        "text": "Acceptable Use Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "legal-text",
+          "amp-link",
+          "link-secondary"
+        ],
+        "text": "Website Privacy Policy"
+      },
+      {
+        "tag": "IFRAME",
+        "id": "intercom-frame",
+        "classes": [],
+        "text": null
+      }
+    ],
+    "domStructureHash": "TkFWYW1wLW5hdi12MmFtcC1uYXYtdjJI"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(248,248,248)",
+      "rgb(146,167,192)",
+      "rgb(215,216,217)",
+      "rgb(233,233,233)"
+    ],
+    "whitespace_ratio": 0.9502666063546893
+  },
+  "ui_events": []
+}

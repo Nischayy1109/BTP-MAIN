@@ -1,0 +1,2461 @@
+{
+  "session_id": "session_20260131_155446",
+  "capture_id": "20260131-155622_004_auto",
+  "timestamp": "2026-01-31T15:56:32.142879",
+  "label": "auto",
+  "manual": false,
+  "reason": "Visual changed (sim=0.382)",
+  "sequence": 4,
+  "page": {
+    "url": "https://www.datacamp.com/tutorial",
+    "title": "Data Science Tutorials | DataCamp Blogs | DataCamp",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "QVJUSUNMRWRjLXBzLWJhbm5lci13cmFw",
+  "dom": {
+    "timestamp": "2026-01-31T10:26:27.413Z",
+    "url": "https://www.datacamp.com/tutorial",
+    "title": "Data Science Tutorials | DataCamp Blogs | DataCamp",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 2808.800048828125
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Data Science Tutorials",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H2",
+        "text": "Compound Probability: Definition, Rules, and Examples",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "Pyright Guide: Fast Static Type Checking for Python Code",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "MongoDB Security 101: Core Features Every Developer Should Know",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "One-to-Many Relationship in Databases: A Complete Guide",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "Find and Replace in Excel: Save Time and Avoid Mistakes",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "Kimi K2.5 and Agent Swarm: A Guide With Four Practical Examples",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "AWS CloudWatch: A Comprehensive Guide to Cloud Monitoring",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "How to Fix Docker \"No Space Left on Device”: A Complete Guide",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "AutoSum in Excel: Add Numbers Instantly with One Click",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "How to Check Python Version: Windows, macOS, and Linux",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "Claude in Excel: Anthropic's AI Excel Assistant",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "MinIO Docker: Setup Guide for S3-Compatible Object Storage",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "Grow your data skills with DataCamp for Mobile",
+        "fontSize": "32px"
+      }
+    ],
+    "interactive_count": 27,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dc-ps-banner",
+          "has-timer"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.datacamp.com/promo/new-year-new-skills-jan-26",
+        "text": "Last chance: 50% off unlimited learningSale ends in5d18h33m35sBuy Now",
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": 0,
+        "width": 1351,
+        "height": 80,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 0, 238)",
+          "backgroundColor": "rgb(121, 51, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-1gyayi8"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#main",
+        "text": "Skip to main content",
+        "placeholder": null,
+        "visible": true,
+        "x": -999,
+        "y": -2729,
+        "width": 1,
+        "height": 1,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(5, 25, 45)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-13rqwjz"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Navigate to Home Page",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 106,
+        "y": 17,
+        "width": 140,
+        "height": 30,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(5, 25, 45)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-1jikq6r",
+          "css-t3io8q"
+        ],
+        "role": "menuitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/tutorial",
+        "text": "English",
+        "placeholder": null,
+        "visible": true,
+        "x": 2230,
+        "y": 914,
+        "width": 475,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 101, 209)",
+          "backgroundColor": "rgba(255, 255, 255, 0.01)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-1er9j55",
+          "css-t3io8q"
+        ],
+        "role": "menuitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/es/tutorial",
+        "text": "Español",
+        "placeholder": null,
+        "visible": true,
+        "x": 2230,
+        "y": 955,
+        "width": 475,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 101, 209)",
+          "backgroundColor": "rgba(255, 255, 255, 0.01)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-1er9j55",
+          "css-t3io8q"
+        ],
+        "role": "menuitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/pt/tutorial",
+        "text": "Português",
+        "placeholder": null,
+        "visible": true,
+        "x": 2230,
+        "y": 996,
+        "width": 475,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 101, 209)",
+          "backgroundColor": "rgba(255, 255, 255, 0.01)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-1er9j55",
+          "css-t3io8q"
+        ],
+        "role": "menuitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/de/tutorial",
+        "text": "DeutschBeta",
+        "placeholder": null,
+        "visible": true,
+        "x": 2230,
+        "y": 1036,
+        "width": 475,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 101, 209)",
+          "backgroundColor": "rgba(255, 255, 255, 0.01)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-1er9j55",
+          "css-t3io8q"
+        ],
+        "role": "menuitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/fr/tutorial",
+        "text": "FrançaisBeta",
+        "placeholder": null,
+        "visible": true,
+        "x": 2230,
+        "y": 1078,
+        "width": 475,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 101, 209)",
+          "backgroundColor": "rgba(255, 255, 255, 0.01)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-1mrsazg",
+          "css-t3io8q"
+        ],
+        "role": "menuitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://support.datacamp.com/hc/en-us/articles/30943304136727-DataCamp-in-Multiple-Languages",
+        "text": "More Information",
+        "placeholder": null,
+        "visible": true,
+        "x": 2230,
+        "y": 1146,
+        "width": 475,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 101, 209)",
+          "backgroundColor": "rgba(255, 255, 255, 0.01)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-g04g50",
+          "css-t3io8q"
+        ],
+        "role": "menuitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Found an Error?",
+        "placeholder": null,
+        "visible": true,
+        "x": 2230,
+        "y": 1187,
+        "width": 475,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 101, 209)",
+          "backgroundColor": "rgba(255, 255, 255, 0.01)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-1udnue6",
+          "css-13gihf0"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Log In",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/users/sign_in?redirect=%2Ftutorial",
+        "text": "Log in",
+        "placeholder": null,
+        "visible": true,
+        "x": 1050,
+        "y": 14,
+        "width": 75,
+        "height": 36,
+        "zIndex": "0",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(239, 239, 245)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-1kvegv3",
+          "css-13gihf0"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Get Started",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/users/sign_up?redirect=%2Ftutorial",
+        "text": "Get Started",
+        "placeholder": null,
+        "visible": true,
+        "x": 1133,
+        "y": 14,
+        "width": 113,
+        "height": 36,
+        "zIndex": "0",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(239, 239, 245)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-z6x88t"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Blogs",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/blog",
+        "text": "Blogs",
+        "placeholder": null,
+        "visible": true,
+        "x": 106,
+        "y": 11,
+        "width": 59,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(5, 25, 45)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-z6x88t"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Tutorials",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/tutorial",
+        "text": "Tutorials",
+        "placeholder": null,
+        "visible": true,
+        "x": 168,
+        "y": 11,
+        "width": 83,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(5, 25, 45)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-z6x88t"
+        ],
+        "role": null,
+        "aria": {
+          "label": "docs",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/doc",
+        "text": "docs",
+        "placeholder": null,
+        "visible": true,
+        "x": 255,
+        "y": 11,
+        "width": 56,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(5, 25, 45)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-z6x88t"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Podcasts",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/podcast",
+        "text": "Podcasts",
+        "placeholder": null,
+        "visible": true,
+        "x": 315,
+        "y": 11,
+        "width": 86,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(5, 25, 45)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-z6x88t"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Cheat Sheets",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/cheat-sheet",
+        "text": "Cheat Sheets",
+        "placeholder": null,
+        "visible": true,
+        "x": 405,
+        "y": 11,
+        "width": 119,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(5, 25, 45)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-z6x88t"
+        ],
+        "role": null,
+        "aria": {
+          "label": "code-alongs",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/code-along",
+        "text": "code-alongs",
+        "placeholder": null,
+        "visible": true,
+        "x": 528,
+        "y": 11,
+        "width": 115,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(5, 25, 45)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-z6x88t"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Newsletter",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://dcthemedian.substack.com",
+        "text": "Newsletter",
+        "placeholder": null,
+        "visible": true,
+        "x": 647,
+        "y": 11,
+        "width": 98,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(5, 25, 45)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-1fupni2"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Navigate to Search Resources Page",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/search-resources",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 936,
+        "y": 10,
+        "width": 34,
+        "height": 34,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 101, 209)",
+          "backgroundColor": "rgba(255, 255, 255, 0.01)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "fake-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Buy Now",
+        "placeholder": null,
+        "visible": true,
+        "x": 1130,
+        "y": 19,
+        "width": 116,
+        "height": 42,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(5, 25, 45)",
+          "backgroundColor": "rgb(3, 239, 98)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "dc-ps-close"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Close",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1303,
+        "y": 20,
+        "width": 40,
+        "height": 43,
+        "zIndex": "1090",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "css-41q0dj",
+          "css-9p1gtg"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Select language",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "EN",
+        "placeholder": null,
+        "visible": true,
+        "x": 967,
+        "y": 14,
+        "width": 75,
+        "height": 36,
+        "zIndex": "0",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "css-z0r6i5"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Open mobile menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "css-fodiii"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Open subnavigation mobile menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Tutorials",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "css-18uibs6"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Category",
+        "placeholder": null,
+        "visible": true,
+        "x": 974,
+        "y": 9,
+        "width": 99,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "css-1xvv1rf"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "category",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Studio-Feixen-Sans",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 13,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 1102,
+      "flexContainers": 1,
+      "gridContainers": 0,
+      "fixedElements": 2
+    },
+    "accessibility": {
+      "linksWithoutText": 1
+    },
+    "textDensity": {
+      "totalTextLength": 5386,
+      "wordCount": 796
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "dc-ps-banner",
+          "has-timer"
+        ],
+        "text": "Last chance: 50% off unlimited learningS"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "fake-button"
+        ],
+        "text": "Buy Now"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "dc-ps-close"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-1gyayi8"
+        ],
+        "text": "Skip to main content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-13rqwjz"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "css-41q0dj",
+          "css-9p1gtg"
+        ],
+        "text": "EN"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-1jikq6r",
+          "css-t3io8q"
+        ],
+        "text": "English"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-1er9j55",
+          "css-t3io8q"
+        ],
+        "text": "Español"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-1er9j55",
+          "css-t3io8q"
+        ],
+        "text": "Português"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-1er9j55",
+          "css-t3io8q"
+        ],
+        "text": "DeutschBeta"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-1er9j55",
+          "css-t3io8q"
+        ],
+        "text": "FrançaisBeta"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-1mrsazg",
+          "css-t3io8q"
+        ],
+        "text": "More Information"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "css-z0r6i5"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-1udnue6",
+          "css-13gihf0"
+        ],
+        "text": "Log in"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-1kvegv3",
+          "css-13gihf0"
+        ],
+        "text": "Get Started"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "css-fodiii"
+        ],
+        "text": "Tutorials"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-z6x88t"
+        ],
+        "text": "Blogs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-z6x88t"
+        ],
+        "text": "Tutorials"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-z6x88t"
+        ],
+        "text": "docs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-z6x88t"
+        ],
+        "text": "Podcasts"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-z6x88t"
+        ],
+        "text": "Cheat Sheets"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-z6x88t"
+        ],
+        "text": "code-alongs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-z6x88t"
+        ],
+        "text": "Newsletter"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-1fupni2"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "css-18uibs6"
+        ],
+        "text": "Category"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "css-ozkl8y"
+        ],
+        "text": "Category Technologies Discover content b"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "AI Agents"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "AI News"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Artificial Intelligence"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "AWS"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Azure"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Business Intelligence"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "ChatGPT"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Databricks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "dbt"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Docker"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Excel"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Generative AI"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Git"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Google Cloud Platform"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Hugging Face"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Java"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Julia"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Kafka"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Kubernetes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Large Language Models"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "MongoDB"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "MySQL"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "NoSQL"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "OpenAI"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "PostgreSQL"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Power BI"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "PySpark"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "R"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Scala"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Snowflake"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Spreadsheets"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "SQL"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "SQLite"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Tableau"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "css-ozkl8y"
+        ],
+        "text": "Category Topics Discover content by data"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "AI for Business"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Big Data"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Career Services"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Cloud"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Analysis"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Engineering"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Literacy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Science"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Data Visualization"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "DataLab"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Deep Learning"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Machine Learning"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "MLOps"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Natural Language Processing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Vector Databases"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-1jq0e9z"
+        ],
+        "text": "Browse Courses"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "css-1xvv1rf"
+        ],
+        "text": "category"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-xlmvza"
+        ],
+        "text": "learning data science"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-xlmvza"
+        ],
+        "text": "Artificial Intelligence"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-xlmvza"
+        ],
+        "text": "Git"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-xlmvza"
+        ],
+        "text": "Julia"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-xlmvza"
+        ],
+        "text": "Power BI"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-xlmvza"
+        ],
+        "text": "Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-xlmvza"
+        ],
+        "text": "R"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-xlmvza"
+        ],
+        "text": "Scala"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-xlmvza"
+        ],
+        "text": "Spreadsheets"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-xlmvza"
+        ],
+        "text": "SQL"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-xlmvza"
+        ],
+        "text": "Tableau"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-fjm19e"
+        ],
+        "text": "Try DataCamp for Business"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-xlmvza"
+        ],
+        "text": "Data Science"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-yhqmm5"
+        ],
+        "text": "Compound Probability: Definition, Rules,"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-xlmvza"
+        ],
+        "text": "Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-yhqmm5"
+        ],
+        "text": "Pyright Guide: Fast Static Type Checking"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-xlmvza"
+        ],
+        "text": "MongoDB"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-yhqmm5"
+        ],
+        "text": "MongoDB Security 101: Core Features Ever"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-xlmvza"
+        ],
+        "text": "Data Engineering"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-yhqmm5"
+        ],
+        "text": "One-to-Many Relationship in Databases: A"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-xlmvza"
+        ],
+        "text": "Excel"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-yhqmm5"
+        ],
+        "text": "Find and Replace in Excel: Save Time and"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-xlmvza"
+        ],
+        "text": "Artificial Intelligence"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-yhqmm5"
+        ],
+        "text": "Kimi K2.5 and Agent Swarm: A Guide With "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-xlmvza"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-xlmvza"
+        ],
+        "text": "AWS"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-yhqmm5"
+        ],
+        "text": "AWS CloudWatch: A Comprehensive Guide to"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-xlmvza"
+        ],
+        "text": "Docker"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-yhqmm5"
+        ],
+        "text": "How to Fix Docker \"No Space Left on Devi"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-xlmvza"
+        ],
+        "text": "Excel"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-yhqmm5"
+        ],
+        "text": "AutoSum in Excel: Add Numbers Instantly "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-xlmvza"
+        ],
+        "text": "Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-yhqmm5"
+        ],
+        "text": "How to Check Python Version: Windows, ma"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-xlmvza"
+        ],
+        "text": "Artificial Intelligence"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-yhqmm5"
+        ],
+        "text": "Claude in Excel: Anthropic's AI Excel As"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-xlmvza"
+        ],
+        "text": "Docker"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-yhqmm5"
+        ],
+        "text": "MinIO Docker: Setup Guide for S3-Compati"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-1svlclm"
+        ],
+        "text": "Previous"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-yujj9e"
+        ],
+        "text": "1"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-1bpjjjp"
+        ],
+        "text": "2"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-1bpjjjp"
+        ],
+        "text": "3"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-1bpjjjp"
+        ],
+        "text": "151"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-1osqflf"
+        ],
+        "text": "Next"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-19rrqic"
+        ],
+        "text": "Download on the App Store"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-19rrqic"
+        ],
+        "text": "Get it on Google Play"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Learn Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Learn AI"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Learn Power BI"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Learn Data Engineering"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Assessments"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Career Tracks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Skill Tracks"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Data Science Roadmap"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Python Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "R Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "SQL Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Power BI Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Tableau Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Alteryx Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Azure Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "AWS Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Google Sheets Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Excel Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "AI Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Data Analysis Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Data Visualization Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Machine Learning Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Data Engineering Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Probability & Statistics Courses"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Get Started"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Pricing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Security"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Documentation"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Certifications"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Data Scientist"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Data Analyst"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Data Engineer"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "SQL Associate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Power BI Data Analyst"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Tableau Certified Data Analyst"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Azure Fundamentals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "AI Fundamentals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Resource Center"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Upcoming Events"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Code-Alongs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Tutorials"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Docs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Open Source"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "RDocumentation"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Book a Demo with DataCamp for Business"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Data Portfolio"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Pricing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "For Students"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "For Business"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "For Universities"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Discounts, Promos & Sales"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Expense DataCamp"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-ynalry"
+        ],
+        "text": "DataCamp Donates"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Business Pricing"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Teams Plan"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Data & AI Unlimited Plan"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Customer Stories"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Partner Program"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "About Us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Learner Stories"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Become an Instructor"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Press"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Leadership"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Contact Us"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "DataCamp Español"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "DataCamp Português"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "DataCamp Deutsch"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "DataCamp Français"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Help Center"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-rar64w"
+        ],
+        "text": "Become an Affiliate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-xlmvza"
+        ],
+        "text": "Facebook"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-xlmvza"
+        ],
+        "text": "Twitter"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "css-xlmvza"
+        ],
+        "text": "LinkedIn"
+      }
+    ],
+    "domStructureHash": "QVJUSUNMRWRjLXBzLWJhbm5lci13cmFw"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(245,245,247)",
+      "rgb(1,9,33)",
+      "rgb(37,51,72)",
+      "rgb(129,133,163)"
+    ],
+    "whitespace_ratio": 0.9610585729911778
+  },
+  "ui_events": []
+}

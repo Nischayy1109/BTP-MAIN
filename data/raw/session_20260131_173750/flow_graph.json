@@ -1,0 +1,175 @@
+{
+  "nodes": {
+    "https://commons.wikimedia.org/wiki/Main_Page": {
+      "first_seen": "2026-01-31T17:37:56.907030",
+      "title": "Wikimedia Commons"
+    },
+    "https://commons.wikimedia.org/wiki/Category:Language": {
+      "first_seen": "2026-01-31T17:38:19.625716",
+      "title": "Category:Language - Wikimedia Commons"
+    },
+    "https://commons.wikimedia.org/wiki/Category:Language#/media/File:New_Translator_Journey_Map.png": {
+      "first_seen": "2026-01-31T17:38:53.121822",
+      "title": "New Translator Journey Map - Category:Language - Wikimedia Commons"
+    },
+    "https://commons.wikimedia.org/wiki/File:Formantes_gallego-asturiano_y_asturianu_copia.jpg": {
+      "first_seen": "2026-01-31T17:39:16.348985",
+      "title": "File:Formantes gallego-asturiano y asturianu copia.jpg - Wikimedia Commons"
+    },
+    "https://ast.wikipedia.org/wiki/Gallegoasturianu": {
+      "first_seen": "2026-01-31T17:40:03.448092",
+      "title": "Gallegoasturianu - Wikipedia"
+    },
+    "https://ast.wikipedia.org/wiki/Neutru_de_materia": {
+      "first_seen": "2026-01-31T17:40:55.910465",
+      "title": "Neutru de materia - Wikipedia"
+    },
+    "https://ast.wikipedia.org/wiki/Italia_meridional": {
+      "first_seen": "2026-01-31T17:41:22.457097",
+      "title": "Italia meridional - Wikipedia"
+    },
+    "https://ast.wikipedia.org/wiki/Carlos_III_d'Espa%C3%B1a": {
+      "first_seen": "2026-01-31T17:42:01.526376",
+      "title": "Carlos III d'España - Wikipedia"
+    },
+    "https://www.idref.fr/027322394": {
+      "first_seen": "2026-01-31T17:42:31.039108",
+      "title": "Charles III (1716-1788 ; roi d'Espagne)"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://commons.wikimedia.org/wiki/Main_Page",
+      "to": "https://commons.wikimedia.org/wiki/Category:Language",
+      "action": "auto",
+      "capture_id": "20260131-173813_001_auto",
+      "ts": "2026-01-31T17:38:19.625716"
+    },
+    {
+      "from": "https://commons.wikimedia.org/wiki/Category:Language",
+      "to": "https://commons.wikimedia.org/wiki/Category:Language#/media/File:New_Translator_Journey_Map.png",
+      "action": "auto",
+      "capture_id": "20260131-173844_002_auto",
+      "ts": "2026-01-31T17:38:53.121822"
+    },
+    {
+      "from": "https://commons.wikimedia.org/wiki/Category:Language#/media/File:New_Translator_Journey_Map.png",
+      "to": "https://commons.wikimedia.org/wiki/File:Formantes_gallego-asturiano_y_asturianu_copia.jpg",
+      "action": "auto",
+      "capture_id": "20260131-173908_003_auto",
+      "ts": "2026-01-31T17:39:16.348985"
+    },
+    {
+      "from": "https://commons.wikimedia.org/wiki/File:Formantes_gallego-asturiano_y_asturianu_copia.jpg",
+      "to": "https://ast.wikipedia.org/wiki/Gallegoasturianu",
+      "action": "auto",
+      "capture_id": "20260131-173940_004_auto",
+      "ts": "2026-01-31T17:40:03.448092"
+    },
+    {
+      "from": "https://ast.wikipedia.org/wiki/Gallegoasturianu",
+      "to": "https://ast.wikipedia.org/wiki/Neutru_de_materia",
+      "action": "auto",
+      "capture_id": "20260131-174039_005_auto",
+      "ts": "2026-01-31T17:40:55.910465"
+    },
+    {
+      "from": "https://ast.wikipedia.org/wiki/Neutru_de_materia",
+      "to": "https://ast.wikipedia.org/wiki/Neutru_de_materia",
+      "action": "auto",
+      "capture_id": "20260131-174058_006_auto",
+      "ts": "2026-01-31T17:41:02.164804"
+    },
+    {
+      "from": "https://ast.wikipedia.org/wiki/Neutru_de_materia",
+      "to": "https://ast.wikipedia.org/wiki/Neutru_de_materia",
+      "action": "auto",
+      "capture_id": "20260131-174104_007_auto",
+      "ts": "2026-01-31T17:41:08.458189"
+    },
+    {
+      "from": "https://ast.wikipedia.org/wiki/Neutru_de_materia",
+      "to": "https://ast.wikipedia.org/wiki/Neutru_de_materia",
+      "action": "auto",
+      "capture_id": "20260131-174110_008_auto",
+      "ts": "2026-01-31T17:41:14.719584"
+    },
+    {
+      "from": "https://ast.wikipedia.org/wiki/Neutru_de_materia",
+      "to": "https://ast.wikipedia.org/wiki/Italia_meridional",
+      "action": "auto",
+      "capture_id": "20260131-174117_009_auto",
+      "ts": "2026-01-31T17:41:22.457097"
+    },
+    {
+      "from": "https://ast.wikipedia.org/wiki/Italia_meridional",
+      "to": "https://ast.wikipedia.org/wiki/Italia_meridional",
+      "action": "auto",
+      "capture_id": "20260131-174124_010_auto",
+      "ts": "2026-01-31T17:41:32.521555"
+    },
+    {
+      "from": "https://ast.wikipedia.org/wiki/Italia_meridional",
+      "to": "https://ast.wikipedia.org/wiki/Italia_meridional",
+      "action": "auto",
+      "capture_id": "20260131-174135_011_auto",
+      "ts": "2026-01-31T17:41:42.645504"
+    },
+    {
+      "from": "https://ast.wikipedia.org/wiki/Italia_meridional",
+      "to": "https://ast.wikipedia.org/wiki/Carlos_III_d'Espa%C3%B1a",
+      "action": "auto",
+      "capture_id": "20260131-174154_012_auto",
+      "ts": "2026-01-31T17:42:01.526376"
+    },
+    {
+      "from": "https://ast.wikipedia.org/wiki/Carlos_III_d'Espa%C3%B1a",
+      "to": "https://ast.wikipedia.org/wiki/Carlos_III_d'Espa%C3%B1a",
+      "action": "auto",
+      "capture_id": "20260131-174204_013_auto",
+      "ts": "2026-01-31T17:42:08.252744"
+    },
+    {
+      "from": "https://ast.wikipedia.org/wiki/Carlos_III_d'Espa%C3%B1a",
+      "to": "https://ast.wikipedia.org/wiki/Carlos_III_d'Espa%C3%B1a",
+      "action": "auto",
+      "capture_id": "20260131-174210_014_auto",
+      "ts": "2026-01-31T17:42:15.052952"
+    },
+    {
+      "from": "https://ast.wikipedia.org/wiki/Carlos_III_d'Espa%C3%B1a",
+      "to": "https://www.idref.fr/027322394",
+      "action": "auto",
+      "capture_id": "20260131-174224_015_auto",
+      "ts": "2026-01-31T17:42:31.039108"
+    },
+    {
+      "from": "https://www.idref.fr/027322394",
+      "to": "https://www.idref.fr/027322394",
+      "action": "auto_click_0",
+      "capture_id": "20260131-174227_015_auto_click_0",
+      "ts": "2026-01-31T17:42:31.051923"
+    },
+    {
+      "from": "https://www.idref.fr/027322394",
+      "to": "https://www.idref.fr/027322394",
+      "action": "auto",
+      "capture_id": "20260131-174238_017_auto",
+      "ts": "2026-01-31T17:42:43.937840"
+    },
+    {
+      "from": "https://www.idref.fr/027322394",
+      "to": "https://www.idref.fr/027322394",
+      "action": "auto",
+      "capture_id": "20260131-174246_018_auto",
+      "ts": "2026-01-31T17:42:55.078728"
+    },
+    {
+      "from": "https://www.idref.fr/027322394",
+      "to": "https://ast.wikipedia.org/wiki/Neutru_de_materia",
+      "action": "auto",
+      "capture_id": "20260131-174310_019_auto",
+      "ts": "2026-01-31T17:43:19.261918"
+    }
+  ]
+}

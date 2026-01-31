@@ -1,0 +1,185 @@
+{
+  "nodes": {
+    "https://www.oxfordowl.co.uk/": {
+      "first_seen": "2026-01-31T14:32:33.441714",
+      "title": "Oxford Owl for School and Home"
+    },
+    "https://home.oxfordowl.co.uk/bookshop/read-with-oxford/": {
+      "first_seen": "2026-01-31T14:32:46.144488",
+      "title": "Read with Oxford - Oxford Owl for Home"
+    },
+    "https://home.oxfordowl.co.uk/reading/": {
+      "first_seen": "2026-01-31T14:33:14.341673",
+      "title": "Reading - Oxford Owl for Home"
+    },
+    "https://home.oxfordowl.co.uk/product/project-x-alien-adventures-orange-mixed-pack-of-6-9780198493044/": {
+      "first_seen": "2026-01-31T14:33:58.460463",
+      "title": "Project X: Alien Adventures: Orange: Mixed pack x 6 - Oxford Owl for Home"
+    },
+    "https://home.oxfordowl.co.uk/product/read-with-oxford-stages-2-3-biff-chip-and-kipper-my-phonics-kit-9780192764508/": {
+      "first_seen": "2026-01-31T14:35:02.370236",
+      "title": "Read with Oxford: Stages 2-3: Biff, Chip and Kipper: My Phonics Kit - Oxford Owl for Home"
+    },
+    "https://home.oxfordowl.co.uk/maths/maths-at-home/": {
+      "first_seen": "2026-01-31T14:35:08.945899",
+      "title": "Maths at Home - Oxford Owl for Home"
+    },
+    "https://home.oxfordowl.co.uk/": {
+      "first_seen": "2026-01-31T14:35:57.154865",
+      "title": "Oxford Owl for Home: help your child learn at home - Oxford Owl"
+    },
+    "https://home.oxfordowl.co.uk/bookshop/bookfinder/?_category=non-fiction": {
+      "first_seen": "2026-01-31T14:36:26.170484",
+      "title": "Bookfinder - Oxford Owl for Home"
+    },
+    "https://home.oxfordowl.co.uk/product/very-short-introduction-for-curious-young-minds-robots-gadgets-and-artificial-intelligence-9780192780287/": {
+      "first_seen": "2026-01-31T14:36:52.464247",
+      "title": "Very Short Introduction for Curious Young Minds: Robots, Gadgets, and Artificial Intelligence (Very Short Introductions for Curious Young Minds) - Oxford Owl for Home"
+    },
+    "https://home.oxfordowl.co.uk/kids-activities/creative-writing/": {
+      "first_seen": "2026-01-31T14:37:15.371613",
+      "title": "Creative writing - Oxford Owl for Home"
+    },
+    "https://home.oxfordowl.co.uk/4-fun-ways-to-develop-characters-for-a-short-story/": {
+      "first_seen": "2026-01-31T14:37:44.096663",
+      "title": "4 fun ways to develop characters for a short story - Oxford Owl for Home"
+    },
+    "https://home.oxfordowl.co.uk/category/age/age-5-6/": {
+      "first_seen": "2026-01-31T14:38:17.197493",
+      "title": "Age 5-6 Archives - Oxford Owl for Home"
+    },
+    "https://home.oxfordowl.co.uk/reading/phonics/": {
+      "first_seen": "2026-01-31T14:40:13.758046",
+      "title": "Phonics - Oxford Owl for Home"
+    },
+    "https://home.oxfordowl.co.uk/at-school/": {
+      "first_seen": "2026-01-31T14:42:06.915228",
+      "title": "What children learn at primary school | Oxford Owl"
+    },
+    "https://home.oxfordowl.co.uk/maths/primary-mymaths-guide-for-parents/": {
+      "first_seen": "2026-01-31T14:43:19.307271",
+      "title": "Primary MyMaths guide for parents - Oxford Owl for Home"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://www.oxfordowl.co.uk/",
+      "to": "https://home.oxfordowl.co.uk/bookshop/read-with-oxford/",
+      "action": "auto",
+      "capture_id": "20260131-143243_001_auto",
+      "ts": "2026-01-31T14:32:46.144488"
+    },
+    {
+      "from": "https://home.oxfordowl.co.uk/bookshop/read-with-oxford/",
+      "to": "https://home.oxfordowl.co.uk/reading/",
+      "action": "auto",
+      "capture_id": "20260131-143309_002_auto",
+      "ts": "2026-01-31T14:33:14.341673"
+    },
+    {
+      "from": "https://home.oxfordowl.co.uk/reading/",
+      "to": "https://home.oxfordowl.co.uk/product/project-x-alien-adventures-orange-mixed-pack-of-6-9780198493044/",
+      "action": "auto",
+      "capture_id": "20260131-143353_003_auto",
+      "ts": "2026-01-31T14:33:58.460463"
+    },
+    {
+      "from": "https://home.oxfordowl.co.uk/product/project-x-alien-adventures-orange-mixed-pack-of-6-9780198493044/",
+      "to": "https://home.oxfordowl.co.uk/reading/",
+      "action": "auto_click_2",
+      "capture_id": "20260131-143426_004_auto_click_2",
+      "ts": "2026-01-31T14:34:29.308417"
+    },
+    {
+      "from": "https://home.oxfordowl.co.uk/reading/",
+      "to": "https://home.oxfordowl.co.uk/product/read-with-oxford-stages-2-3-biff-chip-and-kipper-my-phonics-kit-9780192764508/",
+      "action": "auto",
+      "capture_id": "20260131-143454_005_auto",
+      "ts": "2026-01-31T14:35:02.370236"
+    },
+    {
+      "from": "https://home.oxfordowl.co.uk/product/read-with-oxford-stages-2-3-biff-chip-and-kipper-my-phonics-kit-9780192764508/",
+      "to": "https://home.oxfordowl.co.uk/maths/maths-at-home/",
+      "action": "auto",
+      "capture_id": "20260131-143504_006_auto",
+      "ts": "2026-01-31T14:35:08.945899"
+    },
+    {
+      "from": "https://home.oxfordowl.co.uk/maths/maths-at-home/",
+      "to": "https://home.oxfordowl.co.uk/",
+      "action": "auto",
+      "capture_id": "20260131-143552_007_auto",
+      "ts": "2026-01-31T14:35:57.154865"
+    },
+    {
+      "from": "https://home.oxfordowl.co.uk/",
+      "to": "https://home.oxfordowl.co.uk/bookshop/bookfinder/?_category=non-fiction",
+      "action": "auto",
+      "capture_id": "20260131-143620_008_auto",
+      "ts": "2026-01-31T14:36:26.170484"
+    },
+    {
+      "from": "https://home.oxfordowl.co.uk/bookshop/bookfinder/?_category=non-fiction",
+      "to": "https://home.oxfordowl.co.uk/product/very-short-introduction-for-curious-young-minds-robots-gadgets-and-artificial-intelligence-9780192780287/",
+      "action": "auto",
+      "capture_id": "20260131-143644_009_auto",
+      "ts": "2026-01-31T14:36:52.464247"
+    },
+    {
+      "from": "https://home.oxfordowl.co.uk/product/very-short-introduction-for-curious-young-minds-robots-gadgets-and-artificial-intelligence-9780192780287/",
+      "to": "https://home.oxfordowl.co.uk/kids-activities/creative-writing/",
+      "action": "auto_click_0",
+      "capture_id": "20260131-143713_010_auto_click_0",
+      "ts": "2026-01-31T14:37:15.371613"
+    },
+    {
+      "from": "https://home.oxfordowl.co.uk/kids-activities/creative-writing/",
+      "to": "https://home.oxfordowl.co.uk/4-fun-ways-to-develop-characters-for-a-short-story/",
+      "action": "auto",
+      "capture_id": "20260131-143738_011_auto",
+      "ts": "2026-01-31T14:37:44.096663"
+    },
+    {
+      "from": "https://home.oxfordowl.co.uk/4-fun-ways-to-develop-characters-for-a-short-story/",
+      "to": "https://home.oxfordowl.co.uk/category/age/age-5-6/",
+      "action": "auto",
+      "capture_id": "20260131-143809_012_auto",
+      "ts": "2026-01-31T14:38:17.197493"
+    },
+    {
+      "from": "https://home.oxfordowl.co.uk/category/age/age-5-6/",
+      "to": "https://home.oxfordowl.co.uk/category/age/age-5-6/",
+      "action": "auto_click_0",
+      "capture_id": "20260131-143811_012_auto_click_0",
+      "ts": "2026-01-31T14:38:17.218787"
+    },
+    {
+      "from": "https://home.oxfordowl.co.uk/category/age/age-5-6/",
+      "to": "https://home.oxfordowl.co.uk/",
+      "action": "auto",
+      "capture_id": "20260131-143833_014_auto",
+      "ts": "2026-01-31T14:38:38.324540"
+    },
+    {
+      "from": "https://home.oxfordowl.co.uk/",
+      "to": "https://home.oxfordowl.co.uk/reading/phonics/",
+      "action": "auto",
+      "capture_id": "20260131-144008_015_auto",
+      "ts": "2026-01-31T14:40:13.758046"
+    },
+    {
+      "from": "https://home.oxfordowl.co.uk/reading/phonics/",
+      "to": "https://home.oxfordowl.co.uk/at-school/",
+      "action": "auto",
+      "capture_id": "20260131-144202_016_auto",
+      "ts": "2026-01-31T14:42:06.915228"
+    },
+    {
+      "from": "https://home.oxfordowl.co.uk/at-school/",
+      "to": "https://home.oxfordowl.co.uk/maths/primary-mymaths-guide-for-parents/",
+      "action": "auto",
+      "capture_id": "20260131-144305_017_auto",
+      "ts": "2026-01-31T14:43:19.307271"
+    }
+  ]
+}

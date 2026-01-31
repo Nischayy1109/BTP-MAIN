@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_150241",
+  "capture_id": "20260131-150815_007_auto_click_3",
+  "timestamp": "2026-01-31T15:08:21.139062",
+  "label": "auto_click_3",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.612)",
+  "sequence": 7,
+  "page": {
+    "url": "https://www.scholastic.co.in/writers-academy",
+    "title": "Scholastic Writers Academy | Nurturing Young Writing Talent",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+    "timestamp": "2026-01-31T15:08:15.726181",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(237,241,238)",
+      "rgb(74,74,74)",
+      "rgb(231,32,32)",
+      "rgb(194,192,188)"
+    ],
+    "whitespace_ratio": 0.9697310690397302
+  },
+  "ui_events": []
+}

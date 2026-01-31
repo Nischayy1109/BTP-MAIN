@@ -1,0 +1,1520 @@
+{
+  "session_id": "session_20260131_182731",
+  "capture_id": "20260131-183159_005_auto_click_0",
+  "timestamp": "2026-01-31T18:32:01.722572",
+  "label": "auto_click_0",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.718)",
+  "sequence": 5,
+  "page": {
+    "url": "https://order.w3schools.com/plans",
+    "title": "Become a Plus User at W3schools - Upgrade to Improve Your Learning Experience",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SDF3My1jZW50ZXJwbGFucy10aXRsZUgy",
+  "dom": {
+    "timestamp": "2026-01-31T13:01:59.767Z",
+    "url": "https://order.w3schools.com/plans",
+    "title": "Become a Plus User at W3schools - Upgrade to Improve Your Learning Experience",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H4",
+        "text": "No setup, no limitations",
+        "fontSize": "18px"
+      },
+      {
+        "tag": "H1",
+        "text": "Choose your plan",
+        "fontSize": "42px"
+      },
+      {
+        "tag": "H2",
+        "text": "Learn faster with proven content.",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Compare features",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Are you a teacher?",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H3",
+        "text": "W3Schools Academy",
+        "fontSize": "36px"
+      },
+      {
+        "tag": "H2",
+        "text": "Frequently asked questions",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Contact Sales",
+        "fontSize": "32px"
+      },
+      {
+        "tag": "H2",
+        "text": "Report Error",
+        "fontSize": "32px"
+      }
+    ],
+    "interactive_count": 26,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "purchase-btn",
+          "get_w3schools_plan"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://profile.w3schools.com/sign-up?redirect_url=https%3A%2F%2Fplans.w3schools.com%2Fplans%3Fsubscription%3Dmonthly",
+        "text": "Start free trial",
+        "placeholder": null,
+        "visible": true,
+        "x": 179,
+        "y": 905,
+        "width": 294,
+        "height": 46,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(40, 42, 53)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "purchase-btn",
+          "get_w3schools_plan",
+          "btn-primary"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://profile.w3schools.com/sign-up?redirect_url=https%3A%2F%2Fplans.w3schools.com%2Fplans%3Fsubscription%3Dmonthly",
+        "text": "Get Plus",
+        "placeholder": null,
+        "visible": true,
+        "x": 529,
+        "y": 905,
+        "width": 294,
+        "height": 46,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(150, 100, 245)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "plan-full",
+        "classes": [
+          "purchase-btn"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://campus.w3schools.com/cart/40321653669945:1?checkout",
+        "text": "Get Full Access",
+        "placeholder": null,
+        "visible": true,
+        "x": 879,
+        "y": 905,
+        "width": 294,
+        "height": 46,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(40, 42, 53)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "academy-card-link",
+        "classes": [
+          "academy-card__link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://w3schools.com/academy",
+        "text": "Read more",
+        "placeholder": null,
+        "visible": true,
+        "x": 614,
+        "y": 1205,
+        "width": 124,
+        "height": 46,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(40, 42, 53)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "teacher-btn",
+          "teacher-btn-override"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.w3schools.com/academy/index.php",
+        "text": "Learn more",
+        "placeholder": null,
+        "visible": true,
+        "x": 795,
+        "y": 3736,
+        "width": 128,
+        "height": 46,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(4, 170, 109)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "color-green-underline"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#compare-features",
+        "text": "our plans here",
+        "placeholder": null,
+        "visible": true,
+        "x": 330,
+        "y": 4031,
+        "width": 98,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(4, 170, 109)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "color-green-underline"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "mailto:sales@w3schools.com",
+        "text": "sales@w3schools.com",
+        "placeholder": null,
+        "visible": true,
+        "x": 730,
+        "y": 4300,
+        "width": 154,
+        "height": 20,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(4, 170, 109)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "role": null,
+        "aria": {
+          "label": "W3Schools.com",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "//www.w3schools.com",
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 246,
+        "y": 4408,
+        "width": 49,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(255, 244, 163)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom",
+          "ga-bottom-plus"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.w3schools.com/plus/index.php",
+        "text": "PLUS",
+        "placeholder": null,
+        "visible": true,
+        "x": 335,
+        "y": 4396,
+        "width": 34,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(255, 244, 163)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom",
+          "ga-bottom-spaces"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.w3schools.com/spaces/index.php",
+        "text": "SPACES",
+        "placeholder": null,
+        "visible": true,
+        "x": 428,
+        "y": 4396,
+        "width": 49,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(255, 244, 163)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom",
+          "ga-bottom-cert"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://campus.w3schools.com/collections/certifications",
+        "text": "GET CERTIFIED",
+        "placeholder": null,
+        "visible": true,
+        "x": 537,
+        "y": 4396,
+        "width": 96,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(255, 244, 163)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom",
+          "ga-bottom-teachers"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.w3schools.com/academy/index.php",
+        "text": "FOR TEACHERS",
+        "placeholder": null,
+        "visible": true,
+        "x": 693,
+        "y": 4396,
+        "width": 97,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(255, 244, 163)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.w3schools.com/academy/index.php",
+        "text": "FOR BUSINESS",
+        "placeholder": null,
+        "visible": true,
+        "x": 851,
+        "y": 4396,
+        "width": 95,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(255, 244, 163)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": "contact-us-btn",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#",
+        "text": "CONTACT US",
+        "placeholder": null,
+        "visible": true,
+        "x": 1005,
+        "y": 4396,
+        "width": 81,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(255, 244, 163)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.w3schools.com/html/default.asp",
+        "text": "HTML Tutorial",
+        "placeholder": null,
+        "visible": true,
+        "x": 270,
+        "y": 4504,
+        "width": 72,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(221, 221, 221)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.w3schools.com/css/default.asp",
+        "text": "CSS Tutorial",
+        "placeholder": null,
+        "visible": true,
+        "x": 275,
+        "y": 4519,
+        "width": 62,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(221, 221, 221)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.w3schools.com/js/default.asp",
+        "text": "JavaScript Tutorial",
+        "placeholder": null,
+        "visible": true,
+        "x": 257,
+        "y": 4534,
+        "width": 97,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(221, 221, 221)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.w3schools.com/howto/default.asp",
+        "text": "How To Tutorial",
+        "placeholder": null,
+        "visible": true,
+        "x": 265,
+        "y": 4549,
+        "width": 81,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(221, 221, 221)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.w3schools.com/sql/default.asp",
+        "text": "SQL Tutorial",
+        "placeholder": null,
+        "visible": true,
+        "x": 274,
+        "y": 4564,
+        "width": 64,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(221, 221, 221)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.w3schools.com/python/default.asp",
+        "text": "Python Tutorial",
+        "placeholder": null,
+        "visible": true,
+        "x": 266,
+        "y": 4579,
+        "width": 80,
+        "height": 15,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(221, 221, 221)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "faq-question"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "What's the benefit and details of the subscription plans? ⌄",
+        "placeholder": null,
+        "visible": true,
+        "x": 226,
+        "y": 3932,
+        "width": 898,
+        "height": 72,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "faq-question"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "How are subscriptions renewed? ⌄",
+        "placeholder": null,
+        "visible": true,
+        "x": 226,
+        "y": 4022,
+        "width": 898,
+        "height": 72,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "faq-question"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "What happens if I cancel my subscription? ⌄",
+        "placeholder": null,
+        "visible": true,
+        "x": 226,
+        "y": 4112,
+        "width": 898,
+        "height": 72,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "faq-question"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Can I subscribe multiple accounts at once? ⌄",
+        "placeholder": null,
+        "visible": true,
+        "x": 226,
+        "y": 4201,
+        "width": 898,
+        "height": 72,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(51, 51, 51)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "planToggle",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "checkbox",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "toggle-switch"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "",
+        "placeholder": null,
+        "visible": true,
+        "x": 648,
+        "y": 246,
+        "width": 70,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "15px",
+          "fontFamily": "\"Source Sans Pro\"",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(230, 233, 234)",
+          "display": "inline-block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 6,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 462,
+      "flexContainers": 4,
+      "gridContainers": 0,
+      "fixedElements": 2
+    },
+    "accessibility": {
+      "linksWithoutText": 1
+    },
+    "textDensity": {
+      "totalTextLength": 3837,
+      "wordCount": 592
+    },
+    "focusable": [
+      {
+        "tag": "INPUT",
+        "id": "planToggle",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "purchase-btn",
+          "get_w3schools_plan"
+        ],
+        "text": "Start free trial"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "purchase-btn",
+          "get_w3schools_plan",
+          "btn-primary"
+        ],
+        "text": "Get Plus"
+      },
+      {
+        "tag": "A",
+        "id": "plan-full",
+        "classes": [
+          "purchase-btn"
+        ],
+        "text": "Get Full Access"
+      },
+      {
+        "tag": "A",
+        "id": "academy-card-link",
+        "classes": [
+          "academy-card__link"
+        ],
+        "text": "Read more"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "teacher-btn",
+          "teacher-btn-override"
+        ],
+        "text": "Learn more"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "faq-question"
+        ],
+        "text": "What's the benefit and details of the su"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "color-green-underline"
+        ],
+        "text": "our plans here"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "faq-question"
+        ],
+        "text": "How are subscriptions renewed? ⌄"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "faq-question"
+        ],
+        "text": "What happens if I cancel my subscription"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "faq-question"
+        ],
+        "text": "Can I subscribe multiple accounts at onc"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "color-green-underline"
+        ],
+        "text": "sales@w3schools.com"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom",
+          "ga-bottom-plus"
+        ],
+        "text": "PLUS"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom",
+          "ga-bottom-spaces"
+        ],
+        "text": "SPACES"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom",
+          "ga-bottom-cert"
+        ],
+        "text": "GET CERTIFIED"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom",
+          "ga-bottom-teachers"
+        ],
+        "text": "FOR TEACHERS"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "FOR BUSINESS"
+      },
+      {
+        "tag": "A",
+        "id": "contact-us-btn",
+        "classes": [],
+        "text": "CONTACT US"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "HTML Tutorial"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "CSS Tutorial"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "JavaScript Tutorial"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "How To Tutorial"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "SQL Tutorial"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "Python Tutorial"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "W3.CSS Tutorial"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "Bootstrap Tutorial"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "PHP Tutorial"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "Java Tutorial"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "C++ Tutorial"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "jQuery Tutorial"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "HTML Reference"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "CSS Reference"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "JavaScript Reference"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "SQL Reference"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "Python Reference"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "W3.CSS Reference"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "Bootstrap Reference"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "PHP Reference"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "HTML Colors"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "Java Reference"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "Angular Reference"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "jQuery Reference"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "HTML Examples"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "CSS Examples"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "JavaScript Examples"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "How To Examples"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "SQL Examples"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "Python Examples"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "W3.CSS Examples"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "Bootstrap Examples"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "PHP Examples"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "Java Examples"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "XML Examples"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "jQuery Examples"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "Get Certified"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "HTML Certificate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "CSS Certificate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "JavaScript Certificate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "Front End Certificate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "SQL Certificate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "Python Certificate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "PHP Certificate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "jQuery Certificate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "Java Certificate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "C++ Certificate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "C# Certificate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "XML Certificate"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "textlink"
+        ],
+        "text": "FORUM"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "textlink"
+        ],
+        "text": "ABOUT"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "textlink",
+          "ga-bottom-textlink-academy"
+        ],
+        "text": "ACADEMY"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "terms of use"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "cookie and privacy policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "Copyright 1999-2026"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ga-bottom"
+        ],
+        "text": "W3Schools is Powered by W3.CSS"
+      }
+    ],
+    "domStructureHash": "SDF3My1jZW50ZXJwbGFucy10aXRsZUgy"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(252,251,252)",
+      "rgb(46,48,59)",
+      "rgb(224,225,226)",
+      "rgb(155,156,187)"
+    ],
+    "whitespace_ratio": 0.9834403174333524
+  },
+  "ui_events": []
+}

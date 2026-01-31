@@ -1,0 +1,1345 @@
+{
+  "session_id": "session_20260131_145442",
+  "capture_id": "20260131-145937_014_auto",
+  "timestamp": "2026-01-31T14:59:41.143986",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.713)",
+  "sequence": 14,
+  "page": {
+    "url": "https://www.getepic.com/press",
+    "title": "Press",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SDFIM3N1Yi1oZWFkZXJIMmluZm8tcG9p",
+  "dom": {
+    "timestamp": "2026-01-31T09:29:39.682Z",
+    "url": "https://www.getepic.com/press",
+    "title": "Press",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Press and Awards",
+        "fontSize": "40px"
+      },
+      {
+        "tag": "H3",
+        "text": "For press inquiries, email us at press@getepic.com",
+        "fontSize": "24px"
+      },
+      {
+        "tag": "H2",
+        "text": "Featured Press",
+        "fontSize": "22px"
+      },
+      {
+        "tag": "H2",
+        "text": "Recent Press",
+        "fontSize": "22px"
+      },
+      {
+        "tag": "H2",
+        "text": "Awards",
+        "fontSize": "22px"
+      }
+    ],
+    "interactive_count": 23,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 0,
+        "y": 62,
+        "width": 160,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "link-text-plans"
+        ],
+        "role": null,
+        "aria": {
+          "label": "PLANS",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/plans",
+        "text": "PLANS",
+        "placeholder": null,
+        "visible": true,
+        "x": 639,
+        "y": 32,
+        "width": 52,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mikado",
+          "color": "rgb(233, 85, 155)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "link-text-parents"
+        ],
+        "role": null,
+        "aria": {
+          "label": "PARENTS",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/parents",
+        "text": "PARENTS",
+        "placeholder": null,
+        "visible": true,
+        "x": 731,
+        "y": 32,
+        "width": 72,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mikado",
+          "color": "rgb(60, 75, 98)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "link-text-educators"
+        ],
+        "role": null,
+        "aria": {
+          "label": "EDUCATORS",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/educators",
+        "text": "EDUCATORS",
+        "placeholder": null,
+        "visible": true,
+        "x": 843,
+        "y": 32,
+        "width": 95,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mikado",
+          "color": "rgb(60, 75, 98)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "code",
+          "header-links",
+          "link-text-class"
+        ],
+        "role": null,
+        "aria": {
+          "label": "CLASS CODE",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/students",
+        "text": "CLASS CODE",
+        "placeholder": null,
+        "visible": true,
+        "x": 978,
+        "y": 32,
+        "width": 98,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mikado",
+          "color": "rgb(60, 75, 98)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "in",
+          "link-text-log"
+        ],
+        "role": null,
+        "aria": {
+          "label": "LOG IN",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/sign-in",
+        "text": "LOG IN",
+        "placeholder": null,
+        "visible": true,
+        "x": 1116,
+        "y": 32,
+        "width": 54,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mikado",
+          "color": "rgb(60, 75, 98)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "teal"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "mailto:press@getepic.com",
+        "text": "press@getepic.com",
+        "placeholder": null,
+        "visible": true,
+        "x": 739,
+        "y": 237,
+        "width": 218,
+        "height": 30,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "press-quote"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "http://techcrunch.com/2014/02/24/the-epic-app-brings-kids-books-to-the-ipad-and-makes-them-more-fun-too/",
+        "text": "\"a totally kid-friendly bookshelf and book reading experience.\"",
+        "placeholder": null,
+        "visible": true,
+        "x": 307,
+        "y": 310,
+        "width": 293,
+        "height": 54,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "20px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "press-quote"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.usatoday.com/story/tech/columnist/2016/09/06/back-to-school-apps-kids/89788240/",
+        "text": "\"favorite new app of the school year.\"",
+        "placeholder": null,
+        "visible": true,
+        "x": 680,
+        "y": 310,
+        "width": 345,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "20px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "featured-press",
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 677,
+        "y": 460,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://app.criticalmention.com/cm/report/d1d03180-5860-4b01-975d-24110c0d5f64",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 349,
+        "y": 1033,
+        "width": 49,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "info-point-text"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://app.criticalmention.com/cm/report/d1d03180-5860-4b01-975d-24110c0d5f64",
+        "text": "Good Morning Washington – December 2025Ho-Ho-Holiday Gifts with Mario Armstrong ",
+        "placeholder": null,
+        "visible": true,
+        "x": 500,
+        "y": 1004,
+        "width": 394,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://apnews.com/press-release/pr-newswire/epic-brings-bestselling-harpercollins-childrens-books-to-its-digital-reading-platform-081017c36ff794070316f20b623dd8ac",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 349,
+        "y": 1141,
+        "width": 50,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "info-point-text"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://apnews.com/press-release/pr-newswire/epic-brings-bestselling-harpercollins-childrens-books-to-its-digital-reading-platform-081017c36ff794070316f20b623dd8ac",
+        "text": "AP News – November 2025Epic Brings Bestselling HarperCollins Children's Books to",
+        "placeholder": null,
+        "visible": true,
+        "x": 500,
+        "y": 1098,
+        "width": 548,
+        "height": 78,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://toybook.com/cat-ninja-figurines-launch/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 349,
+        "y": 1248,
+        "width": 50,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "info-point-text"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://toybook.com/cat-ninja-figurines-launch/",
+        "text": "Toy Book – November 2025Epic Reveals New 'Cat Ninja' Figurines Line",
+        "placeholder": null,
+        "visible": true,
+        "x": 500,
+        "y": 1219,
+        "width": 350,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://thetoyinsider.com/cat-ninja-figurines-launch/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 289,
+        "y": 1342,
+        "width": 170,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "info-point-text"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://thetoyinsider.com/cat-ninja-figurines-launch/",
+        "text": "Toy Insider – November 2025We're 'Feline' Good About These 'Cat Ninja' Figurines",
+        "placeholder": null,
+        "visible": true,
+        "x": 500,
+        "y": 1313,
+        "width": 427,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.nytimes.com/2025/09/19/books/review/graphic-novels-kids-dav-pilkey.html",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 289,
+        "y": 1431,
+        "width": 170,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "info-point-text"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://www.nytimes.com/2025/09/19/books/review/graphic-novels-kids-dav-pilkey.html",
+        "text": "The New York Times – September 2025My Kid Loves Dav Pilkey Books. What Should Th",
+        "placeholder": null,
+        "visible": true,
+        "x": 500,
+        "y": 1407,
+        "width": 511,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "skip-to-content"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Skip to main content",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Skip to content",
+        "placeholder": null,
+        "visible": true,
+        "x": 12,
+        "y": -62,
+        "width": 118,
+        "height": 35,
+        "zIndex": "101",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Roboto",
+          "color": "rgb(10, 150, 230)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "epic-btn-header",
+          "ng-star-inserted"
+        ],
+        "role": null,
+        "aria": {
+          "label": "get started",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Get Started",
+        "placeholder": null,
+        "visible": true,
+        "x": 1190,
+        "y": 24,
+        "width": 148,
+        "height": 38,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Mikado",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(10, 150, 230)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mat-menu-trigger",
+          "backgroundColor-white",
+          "show-hamburger-menu",
+          "ng-star-inserted"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Open menu",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13.3333px",
+          "fontFamily": "Roboto",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "none"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 29,
+    "imagesWithoutAlt": 4,
+    "layout": {
+      "totalElements": 493,
+      "flexContainers": 17,
+      "gridContainers": 0,
+      "fixedElements": 3
+    },
+    "accessibility": {
+      "linksWithoutText": 14
+    },
+    "textDensity": {
+      "totalTextLength": 2024,
+      "wordCount": 302
+    },
+    "focusable": [
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "skip-to-content"
+        ],
+        "text": "Skip to content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "link-text-plans"
+        ],
+        "text": "PLANS"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "link-text-parents"
+        ],
+        "text": "PARENTS"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "link-text-educators"
+        ],
+        "text": "EDUCATORS"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "code",
+          "header-links",
+          "link-text-class"
+        ],
+        "text": "CLASS CODE"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "header-links",
+          "in",
+          "link-text-log"
+        ],
+        "text": "LOG IN"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "epic-btn-header",
+          "ng-star-inserted"
+        ],
+        "text": "Get Started"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mat-menu-trigger",
+          "backgroundColor-white",
+          "show-hamburger-menu"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": "epic-main-content",
+        "classes": [
+          "epic-website-main"
+        ],
+        "text": "Press and Awards For press inquiries, em"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "teal"
+        ],
+        "text": "press@getepic.com"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "press-quote"
+        ],
+        "text": "\"a totally kid-friendly bookshelf and bo"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "press-quote"
+        ],
+        "text": "\"favorite new app of the school year.\""
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "info-point-text"
+        ],
+        "text": "Good Morning Washington – December 2025H"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "info-point-text"
+        ],
+        "text": "AP News – November 2025Epic Brings Bests"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "info-point-text"
+        ],
+        "text": "Toy Book – November 2025Epic Reveals New"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "info-point-text"
+        ],
+        "text": "Toy Insider – November 2025We're 'Feline"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "info-point-text"
+        ],
+        "text": "The New York Times – September 2025My Ki"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "info-point-text"
+        ],
+        "text": "Wirecutter – September 2025Some of the B"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "info-point-text"
+        ],
+        "text": "Fox LA – December 2022Rosemead teacher u"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "info-point-text"
+        ],
+        "text": "PR Newswire – December 2022GIVE THE GIFT"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "info-point-text"
+        ],
+        "text": "ABC 6 News – October 2022Local teacher r"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "info-point-text"
+        ],
+        "text": "KATU News – October 2022Elementary teach"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Epic Originals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Books"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Gifts"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Redeem Gift"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Epic School"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Educator Resources"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "School Privacy Promise"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "About Epic"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Press"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Testimonials"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ng-star-inserted"
+        ],
+        "text": "Blogs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Help & Support"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Press Inquiries"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Publisher Inquiries"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Epic Originals"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Books"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Gifts"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Redeem Gift"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Epic School"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Educator Resources"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "School Privacy Promise"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "About Epic"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Press"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Testimonials"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile",
+          "ng-star-inserted"
+        ],
+        "text": "Blogs"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile"
+        ],
+        "text": "Help & Support"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile"
+        ],
+        "text": "Press Inquiries"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-section-item-mobile-padding",
+          "footer-section-item-mobile"
+        ],
+        "text": "Publisher Inquiries"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Terms & Conditions"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Privacy Policy"
+      }
+    ],
+    "domStructureHash": "SDFIM3N1Yi1oZWFkZXJIMmluZm8tcG9p"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(251,252,252)",
+      "rgb(66,94,114)",
+      "rgb(189,213,227)",
+      "rgb(198,148,105)"
+    ],
+    "whitespace_ratio": 0.9710221096516912
+  },
+  "ui_events": []
+}

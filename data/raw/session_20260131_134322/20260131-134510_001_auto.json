@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_134322",
+  "capture_id": "20260131-134510_001_auto",
+  "timestamp": "2026-01-31T13:45:16.452967",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.556)",
+  "sequence": 1,
+  "page": {
+    "url": "https://www.brainscape.com/subjects/entrance-exams",
+    "title": "Study Flashcards for Entrance Exam Prep",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "dom extraction failed: Cannot read properties of null (reading 'innerText')",
+    "timestamp": "2026-01-31T08:15:11.596Z",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(25,32,42)",
+      "rgb(246,247,248)",
+      "rgb(189,198,204)",
+      "rgb(60,80,109)"
+    ],
+    "whitespace_ratio": 0.9611651882153937
+  },
+  "ui_events": []
+}

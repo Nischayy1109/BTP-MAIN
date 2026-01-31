@@ -1,0 +1,1295 @@
+{
+  "session_id": "session_20260131_123041",
+  "capture_id": "20260131-123059_000_initial",
+  "timestamp": "2026-01-31T12:31:00.922311",
+  "label": "initial",
+  "manual": true,
+  "reason": "DOM changed, Visual changed (sim=1.000)",
+  "sequence": 0,
+  "page": {
+    "url": "https://edabit.com/",
+    "title": "Edabit // Learn to Code with 10,000+ Interactive Challenges",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSTUFJTk1haW5IMUgySDN1aWJs",
+  "dom": {
+    "timestamp": "2026-01-31T07:00:59.795Z",
+    "url": "https://edabit.com/",
+    "title": "Edabit // Learn to Code with 10,000+ Interactive Challenges",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "A better way to learn programming",
+        "fontSize": "56px"
+      },
+      {
+        "tag": "H2",
+        "text": "Learn to code with 10,000+ interactive challenges. Gain XP, unlock achievements and level up. Our bite-sized challenges ",
+        "fontSize": "22.4px"
+      },
+      {
+        "tag": "H3",
+        "text": "The Fastest Way To LearnEveryone knows the fastest way to learn a spoken language is by having conversations with native",
+        "fontSize": "31.64px"
+      },
+      {
+        "tag": "H3",
+        "text": "The Easiest Way To LearnDo you feel like you’re stuck between learning material that’s too easy and material that’s too ",
+        "fontSize": "31.64px"
+      },
+      {
+        "tag": "H3",
+        "text": "The Most Addictive Way To LearnEdabit simulates what programming is like in the real world while removing the tedious, n",
+        "fontSize": "31.64px"
+      },
+      {
+        "tag": "H2",
+        "text": "Mina Shibata\"Edabit is such an amazingly fun way to learn, practice, and master your coding skills ... Nothing will take",
+        "fontSize": "23.996px"
+      },
+      {
+        "tag": "H2",
+        "text": "Joel Palmer\"I'm addicted to Edabit. It's so much fun. I 100% agree it's the best way to learn. I've been programming for",
+        "fontSize": "23.996px"
+      },
+      {
+        "tag": "H2",
+        "text": "Elias Williamson\"Thanks to Edabit, I've become nearly fluent in both Python and C++ in a single college semester, which ",
+        "fontSize": "23.996px"
+      }
+    ],
+    "interactive_count": 28,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "active",
+          "link",
+          "item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../",
+        "text": "edabit",
+        "placeholder": null,
+        "visible": true,
+        "x": 94,
+        "y": 0,
+        "width": 159,
+        "height": 68,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "39.9px",
+          "fontFamily": "Avenir",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ui",
+          "huge",
+          "inverted",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/tutorials",
+        "text": "Beginner Tutorials",
+        "placeholder": null,
+        "visible": true,
+        "x": 126,
+        "y": 349,
+        "width": 229,
+        "height": 51,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "20px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ui",
+          "huge",
+          "inverted",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/challenges",
+        "text": "Explore Challenges",
+        "placeholder": null,
+        "visible": true,
+        "x": 365,
+        "y": 349,
+        "width": 236,
+        "height": 51,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "20px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ui",
+          "big",
+          "inverted",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/tutorials",
+        "text": "Beginner Tutorials",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ui",
+          "big",
+          "inverted",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/challenges",
+        "text": "Coding Challenges",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ui",
+          "massive",
+          "fluid",
+          "inverted",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "challenges/csharp",
+        "text": "C#",
+        "placeholder": null,
+        "visible": true,
+        "x": 162,
+        "y": 2033,
+        "width": 236,
+        "height": 62,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ui",
+          "massive",
+          "fluid",
+          "inverted",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "challenges/cpp",
+        "text": "C++",
+        "placeholder": null,
+        "visible": true,
+        "x": 426,
+        "y": 2033,
+        "width": 236,
+        "height": 62,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ui",
+          "massive",
+          "fluid",
+          "inverted",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "challenges/java",
+        "text": "Java",
+        "placeholder": null,
+        "visible": true,
+        "x": 690,
+        "y": 2033,
+        "width": 236,
+        "height": 62,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ui",
+          "massive",
+          "fluid",
+          "inverted",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "challenges/javascript",
+        "text": "JavaScript",
+        "placeholder": null,
+        "visible": true,
+        "x": 953,
+        "y": 2033,
+        "width": 236,
+        "height": 62,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ui",
+          "massive",
+          "fluid",
+          "inverted",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "challenges/php",
+        "text": "PHP",
+        "placeholder": null,
+        "visible": true,
+        "x": 162,
+        "y": 2123,
+        "width": 236,
+        "height": 62,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ui",
+          "massive",
+          "fluid",
+          "inverted",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "challenges/python3",
+        "text": "Python",
+        "placeholder": null,
+        "visible": true,
+        "x": 426,
+        "y": 2123,
+        "width": 236,
+        "height": 62,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ui",
+          "massive",
+          "fluid",
+          "inverted",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "challenges/ruby",
+        "text": "Ruby",
+        "placeholder": null,
+        "visible": true,
+        "x": 690,
+        "y": 2123,
+        "width": 236,
+        "height": 62,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ui",
+          "massive",
+          "fluid",
+          "inverted",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "challenges/swift",
+        "text": "Swift",
+        "placeholder": null,
+        "visible": true,
+        "x": 953,
+        "y": 2123,
+        "width": 236,
+        "height": 62,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "24px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "role": "listitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../contact",
+        "text": "Contact",
+        "placeholder": null,
+        "visible": true,
+        "x": 1092,
+        "y": 2652,
+        "width": 51,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "role": "listitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://dev.to/edabit",
+        "text": "Blog",
+        "placeholder": null,
+        "visible": true,
+        "x": 1157,
+        "y": 2652,
+        "width": 29,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "role": "listitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../about",
+        "text": "About",
+        "placeholder": null,
+        "visible": true,
+        "x": 1200,
+        "y": 2652,
+        "width": 39,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "role": "listitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../docs/terms",
+        "text": "Terms",
+        "placeholder": null,
+        "visible": true,
+        "x": 245,
+        "y": 2652,
+        "width": 39,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "role": "listitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../docs/privacy",
+        "text": "Privacy",
+        "placeholder": null,
+        "visible": true,
+        "x": 297,
+        "y": 2652,
+        "width": 47,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "role": "listitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../roadmap",
+        "text": "Roadmap",
+        "placeholder": null,
+        "visible": true,
+        "x": 359,
+        "y": 2652,
+        "width": 60,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "role": "listitem",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "../../affiliates",
+        "text": "Affiliates",
+        "placeholder": null,
+        "visible": true,
+        "x": 432,
+        "y": 2652,
+        "width": 58,
+        "height": 22,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(65, 131, 196)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "inverted",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Sign In",
+        "placeholder": null,
+        "visible": true,
+        "x": 1040,
+        "y": 15,
+        "width": 84,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "inverted",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Register",
+        "placeholder": null,
+        "visible": true,
+        "x": 1138,
+        "y": 15,
+        "width": 94,
+        "height": 36,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "google",
+          "plus",
+          "large",
+          "fluid"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Sign in with Google",
+        "placeholder": null,
+        "visible": true,
+        "x": 775,
+        "y": 131,
+        "width": 211,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(220, 74, 56)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "facebook",
+          "large",
+          "fluid",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Sign in with Facebook",
+        "placeholder": null,
+        "visible": true,
+        "x": 1000,
+        "y": 131,
+        "width": 211,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(59, 89, 152)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "green",
+          "large",
+          "fluid",
+          "button"
+        ],
+        "role": "button",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Create My Account",
+        "placeholder": null,
+        "visible": true,
+        "x": 775,
+        "y": 356,
+        "width": 435,
+        "height": 41,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(33, 186, 69)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "username",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "username",
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Pick a username",
+        "visible": true,
+        "x": 775,
+        "y": 186,
+        "width": 435,
+        "height": 43,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "email",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "email",
+        "type": "email",
+        "href": null,
+        "text": null,
+        "placeholder": "Your email address",
+        "visible": true,
+        "x": 775,
+        "y": 243,
+        "width": 435,
+        "height": 43,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "password",
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": "password",
+        "type": "password",
+        "href": null,
+        "text": null,
+        "placeholder": "Create a password",
+        "visible": true,
+        "x": 775,
+        "y": 300,
+        "width": 435,
+        "height": 43,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Lato",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "action": null,
+        "method": "get",
+        "input_count": 3
+      }
+    ],
+    "images_count": 6,
+    "imagesWithoutAlt": 3,
+    "layout": {
+      "totalElements": 228,
+      "flexContainers": 0,
+      "gridContainers": 4,
+      "fixedElements": 1
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 1980,
+      "wordCount": 325
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "active",
+          "link",
+          "item"
+        ],
+        "text": "edabit"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "inverted",
+          "button"
+        ],
+        "text": "Sign In"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "inverted",
+          "button"
+        ],
+        "text": "Register"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ui",
+          "huge",
+          "inverted"
+        ],
+        "text": "Beginner Tutorials"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ui",
+          "huge",
+          "inverted"
+        ],
+        "text": "Explore Challenges"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ui",
+          "big",
+          "inverted"
+        ],
+        "text": "Beginner Tutorials"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ui",
+          "big",
+          "inverted"
+        ],
+        "text": "Coding Challenges"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "google",
+          "plus"
+        ],
+        "text": "Sign in with Google"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "facebook",
+          "large"
+        ],
+        "text": "Sign in with Facebook"
+      },
+      {
+        "tag": "INPUT",
+        "id": "username",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "email",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "INPUT",
+        "id": "password",
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "ui",
+          "green",
+          "large"
+        ],
+        "text": "Create My Account"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ui",
+          "massive",
+          "fluid"
+        ],
+        "text": "C#"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ui",
+          "massive",
+          "fluid"
+        ],
+        "text": "C++"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ui",
+          "massive",
+          "fluid"
+        ],
+        "text": "Java"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ui",
+          "massive",
+          "fluid"
+        ],
+        "text": "JavaScript"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ui",
+          "massive",
+          "fluid"
+        ],
+        "text": "PHP"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ui",
+          "massive",
+          "fluid"
+        ],
+        "text": "Python"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ui",
+          "massive",
+          "fluid"
+        ],
+        "text": "Ruby"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "ui",
+          "massive",
+          "fluid"
+        ],
+        "text": "Swift"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "Contact"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "Blog"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "About"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "Terms"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "Privacy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "Roadmap"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "Affiliates"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "item",
+          "fancy-link"
+        ],
+        "text": "Help"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "ui",
+          "button",
+          "compact"
+        ],
+        "text": "EnglishEnglishEspañolFrançaisDeutschPort"
+      },
+      {
+        "tag": "IFRAME",
+        "id": "_hjSafeContext_32075509",
+        "classes": [],
+        "text": null
+      }
+    ],
+    "domStructureHash": "SEVBREVSTUFJTk1haW5IMUgySDN1aWJs"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(254,254,254)",
+      "rgb(50,183,79)",
+      "rgb(150,177,136)",
+      "rgb(219,223,219)"
+    ],
+    "whitespace_ratio": 0.9677867030957384
+  },
+  "ui_events": []
+}

@@ -1,0 +1,30 @@
+{
+  "session_id": "session_20260131_125534",
+  "capture_id": "20260131-125756_003_auto",
+  "timestamp": "2026-01-31T12:58:11.432024",
+  "label": "auto",
+  "manual": false,
+  "reason": "Visual changed (sim=0.602)",
+  "sequence": 3,
+  "page": {
+    "url": "https://kids.nationalgeographic.com/games",
+    "title": "Games | National Geographic Kids",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "error",
+  "dom": {
+    "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+    "timestamp": "2026-01-31T12:58:05.202245",
+    "domStructureHash": "error"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(225,90,13)",
+      "rgb(246,246,246)",
+      "rgb(73,168,207)",
+      "rgb(5,148,4)"
+    ],
+    "whitespace_ratio": 0.990738876460095
+  },
+  "ui_events": []
+}

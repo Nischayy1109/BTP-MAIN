@@ -1,0 +1,452 @@
+{
+  "session_id": "session_20260131_131715",
+  "capture_id": "20260131-131923_005_auto",
+  "timestamp": "2026-01-31T13:19:30.543460",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.687)",
+  "sequence": 5,
+  "page": {
+    "url": "https://brilliant.org/",
+    "title": "Brilliant | Learn by doing",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SDFjaGFrcmEtaGVhZGluZ2Nzcy0xd3Ft",
+  "dom": {
+    "timestamp": "2026-01-31T07:49:25.257Z",
+    "url": "https://brilliant.org/",
+    "title": "Brilliant | Learn by doing",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Learn by doing",
+        "fontSize": "36px"
+      },
+      {
+        "tag": "H2",
+        "text": "Join over 10 million learners worldwide",
+        "fontSize": "48px"
+      }
+    ],
+    "interactive_count": 10,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-vjiau2"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": ".css-188sqex{width:114px;display:inline-block;line-height:1em;-webkit-flex-shrin",
+        "placeholder": null,
+        "visible": true,
+        "x": 68,
+        "y": 40,
+        "width": 114,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/login/",
+        "text": ".css-xvd3l{-webkit-appearance:none;-moz-appearance:none;-ms-appearance:none;appe",
+        "placeholder": null,
+        "visible": true,
+        "x": 1191,
+        "y": 32,
+        "width": 92,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-vjiau2"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 68,
+        "y": -49,
+        "width": 114,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/login/",
+        "text": ".css-18iaooe{-webkit-appearance:none;-moz-appearance:none;-ms-appearance:none;ap",
+        "placeholder": null,
+        "visible": true,
+        "x": 1061,
+        "y": -57,
+        "width": 92,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/welcome/",
+        "text": ".css-1fktpc2{-webkit-appearance:none;-moz-appearance:none;-ms-appearance:none;ap",
+        "placeholder": null,
+        "visible": true,
+        "x": 1161,
+        "y": -57,
+        "width": 122,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-button",
+          "css-11efv7n"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/welcome/",
+        "text": "I’m a learner",
+        "placeholder": null,
+        "visible": true,
+        "x": 384,
+        "y": 707,
+        "width": 284,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(41, 204, 87)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-button",
+          "css-fh4ynl"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/welcome/",
+        "text": "I’m a parent or teacher",
+        "placeholder": null,
+        "visible": true,
+        "x": 684,
+        "y": 707,
+        "width": 284,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "chakra-button",
+          "css-xvd3l"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Sign in",
+        "placeholder": null,
+        "visible": true,
+        "x": 1191,
+        "y": 32,
+        "width": 92,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "chakra-button",
+          "css-18iaooe"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Sign in",
+        "placeholder": null,
+        "visible": true,
+        "x": 1061,
+        "y": -57,
+        "width": 92,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "chakra-button",
+          "css-1fktpc2"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Get started",
+        "placeholder": null,
+        "visible": true,
+        "x": 1161,
+        "y": -57,
+        "width": 122,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "coFoBrilliantFont",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(41, 204, 87)",
+          "display": "inline-flex"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 1,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 279,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 1
+    },
+    "accessibility": {
+      "linksWithoutText": 1
+    },
+    "textDensity": {
+      "totalTextLength": 211,
+      "wordCount": 36
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-vjiau2"
+        ],
+        "text": ".css-188sqex{width:114px;display:inline-"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ".css-xvd3l{-webkit-appearance:none;-moz-"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "chakra-button",
+          "css-xvd3l"
+        ],
+        "text": "Sign in"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-link",
+          "css-vjiau2"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ".css-18iaooe{-webkit-appearance:none;-mo"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "chakra-button",
+          "css-18iaooe"
+        ],
+        "text": "Sign in"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": ".css-1fktpc2{-webkit-appearance:none;-mo"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "chakra-button",
+          "css-1fktpc2"
+        ],
+        "text": "Get started"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-button",
+          "css-11efv7n"
+        ],
+        "text": "I’m a learner"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "chakra-button",
+          "css-fh4ynl"
+        ],
+        "text": "I’m a parent or teacher"
+      }
+    ],
+    "domStructureHash": "SDFjaGFrcmEtaGVhZGluZ2Nzcy0xd3Ft"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(144,145,146)",
+      "rgb(14,15,14)",
+      "rgb(247,248,250)",
+      "rgb(54,59,53)"
+    ],
+    "whitespace_ratio": 0.991579878406549
+  },
+  "ui_events": []
+}

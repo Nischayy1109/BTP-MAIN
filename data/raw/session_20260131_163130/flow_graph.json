@@ -1,0 +1,146 @@
+{
+  "nodes": {
+    "https://www.freecodecamp.org/": {
+      "first_seen": "2026-01-31T16:31:41.484548",
+      "title": "Learn to Code — For Free — Coding Courses for Busy People"
+    },
+    "https://auth.freecodecamp.org/u/login/identifier?state=hKFo2SBBX0hIWGFDMkVyOVNiRWxVdTlnRXFSeU5pY2MxTVM4VKFur3VuaXZlcnNhbC1sb2dpbqN0aWTZIG9KZmxlSU9WZVBvMXJCTXVURHlEWVJIT1FQSDY3cVo5o2NpZNkgYVVEdjlqVnFUZnhCUkUxbDYwTkE1QWY3eVRDR0U0Y3k": {
+      "first_seen": "2026-01-31T16:34:28.751885",
+      "title": "Sign in to freeCodeCamp.org"
+    },
+    "https://www.freecodecamp.org/learn/?messages=success%5B0%5D%3Dflash.signin-success": {
+      "first_seen": "2026-01-31T16:36:00.212048",
+      "title": "Learn to Code — For Free — Coding Courses for Busy People"
+    },
+    "https://www.freecodecamp.org/learn/a2-english-for-developers/learn-greetings-in-your-first-day-at-the-office/task-116": {
+      "first_seen": "2026-01-31T16:37:33.955017",
+      "title": "Learn Greetings in your First Day at the Office - Task 116 | Learn | freeCodeCamp.org"
+    },
+    "https://www.freecodecamp.org/learn/daily-coding-challenge/2026-01-31": {
+      "first_seen": "2026-01-31T16:41:42.196533",
+      "title": "Learn to Code — For Free — Coding Courses for Busy People"
+    },
+    "https://www.freecodecamp.org/learn/daily-coding-challenge/archive": {
+      "first_seen": "2026-01-31T16:42:18.066826",
+      "title": "Daily Coding Challenge: Zodiac Finder | freeCodeCamp.org"
+    },
+    "https://www.freecodecamp.org/learn/": {
+      "first_seen": "2026-01-31T16:45:36.037840",
+      "title": "Learn to Code — For Free — Coding Courses for Busy People"
+    }
+  },
+  "edges": [
+    {
+      "from": "https://www.freecodecamp.org/",
+      "to": "https://auth.freecodecamp.org/u/login/identifier?state=hKFo2SBBX0hIWGFDMkVyOVNiRWxVdTlnRXFSeU5pY2MxTVM4VKFur3VuaXZlcnNhbC1sb2dpbqN0aWTZIG9KZmxlSU9WZVBvMXJCTXVURHlEWVJIT1FQSDY3cVo5o2NpZNkgYVVEdjlqVnFUZnhCUkUxbDYwTkE1QWY3eVRDR0U0Y3k",
+      "action": "auto",
+      "capture_id": "20260131-163422_001_auto",
+      "ts": "2026-01-31T16:34:28.751885"
+    },
+    {
+      "from": "https://auth.freecodecamp.org/u/login/identifier?state=hKFo2SBBX0hIWGFDMkVyOVNiRWxVdTlnRXFSeU5pY2MxTVM4VKFur3VuaXZlcnNhbC1sb2dpbqN0aWTZIG9KZmxlSU9WZVBvMXJCTXVURHlEWVJIT1FQSDY3cVo5o2NpZNkgYVVEdjlqVnFUZnhCUkUxbDYwTkE1QWY3eVRDR0U0Y3k",
+      "to": "https://www.freecodecamp.org/learn/?messages=success%5B0%5D%3Dflash.signin-success",
+      "action": "auto",
+      "capture_id": "20260131-163556_002_auto",
+      "ts": "2026-01-31T16:36:00.212048"
+    },
+    {
+      "from": "https://www.freecodecamp.org/learn/?messages=success%5B0%5D%3Dflash.signin-success",
+      "to": "https://www.freecodecamp.org/learn/a2-english-for-developers/learn-greetings-in-your-first-day-at-the-office/task-116",
+      "action": "auto",
+      "capture_id": "20260131-163729_003_auto",
+      "ts": "2026-01-31T16:37:33.955017"
+    },
+    {
+      "from": "https://www.freecodecamp.org/learn/a2-english-for-developers/learn-greetings-in-your-first-day-at-the-office/task-116",
+      "to": "https://www.freecodecamp.org/learn/a2-english-for-developers/learn-greetings-in-your-first-day-at-the-office/task-116",
+      "action": "auto",
+      "capture_id": "20260131-163809_004_auto",
+      "ts": "2026-01-31T16:38:12.343248"
+    },
+    {
+      "from": "https://www.freecodecamp.org/learn/a2-english-for-developers/learn-greetings-in-your-first-day-at-the-office/task-116",
+      "to": "https://www.freecodecamp.org/learn/a2-english-for-developers/learn-greetings-in-your-first-day-at-the-office/task-116",
+      "action": "auto",
+      "capture_id": "20260131-163836_005_auto",
+      "ts": "2026-01-31T16:38:40.221784"
+    },
+    {
+      "from": "https://www.freecodecamp.org/learn/a2-english-for-developers/learn-greetings-in-your-first-day-at-the-office/task-116",
+      "to": "https://www.freecodecamp.org/learn/a2-english-for-developers/learn-greetings-in-your-first-day-at-the-office/task-116",
+      "action": "auto",
+      "capture_id": "20260131-163842_006_auto",
+      "ts": "2026-01-31T16:38:45.870237"
+    },
+    {
+      "from": "https://www.freecodecamp.org/learn/a2-english-for-developers/learn-greetings-in-your-first-day-at-the-office/task-116",
+      "to": "https://www.freecodecamp.org/learn/a2-english-for-developers/learn-greetings-in-your-first-day-at-the-office/task-116",
+      "action": "auto",
+      "capture_id": "20260131-163915_007_auto",
+      "ts": "2026-01-31T16:39:19.133770"
+    },
+    {
+      "from": "https://www.freecodecamp.org/learn/a2-english-for-developers/learn-greetings-in-your-first-day-at-the-office/task-116",
+      "to": "https://www.freecodecamp.org/learn/a2-english-for-developers/learn-greetings-in-your-first-day-at-the-office/task-116",
+      "action": "auto",
+      "capture_id": "20260131-163954_008_auto",
+      "ts": "2026-01-31T16:39:57.528946"
+    },
+    {
+      "from": "https://www.freecodecamp.org/learn/a2-english-for-developers/learn-greetings-in-your-first-day-at-the-office/task-116",
+      "to": "https://www.freecodecamp.org/learn/a2-english-for-developers/learn-greetings-in-your-first-day-at-the-office/task-116",
+      "action": "auto",
+      "capture_id": "20260131-164000_009_auto",
+      "ts": "2026-01-31T16:40:03.243674"
+    },
+    {
+      "from": "https://www.freecodecamp.org/learn/a2-english-for-developers/learn-greetings-in-your-first-day-at-the-office/task-116",
+      "to": "https://www.freecodecamp.org/learn/a2-english-for-developers/learn-greetings-in-your-first-day-at-the-office/task-116",
+      "action": "auto",
+      "capture_id": "20260131-164126_010_auto",
+      "ts": "2026-01-31T16:41:30.117495"
+    },
+    {
+      "from": "https://www.freecodecamp.org/learn/a2-english-for-developers/learn-greetings-in-your-first-day-at-the-office/task-116",
+      "to": "https://www.freecodecamp.org/learn/a2-english-for-developers/learn-greetings-in-your-first-day-at-the-office/task-116",
+      "action": "auto_click_0",
+      "capture_id": "20260131-164133_011_auto_click_0",
+      "ts": "2026-01-31T16:41:35.002984"
+    },
+    {
+      "from": "https://www.freecodecamp.org/learn/a2-english-for-developers/learn-greetings-in-your-first-day-at-the-office/task-116",
+      "to": "https://www.freecodecamp.org/learn/daily-coding-challenge/2026-01-31",
+      "action": "auto",
+      "capture_id": "20260131-164138_012_auto",
+      "ts": "2026-01-31T16:41:42.196533"
+    },
+    {
+      "from": "https://www.freecodecamp.org/learn/daily-coding-challenge/2026-01-31",
+      "to": "https://www.freecodecamp.org/learn/daily-coding-challenge/2026-01-31",
+      "action": "auto_click_1",
+      "capture_id": "20260131-164140_012_auto_click_1",
+      "ts": "2026-01-31T16:41:42.209043"
+    },
+    {
+      "from": "https://www.freecodecamp.org/learn/daily-coding-challenge/2026-01-31",
+      "to": "https://www.freecodecamp.org/learn/daily-coding-challenge/archive",
+      "action": "auto",
+      "capture_id": "20260131-164214_014_auto",
+      "ts": "2026-01-31T16:42:18.066826"
+    },
+    {
+      "from": "https://www.freecodecamp.org/learn/daily-coding-challenge/archive",
+      "to": "https://www.freecodecamp.org/",
+      "action": "auto",
+      "capture_id": "20260131-164521_015_auto",
+      "ts": "2026-01-31T16:45:27.366332"
+    },
+    {
+      "from": "https://www.freecodecamp.org/",
+      "to": "https://www.freecodecamp.org/learn/",
+      "action": "auto",
+      "capture_id": "20260131-164529_016_auto",
+      "ts": "2026-01-31T16:45:36.037840"
+    }
+  ]
+}

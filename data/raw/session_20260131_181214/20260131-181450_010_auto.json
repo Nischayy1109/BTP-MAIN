@@ -1,0 +1,57 @@
+{
+  "session_id": "session_20260131_181214",
+  "capture_id": "20260131-181450_010_auto",
+  "timestamp": "2026-01-31T18:14:55.031850",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.516)",
+  "sequence": 11,
+  "page": {
+    "url": "https://create.kahoot.it/auth/register?next=%2Fpage%2Fen%2Flearn",
+    "title": "Choose what's most relevant to you. - Kahoot!",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "",
+  "dom": {
+    "timestamp": "2026-01-31T12:44:51.849Z",
+    "url": "https://create.kahoot.it/auth/register?next=%2Fpage%2Fen%2Flearn",
+    "title": "Kahoot!",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [],
+    "interactive_count": 0,
+    "interactive": [],
+    "forms": [],
+    "images_count": 0,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 24,
+      "flexContainers": 0,
+      "gridContainers": 0,
+      "fixedElements": 0
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 0,
+      "wordCount": 0
+    },
+    "focusable": [],
+    "domStructureHash": ""
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(246,246,246)",
+      "rgb(44,123,23)",
+      "rgb(219,97,38)",
+      "rgb(61,122,186)"
+    ],
+    "whitespace_ratio": 0.9926460061818774
+  },
+  "ui_events": []
+}

@@ -1,0 +1,1519 @@
+{
+  "session_id": "session_20251205_183300",
+  "capture_id": "20251205-183540_006_auto",
+  "timestamp": "2025-12-05T18:35:47.040260",
+  "label": "auto",
+  "manual": false,
+  "reason": "DOM changed, Visual changed (sim=0.038)",
+  "sequence": 6,
+  "page": {
+    "url": "https://www.masterclass.com/auth/login?next_page=%2Fcertificates",
+    "title": "MasterClass",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "SEVBREVSbWMtYmctbmV1dHJhbC0xMDAw",
+  "dom": {
+    "timestamp": "2025-12-05T13:05:42.734Z",
+    "url": "https://www.masterclass.com/auth/login?next_page=%2Fcertificates",
+    "title": "MasterClass",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H3",
+        "text": "Explore",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H3",
+        "text": "About",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H3",
+        "text": "Social",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H3",
+        "text": "Download",
+        "fontSize": "14px"
+      },
+      {
+        "tag": "H4",
+        "text": "Log in",
+        "fontSize": "24px"
+      }
+    ],
+    "interactive_count": 31,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-text-x-small",
+          "mc-text--bold",
+          "mc-ml-0"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": "MasterClass",
+        "placeholder": null,
+        "visible": true,
+        "x": 83,
+        "y": 11,
+        "width": 71,
+        "height": 17,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Sohne",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-text-x-small",
+          "mc-text--bold",
+          "mc-ml-8"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/certificates",
+        "text": "Certificates",
+        "placeholder": null,
+        "visible": true,
+        "x": 186,
+        "y": 11,
+        "width": 66,
+        "height": 17,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Sohne",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-ml-4",
+          "mc-text-x-small",
+          "mc-text--bold",
+          "mc-ml-8"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://oncall.masterclass.com",
+        "text": "On Call",
+        "placeholder": null,
+        "visible": true,
+        "x": 284,
+        "y": 11,
+        "width": 40,
+        "height": 17,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Sohne",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-ml-4",
+          "mc-text-x-small",
+          "mc-text--bold",
+          "mc-ml-8"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/for-business",
+        "text": "At Work",
+        "placeholder": null,
+        "visible": true,
+        "x": 356,
+        "y": 11,
+        "width": 46,
+        "height": 17,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "12px",
+          "fontFamily": "Sohne",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "d-none",
+          "d-sm-flex",
+          "mc-sr-only",
+          "mc-sr-only-focusable",
+          "mc-text-h7"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#mc-main",
+        "text": "Skip To Main Content",
+        "placeholder": null,
+        "visible": true,
+        "x": 82,
+        "y": 72,
+        "width": 1,
+        "height": 1,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Sohne",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/",
+        "text": "MasterClass logo",
+        "placeholder": null,
+        "visible": true,
+        "x": 83,
+        "y": 56,
+        "width": 140,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Sohne",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "c-button",
+          "c-button--primary",
+          "c-button--md",
+          "d-lg-none",
+          "mc-ml-sm-5"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/promotion",
+        "text": "Save 40%",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Sohne",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(227, 38, 82)",
+          "display": "none"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "d-none",
+          "d-lg-block",
+          "mc-ml-4"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/gift",
+        "text": "Gifts",
+        "placeholder": null,
+        "visible": true,
+        "x": 954,
+        "y": 60,
+        "width": 35,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Sohne",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "d-none",
+          "d-lg-block",
+          "mc-ml-4"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/checkout",
+        "text": "View Plans",
+        "placeholder": null,
+        "visible": true,
+        "x": 1006,
+        "y": 60,
+        "width": 80,
+        "height": 24,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Sohne",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-ml-4"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/auth/login",
+        "text": "Log In",
+        "placeholder": null,
+        "visible": true,
+        "x": 1102,
+        "y": 62,
+        "width": 46,
+        "height": 18,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Sohne",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "c-button",
+          "c-button--primary",
+          "c-button--md",
+          "d-none",
+          "d-lg-block"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/promotion",
+        "text": "Save 40%",
+        "placeholder": null,
+        "visible": true,
+        "x": 1163,
+        "y": 50,
+        "width": 120,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Sohne",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(227, 38, 82)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-text--bare-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/articles",
+        "text": "Articles",
+        "placeholder": null,
+        "visible": true,
+        "x": 83,
+        "y": 1121,
+        "width": 50,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Sohne",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-text--bare-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/sitemap",
+        "text": "Sitemap",
+        "placeholder": null,
+        "visible": true,
+        "x": 83,
+        "y": 1166,
+        "width": 54,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Sohne",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-text--bare-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/gift",
+        "text": "Gifts",
+        "placeholder": null,
+        "visible": true,
+        "x": 83,
+        "y": 1211,
+        "width": 31,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Sohne",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-text--bare-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.masterclass.com/dei",
+        "text": "Diversity, Equity, and Inclusion",
+        "placeholder": null,
+        "visible": true,
+        "x": 426,
+        "y": 1121,
+        "width": 195,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Sohne",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-text--bare-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://careers.masterclass.com/",
+        "text": "Careers",
+        "placeholder": null,
+        "visible": true,
+        "x": 426,
+        "y": 1166,
+        "width": 50,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Sohne",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-text--bare-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/newsroom",
+        "text": "Newsroom",
+        "placeholder": null,
+        "visible": true,
+        "x": 426,
+        "y": 1211,
+        "width": 70,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Sohne",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-text--bare-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://learn.masterclass.com/security",
+        "text": "Security",
+        "placeholder": null,
+        "visible": true,
+        "x": 426,
+        "y": 1256,
+        "width": 54,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Sohne",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-text--bare-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://privacy.masterclass.com",
+        "text": "Privacy",
+        "placeholder": null,
+        "visible": true,
+        "x": 426,
+        "y": 1301,
+        "width": 48,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Sohne",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-text--bare-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/terms",
+        "text": "Terms",
+        "placeholder": null,
+        "visible": true,
+        "x": 426,
+        "y": 1346,
+        "width": 40,
+        "height": 16,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Sohne",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "c-button",
+          "c-button--secondary",
+          "c-button--sm",
+          "mc-mr-sm-2",
+          "mc-py-3"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Browse",
+        "placeholder": null,
+        "visible": true,
+        "x": 239,
+        "y": 50,
+        "width": 119,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Sohne",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(34, 35, 38)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mc-clickable",
+          "mc-py-2"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Menu",
+        "placeholder": null,
+        "visible": false,
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Sohne",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "c-button",
+          "c-button--link",
+          "c-button--md",
+          "mc-modal__close",
+          "mc-p-0"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Close",
+        "placeholder": null,
+        "visible": true,
+        "x": 811,
+        "y": 206,
+        "width": 32,
+        "height": 32,
+        "zIndex": "1052",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Sohne",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "c-button",
+          "c-button--full-width",
+          "c-button--google",
+          "c-button--md"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Log in with Google",
+        "placeholder": null,
+        "visible": true,
+        "x": 531,
+        "y": 276,
+        "width": 304,
+        "height": 50,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Sohne",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "c-button",
+          "c-button--full-width",
+          "c-button--facebook",
+          "c-button--md"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Log in with Facebook",
+        "placeholder": null,
+        "visible": true,
+        "x": 531,
+        "y": 341,
+        "width": 304,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Sohne",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(60, 90, 153)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "c-button",
+          "c-button--full-width",
+          "c-button--apple",
+          "c-button--md"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "log in with apple",
+        "placeholder": null,
+        "visible": true,
+        "x": 531,
+        "y": 405,
+        "width": 304,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Sohne",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "c-button",
+          "c-button--full-width",
+          "c-button--tertiary",
+          "c-button--md"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Log In with Email",
+        "placeholder": null,
+        "visible": true,
+        "x": 531,
+        "y": 504,
+        "width": 304,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Sohne",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mc-text--link",
+          "mc-text--nowrap",
+          "mc-text-small"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Sign Up",
+        "placeholder": null,
+        "visible": true,
+        "x": 594,
+        "y": 656,
+        "width": 51,
+        "height": 21,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Sohne",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mc-text--link",
+          "mc-text--nowrap",
+          "mc-text-small"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Reset Password",
+        "placeholder": null,
+        "visible": true,
+        "x": 669,
+        "y": 656,
+        "width": 103,
+        "height": 21,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "14px",
+          "fontFamily": "Sohne",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "searchInput",
+        "classes": [
+          "mc-form-element__element"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "What do you want to learn today?",
+        "visible": true,
+        "x": 410,
+        "y": 50,
+        "width": 340,
+        "height": 44,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Sohne",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "LABEL",
+        "id": null,
+        "classes": [
+          "mc-sr-only"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "What do you want to learn today?",
+        "placeholder": null,
+        "visible": true,
+        "x": 365,
+        "y": 49,
+        "width": 1,
+        "height": 1,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "Sohne",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 0,
+    "imagesWithoutAlt": 0,
+    "layout": {
+      "totalElements": 583,
+      "flexContainers": 13,
+      "gridContainers": 0,
+      "fixedElements": 2
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 748,
+      "wordCount": 122
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-text-x-small",
+          "mc-text--bold",
+          "mc-ml-0"
+        ],
+        "text": "MasterClass"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-text-x-small",
+          "mc-text--bold",
+          "mc-ml-8"
+        ],
+        "text": "Certificates"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-ml-4",
+          "mc-text-x-small",
+          "mc-text--bold"
+        ],
+        "text": "On Call"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-ml-4",
+          "mc-text-x-small",
+          "mc-text--bold"
+        ],
+        "text": "At Work"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "d-none",
+          "d-sm-flex",
+          "mc-sr-only"
+        ],
+        "text": "Skip To Main Content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "MasterClass logo"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "c-button",
+          "c-button--secondary",
+          "c-button--sm"
+        ],
+        "text": "Browse"
+      },
+      {
+        "tag": "INPUT",
+        "id": "searchInput",
+        "classes": [
+          "mc-form-element__element"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "c-button",
+          "c-button--primary",
+          "c-button--md"
+        ],
+        "text": "Save 40%"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "d-none",
+          "d-lg-block",
+          "mc-ml-4"
+        ],
+        "text": "Gifts"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "d-none",
+          "d-lg-block",
+          "mc-ml-4"
+        ],
+        "text": "View Plans"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-ml-4"
+        ],
+        "text": "Log In"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mc-clickable",
+          "mc-py-2"
+        ],
+        "text": "Menu"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "c-button",
+          "c-button--primary",
+          "c-button--md"
+        ],
+        "text": "Save 40%"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-text--bare-link"
+        ],
+        "text": "Articles"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-text--bare-link"
+        ],
+        "text": "Sitemap"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-text--bare-link"
+        ],
+        "text": "Gifts"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-text--bare-link"
+        ],
+        "text": "Diversity, Equity, and Inclusion"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-text--bare-link"
+        ],
+        "text": "Careers"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-text--bare-link"
+        ],
+        "text": "Newsroom"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-text--bare-link"
+        ],
+        "text": "Security"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-text--bare-link"
+        ],
+        "text": "Privacy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-text--bare-link"
+        ],
+        "text": "Terms"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-text--bare-link"
+        ],
+        "text": "Social Impact"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-text--bare-link"
+        ],
+        "text": "MasterClass at Work"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-text--bare-link"
+        ],
+        "text": "Support"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Twitter"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Instagram"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Facebook"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "YouTube"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "LinkedIn"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Download on the App Store"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Get it on Google Play"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Available at amazon app store"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Available on Roku"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Twitter"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Facebook"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Instagram"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "YouTube"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "LinkedIn"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Download on the App Store"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Get it on Google Play"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Available at amazon app store"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Available on Roku"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-mr-4"
+        ],
+        "text": "MasterClass homepage"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "MasterClass homepage"
+      },
+      {
+        "tag": "DIV",
+        "id": "dialog-container",
+        "classes": [
+          "container"
+        ],
+        "text": "CloseLog inLog in with GoogleLog in with"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "c-button",
+          "c-button--link",
+          "c-button--md"
+        ],
+        "text": "Close"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "c-button",
+          "c-button--full-width",
+          "c-button--google"
+        ],
+        "text": "Log in with Google"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "c-button",
+          "c-button--full-width",
+          "c-button--facebook"
+        ],
+        "text": "Log in with Facebook"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "c-button",
+          "c-button--full-width",
+          "c-button--apple"
+        ],
+        "text": "log in with apple"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "c-button",
+          "c-button--full-width",
+          "c-button--tertiary"
+        ],
+        "text": "Log In with Email"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-text--link",
+          "mc-text--nowrap"
+        ],
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-text--link",
+          "mc-text--nowrap"
+        ],
+        "text": "Terms of Service"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "mc-text--link",
+          "mc-text--nowrap",
+          "mc-text-small"
+        ],
+        "text": "Log in with your organization"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mc-text--link",
+          "mc-text--nowrap",
+          "mc-text-small"
+        ],
+        "text": "Sign Up"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "mc-text--link",
+          "mc-text--nowrap",
+          "mc-text-small"
+        ],
+        "text": "Reset Password"
+      }
+    ],
+    "domStructureHash": "SEVBREVSbWMtYmctbmV1dHJhbC0xMDAw"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(0,0,0)",
+      "rgb(66,67,67)",
+      "rgb(121,123,122)",
+      "rgb(15,15,16)"
+    ],
+    "whitespace_ratio": 0.9937203135847785
+  },
+  "ui_events": []
+}

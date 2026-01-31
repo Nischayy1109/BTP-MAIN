@@ -1,0 +1,2478 @@
+{
+  "session_id": "session_20260131_175846",
+  "capture_id": "20260131-175933_001_auto",
+  "timestamp": "2026-01-31T17:59:38.243389",
+  "label": "auto",
+  "manual": false,
+  "reason": "Visual changed (sim=0.678)",
+  "sequence": 1,
+  "page": {
+    "url": "https://classroom.amplify.com/activity/6802d249907aef8d981bcbcb?collections=6802a773907aef8d98d13ec7%2C6802d248907aef8d981bc0e8",
+    "title": "Hamster Homes • 4th Grade Math Activity by Amplify Classroom",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+  },
+  "dom_hash": "U0VDVElPTmNvb2tpZS1jb25zZW50LXRl",
+  "dom": {
+    "timestamp": "2026-01-31T12:29:35.781Z",
+    "url": "https://classroom.amplify.com/activity/6802d249907aef8d981bcbcb?collections=6802a773907aef8d98d13ec7%2C6802d248907aef8d981bc0e8",
+    "title": "Hamster Homes • 4th Grade Math Activity by Amplify Classroom",
+    "viewport": {
+      "width": 1366,
+      "height": 900,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "headings": [
+      {
+        "tag": "H2",
+        "text": "Cookie Consent",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H2",
+        "text": "You are previewing Amplify Desmos Math.",
+        "fontSize": "21px"
+      },
+      {
+        "tag": "H1",
+        "text": "Hamster Homes",
+        "fontSize": "28px"
+      },
+      {
+        "tag": "H2",
+        "text": "Today’s Goals",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H2",
+        "text": "Review Vocabulary",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H2",
+        "text": "Instructional Routines",
+        "fontSize": "16px"
+      },
+      {
+        "tag": "H2",
+        "text": "Your Assignments",
+        "fontSize": "21.6px"
+      },
+      {
+        "tag": "H2",
+        "text": "Screens",
+        "fontSize": "21.6px"
+      },
+      {
+        "tag": "H2",
+        "text": null,
+        "fontSize": "13px"
+      },
+      {
+        "tag": "H2",
+        "text": "Let’s solve problems that involve factors and multiples.",
+        "fontSize": "13px"
+      },
+      {
+        "tag": "H2",
+        "text": "Paper Resources",
+        "fontSize": "21.6px"
+      },
+      {
+        "tag": "H3",
+        "text": "Teacher Edition",
+        "fontSize": "15px"
+      },
+      {
+        "tag": "H3",
+        "text": "Student Edition",
+        "fontSize": "15px"
+      },
+      {
+        "tag": "H3",
+        "text": "Student Edition (Answers)",
+        "fontSize": "15px"
+      },
+      {
+        "tag": "H3",
+        "text": "Math Language Development",
+        "fontSize": "15px"
+      }
+    ],
+    "interactive_count": 44,
+    "interactive": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://amplify.com/site-privacy/",
+        "text": "Website Privacy Policy",
+        "placeholder": null,
+        "visible": true,
+        "x": 154,
+        "y": 794,
+        "width": 164,
+        "height": 19,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(156, 13, 99)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "inline"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "keyboard-nav-item",
+          "btn",
+          "rhythm-button",
+          "type-scale-minus-1",
+          "btn-secondary"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "#jumptocontent",
+        "text": "Skip to Main Content",
+        "placeholder": null,
+        "visible": true,
+        "x": 580,
+        "y": 5,
+        "width": 191,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "amp-nav-logo",
+          "logged-out-navigation__logo"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Amplify Logo",
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "https://classroom.amplify.com",
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 50,
+        "y": 14,
+        "width": 148,
+        "height": 33,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "22px",
+          "fontFamily": "Amplify",
+          "color": "rgb(243, 115, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "breadcrumb-item",
+          "breadcrumb-item--page-title"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/6802a773907aef8d98d13ec7?collections=6802a773907aef8d98d13ec7%2C6802d248907aef8d981bc0e8",
+        "text": "Grade 4",
+        "placeholder": null,
+        "visible": true,
+        "x": 218,
+        "y": 14,
+        "width": 76,
+        "height": 32,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "20px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "breadcrumb-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/collection/6802d248907aef8d981bc0e8?collections=6802a773907aef8d98d13ec7%2C6802d248907aef8d981bc0e8",
+        "text": "Unit 1: Factors and Multiples",
+        "placeholder": null,
+        "visible": true,
+        "x": 331,
+        "y": 17,
+        "width": 208,
+        "height": 26,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "breadcrumb-item"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/activity/6802d249907aef8d981bcbcb?collections=6802a773907aef8d98d13ec7%2C6802d248907aef8d981bc0e8",
+        "text": "Lesson 9: Hamster Homes",
+        "placeholder": null,
+        "visible": true,
+        "x": 575,
+        "y": 17,
+        "width": 195,
+        "height": 26,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "is-preview",
+          "has-icon"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/activity/6802d248907aef8d981bc101?collections=6802a773907aef8d98d13ec7,6802d248907aef8d981bc0e8",
+        "text": "4.1 Unit Overview",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 99,
+        "width": 294,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "has-icon"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/activity/6802d248907aef8d981bc169?collections=6802a773907aef8d98d13ec7,6802d248907aef8d981bc0e8",
+        "text": "I Contain Multitudes",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 159,
+        "width": 294,
+        "height": 60,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/activity/6802d248907aef8d981bc20a?collections=6802a773907aef8d98d13ec7,6802d248907aef8d981bc0e8",
+        "text": "4.1 Pre-Unit Check",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 279,
+        "width": 294,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "is-preview",
+          "has-icon"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/activity/6802d248907aef8d981bc2e2?collections=6802a773907aef8d98d13ec7,6802d248907aef8d981bc0e8",
+        "text": "1. Investigate: Quilt Patterns",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 411,
+        "width": 294,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "has-icon"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/activity/6802d248907aef8d981bc3b5?collections=6802a773907aef8d98d13ec7,6802d248907aef8d981bc0e8",
+        "text": "2. How Does It Grow?",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 459,
+        "width": 294,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "is-preview",
+          "has-icon"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/activity/6802d249907aef8d981bc4be?collections=6802a773907aef8d98d13ec7,6802d248907aef8d981bc0e8",
+        "text": "3. Numbers Rule!",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 507,
+        "width": 294,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "is-preview",
+          "has-icon"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/activity/6802d249907aef8d981bc5a1?collections=6802a773907aef8d98d13ec7,6802d248907aef8d981bc0e8",
+        "text": "4. What Do They Have in Common?",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 555,
+        "width": 294,
+        "height": 72,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "has-empty-icon"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/activity/6802d249907aef8d981bc661?collections=6802a773907aef8d98d13ec7,6802d248907aef8d981bc0e8",
+        "text": "5. Building Rectangles",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 627,
+        "width": 294,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "is-preview",
+          "has-icon"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/activity/6802d249907aef8d981bc7b8?collections=6802a773907aef8d98d13ec7,6802d248907aef8d981bc0e8",
+        "text": "6. How Many Rectangles?",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 675,
+        "width": 294,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "is-preview",
+          "has-icon"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/activity/6802d249907aef8d981bc892?collections=6802a773907aef8d98d13ec7,6802d248907aef8d981bc0e8",
+        "text": "7. How Many Factors?",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 723,
+        "width": 294,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "is-preview",
+          "has-icon"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/activity/6802d249907aef8d981bc98e?collections=6802a773907aef8d98d13ec7,6802d248907aef8d981bc0e8",
+        "text": "8. Which Products Do You Know? (Optional)",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 771,
+        "width": 294,
+        "height": 72,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "has-empty-icon"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/activity/6802d249907aef8d981bcaac?collections=6802a773907aef8d98d13ec7,6802d248907aef8d981bc0e8",
+        "text": "4.1 Sub-Unit 1 Quiz",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 843,
+        "width": 294,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "active",
+          "has-icon",
+          "is-selected"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/activity/6802d249907aef8d981bcbcb?collections=6802a773907aef8d98d13ec7,6802d248907aef8d981bc0e8",
+        "text": "9. Hamster Homes",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 975,
+        "width": 294,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(156, 13, 99)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "has-icon"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": "/activity/6802d249907aef8d981bccb8?collections=6802a773907aef8d98d13ec7,6802d248907aef8d981bc0e8",
+        "text": "10. Factor or Multiple?",
+        "placeholder": null,
+        "visible": true,
+        "x": 36,
+        "y": 1023,
+        "width": 294,
+        "height": 48,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-secondary",
+          "rhythm-button",
+          "toast-close"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Close message",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "OK",
+        "placeholder": null,
+        "visible": true,
+        "x": 1280,
+        "y": 745,
+        "width": 58,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "keyboard-nav-item",
+          "btn",
+          "rhythm-button",
+          "type-scale-minus-1",
+          "btn-secondary"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Open Keyboard Shortcuts (CTRL + ALT + /)",
+        "placeholder": null,
+        "visible": true,
+        "x": 498,
+        "y": 5,
+        "width": 355,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "language-settings__button"
+        ],
+        "role": null,
+        "aria": {
+          "label": "Select language",
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1008,
+        "y": 846,
+        "width": 38,
+        "height": 38,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "logged-out-navigation__log-in-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Log in",
+        "placeholder": null,
+        "visible": true,
+        "x": 1083,
+        "y": 845,
+        "width": 66,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "logged-out-navigation__sign-up-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": "Sign up for free",
+        "placeholder": null,
+        "visible": true,
+        "x": 1162,
+        "y": 845,
+        "width": 139,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgb(32, 36, 47)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-icon-ghost",
+          "anchor-container",
+          "add-to-collection-button"
+        ],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "button",
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": true,
+        "x": 1231,
+        "y": 165,
+        "width": 40,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-ghost",
+          "alp-resource-tab"
+        ],
+        "role": "tab",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Instruction",
+        "placeholder": null,
+        "visible": true,
+        "x": 362,
+        "y": 425,
+        "width": 116,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(32, 36, 47)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-ghost",
+          "alp-resource-tab"
+        ],
+        "role": "tab",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": "Differentiation Beyond the Lesson",
+        "placeholder": null,
+        "visible": true,
+        "x": 478,
+        "y": 425,
+        "width": 290,
+        "height": 40,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(103, 103, 103)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "display": "flex"
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "amp-nav-search__input"
+        ],
+        "role": "combobox",
+        "aria": {
+          "label": null,
+          "hidden": null
+        },
+        "name": null,
+        "type": "text",
+        "href": null,
+        "text": null,
+        "placeholder": "Search",
+        "visible": true,
+        "x": 1051,
+        "y": 13,
+        "width": 250,
+        "height": 34,
+        "zIndex": "2",
+        "computed": {
+          "fontSize": "16px",
+          "fontFamily": "benton-sans",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "inline-block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 850,
+        "y": 536,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18.4px",
+          "fontFamily": "Symbola",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 876,
+        "y": 536,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "18.4px",
+          "fontFamily": "Symbola",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 1174,
+        "y": 1344,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Symbola",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 432,
+        "y": 1543,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Symbola",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 390,
+        "y": 1753,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Symbola",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 390,
+        "y": 1954,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Symbola",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 1158,
+        "y": 1543,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Symbola",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 1220,
+        "y": 1543,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Symbola",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 1204,
+        "y": 1568,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Symbola",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 1158,
+        "y": 1612,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Symbola",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 1158,
+        "y": 1735,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Symbola",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 1248,
+        "y": 1465,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Symbola",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 571,
+        "y": 1742,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Symbola",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 628,
+        "y": 1806,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Symbola",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "role": null,
+        "aria": {
+          "label": null,
+          "hidden": "true"
+        },
+        "name": null,
+        "type": null,
+        "href": null,
+        "text": null,
+        "placeholder": null,
+        "visible": false,
+        "x": 628,
+        "y": 1870,
+        "width": 0,
+        "height": 0,
+        "zIndex": "auto",
+        "computed": {
+          "fontSize": "13px",
+          "fontFamily": "Symbola",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "display": "block"
+        }
+      }
+    ],
+    "forms": [],
+    "images_count": 37,
+    "imagesWithoutAlt": 36,
+    "layout": {
+      "totalElements": 1782,
+      "flexContainers": 0,
+      "gridContainers": 1,
+      "fixedElements": 6
+    },
+    "accessibility": {
+      "linksWithoutText": 0
+    },
+    "textDensity": {
+      "totalTextLength": 3757,
+      "wordCount": 610
+    },
+    "focusable": [
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [],
+        "text": "Website Privacy Policy"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-secondary",
+          "rhythm-button"
+        ],
+        "text": "OK"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "keyboard-nav-item",
+          "btn",
+          "rhythm-button"
+        ],
+        "text": "Open Keyboard Shortcuts (CTRL + ALT + /)"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "keyboard-nav-item",
+          "btn",
+          "rhythm-button"
+        ],
+        "text": "Skip to Main Content"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "amp-nav-logo",
+          "logged-out-navigation__logo"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "breadcrumb-item",
+          "breadcrumb-item--page-title"
+        ],
+        "text": "Grade 4"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "breadcrumb-item"
+        ],
+        "text": "Unit 1: Factors and Multiples"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "breadcrumb-item"
+        ],
+        "text": "Lesson 9: Hamster Homes"
+      },
+      {
+        "tag": "INPUT",
+        "id": null,
+        "classes": [
+          "amp-nav-search__input"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "language-settings__button"
+        ],
+        "text": null
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "logged-out-navigation__log-in-button"
+        ],
+        "text": "Log in"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "nav-button",
+          "logged-out-navigation__sign-up-button"
+        ],
+        "text": "Sign up for free"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "is-preview",
+          "has-icon"
+        ],
+        "text": "4.1 Unit Overview"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "has-icon"
+        ],
+        "text": "I Contain Multitudes"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "nav-item",
+          "nav-item-lvl-1"
+        ],
+        "text": "Pre-Unit4.1 Pre-Unit Check"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link"
+        ],
+        "text": "4.1 Pre-Unit Check"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "nav-item",
+          "nav-item-lvl-1"
+        ],
+        "text": "Sub-Unit 1: Patterns, Factors, and Multi"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "is-preview",
+          "has-icon"
+        ],
+        "text": "1. Investigate: Quilt Patterns"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "has-icon"
+        ],
+        "text": "2. How Does It Grow?"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "is-preview",
+          "has-icon"
+        ],
+        "text": "3. Numbers Rule!"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "is-preview",
+          "has-icon"
+        ],
+        "text": "4. What Do They Have in Common?"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "has-empty-icon"
+        ],
+        "text": "5. Building Rectangles"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "is-preview",
+          "has-icon"
+        ],
+        "text": "6. How Many Rectangles?"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "is-preview",
+          "has-icon"
+        ],
+        "text": "7. How Many Factors?"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "is-preview",
+          "has-icon"
+        ],
+        "text": "8. Which Products Do You Know? (Optional"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "has-empty-icon"
+        ],
+        "text": "4.1 Sub-Unit 1 Quiz"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "nav-item",
+          "nav-item-lvl-1"
+        ],
+        "text": "Sub-Unit 2: Using Factors and Multiples9"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "active",
+          "has-icon"
+        ],
+        "text": "9. Hamster Homes"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "has-icon"
+        ],
+        "text": "10. Factor or Multiple?"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "is-preview",
+          "has-icon"
+        ],
+        "text": "11. Mystery Numbers"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "nav-item",
+          "nav-item-lvl-1"
+        ],
+        "text": "End-Unit4.1 End-of-Unit Assessment4.1 Pe"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "has-empty-icon",
+          "with-chevron"
+        ],
+        "text": "4.1 End-of-Unit Assessment"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "is-preview",
+          "has-icon"
+        ],
+        "text": "4.1 Performance Task"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "nav-item",
+          "nav-item-lvl-1"
+        ],
+        "text": "Resources4.1 Lesson Practice4.1 Addition"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "text": "4.1 Lesson Practice"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "text": "4.1 Additional Practice"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "text": "4.1 Show What You Know Collection"
+      },
+      {
+        "tag": "LI",
+        "id": null,
+        "classes": [
+          "nav-item",
+          "nav-item-lvl-1"
+        ],
+        "text": "Personalization4.1 Personalized Learning"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "nav-link",
+          "with-chevron"
+        ],
+        "text": "4.1 Personalized Learning"
+      },
+      {
+        "tag": "DIV",
+        "id": "jumptocontent",
+        "classes": [
+          "teacher-page-content"
+        ],
+        "text": "You are previewing Amplify Desmos Math. "
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-primary",
+          "btn-oval"
+        ],
+        "text": "Learn more"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-icon-ghost",
+          "anchor-container"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": "options-dropdown-203",
+        "classes": [
+          "anchor-container",
+          "btn",
+          "btn-icon-ghost"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "rich-text-view",
+          "rich-text-view--readonly"
+        ],
+        "text": "Students solve real-world problems that "
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-ghost",
+          "alp-resource-tab"
+        ],
+        "text": "Instruction"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "classes": [
+          "btn",
+          "btn-ghost",
+          "alp-resource-tab"
+        ],
+        "text": "Differentiation Beyond the Lesson"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "resource-link",
+          "lesson-plan-button",
+          "btn"
+        ],
+        "text": "At a Glance"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "collection-card",
+          "group-activity-card"
+        ],
+        "text": "Grade 4 Math LessonsBy Amplify38 activit"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "rich-text-view",
+          "rich-text-view--readonly"
+        ],
+        "text": "Teach factors, fractions, place value, o"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "amp-link",
+          "link-secondary"
+        ],
+        "text": "Amplify Desmos Math"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "divided-btn-segment",
+          "divided-btn-main",
+          "disabled"
+        ],
+        "text": "Assign"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [
+          "divided-btn-icon"
+        ],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": "options-dropdown-208",
+        "classes": [
+          "anchor-container",
+          "dcg-disabled"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "create-account-btn",
+          "amp-link"
+        ],
+        "text": "Create a free account"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "log-in-btn",
+          "amp-link"
+        ],
+        "text": "sign in"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "header-button",
+          "btn",
+          "rhythm-button"
+        ],
+        "text": "Preview"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "miniscreen",
+          "miniscreen-two-column",
+          "miniscreen-clickable"
+        ],
+        "text": "Lesson 9Hamster HomesLet’s solve problem"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "k5-note"
+        ],
+        "text": "Lesson 9Hamster HomesLet’s solve problem"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [
+          "section-name-text",
+          "scale-minus-1"
+        ],
+        "text": "Warm-Up"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "miniscreen",
+          "miniscreen-two-column",
+          "miniscreen-clickable"
+        ],
+        "text": "2"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [
+          "section-name-text",
+          "scale-minus-1"
+        ],
+        "text": "Activity 1"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "miniscreen",
+          "miniscreen-two-column",
+          "miniscreen-clickable"
+        ],
+        "text": "You are creating a hamster home! Drag to"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "k5-note"
+        ],
+        "text": "You are creating a hamster home! Drag to"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "miniscreen",
+          "miniscreen-two-column",
+          "miniscreen-clickable"
+        ],
+        "text": "4"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "miniscreen",
+          "miniscreen-two-column",
+          "miniscreen-clickable"
+        ],
+        "text": "Using your tube length of 33 in., select"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "k5-note"
+        ],
+        "text": "Using your tube length of 33 in., select"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "miniscreen",
+          "miniscreen-two-column",
+          "miniscreen-clickable"
+        ],
+        "text": "Mel and Kaylee have tubes, each with a l"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "k5-note"
+        ],
+        "text": "Mel and Kaylee have tubes, each with a l"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "k5-note"
+        ],
+        "text": "💬 Justify Who do you agree with? Why?"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [
+          "section-name-text",
+          "scale-minus-1"
+        ],
+        "text": "Activity 2"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "miniscreen",
+          "miniscreen-two-column",
+          "miniscreen-clickable"
+        ],
+        "text": "7"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "miniscreen",
+          "miniscreen-two-column",
+          "miniscreen-clickable"
+        ],
+        "text": "Enter the tube lengths and number of tub"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "k5-note"
+        ],
+        "text": "Enter the tube lengths and number of tub"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "miniscreen",
+          "miniscreen-two-column",
+          "miniscreen-clickable"
+        ],
+        "text": "Enter the tube lengths and number of tub"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "k5-note"
+        ],
+        "text": "Enter the tube lengths and number of tub"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "miniscreen",
+          "miniscreen-two-column",
+          "miniscreen-clickable"
+        ],
+        "text": "Mel determined that tube lengths of 22 i"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "k5-note"
+        ],
+        "text": "Mel determined that tube lengths of 22 i"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "k5-note"
+        ],
+        "text": "22 in."
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [
+          "section-name-text",
+          "scale-minus-1"
+        ],
+        "text": "Synthesis"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "miniscreen",
+          "miniscreen-two-column",
+          "miniscreen-clickable"
+        ],
+        "text": "11"
+      },
+      {
+        "tag": "SPAN",
+        "id": null,
+        "classes": [
+          "section-name-text",
+          "scale-minus-1"
+        ],
+        "text": "Show What You Know"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "miniscreen",
+          "miniscreen-two-column",
+          "miniscreen-clickable"
+        ],
+        "text": "Kaylee’s hamster home has a platform wit"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "k5-note"
+        ],
+        "text": "Kaylee’s hamster home has a platform wit"
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": null,
+        "classes": [],
+        "text": null
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "k5-note"
+        ],
+        "text": "Explain your thinking."
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "miniscreen",
+          "miniscreen-two-column",
+          "miniscreen-clickable"
+        ],
+        "text": "I can solve real-world problems using fa"
+      },
+      {
+        "tag": "DIV",
+        "id": null,
+        "classes": [
+          "k5-note"
+        ],
+        "text": "I can solve real-world problems using fa"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "amp-link",
+          "is-try-it"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "amp-link",
+          "is-try-it"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "amp-link",
+          "restricted-placeholder"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "amp-link",
+          "restricted-placeholder"
+        ],
+        "text": null
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "email",
+          "social-text",
+          "amp-link"
+        ],
+        "text": "Contact our support team"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link",
+          "amp-link",
+          "link-secondary"
+        ],
+        "text": "Help Center"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link",
+          "amp-link",
+          "link-secondary"
+        ],
+        "text": "Accessibility"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "footer-link",
+          "amp-link",
+          "link-secondary"
+        ],
+        "text": "Newsletter"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "legal-text",
+          "amp-link",
+          "link-secondary"
+        ],
+        "text": "Customer Privacy Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "legal-text",
+          "amp-link",
+          "link-secondary"
+        ],
+        "text": "Free and Commercial Use Guidelines"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "legal-text",
+          "amp-link",
+          "link-secondary"
+        ],
+        "text": "Website Terms of Use"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "legal-text",
+          "amp-link",
+          "link-secondary"
+        ],
+        "text": "Acceptable Use Policy"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "classes": [
+          "legal-text",
+          "amp-link",
+          "link-secondary"
+        ],
+        "text": "Website Privacy Policy"
+      }
+    ],
+    "domStructureHash": "U0VDVElPTmNvb2tpZS1jb25zZW50LXRl"
+  },
+  "visual_metrics": {
+    "palette": [
+      "rgb(253,253,252)",
+      "rgb(230,231,228)",
+      "rgb(150,159,173)",
+      "rgb(206,201,193)"
+    ],
+    "whitespace_ratio": 0.9549215251360426
+  },
+  "ui_events": []
+}
